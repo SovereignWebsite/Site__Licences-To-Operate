@@ -1,0 +1,17 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.maestro",
+  "generation": 2,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "3a76d6505975b57fa9374fd6aa990aadd309b5c15927f43d0f7eefebe3f55866",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "e939e18836741d56e7eb77e6ead3d0fd7be656fb",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.maestro/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json)",
+      "copied_at": "2026-12-07T13:40Z"
+    }
+  ],
+  "updated_at": "2026-12-07T13:40Z"
+}

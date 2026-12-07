@@ -1,0 +1,17 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.services.conductor",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "c72750de10d1a62e0837b493bc38fa6a8bb86a2a9a9b9206c866e87e7c4f5258",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "eb8670cf0a8711425ebd3525e295694d04ec85bc",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.services.conductor/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json)",
+      "copied_at": "2026-12-07T13:40Z"
+    }
+  ],
+  "updated_at": "2026-12-07T13:40Z"
+}

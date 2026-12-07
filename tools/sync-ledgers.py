@@ -2,9 +2,10 @@
 """Write the static API of this site from the signed account ledgers (proposal.md section 9).
 Usage: python3 tools/sync-ledgers.py <path to a clone of Site__Agent__Licence-to-Operate> <its commit>
 Reads site/factory/<owner>/<account>/licence-to-operate/ledger.json there; writes site/halt.json, site/index.json,
-site/<account>/ledger.json and site/<account>/revocations.json here. No secret, no network. Signature checks of the
+site/<account>/ledger.json, site/<account>/revocations.json and site/<account>/licences/ (the decision folders,
+copied byte for byte, with site/<account>/licences/index.json) here. No secret, no network. Signature checks of the
 ledger commits run in CI once the build workflow is wired (section 9.3); until then the keeper checks them before a sync."""
-import glob, json, os, sys
+import glob, json, os, shutil, sys
 src, commit = sys.argv[1], sys.argv[2]
 out = "site"
 accounts, halts = [], []
@@ -18,9 +19,25 @@ for p in sorted(glob.glob(f"{src}/site/factory/*/*/licence-to-operate/ledger.jso
     revoked = [l for l in led.get("licences", []) if l.get("state") in ("revoked", "suspended")]
     json.dump({"account": account, "revocations": revoked, "mirrored_from": led["mirrored_from"]},
               open(f"{out}/{account}/revocations.json", "w"), indent=2, ensure_ascii=False)
+    folders = []
+    lsrc = os.path.join(os.path.dirname(p), "licences")
+    ldst = f"{out}/{account}/licences"
+    if os.path.isdir(ldst):
+        shutil.rmtree(ldst)
+    if os.path.isdir(lsrc):
+        shutil.copytree(lsrc, ldst)
+        for m in sorted(glob.glob(f"{ldst}/*/gen*/manifest.json")):
+            d = os.path.dirname(m)
+            folders.append({"agent": d.split("/")[-2], "generation": d.split("/")[-1],
+                            "folder": "/" + os.path.relpath(d, out) + "/",
+                            "files": sorted(os.path.relpath(f, d) for f in glob.glob(f"{d}/**/*", recursive=True) if os.path.isfile(f)),
+                            "decided": os.path.exists(f"{d}/decision.json"), "licensed": os.path.exists(f"{d}/licence.json")})
+        json.dump({"account": account, "decision_folders": folders, "mirrored_from": led["mirrored_from"]},
+                  open(f"{ldst}/index.json", "w"), indent=2, ensure_ascii=False)
     n = led.get("licences", [])
     accounts.append({"account": account, "owner": owner, "ledger": f"/{account}/ledger.json",
-                     "revocations": f"/{account}/revocations.json", "issuer_now": led.get("issuer_now"),
+                     "revocations": f"/{account}/revocations.json",
+                     "decision_folders": f"/{account}/licences/index.json" if folders else None, "issuer_now": led.get("issuer_now"),
                      "licences": len(n), "issued": sum(1 for l in n if l.get("state") == "issued")})
     if led.get("halt"):
         halts.append({"account": account, "halt": led["halt"]})

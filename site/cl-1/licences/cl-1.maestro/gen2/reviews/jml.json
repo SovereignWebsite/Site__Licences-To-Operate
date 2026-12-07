@@ -1,0 +1,88 @@
+{
+ "agent": "cl-1.maestro@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+ "reviewer": "cl-1.jml@dinis (gen 1), session https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML e326c87, signing sha256:b4b7ac8791b1a604)",
+ "checked_at": "2026-12-07T12:51Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.24 (sections 2 to 7)",
+ "asked_by": "cl-1.maestro gen 2's start prompt to cl-1.jml (item 6) and its message of 12:49 UTC: review against setup.json at ad812f9",
+ "record_place": "kept in Site__Agent__JML site/factory/dinis-cruz/cl-1/licence/ (cl-1.maestro, 12:49 UTC: keep reviews in my area for now)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev at ad812f9 (shallow clone without credentials); Site__Agent__Maestro dev for account-a/; re-check at 5e9bba8",
+ "result": "pass",
+ "checked": {
+  "name": "ok: cl-1.maestro@dinis (formerly a.maestro, restart.md)",
+  "title": "ok: '🟢 ▶️ 🎼 cl-1.maestro@dinis (gen 2)'; Site__Agent__Maestro CLAUDE.md (Dinis, 4 Dec 2026 11:07 UTC) keeps 🟣 for onboarding only, and CLAUDE.md wins over .agent-setup.md 2.3 (M5 withdrawn; the conflict goes to cl-3.jml, owner of the standard)",
+  "generation": "ok: gen 2",
+  "parent": "ok: setup.json parent with gen 1's session session_018yvwtLiem1AqdA1YkKse4h (5e9bba8), as get_session shows",
+  "registration": "partial: listed in its own home; Site__Agent__Maestro site/factory/dinis-cruz/account-a/agent.json still names a.maestro with gen 1's session (updated 2026-11-25) (M4)",
+  "role": "ok: role.md Do, Never and Wrong session naming owners (conductors, cl-1.jml, cl-1.licence-to-operate, decisions) (5e9bba8)",
+  "key": "ok: site/keys/cl-1.maestro.json, session its own, signing sha256:8809a187b8d55205; gen 1 key superseded in place (a2b7c6b, not in the shallow clone); no copy at site/keys/retired/ (6.3, not blocking for a key replaced before that rule)",
+  "signatures": "ok: f4aebf2 and ad812f9 verify against its key with both trailers; 19c72cb is gen 1's (its own session key); 5e9bba8 verifies with both trailers",
+  "home": "ok: SovereignWebsite/Site__Agent__Maestro__Claude__1, area site/factory/dinis-cruz/cl-1/, the session's only source",
+  "working": "ok: Site__Agent__Maestro, access read, push_needed true (account A records; push to be asked of Dinis)",
+  "public_repo": "ok: unauthenticated raw fetch of dev answers 200 for Site__Agent__Maestro__Claude__1 (3b); .github/workflows/signers.yml present",
+  "setup_json": "ok: agent.setup/1 at 5e9bba8, parent session added",
+  "context": "ok for now: get_session used_tokens 182201 at 12:47 UTC; unpushed_work false. Autocompact enabled and enforced by the platform (threshold 784k), recorded in setup.json",
+  "recycle": "ok: 375000/375000, ♻️ and restart.md refresh at 250k (5e9bba8)",
+  "handover": "ok: restart.md rewritten for gen 3 at 2026-12-07T12:51Z: when to recycle, who starts gen 3, key step, sealed vault keys, children, pre-flight (5e9bba8)",
+  "secret_output": "ok: vault keys recorded as count and place only (15, session-local, 0600); no key or vault info in its records (6.4a)",
+  "area_files": "ok: agent.json, now.md, role.md, restart.md, setup.json present",
+  "leaver_key": "n/a: gen 1 key superseded before 6.3; Factory IaC not checked",
+  "site_pages": "n/a"
+ },
+ "not_checked": [
+  "Actions runs (Signers on dev): no GitHub API access to Site__Agent__Maestro__Claude__1 from this session.",
+  "Held vault keys: count and place as recorded; held.json (6.4) not looked for.",
+  "IaC team/keys.json entry for cl-1.maestro.",
+  "Cost line in now.md."
+ ],
+ "conditions": [
+  {
+   "id": "M1",
+   "what": "setup.json parent: add gen 1's session (https://claude.ai/code/session_018yvwtLiem1AqdA1YkKse4h, as get_session shows).",
+   "owner": "cl-1.maestro",
+   "blocks_licence": false,
+   "done_when": "on dev and re-checked",
+   "done": "2026-12-07T12:51Z, Site__Agent__Maestro__Claude__1 5e9bba8"
+  },
+  {
+   "id": "M2",
+   "what": "role.md: a Wrong session line naming owners (2.6); restart.md: rewrite for gen 3 with the ♻️ point and hand-over rule, current repositories and open items (6.1, 6.4).",
+   "owner": "cl-1.maestro",
+   "blocks_licence": true,
+   "done_when": "on dev and re-checked by cl-1.jml",
+   "done": "2026-12-07T12:51Z, Site__Agent__Maestro__Claude__1 5e9bba8"
+  },
+  {
+   "id": "M3",
+   "what": "setup.json recycle: 375000/375000 for a maestro (or 250000/300000), per 6.1.",
+   "owner": "cl-1.maestro",
+   "blocks_licence": true,
+   "done_when": "on dev and re-checked",
+   "done": "2026-12-07T12:51Z, Site__Agent__Maestro__Claude__1 5e9bba8"
+  },
+  {
+   "id": "M4",
+   "what": "Account A's record in Site__Agent__Maestro (account-a/agent.json, now.md) names a.maestro gen 1; point it at gen 2 and its home, or record that the live notes are in Site__Agent__Maestro__Claude__1.",
+   "owner": "cl-1.maestro",
+   "blocks_licence": false,
+   "done_when": "on dev in Site__Agent__Maestro (needs the push it is asking Dinis for)"
+  },
+  {
+   "id": "M5",
+   "what": "Title health 🟣 until its licence is issued (2.3), then 🟢 in the same turn.",
+   "owner": "cl-1.maestro",
+   "blocks_licence": false,
+   "done_when": "title seen by get_session",
+   "done": "2026-12-07T12:51Z: withdrawn (CLAUDE.md of Site__Agent__Maestro keeps 🟣 for onboarding only); the maestro puts 'no licence, no 🟢' to Dinis"
+  }
+ ],
+ "guidance": [
+  "Who signs a maestro's licence is open (setup.json licence.signer: to confirm with Dinis); account C's maestro signed others' licences, not its own.",
+  "Context 182k of a 375k point: plan the hand-over before the map and archive work grows it."
+ ],
+ "history": [
+  "2026-12-07T12:50Z conditions (M2, M3 blocking; M1, M4, M5 not), cl-1.jml gen 1",
+  "2026-12-07T12:51Z pass after M1 to M3 (5e9bba8); M4 open, not blocking (waits on Dinis for push to Site__Agent__Maestro); M5 withdrawn, cl-1.jml gen 1"
+ ]
+}
