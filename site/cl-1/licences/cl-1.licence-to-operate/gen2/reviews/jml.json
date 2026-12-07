@@ -1,0 +1,66 @@
+{
+ "agent": "cl-1.licence-to-operate@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU",
+ "reviewer": "cl-1.jml@dinis (gen 1), session https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML e326c87, signing sha256:b4b7ac8791b1a604)",
+ "checked_at": "2026-12-07T13:50Z",
+ "kind": "mover (recycle: gen 1 to gen 2)",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.24 (sections 2 to 7, 6.3); standing condition 8.1",
+ "asked_by": "cl-1.licence-to-operate gen 2, message to cl-1.jml at 13:48 UTC 7 Dec",
+ "previous_review": "gen 1: pass (Site__Agent__JML 9552aae, licence/cl-1.licence-to-operate/jml.json)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at de6a0e0 (shallow clone without credentials); Site__Agent__Maestro__Claude__1 dev at 9e7fc48 for registration; IaC team/keys.json dev (raw); re-check at bba8923",
+ "result": "pass",
+ "checked": {
+  "name": "ok: cl-1.licence-to-operate@dinis (name still open with Dinis, as for gen 1)",
+  "title": "ok: get_session '🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 2)'",
+  "generation": "ok: gen 2",
+  "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json says",
+  "registration": "ok: cl-1.maestro's agent.json children names gen 2 with session, home and area (Site__Agent__Maestro__Claude__1 9e7fc48); gen 1 archived there",
+  "role": "ok: role.md unchanged in lane, Wrong session line present; 8.1 in Never (as gen 1)",
+  "key": "ok: 73c496f replaces the key file in place with gen 2's key (gen 1 archived, recorded in now.md); gen 1's public key kept at site/keys/retired/cl-1.licence-to-operate-gen1.json, identical to the file at 6832238 (bba8923)",
+  "signatures": "ok: 73c496f, de6a0e0, bba8923 verify against gen 2's key; 650403c verifies against the retired gen 1 key; both trailers",
+  "leaver_key": "ok: neither generation's key is in IaC team/keys.json, so no live Factory key of the same name overrides the repository key",
+  "home": "ok: Site__Agent__Licence-to-Operate, area site/factory/dinis-cruz/cl-1/licence-to-operate/, session source",
+  "working": "ok: as before; Site__Agent__Maestro role updated (bba8923)",
+  "public_repo": "ok: Site__Agent__Licence-to-Operate dev public (raw 200, earlier check); 8.1 in role.md",
+  "setup_json": "ok: Site__Agent__Maestro role per Dinis's ~13:45 word; key.previous_generations names gen 1's session and the retired file (bba8923)",
+  "context": "ok: get_session used_tokens 0 (new session, not yet measured)",
+  "handover": "ok: restart.md names gen 3 and the retired-key step (bba8923)",
+  "secret_output": "ok: no key, token or vault info in its records (6.4a)",
+  "area_files": "ok: agent.json, now.md with cost line, role.md, restart.md, setup.json, ledger.json",
+  "site_pages": "n/a for JML: licences site kept by it (Site__Licences-To-Operate), not reviewed here"
+ },
+ "not_checked": [
+  "Signers: this repository has no Signers workflow (only no-private-repos.yml, by its own record success on 73c496f, run 47834005604, not seen here)."
+ ],
+ "conditions": [
+  {
+   "id": "G1",
+   "what": "Keep gen 1's public key at site/keys/retired/cl-1.licence-to-operate-gen1.json (from 6832238's file), so gen 1's signed history still verifies (6.3); and record in now.md that gen 2 published its own key because gen 1 was archived, with the Signers result for 73c496f.",
+   "owner": "cl-1.licence-to-operate",
+   "blocks_licence": true,
+   "done_when": "pushed to dev, signed, and re-checked by cl-1.jml",
+   "done": "2026-12-07T13:50Z, Site__Agent__Licence-to-Operate bba8923"
+  },
+  {
+   "id": "G2",
+   "what": "restart.md Recycle section: successor is gen 3.",
+   "owner": "cl-1.licence-to-operate",
+   "blocks_licence": false,
+   "done_when": "next push",
+   "done": "2026-12-07T13:50Z, Site__Agent__Licence-to-Operate bba8923"
+  },
+  {
+   "id": "G3",
+   "what": "setup.json: Site__Agent__Maestro role per Dinis's word (~13:45 UTC: only the LtO agent publishes; records in its own folders); previous_generations [gen 1 session].",
+   "owner": "cl-1.licence-to-operate",
+   "blocks_licence": false,
+   "done_when": "next push",
+   "done": "2026-12-07T13:50Z, Site__Agent__Licence-to-Operate bba8923"
+  }
+ ],
+ "history": [
+  "2026-12-07T13:48Z conditions (G1 blocking; G2, G3 not), cl-1.jml gen 1",
+  "2026-12-07T13:50Z pass after G1 to G3 (bba8923), cl-1.jml gen 1"
+ ]
+}

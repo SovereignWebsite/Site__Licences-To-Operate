@@ -24,6 +24,17 @@
       "licensed": false
     },
     {
+      "agent": "cl-1.licence-to-operate",
+      "generation": "gen2",
+      "folder": "/cl-1/licences/cl-1.licence-to-operate/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/jml.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
       "agent": "cl-1.maestro",
       "generation": "gen2",
       "folder": "/cl-1/licences/cl-1.maestro/gen2/",
@@ -48,7 +59,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "de6a0e0",
+    "commit": "d4eff63",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
