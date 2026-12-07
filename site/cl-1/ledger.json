@@ -25,9 +25,16 @@
     "cl-1.maestro (gen 2)"
   ],
   "licences": [],
+  "signers": {
+    "cl-1.licence-to-operate": "cl-1.licence-to-operate@dinis (self)",
+    "cl-1.maestro": "cl-1.licence-to-operate@dinis",
+    "others": "cl-1.maestro@dinis until the switch-over line",
+    "basis": "Dinis Cruz, ~14:20 UTC 7 Dec 2026, in this session (session_018yvwtPYMTipb9K5LxSj2WU): \"keep the name; you sign the maestro license and you can sign your own license (we will add later my workflow to sign licences)\"",
+    "later": "Dinis's own signing workflow, to come"
+  },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "d4eff63",
+    "commit": "849e34c",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
