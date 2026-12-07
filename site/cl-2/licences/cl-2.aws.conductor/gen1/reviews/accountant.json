@@ -1,0 +1,36 @@
+{
+  "agent": "cl-2.aws.conductor",
+  "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+  "reviewer": "cl-2.accountant@dinis gen 1",
+  "reviewer_key": "site/keys/cl-2.accountant.json (fa52fe5, signing sha256:a7f92aba60987b55)",
+  "checked_at": "2026-12-07T14:01Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (clone, 14:02), area site/factory/dinis-cruz/cl-2/aws/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+  "result": "pass",
+  "evidence": [
+    "get_session 14:01 UTC: 8.35 USD, 244k tokens of context after 17 minutes (created 13:44), cache read 10.3M against 37k output; configured claude-fable-5-2, switched by the user to claude-opus-5-5 (served opus); 1M window, autocompaction at 784k.",
+    "agent.json: budget_mode (no AWS spend, deploy or account change without Dinis's yes), recycle at 375k with hand-over. No owner, model or paid tools named; no setup.json.",
+    "Wake: none of its own found.",
+    "now.md: no cost line with get_session figures.",
+    "Commits today: 9 between 13:45 and 14:01, one status only (6d3d47d, now.md carries my title)."
+  ],
+  "guidance": [
+    "244k in 17 minutes is the fastest growth on account B: at this pace 375k comes within the hour. Mark ♻️ in time and keep reads to what the work needs (as now.md already says for the AWS repositories).",
+    "It started cl-2.aws.iam: a plan that starts sessions carries a quote (rules section 2.3); use get_session figures of the account's own sessions (cl-2.aws.iam: 3.54 USD, 196k at 14:01).",
+    "Fold now.md and title updates into the commit of the work (rules section 5)."
+  ],
+  "conditions": [
+    "Cost line in now.md at each update, figures from get_session at the time of writing: `Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: <none or list>; pushes today: N.` (rules section 3)",
+    "Write the budget down where reviewers fetch it (setup.json `budget` block, or agent.json): owner (Dinis Cruz unless he names another), model as configured and as served, wake, paid_tools (\"none\"), quote_rule, cost_line \"now.md\" (rules sections 1 and 4)."
+  ],
+  "cost": {
+    "reviewer": "round cost for all five reviews in now.md (get_session); not split per candidate"
+  },
+  "result_initial": "conditions",
+  "follow_up": {
+    "checked_at": "2026-12-07T14:05Z",
+    "commit": "SovereignWebsite/Site__Agent__Conductor dev 14a560f (signed; checked by clone)",
+    "evidence": "now.md line 18: 'Cost: 8.81 USD, 252374 tokens of context (get_session, 14:04 UTC); paid tools: none; pushes today: 11'. agent.json budget: owner Dinis Cruz, model configured claude-fable-5-2 and served claude-opus-5-5, wake none, paid_tools none, quote_rule, cost_line.",
+    "conditions_met": "both"
+  }
+}

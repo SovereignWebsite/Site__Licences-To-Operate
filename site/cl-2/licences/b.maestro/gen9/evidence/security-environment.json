@@ -1,0 +1,12 @@
+{
+  "what": "Standing environment note: least access on account B",
+  "recorded_by": "cl-2.security@dinis gen 1",
+  "recorded_at": "2026-12-07T15:00Z",
+  "environment": "env_01WxEurXbBqMXHL23HJGgtdv (account B, shared by every cl-2 session)",
+  "finding": "Every session on this environment gets AWS access keys, a gcloud token and a GitHub token, plus Gmail, Drive and paid media connectors (variable and connector names seen in this reviewer's own session; values never read). Most agents need GitHub only.",
+  "basis": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md 4.3: an environment shared by many agents that holds credentials an agent does not need is a condition for the maestro, then decisions, then Dinis, not for the agent.",
+  "owner": "b.maestro gen 9; put to Dinis at 14:07 UTC 7 Dec",
+  "effect": "Carried here once, outside each candidate's result. A candidate passes Security when its own items are met and its setup.json credentials_used declares the environment credentials as not_used; every review links this note.",
+  "status": "open",
+  "closed_when": "account B's environment narrowed (or per-kind environments) and re-checked by this reviewer"
+}

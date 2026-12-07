@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.crm.conductor",
+  "session": "https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA",
+  "reviewer": "cl-2.accountant@dinis gen 1",
+  "reviewer_key": "site/keys/cl-2.accountant.json (fa52fe5, signing sha256:a7f92aba60987b55)",
+  "checked_at": "2026-12-07T14:01Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (clone, 14:02), area site/factory/dinis-cruz/cl-2/crm/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+  "result": "conditions",
+  "evidence": [
+    "get_session 14:01 UTC: 1.71 USD, 150k tokens of context, idle; configured and served claude-opus-5-5; 1M window.",
+    "agent.json: budget_mode (no outreach, no paid run without a quote and Dinis's yes, nothing invented), recycle at 375k with hand-over. No owner, model, wake or paid tools named; no setup.json.",
+    "Started cl-2.crm.design-agencies gen 1 at 14:01 under Dinis's word relayed by b.maestro (~13:56 UTC, 'start on this account the cells for CRM and Design Studios'). No quote for the new session seen.",
+    "now.md: no cost line. Commits today: 3, each with work."
+  ],
+  "guidance": [
+    "Commit discipline is good: three commits, each carrying work.",
+    "Before starting further cell agents, put a quote in now.md from the account's own get_session figures (rules section 2.3)."
+  ],
+  "conditions": [
+    "Cost line in now.md at each update, figures from get_session at the time of writing: `Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: <none or list>; pushes today: N.` (rules section 3)",
+    "Write the budget down where reviewers fetch it (setup.json `budget` block, or agent.json): owner (Dinis Cruz unless he names another), model as configured and as served, wake, paid_tools (\"none\"), quote_rule, cost_line \"now.md\" (rules sections 1 and 4)."
+  ],
+  "cost": {
+    "reviewer": "round cost for all five reviews in now.md (get_session); not split per candidate"
+  }
+}

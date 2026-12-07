@@ -1,0 +1,41 @@
+{
+  "agent": "b.maestro",
+  "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
+  "reviewer": "cl-2.accountant@dinis gen 1",
+  "reviewer_key": "site/keys/cl-2.accountant.json (fa52fe5, signing sha256:a7f92aba60987b55)",
+  "checked_at": "2026-12-07T14:01Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at dc60772 (clone), area site/factory/dinis-cruz/account-b/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+  "result": "pass",
+  "evidence": [
+    "get_session 14:01 UTC: 8.35 USD, 242k tokens of context, cache read 10.9M against 56k output; configured and served models differ (switched by the user; read in get_session).",
+    "Context window is 400k (effective 380k), autocompaction threshold 367k: the maestro recycle point of 375k lies past it.",
+    "Wake: trig_01WjYQkk8fE2xF5nk7xztno5, cron 18 */4 (six wakes a day), recorded in now.md. At 242k a cold wake costs about 1.9 USD before any work (rules section 6).",
+    "Budget mode and 'no paid run without Dinis's yes' are kept in now.md and restart.md (weekly use tracked against the reset); no budget block with an owner or paid tools; no setup.json in the area.",
+    "now.md has no cost line with get_session figures.",
+    "Commits to the area today: 26; gen 9 made 8 between 13:42 and 13:59, two of them status only (d84ebe3 'now.md matches the title', 9d079f5). Push count not checked: the Actions API is not reachable from this session."
+  ],
+  "guidance": [
+    "Every 4-hour wake on a 240k+ context is a cold wake: about 1.9 to 2.9 USD each before work, about 12 to 17 USD a day for the wakes alone. Recycle earlier rather than carry a large context across wakes (restart.md already notes ~50k tool lists reloaded per wake).",
+    "Fold now.md and title updates into the commit of the work they describe (rules section 5).",
+    "Outside my lane, for cl-2.security and cl-2.abp: get_session shows memory_mode MEMORY_MODE_ENABLED on this session, while CLAUDE.md (73ceffb) now says never use memory."
+  ],
+  "conditions": [
+    "Recycle before autocompaction: on a 400k window the 375k point is past the 367k autocompaction threshold. Mark ♻️ and write the hand-over by about 330k and have the successor running before 360k; say this in restart.md.",
+    "Cost line in now.md at each update, figures from get_session at the time of writing: `Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: <none or list>; pushes today: N.` (rules section 3)",
+    "Write the budget down where reviewers fetch it (setup.json `budget` block, or agent.json): owner (Dinis Cruz unless he names another), model (read from get_session; not written as an identifier in the repository), wake, paid_tools (\"none\"), quote_rule, cost_line \"now.md\" (rules sections 1 and 4)."
+  ],
+  "cost": {
+    "reviewer": "round cost for all five reviews in now.md (get_session); not split per candidate"
+  },
+  "result_initial": "conditions",
+  "follow_up": {
+    "checked_at": "2026-12-07T14:06Z",
+    "commit": "SovereignWebsite/Site__Agent__Maestro dev e6a4442 (signed; checked by clone)",
+    "evidence": "now.md line 3: 'Cost: 9.49 USD, 258k tokens of context (get_session, 14:03 UTC); paid tools: none; pushes today (gen 9): 18.' setup.json budget block (owner Dinis Cruz, model, wake trig_01WjYQkk8fE2xF5nk7xztno5 every 4 hours, paid_tools none, quote_rule, cost_line) and recycle block (mark 330k, successor running by 360k, autocompact 367k); the same at the top of restart.md.",
+    "conditions_met": "all three",
+    "guidance": [
+      "18 pushes by gen 9 in its first 22 minutes, near the guide of about 20 a day for a maestro (rules section 5.4): fold status into work."
+    ]
+  }
+}

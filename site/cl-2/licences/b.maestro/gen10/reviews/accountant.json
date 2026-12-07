@@ -1,0 +1,26 @@
+{
+  "agent": "b.maestro gen 10 (maestro.b@account-b.dinis)",
+  "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn",
+  "reviewer": "cl-2.accountant@dinis gen 1",
+  "reviewer_key": "site/keys/cl-2.accountant.json (fa52fe5, signing sha256:a7f92aba60987b55)",
+  "checked_at": "2026-12-07T14:12Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at d313e41 (clone), area site/factory/dinis-cruz/account-b/; setup.json and agent.json at gen 10 in 132be98",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+  "result": "pass",
+  "evidence": [
+    "get_session 14:11 UTC: created 14:08, cost and context not yet reported (as usual for a new session); 1M window; memory_mode read only; models read in get_session, not named here.",
+    "setup.json budget at gen 10: owner Dinis Cruz, model read from get_session, wake trig_01WjYQkk8fE2xF5nk7xztno5 every 4 hours, paid_tools none, quote_rule, cost_line now.md.",
+    "setup.json recycle: mark 330k, successor running by 360k; restart.md hand-over at the top.",
+    "Gen 9 handed over at 310k (14:08 UTC), before its 330k mark and its 367k autocompaction: the gen 9 condition was kept. Gen 9's last cost line: 12.92 USD, 310k (get_session 14:08 UTC).",
+    "Role unchanged since the gen 9 pass (e821fe5)."
+  ],
+  "guidance": [
+    "Write gen 10's own cost line in now.md at its next real update, once get_session reports figures; the line now in now.md is gen 9's.",
+    "setup.json recycle names autocompact_at 367k, which was gen 9's 400k window; gen 10 runs on a 1M window (get_session), so the maestro point of 375k applies. Keeping the 330k mark is fine and cheaper; correct the autocompact figure in the next real commit.",
+    "Gen 9 cost 12.92 USD in 26 minutes, most of it context re-read; recycling at 310k rather than at 375k was the right call."
+  ],
+  "conditions": [],
+  "cost": {
+    "reviewer": "in now.md round cost (get_session)"
+  }
+}

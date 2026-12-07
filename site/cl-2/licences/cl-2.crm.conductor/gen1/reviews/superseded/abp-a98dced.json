@@ -1,0 +1,41 @@
+{
+  "agent": "cl-2.crm.conductor@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwBbExvodxKdstb3zWA",
+  "reviewer": "cl-2.abp@dinis (gen 1), https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
+  "reviewer_key": "site/keys/cl-2.abp.json (013f7f0, signing sha256:886fecff8434119f)",
+  "checked_at": "2026-12-07T14:03Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "b.maestro gen 9, 14:01 UTC (candidate list)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Conductor dev at fe0e3eb: site/factory/dinis-cruz/cl-2/crm/ role.md, agent.json, now.md",
+    "commits cad7bab, 9ae3078, 256e05c: SSH-signed, Agent and Claude-Session trailers; no em dashes",
+    "now.md 14:02 UTC: asked Dinis in its own session which CRM bugs and flows come first; no CRM product agent started",
+    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "condition (lane basis is Dinis's word in b.maestro's session, relayed in the start prompt; not yet confirmed in its own session)",
+    "lane": "pass (role.md Do and Never, names twins and what it leaves to them)",
+    "wrong-session": "condition (no Wrong session line; licence questions not routed, 2.4)",
+    "yes-gates": "condition (role.md Never covers broadcasts, outreach, paid runs with a quote; not new repository or publishing beyond own repositories)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "guidance": [
+    "Waiting for Dinis to name the CRM bugs and flows before starting anyone is the right direction.",
+    "Starting cl-2.crm.design-agencies rests on relayed words; record Dinis's own confirmation in this session when he gives it."
+  ],
+  "conditions": [
+    "role.md Never: add the full .agent-setup.md section 3 list: no outreach to a real person or organisation, no paid run, no new session, no new repository, and no publishing beyond its own repositories, without Dinis's yes in its own session; and before any paid work a quote (what, how much, who pays) to Dinis first.",
+    "role.md: add a Wrong session line naming owners by agent name: routing, sessions and other accounts to b.maestro; licence questions to b.maestro (issuer cl-2.licence-to-operate); claimed CRM work to cl-4.conductor.crm; the design studios cell's work to cl-2.crm.design-agencies.",
+    "Confirm the lane with Dinis in this session and quote his words with time in agent.json (.agent-setup.md 1.2, 1.3)."
+  ],
+  "cost": {
+    "tokens": "about 10k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:03Z conditions"
+  ]
+}

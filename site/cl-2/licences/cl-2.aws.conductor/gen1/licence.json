@@ -1,0 +1,26 @@
+{
+  "agent": "cl-2.aws.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": "b.maestro gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f)",
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 1, key site/keys/cl-2.licence-to-operate.json 6b21d5e, signing sha256:866133ebfed308e1)",
+  "issued_at": "2026-12-07T14:09Z",
+  "valid_until": "end of this session (gen 1)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "29749e7 (pass)",
+    "abp": "70d0644 (pass)",
+    "security": "3f8ca5c (pass)",
+    "accountant": "17b1b17 (pass)"
+  },
+  "conditions": [
+    "Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
+    "Yes-gates in role.md hold: no outreach, paid run, new repository, new session or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
+    "Standing condition 8.1: no private repositories.",
+    "Recycle at its point, with a hand-over; the next generation gets a new licence."
+  ],
+  "check": "Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Post in your chat: 'Licence: <link to this file at its commit>' and add it to your now.md; 🪪 may go in your title."
+}

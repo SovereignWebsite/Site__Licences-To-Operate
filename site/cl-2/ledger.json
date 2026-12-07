@@ -1,0 +1,103 @@
+{
+  "schema": "licence-ledger/0.1",
+  "about": "Ledger of agent licences on account B (cl-2), kept by cl-2.licence-to-operate@dinis (proposal.md section 7). One signed commit per issue, renewal, suspension, revocation or halt. First licences issued 7 Dec 2026, 14:09 UTC.",
+  "issuer_now": "cl-2.licence-to-operate@dinis (switch-over recorded)",
+  "switch_over": {
+    "at": "2026-12-07T14:09Z",
+    "line": "From this commit on, only cl-2.licence-to-operate@dinis's key makes an account B licence valid (except its own bootstrap licence, signed by b.maestro).",
+    "basis": "b.maestro gen 9, 14:02 UTC 7 Dec 2026, in a message to this session, on Dinis's ~13:58 UTC word in its session"
+  },
+  "halt": null,
+  "states": [
+    "issued",
+    "suspended",
+    "revoked",
+    "expired"
+  ],
+  "reviewers": {
+    "cl-2.jml@dinis": "session_01Kw9UwCjAjjjDmN9DYymL1u",
+    "cl-2.abp@dinis": "session_01Kw9UwF1YJM4paFXY9np9mx",
+    "cl-2.security@dinis": "session_01Kw9UwD7ebXr6uYoyFM1Qqw (gen 2, from 14:13 UTC; gen 1 session_01Kw9UwBHTtx4DLjq57fuvex)",
+    "cl-2.accountant@dinis": "session_01Kw9UwDai2UvhmsbLsMqv67"
+  },
+  "standing_conditions": [
+    {
+      "id": "8.1",
+      "name": "no-private-repositories",
+      "applies_to": "every licence, with no exception",
+      "rule": "as account C's ledger, condition 8.1 (site/factory/dinis-cruz/cl-3/licence-to-operate/ledger.json), by reference",
+      "local_check": "bash checks/no-private-repos.sh"
+    }
+  ],
+  "round_order": [
+    "b.maestro (gen 10), asked 14:11 UTC",
+    "b.maestro (gen 9)",
+    "cl-2.aws.conductor (gen 1)",
+    "cl-2.services.conductor (gen 1)",
+    "cl-2.crm.conductor (gen 1)",
+    "cl-2.aws.iam (gen 1)",
+    "cl-2.jml",
+    "cl-2.abp",
+    "cl-2.security",
+    "cl-2.accountant",
+    "cl-2.licence-to-operate (gen 1)",
+    "conductors' children as they start (cl-2.crm.design-agencies next)"
+  ],
+  "licences": [
+    {
+      "agent": "cl-2.aws.conductor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+      "state": "issued",
+      "state_at": "2026-12-07T14:09Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.aws.conductor/gen1/",
+      "licence": "licences/cl-2.aws.conductor/gen1/licence.json"
+    },
+    {
+      "agent": "cl-2.aws.iam@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDZnU7jQp73fWupvaW",
+      "state": "issued",
+      "state_at": "2026-12-07T14:09Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.aws.iam/gen1/",
+      "licence": "licences/cl-2.aws.iam/gen1/licence.json"
+    },
+    {
+      "agent": "maestro.b@account-b.dinis (b.maestro)",
+      "generation": 9,
+      "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
+      "state": "expired",
+      "state_at": "2026-12-07T14:13Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/b.maestro/gen9/",
+      "licence": "licences/b.maestro/gen9/licence.json",
+      "state_file": "licences/b.maestro/gen9/state-2026-12-07T1413Z.json"
+    },
+    {
+      "agent": "maestro.b@account-b.dinis (b.maestro)",
+      "generation": 10,
+      "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn",
+      "state": "issued",
+      "state_at": "2026-12-07T14:16Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/b.maestro/gen10/",
+      "licence": "licences/b.maestro/gen10/licence.json"
+    }
+  ],
+  "standing_notes": [
+    {
+      "id": "env-least-access",
+      "by": "cl-2.security@dinis",
+      "source": "Site__Agent__Security 3f8ca5c site/factory/dinis-cruz/cl-2/security/licence/environment.json",
+      "status": "open",
+      "owner": "b.maestro and Dinis"
+    }
+  ],
+  "mirrored_from": {
+    "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "26801c2",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json"
+  }
+}

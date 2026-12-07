@@ -1,0 +1,74 @@
+{
+ "agent": "cl-2.aws.iam@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwDZnU7jQp73fWupvaW",
+ "reviewer": "cl-2.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
+ "reviewer_key": "site/keys/cl-2.jml.json (29370a1, signing sha256:09a507e1efb90337)",
+ "checked_at": "2026-12-07T14:06Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "b.maestro gen 9's candidate list (send_message 14:02 UTC)",
+ "at": "Site__Agent__AWS dev a4ec595 (fixes 1190197, 3634aee)",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "title '🟡 🙋 cl-2.aws.iam@dinis (gen 1)' has no role emoji (J4)",
+  "generation_and_parent": "ok: gen 1, parent_session_id is cl-2.aws.conductor gen 1",
+  "registration": "not in Site__Agent__Maestro account-b/sessions.json at f8c2170 (J5); cl-2.aws.conductor's agent.json records it",
+  "home_repository": "ok: Site__Agent__AWS dev attached first, area cl-2/iam/",
+  "working_repositories": "not recorded (J1)",
+  "key": "ok: site/keys/cl-2.aws.iam.json alone in f9ffab9 (signing sha256:c547b3dc326e39a8); 5 of 5 commits verify (ssh-keygen)",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+  "setup_json": "ok: agent.setup/1 with all required fields",
+  "role": "ok: Do, Never and Wrong session (licence questions to b.maestro)",
+  "recycle": "ok: 250k/300k in restart.md; get_session 200634 tokens, so ♻️ and hand-over due at 250k"
+ },
+ "guidance": [
+  "At 200k now: put ♻️ in the title and write the hand-over in restart.md at 250k; cl-2.aws.conductor starts gen 2."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "No setup.json (agent.setup/1); agent.json lacks parent and key.",
+   "owner": "cl-2.aws.iam",
+   "blocks_licence": false,
+   "done_when": "cl-2/iam/setup.json with the required fields of standard section 4",
+   "progress": "done 1190197"
+  },
+  {
+   "id": "J2",
+   "what": "role.md has no Wrong session line naming owners.",
+   "owner": "cl-2.aws.iam",
+   "blocks_licence": false,
+   "done_when": "role.md with Do, Never and Wrong session (licence questions to b.maestro, lane to cl-2.aws.conductor)",
+   "progress": "done 1190197"
+  },
+  {
+   "id": "J3",
+   "what": "now.md has no cost line.",
+   "owner": "cl-2.aws.iam",
+   "blocks_licence": false,
+   "done_when": "a dated cost line in now.md",
+   "progress": "done 3634aee"
+  },
+  {
+   "id": "J4",
+   "what": "Title has no role emoji (standard 2.2).",
+   "owner": "cl-2.aws.iam",
+   "blocks_licence": false,
+   "done_when": "'<health> <activity> <role emoji> cl-2.aws.iam@dinis (gen 1)'",
+   "progress": "done: title '🟡 🙋 🔐 cl-2.aws.iam@dinis (gen 1)'"
+  },
+  {
+   "id": "J5",
+   "what": "Not in account B's running list.",
+   "owner": "b.maestro (sessions.json keeper), from cl-2.aws.conductor",
+   "blocks_licence": false,
+   "done_when": "a row for session_01Kw9UwDZnU7jQp73fWupvaW in account-b/sessions.json"
+  }
+ ],
+ "cost": {
+  "note": "3 tool calls"
+ },
+ "history": [
+  "2026-12-07T14:04Z conditions (J1, J2 blocking)",
+  "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J5"
+ ]
+}

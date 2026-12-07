@@ -12,6 +12,16 @@
       "issued": 0
     },
     {
+      "account": "cl-2",
+      "owner": "dinis-cruz",
+      "ledger": "/cl-2/ledger.json",
+      "revocations": "/cl-2/revocations.json",
+      "decision_folders": "/cl-2/licences/index.json",
+      "issuer_now": "cl-2.licence-to-operate@dinis (switch-over recorded)",
+      "licences": 4,
+      "issued": 3
+    },
+    {
       "account": "cl-3",
       "owner": "dinis-cruz",
       "ledger": "/cl-3/ledger.json",
@@ -25,6 +35,6 @@
   "halt": "/halt.json",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "849e34c"
+    "commit": "26801c2"
   }
 }

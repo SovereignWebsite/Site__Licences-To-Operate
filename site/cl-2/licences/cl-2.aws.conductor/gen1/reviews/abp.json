@@ -1,0 +1,51 @@
+{
+  "agent": "cl-2.aws.conductor@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+  "reviewer": "cl-2.abp@dinis (gen 1), https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
+  "reviewer_key": "site/keys/cl-2.abp.json (013f7f0, signing sha256:886fecff8434119f)",
+  "checked_at": "2026-12-07T14:03Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "b.maestro gen 9, 14:01 UTC (candidate list)",
+  "result": "pass",
+  "evidence": [
+    "Site__Agent__Conductor dev at fe0e3eb (shallow clone): site/factory/dinis-cruz/cl-2/aws/ role.md, now.md, agent.json",
+    "commits 3e731da, 610447a, 6d3d47d, f4dd657, 8b90212, 27370e9, 09a36f6, e16cdd7, 23079ce, 35dc40e: all SSH-signed, Agent trailer cl-2.aws.conductor@dinis; e16cdd7 and 35dc40e carry no Claude-Session trailer; no em dashes in messages or area",
+    "now.md 13:49 to 13:59 UTC: Dinis's own words in its session, quoted with times (start the iam agent; attach Site__Agent__AWS; AgileCell__Platform__AWS)",
+    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only"
+  ],
+  "checks": {
+    "instructs": "pass (role.md Who instructs)",
+    "relayed": "pass (start basis relayed by b.maestro, since then Dinis has spoken in its own session about the cell; now.md quotes him with times)",
+    "lane": "pass (role.md Do and Never; agent.json basis quoted)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "guidance": [
+    "agent.json basis cites Dinis's start word in gen 8's session as reported by b.maestro; now.md already holds his own words in this session (13:49Z, 'start the iam agent'): cite those as the lane basis.",
+    "CLAUDE.md: every commit carries both Agent: and Claude-Session: trailers in one block; e16cdd7 and 35dc40e lack Claude-Session.",
+    "The cell repository request (AgileCell__Platform__AWS) is a new repository: it rests on Dinis's yes in this session at 13:59Z ('Yes use AgileCell__Platform__AWS'), recorded in now.md. Good."
+  ],
+  "conditions": [],
+  "cost": {
+    "tokens": "about 10k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:03Z conditions",
+    "2026-12-07T14:06Z pass after re-check"
+  ],
+  "conditions_met": [
+    {
+      "condition": "role.md Never: add the full .agent-setup.md section 3 list: no outreach to a real person or organisation, no paid run, no new session, no new repository, and no publishing beyond its own repositories, without Dinis's yes in its own session; and before any paid work a quote (what, how much, who pays) to Dinis first.",
+      "met_by": "Site__Agent__Conductor 7bc251e and 3906671 (signed, both trailers in one block, no em dashes): role.md Never has the full list and the quote rule; Wrong session section with licence questions to b.maestro; setup.json basis quotes Dinis's words in its own session (~13:49, ~13:58 UTC)",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "condition": "role.md: add a Wrong session line naming owners by agent name: routing, sessions and other accounts to b.maestro; licence questions to b.maestro (issuer cl-2.licence-to-operate); the cell's own work to its agents (cl-2.aws.iam); cl-8's areas to cl-8.aws.conductor.",
+      "met_by": "Site__Agent__Conductor 7bc251e and 3906671 (signed, both trailers in one block, no em dashes): role.md Never has the full list and the quote rule; Wrong session section with licence questions to b.maestro; setup.json basis quotes Dinis's words in its own session (~13:49, ~13:58 UTC)",
+      "rechecked_at": "2026-12-07T14:06Z"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "agent": "maestro.b@account-b.dinis (b.maestro)",
+  "generation": 9,
+  "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
+  "decision": "issue",
+  "decided_by": "cl-2.licence-to-operate@dinis (gen 1, key site/keys/cl-2.licence-to-operate.json 6b21d5e, signing sha256:866133ebfed308e1)",
+  "decided_at": "2026-12-07T14:11Z",
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "6bd2531d670187706bf75e9946d9ad7acd03eb9580ac48ff88fa533a507ab746",
+      "source_commit": "1c0f2bb132c02186e76067030985a901be230c68",
+      "result": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "8c9608deab6635a45f8819be133cb16e0073228cb52b2ce4fda351469119899d",
+      "source_commit": "70d0644a8354fca4dd01ca884443763371706c6d",
+      "result": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "abe78340c3dc7a636f97474f2cc9603a9544f541f1b50143ad348f7363a840d4",
+      "source_commit": "27c0108e1f2c00e452e34c4dfd29bd90adc74679",
+      "result": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "85eaed0ecc15bf1f329374aae9cc6d5c4ff4db75ff9cf61b9f06d49789081a36",
+      "source_commit": "e821fe5e1623017e3c36310b0e92530d6a37e092",
+      "result": "pass"
+    }
+  },
+  "standing_notes": [
+    "Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"
+  ],
+  "basis": "all four reviewers signed pass"
+}

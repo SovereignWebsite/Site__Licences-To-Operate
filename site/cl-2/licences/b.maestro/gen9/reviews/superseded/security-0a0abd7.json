@@ -1,0 +1,30 @@
+{
+  "agent": "b.maestro gen 9 (signs as maestro.b@account-b.dinis)",
+  "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
+  "reviewer": "cl-2.security@dinis gen 1",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (f12e21e, signing sha256:38c63b4f303c48d4)",
+  "checked_at": "2026-12-07T14:10Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at f8c2170 (clone depth 80); area site/factory/dinis-cruz/account-b/",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/maestro.b.json, published alone in gen 9's first commit e47e483; session is gen 9's own; signing sha256:52d6f47075bda0e0, encryption sha256:8d1951e01e9d8779, the same as account-b/keys/b.maestro.pki-public.json. Its name matches the Agent: trailer maestro.b@account-b.dinis.",
+    "Signatures: all 11 commits with gen 9's Claude-Session trailer (e47e483 to f8c2170) verify against that key with ssh-keygen.",
+    "Secrets: no token, cloud key, private key or model API key pattern in the account-b area tree, nor in gen 9's 11 diffs and messages.",
+    "Vaults: gen 8 resealed the master vault's twelve keys to gen 9's encryption key (sealed/b.maestro.gen9/, 13 files with README), as the hand-over rule asks. Earlier generations' public keys are kept in account-b/keys/ (gen 1 to gen 8)."
+  ],
+  "guidance": [
+    "One name everywhere: titles and messages say b.maestro, signatures say maestro.b, and site/keys/b.maestro.json is an older session's key (session_01Kw9UwEbwyWMbZ7yCr81Dq9) still marked active. Mark that file superseded, so no reader takes it for the live maestro key.",
+    "Never print an opened sealed key; read only the fields you need."
+  ],
+  "conditions": [
+    "Keep each generation's signing key on record where the signer check looks: site/keys/maestro.b.json is deleted and re-added at every generation (2418038, 229395c, e47e483) with no supersedes entry, so the 18 earlier commits under maestro.b@account-b.dinis in the last 80 (sessions ...AvbmUyaCFGdmdG3x3 and ...BLaAkyhiYEymyyF1i) no longer verify against that file. The public keys exist in account-b/keys/b.maestro.gen7 and gen8 .pki-public.json; add a supersedes list (generation, session, signing fingerprint) to site/keys/maestro.b.json, or retired copies in site/keys/retired/, at the next swap at the latest.",
+    "Refresh vault-keys.json: it was last updated 2026-12-05T01:48Z and lists 7 held vaults, while sealed/b.maestro.gen9/ holds 12 keys. Record each with copies_held_by and a checked_opens time for gen 9 (open-check without printing).",
+    "Least access at environment level: account B's environment (env_01WxEurXbBqMXHL23HJGgtdv) gives every session AWS access keys, a gcloud token and a GitHub token, plus Gmail, Drive and paid media connectors (names seen in this reviewer's own session, values never read). Most agents need GitHub only. Yours to take to decisions, then Dinis, as an environment change."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Whether gen 9 can open each of the twelve sealed keys (its own record to make, see conditions)."
+  ],
+  "cost": {"reviewer_tokens": "about 30k (own estimate; get_session context 142k at start, mostly tool lists)"}
+}

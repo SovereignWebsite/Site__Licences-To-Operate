@@ -1,0 +1,44 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.crm.design-agencies/gen1",
+  "agent": "cl-2.crm.design-agencies",
+  "generation": "gen1",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/superseded/jml-5e0835f.json",
+      "sha256": "d8ceac671559b821caa29590baec95384c733df1260e28581e317ee0ab538625",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "5e0835f364870674c28982e82223c36f9026f076",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.crm.design-agencies/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:09a507e1efb90337), verified with ssh-keygen",
+      "copied_at": "2026-12-07T14:06Z"
+    },
+    {
+      "path": "reviews/superseded/jml-5e0835f.json",
+      "sha256": "d8ceac671559b821caa29590baec95384c733df1260e28581e317ee0ab538625",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "5e0835f364870674c28982e82223c36f9026f076",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.crm.design-agencies/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:09a507e1efb90337), verified with ssh-keygen",
+      "copied_at": "2026-12-07T14:06Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "71768b4dbd3960f08e642f566c6dd5913c2cdccfd6a4d913b3398fad980bf8c2",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "8c851d40987d019d7cafd3aa4597533263870416",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.crm.design-agencies/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:09a507e1efb90337), verified with ssh-keygen",
+      "copied_at": "2026-12-07T14:07Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "9d5fd0276d9d94c9610480b4a52f4ae4c59169e3e7aa6a826d6469e788fb4813",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "ca423ad9d1fe1f78a0c65ed31c38370cf94b1444",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.crm.design-agencies/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:38c63b4f303c48d4), verified with ssh-keygen",
+      "copied_at": "2026-12-07T14:09Z"
+    }
+  ]
+}

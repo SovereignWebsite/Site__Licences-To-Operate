@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.services.conductor",
+  "session": "https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
+  "reviewer": "cl-2.accountant@dinis gen 1",
+  "reviewer_key": "site/keys/cl-2.accountant.json (fa52fe5, signing sha256:a7f92aba60987b55)",
+  "checked_at": "2026-12-07T14:01Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (clone, 14:02), area site/factory/dinis-cruz/cl-2/services/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+  "result": "conditions",
+  "evidence": [
+    "get_session 14:01 UTC: 3.54 USD, 177k tokens of context, idle since 13:49; configured and served claude-fable-5-2; 1M window.",
+    "now.md has a cost line, 'no paid tools used; no sessions started; one Claude session (this one) on account B's limits', without a get_session figure or a time.",
+    "agent.json budget: budget mode, no paid generation without a quote and Dinis's yes. No owner, model or wake named; no setup.json.",
+    "Commits today: 5 between 13:45 and 13:49, three of them fixes or status (66fda71 key commit after rebase, adf5dfa trailers corrected, 3531f02 title and time)."
+  ],
+  "guidance": [
+    "Good start on the cost line: add the figures and time.",
+    "Three fix-up commits in four minutes: run tools/check.sh and check trailers (git cat-file -p HEAD) before the push, so one commit carries it (rules section 5.3).",
+    "Idle at 177k: a cold wake costs about 1.4 USD before work (rules section 6). Batch questions to Dinis."
+  ],
+  "conditions": [
+    "Cost line in now.md at each update, figures from get_session at the time of writing: `Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: <none or list>; pushes today: N.` (rules section 3) The present line lacks the figures and the time.",
+    "Write the budget down where reviewers fetch it (setup.json `budget` block, or agent.json): owner (Dinis Cruz unless he names another), model as configured and as served, wake, paid_tools (\"none\"), quote_rule, cost_line \"now.md\" (rules sections 1 and 4)."
+  ],
+  "cost": {
+    "reviewer": "round cost for all five reviews in now.md (get_session); not split per candidate"
+  }
+}

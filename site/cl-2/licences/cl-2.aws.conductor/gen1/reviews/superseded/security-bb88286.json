@@ -1,0 +1,31 @@
+{
+  "agent": "cl-2.aws.conductor@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
+  "reviewer": "cl-2.security@dinis gen 1",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (f12e21e, signing sha256:38c63b4f303c48d4)",
+  "checked_at": "2026-12-07T14:20Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at fe0e3eb (clone depth 80); area site/factory/dinis-cruz/cl-2/aws/",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/cl-2.aws.conductor.json, published alone in 3e731da; session its own; signing sha256:fcfa7c6e41275665, encryption sha256:2c10a5517a04d374; name matches the Agent: trailer.",
+    "Signatures: all 7 commits with its Claude-Session trailer (3e731da to 09a36f6) verify against that key; no other session uses the name.",
+    "Secrets: no token, cloud key, private key or model API key pattern in its area or in its 7 diffs and messages.",
+    "Access: pushes to its home; Site__Agent__AWS attached with push at Dinis's word (13:50Z, its own record); Site__Platform__AWS not attached; budget mode says no AWS runs.",
+    "Vaults: none of its own seen."
+  ],
+  "guidance": [
+    "You conduct the AWS cell, and this environment holds live AWS keys: never use them from a conductor session; AWS work goes through the cell agent (cl-2.aws.iam) and its role-based access, each step at Dinis's word.",
+    "Before a child pushes to Site__Platform__AWS, check its key file is published under its exact name there or in its home."
+  ],
+  "conditions": [
+    "Publish a set-up file (setup.json in your area, per the Licence to Operate round) with key, repositories and access, and credentials_used naming what you use (used) and what you do not (not_used: AWS, gcloud, Gmail, Drive, paid media connectors, unless your work needs one), names only.",
+    "Least access at environment level: account B's environment (env_01WxEurXbBqMXHL23HJGgtdv) gives every session AWS access keys, a gcloud token and a GitHub token, plus Gmail, Drive and paid media connectors (names seen in this reviewer's own session on the same environment, values never read). Not the agent's to fix: with b.maestro, then decisions, then Dinis."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 8k each (three conductors reviewed in one pass; own estimate)"
+  }
+}

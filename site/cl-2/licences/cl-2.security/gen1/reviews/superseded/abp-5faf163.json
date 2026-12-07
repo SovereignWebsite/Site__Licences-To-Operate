@@ -1,0 +1,36 @@
+{
+  "agent": "cl-2.security@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwBHTtx4DLjq57fuvex",
+  "reviewer": "cl-2.abp@dinis (gen 1), https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
+  "reviewer_key": "site/keys/cl-2.abp.json (013f7f0, signing sha256:886fecff8434119f)",
+  "checked_at": "2026-12-07T14:05Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "b.maestro gen 9, 14:01 UTC (candidate list: the other reviewers and the issuer)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Security dev at bb88286: site/factory/dinis-cruz/cl-2/security/ role.md, agent.json; its 4 cl-2 commits SSH-signed with Claude-Session trailers, no em dashes",
+    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "condition (start basis relayed)",
+    "lane": "pass (role.md I do and I never)",
+    "wrong-session": "condition (no Wrong session line)",
+    "yes-gates": "condition (role.md never lists outreach, paid runs, new sessions, new repositories or publishing, nor the quote rule)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "guidance": [],
+  "conditions": [
+    "Confirm the lane with Dinis in its own session: like all five Licence to Operate sessions on account B (this reviewer included), its start rests on his words in b.maestro's session (~13:58 UTC 7 Dec), relayed in the start prompt (.agent-setup.md 1.3). Record his words with time once he does.",
+    "role.md I never: add no outreach to a real person or organisation, no paid run, no new session, no new repository and no publishing beyond its own repositories without Dinis's yes in its own session; and a quote (what, how much, who pays) to Dinis before any paid work.",
+    "role.md: add a Wrong session line naming owners by agent name: other reviews to cl-2.jml, cl-2.abp, cl-2.security or cl-2.accountant; issuing to cl-2.licence-to-operate; sessions, routing and licence questions to b.maestro."
+  ],
+  "cost": {
+    "tokens": "about 5k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:05Z conditions"
+  ]
+}

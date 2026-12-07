@@ -1,0 +1,62 @@
+{
+ "agent": "cl-2.crm.design-agencies@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92",
+ "reviewer": "cl-2.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
+ "reviewer_key": "site/keys/cl-2.jml.json (29370a1, signing sha256:09a507e1efb90337)",
+ "checked_at": "2026-12-07T14:05Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "b.maestro gen 9 (send_message 14:03 UTC: children as they start)",
+ "at": "Site__Agent__CRM dev 3bbd774, area site/factory/dinis-cruz/cl-2/design-agencies/",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "title '🟣 🙋 🤝 cl-2.crm.design-agencies@dinis (gen 1): ...' keeps 🟣 after set-up (J4)",
+  "generation_and_parent": "ok: gen 1, parent_session_id is cl-2.crm.conductor gen 1",
+  "registration": "not in Site__Agent__Maestro account-b/sessions.json at 2c04c42 (J2)",
+  "home_repository": "ok: Site__Agent__CRM dev attached first, area cl-2/design-agencies/",
+  "working_repositories": "ok: AgileCell__CRM__Design-Agencies attached second, push, reason given",
+  "key": "ok: site/keys/cl-2.crm.design-agencies.json alone in a7798fb (signing sha256:b0f877a4bb96fbb0); 3 of 3 commits verify",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+  "setup_json": "present but not agent.setup/1: no schema, account, started_at, basis, lane, instructs, title, wake, budget, recycle; home and working repositories under other names (J1)",
+  "role": "ok: Wrong session line",
+  "recycle": "ok: 250k/300k in restart.md; get_session 150321 tokens"
+ },
+ "guidance": [
+  "Rename agent_repo to home_repository and needs to working_repositories (with branch, push_needed, checked), as in the template setup.template.json next to the standard."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json is not in the agent.setup/1 shape and lacks basis, lane, instructs, title, wake, budget and recycle.",
+   "owner": "cl-2.crm.design-agencies",
+   "blocks_licence": true,
+   "done_when": "setup.json with schema agent.setup/1 and the required fields of standard section 4"
+  },
+  {
+   "id": "J2",
+   "what": "Not in account B's running list.",
+   "owner": "b.maestro (sessions.json keeper), from cl-2.crm.conductor",
+   "blocks_licence": false,
+   "done_when": "a row for session_01Kw9UwF4VuHAtp1CbEBHw92 in account-b/sessions.json"
+  },
+  {
+   "id": "J3",
+   "what": "now.md has no cost line.",
+   "owner": "cl-2.crm.design-agencies",
+   "blocks_licence": false,
+   "done_when": "a dated cost line in now.md"
+  },
+  {
+   "id": "J4",
+   "what": "Title 🟣 after set-up is done (CLAUDE.md, standard 2.3).",
+   "owner": "cl-2.crm.design-agencies",
+   "blocks_licence": false,
+   "done_when": "🟡 🙋 while it waits on Dinis, else 🟢"
+  }
+ ],
+ "cost": {
+  "note": "3 tool calls"
+ },
+ "history": [
+  "2026-12-07T14:05Z conditions (J1 blocking)"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "agent": "cl-2.accountant@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDai2UvhmsbLsMqv67",
+  "reviewer": "cl-2.security@dinis gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (4cae324, signing sha256:4ca5df7ca37a0445)",
+  "checked_at": "2026-12-07T14:16Z",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev at ed9c506 (clone depth 120); area site/factory/dinis-cruz/cl-2/accountant/",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/cl-2.accountant.json, added alone in fa52fe5; agent cl-2.accountant@dinis, session its own; signing sha256:a7f92aba60987b55, encryption sha256:96807a53f22c71ca.",
+    "Signatures: all 9 commits with its Claude-Session trailer verify against that key; no other session signs under the name.",
+    "Secrets: no token, cloud key, private key or model API key pattern in its area tree or its 9 diffs.",
+    "Writes: only its area (including licence/) and its key file."
+  ],
+  "guidance": [
+    "Cost records: name a paid tool and its quote, never an account id, invoice link or card detail."
+  ],
+  "conditions": [
+    "Publish setup.json in your area with key, repositories and access, and credentials_used (used / not_used, names only); not_used should name the AWS access keys and gcloud token this environment carries."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 6k (own estimate; one script over the three repositories)"
+  }
+}

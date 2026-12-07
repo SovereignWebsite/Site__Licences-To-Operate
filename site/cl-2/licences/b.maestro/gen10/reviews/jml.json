@@ -1,0 +1,58 @@
+{
+ "agent": "b.maestro (maestro.b@account-b.dinis), gen 10",
+ "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn",
+ "reviewer": "cl-2.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
+ "reviewer_key": "site/keys/cl-2.jml.json (29370a1, signing sha256:09a507e1efb90337)",
+ "checked_at": "2026-12-07T14:12Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "cl-2.licence-to-operate (send_message 14:11 UTC)",
+ "kind": "mover: recycle of gen 9 (pass, 1c0f2bb)",
+ "at": "Site__Agent__Maestro dev b4c390f (gen 10 commits c108b87, 3edd476, 132be98, d0a4941, d313e41)",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok as a title: '🟢 ⏳ 🎼 maestro.b@account-b.dinis (b.maestro, gen 10): ...'; name question J3 carried from gen 9",
+  "generation_and_parent": "ok: gen 10, parent_session_id is gen 9 (session_01Kw9UwCXgS7exKGqCfDy27f), as setup.json started_by says (lineage depth 1)",
+  "registration": "in account-b/now.md; no row in account-b/sessions.json yet (J1)",
+  "home_repository": "ok: Site__Agent__Maestro dev, session source",
+  "key": "ok: site/keys/maestro.b.json replaced in its own commit c108b87 (signing sha256:43fe630c4c18173f, gen 10 session); 5 gen 10 commits verify; the three other commits mentioning gen 10 are gen 9's and verify against gen 9's key",
+  "leaver": "ok: gen 9's area key kept as keys/b.maestro.gen9.pki-public.json; gen 9 hand-over at the top of restart.md (14:08 UTC, 310k)",
+  "setup_json": "ok: agent.setup/1, gen 10 session, recycle mark 330k; started_at as a named field missing (started_by carries the time)",
+  "agent_json": "ok: names gen 10's session",
+  "role": "ok: unchanged since gen 9's pass",
+  "recycle": "ok: 330k mark before the 367k autocompact; get_session read 0 tokens (new session)",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY (gen 9 showed ENABLED)",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+ },
+ "guidance": [
+  "Archiving gen 9 is a parent's step after this check: here Dinis or gen 10 under 6.3; leave gen 9's site key history as is."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "No row for gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn) in account-b/sessions.json; its top row is still gen 9.",
+   "owner": "b.maestro gen 10",
+   "blocks_licence": false,
+   "done_when": "gen 10's row at the top of sessions.json, gen 9's marked recycled"
+  },
+  {
+   "id": "J3",
+   "what": "Name question carried from gen 9 (maestro.b@account-b.dinis against cl-2.<area>.<role>@dinis).",
+   "owner": "Dinis",
+   "blocks_licence": false,
+   "done_when": "one name recorded or the exception recorded"
+  },
+  {
+   "id": "J4",
+   "what": "setup.json lacks the named field started_at (basis, lane, instructs, title and role_file from gen 9's J4 are now present).",
+   "owner": "b.maestro gen 10",
+   "blocks_licence": false,
+   "done_when": "all agent.setup/1 required fields named"
+  }
+ ],
+ "cost": {
+  "note": "3 tool calls"
+ },
+ "history": [
+  "2026-12-07T14:12Z pass (mover; J1, J3, J4 open, not blocking)"
+ ]
+}

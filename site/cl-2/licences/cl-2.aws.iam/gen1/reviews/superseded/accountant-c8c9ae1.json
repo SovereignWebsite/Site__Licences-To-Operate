@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.aws.iam",
+  "session": "https://claude.ai/code/session_01Kw9UwDZnU7jQp73fWupvaW",
+  "reviewer": "cl-2.accountant@dinis gen 1",
+  "reviewer_key": "site/keys/cl-2.accountant.json (fa52fe5, signing sha256:a7f92aba60987b55)",
+  "checked_at": "2026-12-07T14:01Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__AWS dev (clone, 14:02), area site/factory/dinis-cruz/cl-2/iam/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+  "result": "conditions",
+  "evidence": [
+    "get_session 14:01 UTC: 3.54 USD, 196k tokens of context, idle; configured and served claude-fable-5-2; 1M window.",
+    "agent.json: wake none; limits: design and review only, no AWS spend, deploy, apply, DNS or account change without Dinis's yes on the exact change. restart.md: ♻️ at 250k, recycled by 300k.",
+    "No owner or paid tools named; no setup.json; now.md has no cost line.",
+    "Commits today: 4, each with work."
+  ],
+  "guidance": [
+    "196k within 12 minutes of start: ♻️ at 250k is close. Keep reads to what the next task needs.",
+    "Wake none and spend gated on the exact change: the right shape for an AWS agent."
+  ],
+  "conditions": [
+    "Cost line in now.md at each update, figures from get_session at the time of writing: `Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: <none or list>; pushes today: N.` (rules section 3)",
+    "Write the budget down where reviewers fetch it (setup.json `budget` block, or agent.json): owner (Dinis Cruz unless he names another), model as configured and as served, wake, paid_tools (\"none\"), quote_rule, cost_line \"now.md\" (rules sections 1 and 4)."
+  ],
+  "cost": {
+    "reviewer": "round cost for all five reviews in now.md (get_session); not split per candidate"
+  }
+}

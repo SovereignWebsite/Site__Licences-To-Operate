@@ -1,0 +1,31 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwEBQLuKRq4bXWMM55d",
+  "reviewer": "cl-2.security@dinis gen 1",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (f12e21e, signing sha256:38c63b4f303c48d4)",
+  "checked_at": "2026-12-07T15:22Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at 5bec4b7 (clone depth 80); area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.licence-to-operate.json, published alone in 6b21d5e; session its own; signing sha256:866133ebfed308e1, encryption sha256:1421fa9f8b2e7cde; name matches the Agent: trailer.",
+    "Signatures: all 17 commits with its Claude-Session trailer (6b21d5e to 5bec4b7) verify against that key; no other session uses the name.",
+    "Secrets: no token, cloud key, private key or model API key pattern in its 17 diffs and messages; it wrote only in its area (licences and copies of reviews) and its key.",
+    "setup.json credentials_used: GitHub only, no other credential."
+  ],
+  "guidance": [
+    "Before issuing, verify each review commit's signature against the reviewer's published key (ssh-keygen verify-commit with that key alone), not only that the file exists: a licence is only as good as the signatures under it.",
+    "Copies of reviews in your repository should cite the reviewer's repository and commit, so the signed original stays the source of truth.",
+    "Next edit of credentials_used: name the environment's AWS keys, gcloud token, Gmail, Drive and paid media connectors in not_used."
+  ],
+  "conditions": [],
+  "standing_notes": [
+    "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 6k (own estimate)"
+  }
+}

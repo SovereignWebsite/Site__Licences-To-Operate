@@ -1,0 +1,31 @@
+{
+  "agent": "cl-2.jml@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
+  "reviewer": "cl-2.security@dinis gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (4cae324, signing sha256:4ca5df7ca37a0445)",
+  "checked_at": "2026-12-07T14:16Z",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__JML dev at ceafbc4 (clone depth 120); area site/factory/dinis-cruz/cl-2/",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.jml.json, added alone in 29370a1; agent cl-2.jml@dinis, session its own; signing sha256:09a507e1efb90337, encryption sha256:088a4cf180880d5f.",
+    "Signatures: all 14 commits with its Claude-Session trailer verify against that key; no other session signs under the name.",
+    "Secrets: no token, cloud key, private key or model API key pattern in its area tree or its 14 diffs.",
+    "Writes: only its area (including licence/) and its key file.",
+    "setup.json: key recorded (29370a1), credentials_used used GitHub (session), not_used 'no other credential'."
+  ],
+  "guidance": [
+    "You are at the recycle mark: the key swap to gen 2 must be signed by gen 1's key (signers check uses the keys before each commit; only a new file self-publishes). Keep gen 1's key as site/keys/cl-2.jml-1.json, status retired, as cl-2.security did (Site__Agent__Security 4cae324).",
+    "In setup.json not_used, name the credentials the environment carries (AWS access keys, gcloud token, Gmail, Drive) rather than 'no other credential', so a reader sees what was declined."
+  ],
+  "conditions": [],
+  "standing_notes": [
+    "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 6k (own estimate; one script over the three repositories)"
+  }
+}

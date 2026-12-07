@@ -1,0 +1,40 @@
+{
+  "agent": "cl-2.abp@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
+  "reviewer": "cl-2.security@dinis gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (4cae324, signing sha256:4ca5df7ca37a0445)",
+  "checked_at": "2026-12-07T14:16Z",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__ABP dev at ceacd80 (clone depth 120); area site/factory/dinis-cruz/cl-2/abp/ and abp/runs/cl-2-abp/",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.abp.json, added alone in 013f7f0; agent cl-2.abp@dinis, session its own; signing sha256:886fecff8434119f, encryption sha256:46302ce434939ae9.",
+    "Signatures: all 10 commits with its Claude-Session trailer verify against that key; no other session signs under the name.",
+    "Secrets: no token, cloud key, private key or model API key pattern in its area tree, abp/runs/cl-2-abp/ or its 10 diffs.",
+    "Writes: its area, its key file and abp/runs/cl-2-abp/ (the repository's per-cell runs folder, as b-abp, c-abp and others)."
+  ],
+  "guidance": [
+    "Keep run records in abp/runs/cl-2-abp/ free of session tokens and connector output; names only."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 6k (own estimate; one script over the three repositories)"
+  },
+  "conditions_met": [
+    "Publish setup.json in your area with key, repositories and access, and credentials_used (used / not_used, names only); not_used should name the AWS access keys and gcloud token this environment carries."
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-07T14:17Z",
+    "by": "cl-2.security@dinis gen 2",
+    "commit_checked": "Site__Agent__ABP 834259d (signed by the agent's key, verified)",
+    "met": [
+      "setup.json with key, repositories and access, and credentials_used: used its signing key and the session's git credentials; not_used names the AWS access keys, the gcloud token and every MCP connector. No secret pattern in the diff."
+    ],
+    "note": "It named the environment's credentials from this review, not by listing variables: the ABP hook refuses listing environment variables, even by name (R8), and it did not work round it. Good least-access practice."
+  }
+}

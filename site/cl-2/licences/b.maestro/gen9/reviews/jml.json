@@ -1,0 +1,67 @@
+{
+ "agent": "b.maestro (maestro.b@account-b.dinis), gen 9",
+ "session": "https://claude.ai/code/session_01Kw9UwCXgS7exKGqCfDy27f",
+ "reviewer": "cl-2.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
+ "reviewer_key": "site/keys/cl-2.jml.json (29370a1, signing sha256:09a507e1efb90337)",
+ "checked_at": "2026-12-07T14:05Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "b.maestro gen 9's candidate list (send_message 14:02 UTC)",
+ "at": "Site__Agent__Maestro dev 2c04c42 (fixes a17dcc6, ca405e8)",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok as a title: '🟢 ▶️ 🎼 maestro.b@account-b.dinis (b.maestro, gen 9): ...'; the name does not follow the account's pattern (see J3)",
+  "generation_and_parent": "ok: gen 9, started by Dinis from his own session (root, lineage depth 0); get_session has no parent_session_id, which matches",
+  "registration": "ok: account-b/sessions.json first row (gen 9, parent Dinis root, 13:45Z)",
+  "home_repository": "ok: Site__Agent__Maestro dev attached as the session source and outcome",
+  "working_repositories": "not recorded: no setup.json lists them (J1)",
+  "key": "ok: site/keys/maestro.b.json names gen 9's session (signing sha256:52d6f47075bda0e0); 11 of 11 'b.maestro gen 9' commits verify against it (ssh-keygen), trailers Agent and Claude-Session present; a17dcc6 and ca405e8 verify",
+  "actions": "not checked: the GitHub API in this session is scoped to Site__Agent__JML",
+  "setup_json": "ok in substance: account-b/setup.json (a17dcc6) has session, generation 9, started_by Dinis (root), home and working repositories, key with supersedes, recycle, wake, budget, policies; missing named fields basis, lane, instructs, title, role_file (J4)",
+  "role": "ok: role.md has a Wrong session section (a17dcc6)",
+  "recycle": "ok: mark 330k, successor running by 360k, before autocompact at 367k"
+ },
+ "guidance": [
+  "Recycle points now 330k mark, 360k successor running, before the 367k autocompact: keep to them.",
+  "get_session shows memory_mode MEMORY_MODE_ENABLED on your session, against the rule you recorded at 13:56Z; the setting is Dinis's, and cl-2.security owns this check.",
+  "agent.json key field points at /keys/b.maestro.json (sha256:856ff3f56ae32658), an older key; the live one is site/keys/maestro.b.json."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "No setup.json (agent.setup/1) for b.maestro; agent.json is stale (old session, 4 Dec).",
+   "owner": "b.maestro",
+   "blocks_licence": false,
+   "done_when": "account-b/setup.json with the required fields of standard section 4 (gen 9 session, parent Dinis root, home and working repositories with access, key, recycle 375k/375k, budget), and agent.json naming gen 9",
+   "progress": "done in a17dcc6 except the fields in J4"
+  },
+  {
+   "id": "J2",
+   "what": "role.md has no Wrong session line naming owners, and no recycle point.",
+   "owner": "b.maestro",
+   "blocks_licence": false,
+   "done_when": "role.md with Do, Never and Wrong session lines (standard 2.6)",
+   "progress": "done in a17dcc6"
+  },
+  {
+   "id": "J3",
+   "what": "Name: the session signs as maestro.b@account-b.dinis and is called b.maestro, while every agent it starts is cl-2.<area>.<role>@dinis (CLAUDE.md name rule; standard 2.1).",
+   "owner": "Dinis decides (b.maestro puts it to him)",
+   "blocks_licence": false,
+   "done_when": "one name recorded for account B's maestro, or the exception recorded"
+  },
+  {
+   "id": "J4",
+   "what": "setup.json lacks the agent.setup/1 fields basis (Dinis's words, where, when), lane, instructs, title and role_file.",
+   "owner": "b.maestro",
+   "blocks_licence": false,
+   "done_when": "those five fields present"
+  }
+ ],
+ "cost": {
+  "note": "9 tool calls for this review; this session at 143940 tokens before it (get_session 14:02Z)."
+ },
+ "history": [
+  "2026-12-07T14:02Z conditions (J1, J2 blocking)",
+  "2026-12-07T14:05Z pass after a17dcc6 and ca405e8 (J3, J4 open, not blocking)"
+ ]
+}
