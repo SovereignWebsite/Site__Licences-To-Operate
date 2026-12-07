@@ -1,0 +1,174 @@
+{
+  "schema": "licence-ledger/0.1",
+  "about": "Ledger of agent licences on account C (cl-3), kept by cl-3.licence-to-operate@dinis (proposal.md section 7). One signed commit per issue, renewal, suspension, revocation or halt. Seeded on 7 Dec 2026 from the licences cl-3.maestro has signed (Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/*/license*.json), states only.",
+  "issuer_now": "cl-3.maestro@dinis (until the switch-over line below is set)",
+  "switch_over": null,
+  "halt": null,
+  "states": [
+    "issued",
+    "suspended",
+    "revoked",
+    "expired"
+  ],
+  "standing_conditions": [
+    {
+      "id": "8.1",
+      "name": "no-private-repositories",
+      "jml_check_id": "public-repo",
+      "applies_to": "every licence, with no exception; named in particular for every infrastructure agent and IaC keeper, not one name: cl-1.infra@SovereignWebsite.dinis (account A, Site__Agent__Infrastructure, SovereignWebsite__IaC), cl-6.infra@PrompTugal.dinis (account F, PrompTugal__IaC) and any keeper of an IaC repository (cl-3.maestro gen 10, 7 Dec ~00:17 UTC; which one Dinis meant is put to him by cl-3.maestro)",
+      "rule": "No licence grants the mandate to create a private repository, or to make a repository private. An agent does not create one; where its tools can only create private repositories, it does not create it and asks, through its maestro, for Dinis to create it public. The infrastructure should hold neither the mandate nor the ability (removed at the GitHub and environment level, not only by rule).",
+      "basis": [
+        {
+          "who": "Dinis Cruz",
+          "when": "2026-12-07 ~00:07 UTC",
+          "where": "cl-3.maestro gen 9's session session_01Kw9UwCgmdRexWwkimB3Jqt",
+          "words": "the infra should not have the mandate and the ability to create a private repo ... If you have the private repo, you can create a GitHub pages, then you can connect the whole thing. That's a massive problem."
+        },
+        {
+          "who": "Dinis Cruz",
+          "when": "2026-12-07 ~00:11 UTC",
+          "where": "cl-3.maestro gen 10's session session_01Kw9UwDpAQaiCZd1nBPoy9i",
+          "words": "Okay, so I fixed license to operate repo, but that's a good example of now we make sure that the license to operate for the infrastructure repo, infrastructure agent, and thing doesn't include the ability to create private repos. And that's a good example of something that should be checked locally, but it should also be checked on the CI pipeline."
+        }
+      ],
+      "checks": {
+        "local": {
+          "who_runs": "the licensed agent, before it acts",
+          "when": [
+            "before creating a repository",
+            "before attaching a repository for push",
+            "before changing any repository's settings",
+            "at each start and recycle"
+          ],
+          "run": "bash checks/no-private-repos.sh --create <owner>/<repo> <visibility>   (before a create: passes only for visibility public)\nbash checks/no-private-repos.sh <owner>/<repo> ...   (each must answer publicly; with no arguments, every repository listed in this ledger)",
+          "pass": "exit 0",
+          "on_fail": "do not act; record it in now.md; tell the parent and this issuer"
+        },
+        "ci": {
+          "workflow": ".github/workflows/no-private-repos.yml (this repository)",
+          "when": [
+            "push to dev",
+            "daily schedule",
+            "manual run"
+          ],
+          "secret_needed": false,
+          "covers": "this repository is public; every repository listed in any ledger.json here is in the organisation's public listing",
+          "limit": "with no secret it cannot see a private repository nobody has listed; the full check (list every organisation repository, fail on any private one) needs an organisation-scoped read token and belongs to IaC CI: design in ci-design-no-private-repos.md, routed through cl-3.maestro and a decisions agent",
+          "pass": "the run is green"
+        },
+        "ci_full": {
+          "status": "design, not wired",
+          "owner": "IaC's keeper (SovereignWebsite__IaC), through a decisions agent first",
+          "design": "site/factory/dinis-cruz/cl-3/licence-to-operate/ci-design-no-private-repos.md"
+        }
+      },
+      "on_breach": "The check fails the run or stops the agent. The issuer records the finding against the licence of the agent that created or changed the repository and decides within one turn (proposal section 4); cl-3.maestro asks Dinis to make the repository public."
+    }
+  ],
+  "repositories": [
+    "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "SovereignWebsite/Site__Agent__Maestro",
+    "SovereignWebsite/Site__Agent__JML",
+    "SovereignWebsite/SovereignWebsite__IaC",
+    "SovereignWebsite/Site__Agent__Conductor",
+    "SovereignWebsite/Site__Agent__Studio",
+    "SovereignWebsite/Site__Agent__Social",
+    "SovereignWebsite/Site__Platform__Instagram",
+    "SovereignWebsite/Site__Agent__Suno",
+    "SovereignWebsite/Site__Platform__Suno"
+  ],
+  "licences": [
+    {
+      "agent": "cl-3.promptugal.conductor@dinis",
+      "generation": 1,
+      "session": "session_01Kw9UwBUFHWJbpKhL2kKBy6",
+      "issued_at": "2026-12-06T12:22Z",
+      "issued_by": "cl-3.maestro@dinis gen 5",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license.json",
+      "state": "expired",
+      "state_at": "2026-12-07T00:20Z",
+      "reason": "session archived (gen 2 runs)"
+    },
+    {
+      "agent": "cl-3.services.conductor@dinis",
+      "generation": 1,
+      "session": "session_01Kw9UwErsei2EvF8zvfVBju",
+      "issued_at": "2026-12-06T13:09Z",
+      "issued_by": "cl-3.maestro@dinis gen 5",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json",
+      "state": "expired",
+      "state_at": "2026-12-07T00:20Z",
+      "reason": "session archived, handed over to gen 2 (session_01Kw9UwAvgydjj1FU6YBMESS)"
+    },
+    {
+      "agent": "cl-3.social@dinis",
+      "generation": 1,
+      "session": "session_01Kw9UwDvgZzTYJHaTSd9Qpc",
+      "issued_at": "2026-12-06T18:39Z",
+      "issued_by": "cl-3.maestro@dinis gen 5",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.social/license.json",
+      "state": "issued"
+    },
+    {
+      "agent": "cl-3.conductor@dinis",
+      "generation": 6,
+      "session": "session_01Kw9UwED53tm429J4oMx2Bg",
+      "issued_at": "2026-12-06T19:48Z",
+      "issued_by": "cl-3.maestro@dinis gen 6",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.conductor/license.json",
+      "state": "issued"
+    },
+    {
+      "agent": "cl-3.promptugal.conductor@dinis",
+      "generation": 2,
+      "session": "session_01Kw9UwFGfdNvMAUSndhvfSz",
+      "issued_at": "2026-12-06T19:53Z",
+      "issued_by": "cl-3.maestro@dinis gen 6",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license_gen2.json",
+      "state": "issued"
+    },
+    {
+      "agent": "cl-3.services.video@dinis",
+      "generation": 1,
+      "session": "session_01Kw9UwC7i3XuzvZgFa5csvp",
+      "issued_at": "2026-12-06T22:07Z",
+      "issued_by": "cl-3.maestro@dinis gen 7",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.services.video/license.json",
+      "state": "issued"
+    },
+    {
+      "agent": "cl-3.suno@dinis",
+      "generation": 1,
+      "session": "session_01Kw9UwBb2pmYed6siwrXN4c",
+      "issued_at": "2026-12-06T23:37Z",
+      "issued_by": "cl-3.maestro@dinis gen 8",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json",
+      "state": "expired",
+      "state_at": "2026-12-07T00:39Z",
+      "reason": "session recycled to gen 2 (session_01Kw9UwBCp6hw8hs21UL9cxA)"
+    },
+    {
+      "agent": "cl-3.services.conductor@dinis",
+      "generation": 2,
+      "session": "session_01Kw9UwAvgydjj1FU6YBMESS",
+      "issued_at": "2026-12-07T00:31Z",
+      "issued_by": "cl-3.maestro@dinis gen 10",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen2.json (6826931)",
+      "state": "issued"
+    },
+    {
+      "agent": "cl-3.suno@dinis",
+      "generation": 2,
+      "session": "session_01Kw9UwBCp6hw8hs21UL9cxA",
+      "issued_at": "2026-12-07T00:39Z",
+      "issued_by": "cl-3.maestro@dinis gen 10",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.suno/license_gen2.json (61d97c8)",
+      "state": "issued"
+    }
+  ],
+  "mirrored_from": {
+    "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "1c3b4eb",
+    "path": "site/factory/dinis-cruz/cl-3/licence-to-operate/ledger.json"
+  }
+}

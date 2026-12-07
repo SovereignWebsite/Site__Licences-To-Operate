@@ -1,0 +1,33 @@
+{
+  "schema": "licence-ledger/0.1",
+  "about": "Ledger of agent licences on account A (cl-1), kept by cl-1.licence-to-operate@dinis (proposal.md section 7). One signed commit per issue, renewal, suspension, revocation or halt. No account A licence has been issued yet (7 Dec 2026).",
+  "issuer_now": "cl-1.maestro@dinis (until the switch-over line below is set)",
+  "switch_over": null,
+  "halt": null,
+  "states": [
+    "issued",
+    "suspended",
+    "revoked",
+    "expired"
+  ],
+  "standing_conditions": [
+    {
+      "id": "8.1",
+      "name": "no-private-repositories",
+      "applies_to": "every licence, with no exception; in particular cl-1.infra@SovereignWebsite.dinis and any IaC keeper on account A",
+      "rule": "as account C's ledger, condition 8.1 (site/factory/dinis-cruz/cl-3/licence-to-operate/ledger.json), by reference",
+      "local_check": "bash checks/no-private-repos.sh"
+    }
+  ],
+  "round_order": [
+    "cl-1.licence-to-operate (gen 1)",
+    "cl-1.jml (gen 1)",
+    "cl-1.maestro (gen 2)"
+  ],
+  "licences": [],
+  "mirrored_from": {
+    "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "1c3b4eb",
+    "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
+  }
+}
