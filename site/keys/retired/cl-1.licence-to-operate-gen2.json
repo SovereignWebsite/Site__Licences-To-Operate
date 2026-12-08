@@ -1,0 +1,18 @@
+{
+  "agent": "cl-1.licence-to-operate@dinis",
+  "session": "https://claude.ai/code/session_018yvwtPYMTipb9K5LxSj2WU",
+  "status": "retired",
+  "fingerprint": "sha256:c1194689e08e055f",
+  "signing_fingerprint": "sha256:a2913a062bfb7570",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHRk6n7LzhNIw3zTup+kdAg8YH25asG/ekD2d5cIxLmABUWD4J+P8lEEsctRsi8x+Fxo5r0jUnOlQVYKK+0sO4g=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEArngS+agLRYFimIUoSqwI\nz4gFVA4piF4SlAc6l2aJ3IE5fNxAO/D2XxPIGi75cW+z9t9titvNSu/D3hs6k5dy\nkZ/B3tsEDWKgWRihppODvj5GMupQeU50meEVM1UTL6Lo0KyaqNUaXADj/B918FsT\nB4MrcYtDA44gRa4SPSoKqR7rLsDq3KytcMIC3QDDhVP98DCbz+OV/8IAYltLeczI\neqSps+GRLSli5GOySmOC52rSSYLe4tAPLGbnU9iC3DMA6pWg3SVlUmJccB2y92sN\nRc8gBoJ4JmkUgmGf6XZhet+/F7grrbENIovPuYYTLscCKzRZgrMYGQjfShtww5PN\niSE+/NcbLc3pu2njThhEtpZx+R3y+UT7tdbTtJEGolKESVr6dohjVK2Ke7aU5fPn\nH+DMZWu8xeRwT9nbanwsSNQAXnmpSmPmp6vZ2asMRM+5v/W9SgCDeoXzQj/kUMFI\nJb3/9LRagTvrlhNdhSHQ5vywm7DXst3pkgIdf3NKxImfdiK/hHygqRJxn2ETg051\n76+pR0eFbOCq7tnRWS1xu5hBrhtVwaiLGEb6rzYQH34D6yjjSZZ1SZoOK9SaTjmS\nRC3q/pq/pbg/guYfati98xudJSGu1GaHt1LC4ZdQ0SbtnmkePviYmLOlMjpEmk3j\nhpxLBwNd0KJCQoc5tA2XsXsCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEdGTqfsvOE0jDfNO6n6R0CDxgfblq\nwb96QPZ3lwjEuYAFRYPgn4/yUQSxy1GyLzH4XGjmvSNSc6VBVgor7Sw7iA==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-1-licence-to-operate-sovereignwebsite",
+    "fingerprint": "sha256:c1194689e08e055f",
+    "signing_fingerprint": "sha256:a2913a062bfb7570"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "retired": "2026-12-08T11:20Z: gen 2 (session_018yvwtPYMTipb9K5LxSj2WU) recycled; replaced by gen 3 (session_018yvwtNZrimyaDaVg2YFoaT, signing sha256:411d7020d747c728). Kept so gen 2's signed history still verifies (.agent-setup.md 6.3)."
+}
