@@ -62,6 +62,7 @@
       "folder": "/cl-1/licences/cl-1.ios.sgit/gen2/",
       "files": [
         "compaction-2026-12-09T0907Z.json",
+        "compaction-2026-12-09T2055Z.json",
         "manifest.json",
         "reviews/jml.json"
       ],
@@ -148,7 +149,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "48d563c",
+    "commit": "fce6248",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

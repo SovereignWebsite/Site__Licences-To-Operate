@@ -1,0 +1,25 @@
+{
+  "schema": "lto.compaction/0.1",
+  "trial": "experiments/2026-12-08__compaction-reissue/proposal.md",
+  "agent": "cl-1.ios.sgit@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
+  "detected_by": "polling (my scheduled check, get_session 2026-12-09T20:55Z)",
+  "after_boundary": {"before": "ea133fd5-d141-4422-9927-b5605ef2415e", "after": "0eacce48-ceed-4506-9b42-1459ffe44282"},
+  "used_tokens": {"last_reading_before": 333618, "at": "2026-12-09T13:35Z", "now": 107545},
+  "compacted_between": "2026-12-09T13:35Z and 2026-12-09T20:32Z (session updated_at); not narrowed further: list_events showed only prompt suggestions on the first page, and paging costs the observer context",
+  "self_report": "none received by 20:55Z",
+  "cost_usd_at_detection": 96.63,
+  "licence_state": "none issued (JML pass 4046951, ABP and security-accountant wait on account C): nothing to suspend; this record stands for the next decision on gen 2",
+  "light_check": {
+    "at": "2026-12-09T20:56Z",
+    "repo": "SovereignWebsite/site__agent__dev-ios dev (4901d9b)",
+    "i_now_md_records_compaction": "fail: site/factory/dinis-cruz/cl-1/ios-sgit/now.md records only the 09:00 compaction",
+    "ii_reviewed_files_unchanged": "not re-read this check",
+    "iii_title": "pass: 🟢 ▶️ 📱 cl-1.ios.sgit@dinis (gen 2)",
+    "iv_signed_commits_after": "none by cl-1.ios.sgit in this repository after 13:35Z",
+    "v_unpushed_work": "pass: false",
+    "compact_hook": "present now: root SessionStart compact hook added in 4901d9b (16:08Z 9 Dec); whether it fired for this compaction is unknown (no now.md line, no message)",
+    "result": "would not reissue yet: (i) fails; asked the agent to record the compaction and tell me; non-blocking in the trial"
+  }
+}
