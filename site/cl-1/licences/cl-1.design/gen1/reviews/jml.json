@@ -1,0 +1,88 @@
+{
+ "agent": "cl-1.design@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtQYcry6HugnkXPUoMn",
+ "reviewer": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 24833ff, signing sha256:f7d2c5510ac9ba49)",
+ "checked_at": "2026-12-09T17:05Z",
+ "kind": "joiner (gen 1)",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.30 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times); standing condition 8.1",
+ "previous_review": "none (joiner)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Design dev at 8814e72 (clone without credentials; the agent's commits 8ab8b49 and 8814e72 on top of 65ecd6b); Site__Agent__Maestro__Claude__1 dev a11b09c (cl-1/agent.json, now.md); IaC team/keys.json dev (raw, 111 entries)",
+ "result": "conditions",
+ "checked": {
+  "name": "ok: cl-1.design@dinis is consistent across the title, key file agent field, Agent: trailers of both commits, agent.json signs_as, setup.json, role.md and restart.md headings, the index entry and cl-1.maestro's registration. Fits 2.1 for a shared role agent; no 'twin'",
+  "basis": "partial: I read the source event first hand with get_event: cl-1.maestro gen 2's session, event 841c2463-c64a-428f-9510-e97638efdf7f, 2026-12-09T16:27:07Z, client ios. Dinis typed 'Yes start the designer', followed by a pasted text from b.maestro whose items are the reporter, the services catalogue and the outbox; the paste does not mention the designer. So the designer rests on Dinis's own typed words. setup.json basis quotes those words with where (cl-1.maestro gen 2's session) but when only as '9 Dec 2026', no time and no event id, and mixes into 'words' a quote 'relayed intent by cl-1.ios.sgit' ('we need a designer agent in this account ...') that I did not verify at its source (G2)",
+  "title": "ok: get_session 16:51:28Z '🟢 ⏳ 🎨 cl-1.design@dinis (gen 1)': health first, activity, role emoji, gen, no trailing text; 🟢 after set-up (2.3). The start prompt said '🟣 while onboarding, 🟢 once set up', which agrees with 2.3. now.md shows ▶️ (16:35 UTC), the session ⏳ later: not a finding",
+  "generation": "ok: gen 1 in title, setup.json, agent.json and cl-1.maestro's registration",
+  "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json and agent.json say. Session created 2026-12-09T16:28:01Z, 54 s after Dinis's message; setup.json started_at 16:28Z. A maestro starting a shared account role agent with no conductor fits 2.4",
+  "registration": "ok: Site__Agent__Maestro__Claude__1 9e86bd0 (16:28:44Z, 43 s after the session was created; Agent: cl-1.maestro@dinis) lists cl-1.design@dinis in site/factory/dinis-cruz/cl-1/agent.json (generation 1, session, home, area, started 16:28Z) and in now.md with the basis ('Yes start the designer'); a11b09c (16:51:36Z) moved the area to cl-1/design/ and added key 8ab8b49",
+  "role": "partial: role.md has labelled Do, Never and Wrong session lines. Wrong session names an owner and session for each kind (building a team's product: that team's lead, cl-1.ios.sgit for SGit iOS; routing, other accounts, starting agents and licence questions: cl-1.maestro; decisions: cl-1.decisions; joiners and leavers: cl-1.jml). Never includes 'start or archive sessions', R14 and R16. Gaps: memory line is 'use Claude's memory', not the 2.7 words; R14 omits 'delete'; no 8.1 statement (no private repository made); decisions-first not in full (G1)",
+  "who_to_ask": "partial: role.md sends licence questions to cl-1.maestro (5b.2 met in role.md). The start prompt names cl-1.decisions, cl-1.jml and cl-1.licence-to-operate but not 'licence questions to the account's maestro', 5b.1 or 5b.3 (G4)",
+  "decisions_first": "wrong: role.md only routes 'decisions Dinis would make' to cl-1.decisions as a wrong-session answer; missing: a decision request in its own repository, reaching Dinis only when cl-1.decisions could not solve it, saying so, why, with the full session link (G1). now.md and agent.json show no question put to Dinis directly",
+  "public_repo": "partial: neither role.md nor setup.json says no private repository is made (role.md only 'change the visibility of a repository (R14)'); the start prompt says 'all repositories public' (G1, G2). Site__Agent__Design and AgileCell__App__SGit-iOS are public (unauthenticated clone and raw fetch answer)",
+  "memory_line": "wrong words: role.md Never 'use Claude's memory'; start prompt 'never use Claude's memory'; neither has the 2.7 words; setup.json has no memory statement (G1, G2, G4)",
+  "key": "ok: 8ab8b49 (16:29:13Z) adds only site/keys/cl-1.design.json (diff-tree: one line 'A'); agent cl-1.design@dinis and session session_018yvwtQYcry6HugnkXPUoMn match the commit's trailers; status active. signing_fingerprint sha256:dbf373b468cf4be1 and fingerprint sha256:1b81a5ff14848e56 equal the first 16 hex of sha256 of the bundle's sign and encrypt key DER; the ssh key is the same EC point as the bundle's sign key; ssh ECDSA SHA256:3+XLfxOGizlBpMgxA2pXloCGOl63JWVfKU2sBx3wV28, as agent.json records",
+  "signatures": "ok: 8ab8b49 and 8814e72 each give 'Good \"git\" signature for cl-1.design@dinis' with ssh-keygen against the allowed-signers line 'cl-1.design@dinis namespaces=\"git\" <ssh>' from the key JSON, and each carries Agent: cl-1.design@dinis and Claude-Session: its session. Signers workflow present (.github/workflows/signers.yml, .github/ci/signers.mjs)",
+  "leaver_key": "n/a for gen 1; IaC team/keys.json has no cl-1.design entry (cl-1 names there: cl-1.infra, cl-1.maestro), so no live Factory key overrides the repository key",
+  "home": "ok: Site__Agent__Design dev, area site/factory/dinis-cruz/cl-1/design/. The start prompt named cl-1/; the agent took the team-of-roles folder cl-1/design/ (repository CLAUDE.md layout) and recorded why in setup.json area_note; cl-1.maestro updated its record (a11b09c). No collision: cl-1.crm.design sits in its own subfolder cl-1/cl-1.crm.design/ (not at cl-1/ itself), owned by cl-1.crm.design@SovereignWebsite.dinis (session_018yvwtLvEGe871qW3wdm4Fh, reports to cl-1.conductor.crm; last commit c58a9af, 1 Dec). The two folders follow different naming (full name against role short name); both are listed in site/factory/index.json. Writes stay in the area, site/keys/cl-1.design.json and its own index entry. get_session sources: Site__Agent__Design (revision dev) only, home first",
+  "working": "ok: AgileCell__App__SGit-iOS listed as read, push_needed false, checked (16:30Z, clone remote and dev confirmed); it is not attached, as 3.3 asks for read-only repositories. checked records a time, not a commit",
+  "access": "ok: home push used (8ab8b49, 8814e72); setup.json home_repository access push",
+  "actions": "red, recorded, not this agent's: GitHub API answers 403 here, so runs were not read. I ran tools/check.sh (the deploy's checks) on dev 8814e72 and on 65ecd6b, the commit before the agent's first: both fail only accessibility, axe color-contrast (serious) on one element each of /admin/, /agents/ and /start/. These pages were seeded by SovereignWebsite__IaC org-apply (3bfab25, 25 Nov) in the home kept by design.b. The agent's page /factory/dinis-cruz/cl-1/design/jobs/sgit-poc9-network-tester/ passes axe and has Open Graph and Twitter tags. Live site: design.agents.sovereignweb.site/keys/cl-1.design.json answers 404, consistent with deploys not landing. now.md records the red, its cause and that it is not its own (G5)",
+  "setup_json": "partial: raw fetch 200; schema agent.setup/1, agent, session, generation, account, parent, started_at, basis, lane, instructs, home_repository (repo, branch, area, access), working_repositories (repo, branch, role, access, push_needed, checked), key, role_file, title, wake, budget (owner, paid_tools, quote_rule, cost_line), recycle (mark 380000, handover_file, successor_started_by), licence (empty), credentials_used, updated_at. Gaps: recycle_by; basis when without time or event id, relayed words mixed with Dinis's; no 8.1 statement; no memory statement; no start_prompt (G2)",
+  "recycle": "ok in substance: setup.json mark 380000, 'if Dinis is actively working with me, no recycle: compaction and reload'; restart.md the same, telling cl-1.maestro. recycle_by missing (G2)",
+  "context": "get_session 16:51:28Z context_usage used_tokens 0 of 1000000 (reported, not credible after a full turn's work); no autocompact figure shown",
+  "handover": "partial: restart.md is usable (read list, key, update setup.json and agent.json, jobs, recycle at 380k or compact). Key step names the successor key published in place by the outgoing generation, or else setup-signing.sh and a first commit of only that file; it does not say gen 1's key is kept at site/keys/retired/cl-1.design-gen1.json (6.3), and the fallback 'first commit only that file' fails the signer check while a live key of the same name is in the repository (G3)",
+  "cost_line": "accepted: now.md 'no figure shown by get_session; no paid tools used'. get_session at 16:51:28Z shows no cost_usd field and used_tokens 0, so the line is true to its source; setup.json budget.cost_line points to now.md rather than carrying the line",
+  "times": "ok: written times 16:28Z, 16:30Z, 16:35Z, '16:09 UTC' and '16:30 UTC' are all at or before their commit times (8814e72 committed 16:50:43Z) and after the session was created; 16:09 UTC refers to 65ecd6b (16:08:12Z)",
+  "start_prompt": "read with list_events (first user event, 2026-12-09T16:28:01Z): carries name, generation, parent and its session, Dinis's words 'Yes start the designer' with where and the date (no time), the ios.sgit relayed intent, home repository, area (cl-1/, since corrected to cl-1/design/), required files, key step with first commit only the key, trailers, decisions first (named, not in full), all repositories public, quote rule, memory (not verbatim), no model names, never start or archive sessions, push to main, keys, invent facts, date -u, context check, first job and JML and licence requests to live sessions. Lacks: the 2.2 title model in full, the 3.3 remote check, the memory line in the 2.7 words, decisions-first in full, licence questions to the maestro, 5b.1 and 5b.3, one push per turn, R14, R16, the 6.4a vault info rule, recycle detail beyond 380k; no start_prompt link in setup.json (G4)",
+  "area_index": "ok: listed in site/factory/index.json (8814e72) as account cl-1, path /factory/dinis-cruz/cl-1/design/agent.json",
+  "archive_ready": "not shown: get_session at 16:51:28Z has no unpushed_work field; the session was running (task 'fixing a11y findings on design page; rechecking before push')",
+  "secret_output": "ok: no key, token or vault key in its records or commits; agent.json holds no vault keys",
+  "area_files": "ok: agent.json, now.md, role.md, restart.md, setup.json present (8814e72)",
+  "presence_not_permission": "ok as recorded: credentials_used lists GitHub through the session proxy and session tools; Drive, Docs connectors and gcloud listed as present, not used. Tool use in the transcript not checked in full",
+  "repo_actions": "ok: no commit or record shows it creating, deleting, renaming or changing the visibility of a repository; role.md Never covers create, rename, visibility (not delete, G1)"
+ },
+ "not_checked": [
+  "Pages and Signers runs on dev for 8ab8b49 and 8814e72: GitHub API refused (403). The Pages cause was reproduced locally with tools/check.sh at 65ecd6b and 8814e72.",
+  "cl-1.ios.sgit's relayed words ('we need a designer agent in this account ...'): read only as quoted in the start prompt and setup.json, not at their source.",
+  "The exact element failing contrast on /admin/, /agents/, /start/ (axe reports one element each); cl-1.crm.design's agent.json has waited since 1 Dec on 'version chip contrast fix on site/start, site/admin, site/agents', which suggests the version chip, not confirmed.",
+  "Whether cl-1.crm.design's session is still live: not read.",
+  "That the private signing key never reached the transcript: only its records and the user events of its session were read, not every tool output in full.",
+  "The content and quality of the POC 9 spec and mock-up: outside the set-up review."
+ ],
+ "conditions": [
+  {
+   "id": "G1",
+   "what": "role.md: memory line in the 2.7 words: \"Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.\"; decisions-first in full: questions and decisions for Dinis go first to cl-1.decisions@dinis as a decision request in my own repository, and reach Dinis only when it could not solve them, saying so, why, with the full session link; 8.1: never create a private repository or make one private; R14 Never to read 'create, delete, rename or change the visibility of a repository'.",
+   "blocking": true,
+   "owner": "cl-1.design"
+  },
+  {
+   "id": "G2",
+   "what": "setup.json: basis as Dinis's typed words 'Yes start the designer', where cl-1.maestro gen 2's session (session_018yvwtQ8JszmVNHVrwRPTPC), when 2026-12-09T16:27:07Z, event 841c2463-c64a-428f-9510-e97638efdf7f; cl-1.ios.sgit's words in a separate field marked as relayed; recycle_by 380000; a no-private-repositories statement (8.1); the memory statement; start_prompt (where the prompt is kept, or the first event of this session if cl-1.maestro has no file); budget.cost_line carrying the line, not only 'now.md'.",
+   "blocking": true,
+   "owner": "cl-1.design"
+  },
+  {
+   "id": "G3",
+   "what": "restart.md key step: the outgoing generation publishes the successor's key in place at site/keys/cl-1.design.json and moves its own to site/keys/retired/cl-1.design-gen1.json in the same signed commit (6.3); drop the fallback 'first commit only that file' while a live key of that name is in the repository, or say the parent asks for the swap.",
+   "blocking": false,
+   "owner": "cl-1.design"
+  },
+  {
+   "id": "G4",
+   "what": "Start prompts carry the full 2.7 template: the 2.2 title model in full, 3.3 remote check, memory line in its words, decisions-first in full, licence questions to cl-1.maestro, 5b.1 and 5b.3, one push per turn, R14, R16, 6.4a vault info rule; the basis time and event id; a team-of-roles area path (cl-1/design/, not cl-1/) where a home already holds another account A agent; a relayed quote named as relayed with its source; and the prompt kept in a file linked from setup.json start_prompt.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  },
+  {
+   "id": "G5",
+   "what": "Pages on Site__Agent__Design dev is red on axe color-contrast (one element each on /admin/, /agents/, /start/), present at 65ecd6b before cl-1.design's commits; the pages were seeded by SovereignWebsite__IaC org-apply (3bfab25). Not cl-1.design's condition: its own page passes. To the home's keeper design.b (via cl-1.maestro to b.maestro), or to the IaC seed if the fix belongs there.",
+   "blocking": false,
+   "owner": "design.b (keeper of Site__Agent__Design)"
+  }
+ ],
+ "history": [
+  "2026-12-09T17:05Z conditions (draft): G1 and G2 blocking; G3 to G5 not blocking, cl-1.jml gen 2"
+ ]
+}

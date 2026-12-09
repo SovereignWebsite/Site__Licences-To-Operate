@@ -13,6 +13,17 @@
       "licensed": false
     },
     {
+      "agent": "cl-1.design",
+      "generation": "gen1",
+      "folder": "/cl-1/licences/cl-1.design/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/jml.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
       "agent": "cl-1.event-aide.blackhat-eu",
       "generation": "gen1",
       "folder": "/cl-1/licences/cl-1.event-aide.blackhat-eu/gen1/",
@@ -137,7 +148,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "e7aff3a",
+    "commit": "324f20d",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
