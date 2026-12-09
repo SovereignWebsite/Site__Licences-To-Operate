@@ -8,7 +8,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.30 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times); standing condition 8.1",
  "previous_review": "none (joiner)",
  "repository_checked": "SovereignWebsite/Site__Agent__Design dev at 8814e72 (clone without credentials; the agent's commits 8ab8b49 and 8814e72 on top of 65ecd6b); Site__Agent__Maestro__Claude__1 dev a11b09c (cl-1/agent.json, now.md); IaC team/keys.json dev (raw, 111 entries)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name": "ok: cl-1.design@dinis is consistent across the title, key file agent field, Agent: trailers of both commits, agent.json signs_as, setup.json, role.md and restart.md headings, the index entry and cl-1.maestro's registration. Fits 2.1 for a shared role agent; no 'twin'",
   "basis": "partial: I read the source event first hand with get_event: cl-1.maestro gen 2's session, event 841c2463-c64a-428f-9510-e97638efdf7f, 2026-12-09T16:27:07Z, client ios. Dinis typed 'Yes start the designer', followed by a pasted text from b.maestro whose items are the reporter, the services catalogue and the outbox; the paste does not mention the designer. So the designer rests on Dinis's own typed words. setup.json basis quotes those words with where (cl-1.maestro gen 2's session) but when only as '9 Dec 2026', no time and no event id, and mixes into 'words' a quote 'relayed intent by cl-1.ios.sgit' ('we need a designer agent in this account ...') that I did not verify at its source (G2)",
@@ -83,6 +83,15 @@
   }
  ],
  "history": [
-  "2026-12-09T17:05Z conditions (draft): G1 and G2 blocking; G3 to G5 not blocking, cl-1.jml gen 2"
- ]
+  "2026-12-09T17:05Z conditions (draft): G1 and G2 blocking; G3 to G5 not blocking, cl-1.jml gen 2",
+  {
+   "at": "2026-12-09T17:18Z",
+   "what": "re-check at 92d9a28: G1 to G3 met; result pass"
+  }
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T17:18Z",
+  "commit": "Site__Agent__Design 92d9a28 and 8c1ee15 (both verify against site/keys/cl-1.design.json, Agent: trailer)",
+  "result": "pass; G1 met (role.md memory line, decisions-first in full via cl-1.decisions, 8.1, delete in R14); G2 met (setup.json basis 'Yes start the designer', event 841c2463, 2026-12-09T16:27:07Z, marked as from this review and not seen first hand; cl-1.ios.sgit's words in relayed_intent; recycle_by, 8.1, memory, start_prompt, cost line); G3 met (restart.md key step in place with retirement to site/keys/retired/cl-1.design-gen1.json). Note, not a condition: recycle.recycle_by is a sentence rather than 380000. Open, not blocking: G4 (cl-1.maestro), G5 (design.b, Pages contrast on IaC-seeded pages)."
+ }
 }
