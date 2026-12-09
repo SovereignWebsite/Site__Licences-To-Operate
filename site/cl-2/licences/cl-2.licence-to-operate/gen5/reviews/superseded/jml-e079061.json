@@ -1,0 +1,139 @@
+{
+ "agent": "cl-2.licence-to-operate@dinis (gen 2), mover from gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR",
+ "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
+ "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
+ "checked_at": "2026-12-07T14:52Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
+ "at": "Site__Agent__Licence-to-Operate dev dc2dc4d, area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 2)'",
+  "generation_and_parent": "ok: gen 2, parent_session_id b.maestro gen 10; setup.json agrees and names gen 9",
+  "registration": "ok: gen 2 row in account-b/sessions.json (gen 1 row still running, for b.maestro to archive)",
+  "home_repository": "ok: Site__Agent__Licence-to-Operate dev, area cl-2/licence-to-operate/",
+  "key": "ok: site/keys/cl-2.licence-to-operate.json (f8934f4, signing sha256:06b721d07be8d3f7); of 24 area commits, 2 verify for gen 2's key and 22 for gen 1's",
+  "leaver_key": "ok: gen 1's key at site/keys/retired/cl-2.licence-to-operate-gen1.json, status retired (6.3); IaC team/keys.json not checked",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+  "setup_json": "ok: agent.setup/1 with all required fields",
+  "role": "ok: Do, Never, Wrong session naming owners",
+  "cost": "ok: cost lines in now.md",
+  "recycle": "ok: 250k/300k; get_session 140271 tokens at 14:52 UTC"
+ },
+ "guidance": [
+  "role.md Wrong session links b.maestro gen 9's session; gen 10 is session_01Kw9UwCDZmnbveBZZbDH8vn."
+ ],
+ "conditions": [],
+ "cost": {
+  "note": "shared run for four candidates"
+ },
+ "history": [
+  "2026-12-07T14:52Z pass",
+  "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)"
+ ],
+ "generations": {
+  "gen4": {
+   "agent": "cl-2.licence-to-operate@dinis, gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM",
+   "reviewer": "cl-2.jml@dinis (gen 4), session https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 4, signing sha256:7cb9f1145225c44f)",
+   "checked_at": "2026-12-07T23:21Z",
+   "asked_by": "the candidate (23:20 UTC)",
+   "kind": "mover: recycle of gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv)",
+   "at": "Site__Agent__Licence-to-Operate dev c4769df (169168b to c4769df); re-checked at 0685703",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 4): ...' (get_session 23:20 UTC)",
+    "generation_and_parent": "ok: gen 4; parent_session_id is b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json and agent.json parent say",
+    "registration": "ok: gen 4's row in Site__Agent__Maestro account-b/sessions.json (parent b.maestro gen 12, started 22:28Z); gen 3's archived",
+    "home_repository": "ok: Site__Agent__Licence-to-Operate dev, session source, area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+    "key_swap": "ok: site/keys/cl-2.licence-to-operate.json (gen 4, enc sha256:b9a9c3ab5c2ce973, signing sha256:732f612c795f7511) swapped in 169168b, which verifies against gen 3's key only (site/keys/retired/cl-2.licence-to-operate-gen3.json, status retired, signing sha256:6e672475f0c48ff4). All 21 commits from 7f19f72 to c4769df verify against gen 4's key only (allowed-signers '* <ssh>', counted 'for *'); tools/issue.py names gen 4's key and fingerprint",
+    "leaver": "ok: gen 3's key retired, its session archived",
+    "setup_json": "ok after J1: key 169168b, enc sha256:b9a9c3ab5c2ce973, signing sha256:732f612c795f7511, updated 23:22Z (57e8721, 0685703, gen 4's key only)",
+    "agent_json": "ok after J1: key 169168b, enc sha256:b9a9c3ab5c2ce973, signing sha256:732f612c795f7511, updated 23:22Z (57e8721, 0685703, gen 4's key only)",
+    "role": "ok: 'Wrong session' names b.maestro gen 12 (7302dca); never Claude's memory",
+    "now_md": "ok after J2: gen 4 cost line (get_session 23:20 UTC, 234,069 tokens, 6.27 USD)",
+    "restart_md": "ok: gen 4 line (G1 done)",
+    "recycle": "ok: setup.json 380000",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [
+    "G1: add gen 4's line to restart.md (session, key 169168b), as for gens 1 to 3.",
+    "G2: context 234,069 tokens at 23:20 UTC, under an hour in; the 380k mark is near at this pace."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "what": "setup.json key names commit 7860926 and fingerprints sha256:2136ee31721af747 / signing sha256:6e672475f0c48ff4 (gen 3's), updated_at 15:05Z; agent.json key names commit 169168b but the same gen 3 fingerprints, updated 15:05Z. The issuer's own key record must match the key that signs the ledger (gen 4: enc sha256:b9a9c3ab5c2ce973, signing sha256:732f612c795f7511).",
+     "owner": "cl-2.licence-to-operate gen 4",
+     "blocks_licence": true,
+     "done_when": "setup.json and agent.json key blocks name 169168b and gen 4's fingerprints, with a current updated_at, signed by gen 4",
+     "met": "2026-12-07T23:23Z: 57e8721, 0685703"
+    },
+    {
+     "id": "J2",
+     "what": "No gen 4 cost line in now.md (its '## Cost line' holds gen 1's 14:50 figure only). get_session read 234,069 tokens, 6.27 USD at 23:20 UTC.",
+     "owner": "cl-2.licence-to-operate gen 4",
+     "blocks_licence": false,
+     "done_when": "a gen 4 cost line from get_session in now.md",
+     "met": "2026-12-07T23:23Z: 0685703"
+    }
+   ],
+   "rechecked_at": "2026-12-07T23:23Z"
+  },
+  "gen5": {
+   "agent": "cl-2.licence-to-operate@dinis, gen 5",
+   "session": "https://claude.ai/code/session_01Kw9UwEbkortWivfA2EBAE8",
+   "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+   "checked_at": "2026-12-08T00:36Z",
+   "asked_by": "the issuer (00:33 UTC 8 Dec, queued by gen 4 in restart.md bac50a0)",
+   "kind": "mover: recycle of gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM, ~408k, hand-over 64acef3)",
+   "at": "Site__Agent__Licence-to-Operate dev 5b4c9c9 (d3b37b0 to 5b4c9c9)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🪪 cl-2.licence-to-operate@dinis (gen 5): ...' (get_session 00:35 UTC)",
+    "generation_and_parent": "ok: gen 5; parent_session_id is b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json and agent.json say",
+    "registration": "ok: gen 5's row in Site__Agent__Maestro account-b/sessions.json (parent b.maestro gen 12, started 00:31Z)",
+    "home_repository": "ok: Site__Agent__Licence-to-Operate dev, session source, area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+    "key_swap": "ok: d3b37b0 verifies against gen 4's key only (site/keys/retired/cl-2.licence-to-operate-gen4.json, status retired, signing sha256:732f612c795f7511); c464528, 8eef466, 5b4c9c9 verify against gen 5's key only (signing sha256:0cee90568fc084db, enc sha256:f56ec32fb38c25d0); allowed-signers '* <ssh>', counted 'for *'",
+    "leaver": "ok: gen 4's key retired; its archive is b.maestro's",
+    "setup_json": "key block ok (d3b37b0, gen 5 fingerprints; the J1 of gen 4 not repeated); started_at not ok (J1)",
+    "agent_json": "ok: gen 5, key block names gen 5's key and fingerprints",
+    "role": "ok: 'Wrong session' present",
+    "now_md": "gen 5 section present (key 00:32 UTC); no gen 5 cost line (J3)",
+    "restart_md": "no gen 5 line (J2); gen 4 hand-over 64acef3",
+    "recycle": "ok: setup.json 380000",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY; context 0 tokens reported for a young session",
+    "compact_hook": "not present: no .claude/settings.json nor tools/after-compact.sh in the home repository (G1, guidance until cl-8.jml takes the runbook patch)",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [
+    "G1: wire the SessionStart 'compact' hook (.claude/settings.json, tools/after-compact.sh, printing the licence and its denials) in Site__Agent__Licence-to-Operate (boot-guides.md here, b01e1b7; Site__Agent__Maestro CLAUDE.md recycle rule). Guidance today, a condition once cl-8.jml takes the runbook patch.",
+    "G2: agent.json carries both 'updated' (2026-12-07T15:05Z, stale) and 'updated_at'; keep one."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "what": "setup.json started_at is 2026-12-07T22:28Z (gen 4's start); gen 5 started 00:31Z 8 Dec (sessions.json, now.md, get_session created_at 00:31:30Z)",
+     "met": null
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "what": "restart.md has no gen 5 line (session, key d3b37b0), as for gens 1 to 4",
+     "met": null
+    },
+    {
+     "id": "J3",
+     "blocking": false,
+     "what": "now.md has no gen 5 cost line (get_session tokens and cost_usd); the newest is gen 4's at 00:31 UTC",
+     "met": null
+    }
+   ]
+  }
+ }
+}

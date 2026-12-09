@@ -1,0 +1,24 @@
+{
+  "agent": "cl-2.crm.design-agencies@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwEDems4utxyq88DoHE",
+  "reviewer": "cl-2.accountant@dinis gen 2",
+  "reviewer_key": "site/keys/cl-2.accountant.json (4554cc4, signing sha256:4cfccbe14b340459)",
+  "checked_at": "2026-12-07T23:19Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at 6abb3a5 (clone), area site/factory/dinis-cruz/cl-2/design-agencies/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3; recycle point 380k (Maestro CLAUDE.md ce8cae0)",
+  "result": "pass",
+  "evidence": [
+    "get_session 23:19 UTC: created 23:14, parent cl-2.crm.conductor gen 2; 2.30 USD, 159,255 tokens of context; idle; memory_mode read only; model read in get_session, not named here.",
+    "setup.json at gen 2: generation 2, its session; budget owner Dinis Cruz, model as get_session reports it, paid_tools none, SG/Send free for now, quote_rule covers paid runs, new sessions and outreach with Dinis's yes first, cost_line now.md; wake none (reactive); recycle mark 380k, successor started by cl-2.crm.conductor.",
+    "now.md '## Cost (gen 2)': '23:19 UTC 7 Dec: about 1.36 USD so far, 137k tokens of context (get_session).' Figures from get_session; not in the standard form (no paid tools, no pushes count).",
+    "The 10 studios in vault iyrukqrv are not contacted; outreach waits on Dinis, which the quote rule covers."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Write the cost line in the standard form at the next real update: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: none; pushes today: N.' Not made a condition, to save a wake on an idle session; the figures are there and honest.",
+    "Any outreach to the studios costs nothing in tools but is a yes-gated action: keep it behind Dinis's word in this session, with a quote if any paid service (mail, domain) is used."
+  ],
+  "cost": {
+    "reviewer": "in now.md round cost (get_session)"
+  }
+}

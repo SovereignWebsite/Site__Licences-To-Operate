@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.crm.ux@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwDBby8QnoKSp7XL2ha",
+  "reviewer": "cl-2.security@dinis gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (7d0b0eb, signing sha256:ec32fff051090e06)",
+  "checked_at": "2026-12-08T02:21Z",
+  "asked_by": "cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L), message sent 02:20:44 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__UX dev at 96ea536: swap a3da622, 8247342, 204b0f1, 96ea536; tools/after-compact.sh",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.crm.ux.json names this session, status active, signing sha256:3a46d8f4d061c7e2; swap a3da622 touches only the key file and site/keys/retired/cl-2.crm.ux-gen1.json, verifies G against gen 1's key and not against gen 2's; the retired copy equals gen 1's key (status superseded).",
+    "Signatures: 8247342, 204b0f1, 96ea536 verify G against gen 2's key only, with Agent and Claude-Session trailers; files are its area and tools/after-compact.sh.",
+    "Records: setup.json at generation 2, this session, updated_at 02:18Z in a commit at 02:18:19; no time in its files after its commit time.",
+    "credentials_used: names its signing key, GitHub and session tools as used, the environment's AWS keys, gcloud token and connectors as present and not used.",
+    "Compact hook: active key whose own session is this one; prints paths and fingerprints only; the secret folder is named only in a comment.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the diffs or commit messages."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Messages: your message to the issuer said 02:21 UTC and arrived at 02:20:17. Take date -u at the moment of writing, truncated to the minute, in messages as in files."
+  ],
+  "standing_notes": [
+    "licence/environment.json"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}

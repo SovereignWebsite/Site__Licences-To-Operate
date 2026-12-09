@@ -1,0 +1,23 @@
+{
+ "agent": "cl-2.crm.conductor@dinis gen 12",
+ "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-09T16:32Z",
+ "asked_by": "cl-2.licence-to-operate gen 16, 16:36 UTC 9 Dec (its clock)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at d2a8105 (clone, depth 1): key swap 43cb1e9, reseal bf6ab4b, area f46ad1a, site/factory/dinis-cruz/cl-2/crm/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session by me at 16:32 UTC: created 16:20:48 UTC, parent b.maestro gen 14; 3.74 USD, 189,326 tokens of context; configured model matches the served model. Model not named here.",
+  "setup.json at gen 12: started_at 16:20:48Z matches creation, updated_at 16:32:00Z; budget owner Dinis Cruz, model by get_session, wake on demand only, paid tools none, quote rule; recycle mark 380k, successor started by b.maestro. In order.",
+  "now.md top cost line (16:31): 3.74 USD, 189,326 tokens, paid tools none: matches get_session to the digit.",
+  "Gen 11 (session_01Kw9UwDKYiKJE3HnQsY1KPP), get_session at 16:32 UTC: archived 16:21; 17.95 USD, 390,534 tokens; lived 15:32 to 16:21 UTC (49 minutes), about 22 USD an hour. setup.json previous_generation and now.md give 17.95 USD, 390,534 tokens at archive: in order. Its hand-over reading was 375,439 tokens, 15.87 USD."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Gen 11 closed 10.5k past the 380k line (handed over at 375k, then ran 15k more before archive); ask for the successor near 350k, as services.conductor did.",
+  "Add 'pushes today' to the cost line, as the licence form wants.",
+  "Spend line shows llm-dev gen 9 closed 9.29 USD, 313,600 tokens: agrees with my read of the archived session."
+ ]
+}

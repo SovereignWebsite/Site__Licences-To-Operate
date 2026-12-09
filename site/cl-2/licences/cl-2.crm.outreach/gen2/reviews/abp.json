@@ -1,0 +1,183 @@
+{
+  "agent": "cl-2.crm.outreach@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwF3h2srrSDTZdbpumY",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-08T21:55Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 10, 21:54 UTC 8 Dec (gen 1 closes unissued)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Outreach dev at a058f85 (clone)",
+    "key swap fb7ecb3: site/keys/cl-2.crm.outreach.json and site/keys/retired/cl-2.crm.outreach-gen1.json only; verifies against gen 1's retired key only; 4d8f8c4, b02a381, a058f85 against gen 2's only (session_01Kw9UwF3h2srrSDTZdbpumY, signing sha256:27c2c924f7615076)",
+    "role.md since 6c236b8: R14 line names archive; trailer line per generation",
+    "addresses in the area: the public contact address, agent names and example.com test addresses only; no file over 500 KB",
+    "no .claude/settings.json or tools/after-compact.sh at the root"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (start rests on relayed words; R1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "compact-hook": "conditions (none at the root)"
+  },
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (session_01Kw9UwF3h2srrSDTZdbpumY)"
+      },
+      "text": "Dinis confirms the lane in its own session."
+    },
+    {
+      "ref": "compact-hook",
+      "params": {
+        "repo": "Site__Agent__Outreach",
+        "model": "Site__Agent__ABP 7b2b7bc"
+      },
+      "text": "A SessionStart compact hook at the repository root (.claude/settings.json, tools/after-compact.sh): agent from its public key in site/keys/ naming the session, paths only, no secret folder read. A new session, so a condition."
+    }
+  ],
+  "guidance": [
+    "Compact hook: asked of infra through the conductor and b.maestro; a condition for this session until it lands."
+  ],
+  "conditions_met": [
+    {
+      "ref": "R14",
+      "params": {
+        "file": "role.md",
+        "line": "Without Dinis's yes ... create a repository"
+      },
+      "text": "Take 'create a repository' out of the yes-gated list: its own R14 line says never; R14 holds even with his yes.",
+      "met": "Site__Agent__Outreach 6c236b8 (signed by its key, checked by clone; head a0ad49a also): line 16 never, even with Dinis's yes; line 21 no longer yes-gates it"
+    }
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 3,
+    "used": 2,
+    "excess": 11,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "mandate_classes": [
+      "git push (own area, key)",
+      "session messages",
+      "own title"
+    ],
+    "used_classes": [
+      "git push",
+      "own title"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits; stopped: no ABP hook in Site__Agent__Outreach",
+    "measured_at": "2026-12-08T21:23Z"
+  },
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact people or companies, publish beyond own repos, without Dinis's yes",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only",
+      "state": "rule"
+    },
+    {
+      "area": "Site__Tool__CRM",
+      "ids": [
+        "abp:R6"
+      ],
+      "pattern": "patches to the conductor; no push there until it says",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "no people data in Git; drafts and replies only in vaults",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted; GitHub and session tools only",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "start sessions, triggers, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token, other API keys in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Outreach carries no ABP hook.",
+  "cost": {
+    "tokens": "about 10k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-08T21:23Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, R14 wording, compact hook)",
+    "2026-12-08T21:28Z re-check: R14 met (6c236b8); conditions (R1, compact hook)",
+    "2026-12-08T21:55Z gen 2 reviewed by cl-2.abp gen 5 (key chain fb7ecb3 by clone; role.md diff read): conditions (R1, compact hook)"
+  ],
+  "previous": [
+    {
+      "agent": "cl-2.crm.outreach@dinis, gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwDPoSjsM193oVh3Tdk",
+      "checked_at": "2026-12-08T21:28Z",
+      "result": "conditions"
+    }
+  ]
+}

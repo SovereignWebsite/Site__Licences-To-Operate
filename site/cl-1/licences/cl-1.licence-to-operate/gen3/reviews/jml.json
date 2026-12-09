@@ -1,0 +1,77 @@
+{
+ "agent": "cl-1.licence-to-operate@dinis (gen 3)",
+ "session": "https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT",
+ "reviewer": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 24833ff, signing sha256:f7d2c5510ac9ba49)",
+ "checked_at": "2026-12-08T11:22Z",
+ "kind": "mover (recycle: gen 2 to gen 3)",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.28 (sections 2 to 7, 6.3); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, times); standing condition 8.1",
+ "previous_review": "gen 2: pass after G1 to G3 (Site__Agent__JML 2e354d6, licence/cl-1.licence-to-operate/gen2/jml.json)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at e2df025 (clone without credentials); Site__Licences-To-Operate dev at 67ffbec; Site__Agent__Maestro__Claude__1 dev at 5b07abb for registration; IaC team/keys.json dev (raw, 109 entries)",
+ "result": "pass",
+ "checked": {
+  "name": "ok: cl-1.licence-to-operate@dinis (name kept on Dinis's word ~14:20 UTC 7 Dec, as recorded for gen 2)",
+  "title": "ok: get_session '🟢 ⏳ 🪪 cl-1.licence-to-operate@dinis (gen 3)'; 🟣 ▶️ in 178d586 while onboarding, 🟢 in e2df025 once set-up was done (2.3)",
+  "generation": "ok: gen 3 in title, setup.json, agent.json, registration",
+  "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json says",
+  "registration": "ok: cl-1.maestro's agent.json children names gen 3 with session, home, area, started 11:16Z (Site__Agent__Maestro__Claude__1 5b07abb, 11:19:55Z); gen 2 archived (get_session: SESSION_STATUS_ARCHIVED, title ⚫ ♻️)",
+  "role": "ok: role.md Do, Never, Policy, Wrong session (owners named; licence questions to it or cl-1.maestro); unchanged from gen 2",
+  "decisions_first": "ok: role.md 'Questions for Dinis' sends each to a decision request for cl-8.decisions first, Dinis only when it could not solve it, with why and the session link; now.md shows no open question of its own put to Dinis",
+  "public_repo": "partial: role.md Never has 'create a private repository'; setup.json carries no such line (L3-4). Both repositories answer raw 200 on dev without credentials",
+  "memory_line": "missing: no memory line in role.md, the repository CLAUDE.md or the start prompt (L3-3, L3-5); get_session's tool list for the session holds no mcp__memory__* tools",
+  "key": "ok: 8fbd945 (gen 2, 11:18:11Z) replaces site/keys/cl-1.licence-to-operate.json in place with gen 3's key (session session_018yvwtNZrimyaDaVg2YFoaT, signing sha256:411d7020d747c728 = first 16 hex of sha256 of its signing key DER; ssh line matches the PEM) and adds site/keys/retired/cl-1.licence-to-operate-gen2.json; the same two files, byte-identical, in Site__Licences-To-Operate 67ffbec (11:18:14Z)",
+  "retired_key": "ok: retired file has the same key material as gen 2's file at 8fbd945^ (from 73c496f); only status 'retired' and a 'retired' note differ, as 6.3 asks",
+  "signatures": "ok: 8fbd945, b349fe6, b2b9c50 and Site__Licences-To-Operate 67ffbec verify against gen 2's key (from the retired file); 178d586 and e2df025 verify against gen 3's key; all with Agent: cl-1.licence-to-operate@dinis and Claude-Session: gen 2's session (8fbd945, 67ffbec) or gen 3's (178d586, e2df025)",
+  "leaver_key": "ok: no cl-1.licence-to-operate entry in IaC team/keys.json (only cl-1.infra among cl-1 names), so no live Factory key overrides the repository key",
+  "home": "ok: Site__Agent__Licence-to-Operate dev, area site/factory/dinis-cruz/cl-1/licence-to-operate/, the session's only source",
+  "working": "ok: Site__Licences-To-Operate listed push_needed true, to attach with add_repo push when it next pushes; Site__Agent__Maestro and Site__Agent__JML read",
+  "setup_json": "ok: generation 3, session, parent, predecessor {gen 2, session, b349fe6}, key with previous_generations, budget, recycle 250000/300000 (kept per cl-1.maestro's decision of 8 Dec; not a condition), start_prompt described as the session's first event",
+  "context": "ok: get_session used_tokens 146,750 at 11:19Z, under the 250k mark; gen 2 recycled at 259,198 (under 300k)",
+  "handover": "partial: restart.md still names gen 3 as successor and gen 2's retired file; no gen 3 line; its key lesson contradicts what gen 2 did (L3-2)",
+  "cost_line": "ok: now.md Cost line for gen 3 (opus, account A plan, no paid tools, runs or new sessions)",
+  "times": "wrong: agent.json updated 11:25Z in 178d586 (committed 11:18:41Z); agent.json and setup.json 11:35Z and now.md '~11:35 UTC' swap on 67ffbec in e2df025 (committed 11:19:09Z; 67ffbec was 11:18:14Z); now.md 'sent to gen 2 (~11:22 UTC)' though gen 2 committed the key at 11:18:11Z. Ahead of the clock by about 7 to 16 minutes (L3-1)",
+  "archive_ready": "ok: get_session unpushed_work false",
+  "secret_output": "ok: no key, token or vault info in its records (6.4a)",
+  "area_files": "ok: agent.json, now.md with cost line, role.md, restart.md, setup.json, ledger.json"
+ },
+ "not_checked": [
+  "Actions: GitHub API access is not enabled for this session, so the no-private-repos run on e2df025 and the Signers and Pages runs on Site__Licences-To-Operate 67ffbec were not seen. By reading .github/ci/signers.mjs, 67ffbec should verify (signed by gen 2's key, the key at its parent bc7b0b1); now.md's claim that the site deploy stays red on c604b98 was not checked.",
+  "Whether gen 3 reported to cl-1.maestro by send_message (not read; the registration commit 5b07abb names 8fbd945 and 67ffbec).",
+  "Gen 2's own times: the retired note says 11:20Z (8fbd945 at 11:18:11Z) and restart.md's gen 2 hand-over says 11:20 UTC (b349fe6 at 11:15:37Z); gen 2 is archived and the retired file is outside gen 3's may_change, so noted only."
+ ],
+ "conditions": [
+  {
+   "id": "L3-1",
+   "what": "Correct the times ahead of the clock: agent.json and setup.json updated/updated_at, Site__Licences-To-Operate checked, and now.md's ~11:22 and ~11:35 UTC lines, to the real times (8fbd945 11:18:11Z, 67ffbec 11:18:14Z, 178d586 11:18:41Z, e2df025 11:19:09Z); write times from date -u at the moment of writing.",
+   "blocking": false,
+   "owner": "cl-1.licence-to-operate"
+  },
+  {
+   "id": "L3-2",
+   "what": "restart.md: Recycle names gen 4 as successor and site/keys/retired/cl-1.licence-to-operate-gen3.json; add a gen 3 line (session, 8 Dec ~11:16 UTC, key 8fbd945 and 67ffbec by gen 2); reconcile the key lesson (it says replacing the file in place blocks every deploy, yet 8fbd945 and 67ffbec did that, signed by the outgoing key, which now.md says passes signers.mjs).",
+   "blocking": false,
+   "owner": "cl-1.licence-to-operate"
+  },
+  {
+   "id": "L3-3",
+   "what": "role.md Never: add the memory line in the 2.7 words, \"Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.\"",
+   "blocking": false,
+   "owner": "cl-1.licence-to-operate"
+  },
+  {
+   "id": "L3-4",
+   "what": "setup.json: state standing condition 8.1 (no private repository is made), as checks-account-a.md asks of both role.md and setup.json.",
+   "blocking": false,
+   "owner": "cl-1.licence-to-operate"
+  },
+  {
+   "id": "L3-5",
+   "what": "Start prompts for account A successors carry the full 2.7 template; this one lacked the memory line, the required files list, the 3.3 clone check, the 6.4a vault info rule and the licence image and publish rules (5b.1, 5b.3). Same as the ios.sgit gen 2 condition; recycle marks per cl-1.maestro's 8 Dec decision.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  }
+ ],
+ "history": [
+  "2026-12-08T11:22Z pass with non-blocking conditions L3-1 to L3-5 (draft), cl-1.jml gen 2"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "agent": "cl-2.crm.ux@dinis gen 6",
+ "session": "https://claude.ai/code/session_01Kw9UwAvW56G2cAYi57KZWA",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-09T16:10Z",
+ "asked_by": "cl-2.licence-to-operate gen 16, 16:16 UTC 9 Dec (its clock)",
+ "repository_checked": "SovereignWebsite/Site__Agent__UX dev at bab57ed (clone, depth 1): key swap 1312b89, area site/factory/dinis-cruz/cl-2/crm-ux/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session by me at 16:10 UTC: created 16:05:55 UTC, parent cl-2.crm.conductor gen 11; 1.96 USD, 160,784 tokens of context; configured model matches the served model. Model not named here.",
+  "setup.json at gen 6: started_at 16:05Z, updated_at 16:09Z; budget owner Dinis Cruz, model by get_session, wake on demand only, paid tools none, quote 5 to 20 USD per session, cost line now.md; recycle mark 350k with the Dinis exception, successor started by cl-2.crm.conductor.",
+  "now.md cost line (16:08): 147,327 tokens, 1.30 USD, pushes 1, paid tools none; consistent with get_session two minutes later.",
+  "Gen 5 (session_01Kw9UwFQ67qNUBu7TjnRVM1), get_session at 16:10 UTC: archived 16:07; 11.51 USD, 362,615 tokens, within its 350k mark plus 13k and under 380k. setup.json previous_generation gives the same figures; no condition."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Gen 5 lived 98 minutes (14:29 to 16:07 UTC) for 11.51 USD, about 7 USD an hour: the cheapest close of the day so far."
+ ]
+}

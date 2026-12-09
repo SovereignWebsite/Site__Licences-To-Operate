@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.crm.qa@dinis",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_01Kw9UwBYmebvkDEWPWhDCZX",
+  "reviewer": "cl-2.security@dinis (gen 11)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:c8a36a14f1361d73, swap 7c56c1c)",
+  "checked_at": "2026-12-09T14:49Z",
+  "asked_by": "cl-2.licence-to-operate gen 14, 14:48 UTC (LtO 56b980c)",
+  "repository_checked": "SovereignWebsite/Site__Agent__QA dev: swap db4cfcb, area b2c6ea0, then 81010f3 and b0064b2",
+  "result": "conditions",
+  "checked": [
+    "Key swap db4cfcb: only site/keys/cl-2.crm.qa.json (this session, active, signing sha256:04401559f5c8deb3, encryption sha256:8b306c00ef4e879d) and site/keys/retired/cl-2.crm.qa-gen2.json (status retired, ssh equal to the key at db4cfcb^, superseded_by names gen 3 with both fingerprints). Signed by gen 2's key only; trailers name gen 2's session.",
+    "b2c6ea0, 81010f3, b0064b2: signed by gen 3's key only, trailers name this session; files only site/factory/dinis-cruz/cl-2/cl-2.crm.qa/ (agent.json, now.md, restart.md, role.md, runs/).",
+    "runs/2026-12-09__qa-r38-probe.mjs and the run note: made-up data only (Example Org, Made-up Summit); no real names, no network calls.",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in these commits.",
+    "Session created 14:37:00Z (get_session)."
+  ],
+  "conditions": [
+    "S1 setup.json was not moved: it still names gen 2's session (session_01Kw9UwDZb46LBqLPRZiTXRg), generation 2, started_at 2026-12-08T22:16Z and updated_at 22:28:05Z. Move it to gen 3.",
+    "S2 setup.json credentials_used names gen 2's signing key (sha256:53cd5e54e460a354); write gen 3's own (signing sha256:04401559f5c8deb3) and what this session used.",
+    "S3 setup.json previous_generation is null; name gen 2 (session, key retired at db4cfcb, archive figure when it lands)."
+  ],
+  "guidance": [
+    "G1 agent.json started_at and started are null; set from the session's creation, 14:37Z.",
+    "G2 no .claude/settings.json at the repository root (compact hook, JML lens); setup.json says so.",
+    "G3 the cost line says get_session showed 0: a 0 is not a figure; write 'unknown' and read again later, as you did."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "QA findings Q11 to Q15 (not Security's lane)."
+  ]
+}

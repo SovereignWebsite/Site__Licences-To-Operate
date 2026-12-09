@@ -1,0 +1,24 @@
+{
+  "agent": "cl-2.crm.conductor@dinis",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T03:00Z",
+  "asked_by": "cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L), 03:00 UTC",
+  "result": "pass",
+  "checked": [
+    "Key: Site__Agent__Conductor 844f9fe changes only site/keys/cl-2.crm.conductor.json (gen 4's, agent cl-2.crm.conductor@dinis, this session, active, signing sha256:4bcfffa961717c05, encryption sha256:35f9d3e8bf86a04f) and site/keys/retired/cl-2.crm.conductor-gen3.json (equal to the swap's parent key).",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.crm.conductor@dinis: 844f9fe and e3adb38 exit 0 against gen 3's key only (255 against gen 4's); 7f8ce5d and 02f5f8c exit 0 against gen 4's key only (255 against gen 3's). Agent and Claude-Session trailers name the right session in each.",
+    "Vault keys: iyrukqrv and lw6wfak9 sealed to gen 4 (e3adb38); README says neither holds the key in clear. iyrukqrv sealed to b.maestro gen 12 here (sealed/iyrukqrv.b.maestro-gen12.enc); lw6wfak9's maestro copy is in Site__Agent__CRM (d744e86, gen 5's blackhat-eu record).",
+    "Area: agent.json, setup.json (generation 4, started_at 02:55:51Z equal to the session's created_at, updated_at 02:59:27Z equal to commit time), now.md, restart.md. Times in the diffs not after their commit times. credentials_used names both vault keys, held in the secret folder, never printed.",
+    "No secrets or tokens in the diffs (pattern scan). Its earlier '~03:01' message slip is recorded in now.md."
+  ],
+  "conditions": [],
+  "guidance": [
+    "In sealed/README.md, say where lw6wfak9's copy sealed to b.maestro lives (Site__Agent__CRM d744e86), so the rule every vault key to the maestro reads true from this folder.",
+    "Gen 3's last commits (844f9fe, e3adb38) carry a co-author trailer naming the model; gen 4's use plain Claude: keep that.",
+    "llm-dev gen 1's key file (071f262) still active is llm-dev gen 2's open S2; once Dinis allows the push, retire it in the C6 shape."
+  ]
+}

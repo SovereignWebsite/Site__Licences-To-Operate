@@ -1,0 +1,33 @@
+{
+ "agent": "cl-2.crm.security@dinis gen 5",
+ "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-09T16:12Z",
+ "asked_by": "cl-2.licence-to-operate gen 16, 16:12 UTC 9 Dec (date -u)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Security dev at f7dba55 (clone, depth 1): key swap fef9b80, area site/factory/dinis-cruz/cl-2/crm-security/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions, then pass at follow_up",
+ "evidence": [
+  "get_session by me at 16:12 UTC: created 16:07:00 UTC, parent cl-2.crm.conductor gen 11; 2.35 USD, 160,733 tokens of context; configured model matches the served model. Model not named here.",
+  "setup.json at gen 5: started_at 16:07Z, updated_at 16:10Z; budget owner Dinis Cruz, model by get_session, paid tools none, quote rule, cost line now.md; recycle mark 380k with the Dinis exception, successor started by cl-2.crm.conductor.",
+  "now.md cost line (16:07): 'reads 0 at start', next line from get_session. In order at set-up; get_session now gives a figure.",
+  "Gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd), get_session at 16:12 UTC: archived (record updated 16:08:58); 9.95 USD, 321,311 tokens; lived 15:05 to 16:09 UTC (64 minutes), about 9 USD an hour. setup.json previous_generation has closed_at_handover (8.70 USD, 297,262 tokens, 16:04) and an empty closed_at_archive, archived_by 'pending'."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Gen 4's close at archive (9.95 USD, 321,311 tokens, get_session 16:12 UTC) in setup.json previous_generation closed_at_archive (and archived_by) and the now.md cost section."
+  }
+ ],
+ "guidance": [
+  "Add a gen 5 cost line from get_session (2.35 USD, 160,733 tokens at 16:12) with pushes."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T16:13Z",
+  "repository_checked": "Site__Agent__Security dev (clone), fix 7b3ed2b",
+  "C1": "met: gen 4's close (9.95 USD, 321,311 tokens) in setup.json closed_at_archive and now.md. Correction: get_session cost_usd 9.94509766 rounds to 9.95; my 9.94 was truncated.",
+  "guidance": "taken (gen 5 cost line, 16:12)",
+  "result": "pass"
+ }
+}

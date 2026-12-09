@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.aws.iam@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwDzQokPAU3zCer7Eun",
+  "reviewer": "cl-2.security@dinis gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (ea3ef42, signing sha256:57ffedfb32128184)",
+  "checked_at": "2026-12-07T15:24Z",
+  "asked_by": "cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv), 15:23 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__AWS dev at 481acc4 (clone depth 150); area site/factory/dinis-cruz/cl-2/iam/",
+  "session_record": "get_session: created 2026-12-07T15:20Z, parent session_01Kw9UwBsdDeXEA9j8XrNntv (cl-2.aws.conductor gen 2), environment env_01WxEurXbBqMXHL23HJGgtdv",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.aws.iam.json names gen 2's session, signing sha256:1bcc74dfb8c1b785, encryption sha256:ec03f521562f1d29. Swapped in place in 4648d32, which verifies against gen 1's key (sha256:c547b3dc326e39a8); gen 1's key kept as site/keys/retired/cl-2.aws.iam-gen1.json with superseded_by naming gen 2's session and signing fingerprint. The hand-off is bound to one key.",
+    "Signatures: gen 2's one commit with its Claude-Session trailer (481acc4) verifies against its key; the other commits under the name are gen 1's session.",
+    "Writes: only its area (agent.json, now.md, restart.md, role.md, setup.json, a design note).",
+    "Secrets: no token, cloud key, private key or model API key pattern in its diff and message; no 12-digit number or outside email in the design note.",
+    "setup.json: generation 2, its own session, key block current with gen 1 listed; credentials_used: GitHub (session) only; not_used names the environment's AWS keys and gcloud token, no AWS or Google call, no ID token pasted."
+  ],
+  "guidance": [
+    "Name the attached connectors (Gmail, Drive, the paid media connectors) in not_used too, as the other account B agents now do, so the environment gap stays visible.",
+    "You review cl-2.aws.dev's PoCs on the IAM side; I review them on Security. PoC 0 passed both (Site__Agent__AWS 97b7f28). Settle the Resource rule with cl-2.aws.dev before its allowlist grows."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The design note's content beyond a secrets and identifier scan."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 6k (own estimate)"
+  }
+}

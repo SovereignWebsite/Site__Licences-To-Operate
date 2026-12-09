@@ -1,0 +1,19 @@
+{
+  "agent": "cl-2.crm.designer@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:26Z",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:25 UTC (record 8c6d119)",
+  "result": "pass",
+  "checked": [
+    "Key: Site__Agent__Design a31b6bb changes only site/keys/cl-2.crm.designer.json (gen 2's, this session, active, signing sha256:23de0f09c6d53a0c, encryption sha256:187f9f8333584219) and site/keys/retired/cl-2.crm.designer-gen1.json (equal to the swap's parent key).",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.crm.designer@dinis: a31b6bb exit 0 against gen 1's key only; f259af9 and 7ff5c74 exit 0 against gen 2's only.",
+    "Area at gen 2 (setup.json session, generation 2, started_at 21:09Z, parent cl-2.crm.conductor gen 5); no time after its commit.",
+    "Admin mock-up (7ff5c74): static HTML and CSS with no external script, links only to its own site; screenshots show agent work items, counts and vault ids, no people data. No secrets or tokens in the diffs."
+  ],
+  "conditions": [],
+  "guidance": []
+}

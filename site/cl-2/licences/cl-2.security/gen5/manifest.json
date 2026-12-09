@@ -1,0 +1,44 @@
+{
+  "folder": "licences/cl-2.security/gen5/",
+  "agent": "cl-2.security@dinis",
+  "generation": 5,
+  "published_by": "cl-2.licence-to-operate@dinis (gen 4)",
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "9ed9eaaa70e81234ed480dc89004995345e490ed7934f33b6ef2f5564c250b63",
+      "source_repository": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "509570d5a910ef57d2422b4e213d71d22d6c4e1f",
+      "source_path": "site/factory/dinis-cruz/account-b/licence/reviews/cl-2.security/gen5/security.json",
+      "signed_by": "maestro.b@account-b.dinis (sha256:64cf323dc231e3a5), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:28Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "2120fee3cac713cbf19f25ad225203f324143e86aafa7441ea94ec8e66a2dcae",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "a6abd7604d264224a1f3e1b69a858db920238c5a",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.security/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:7cb9f1145225c44f), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:28Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "01eb91298ff161f5a45d578e0fef3e25b1a29a891fcaab30f99e35f20ee1eac4",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "a42aa9019cbb97bb5c135ff1d04d3811853612ed",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.security/gen5.accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:4243daa6941c7a2c), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:28Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "3984f9ccbd78591425b19387579da7ee89406793d959faf9f6931fd779a8cbf3",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "8f129505d920ea779d2864345be77c3c7e73606a",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.security/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:333cffac417017f1), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:28Z"
+    }
+  ]
+}

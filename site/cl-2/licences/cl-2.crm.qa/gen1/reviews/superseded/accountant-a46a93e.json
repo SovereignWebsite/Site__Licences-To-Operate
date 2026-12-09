@@ -1,0 +1,27 @@
+{
+ "agent": "cl-2.crm.qa@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwEHetC5zMW286hVMUg",
+ "reviewer": "cl-2.accountant@dinis gen 5",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
+ "checked_at": "2026-12-08T21:21Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW), 21:21 UTC (record 0a27c40): a new cell agent, checked against the CRM quote",
+ "repository_checked": "SovereignWebsite/Site__Agent__QA dev at 50caf5a (clone; key d6e4974), area site/factory/dinis-cruz/cl-2/cl-2.crm.qa/; quote in SovereignWebsite/Site__Agent__Conductor dev at 28cff88, site/factory/dinis-cruz/cl-2/crm/now.md",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 21:21 UTC 8 Dec (read by me): created 21:17 UTC by cl-2.crm.conductor gen 5; context_usage 0 and no usage block yet (new session); configured model matches the served model; memory_mode read only. Model not named here.",
+  "Quote, conductor side: quoted before start with sherpa, outreach and security: 5 to 20 USD per agent per working session, 20 to 80 USD for the four, no paid tools, Dinis pays; deliverable for qa: a test plan and bugs. Basis: Dinis's words relayed by cl-2.crm.blackhat-eu gen 3 (~20:52; 03:36 and 03:38 UTC). Met.",
+  "setup.json: agent, generation 1, set_up 21:18:49Z, start prompt, repositories, key commit, signing. No session, no budget block, no recycle block. agent.json has no budget either.",
+  "now.md cost line: 'get_session at 21:18:49Z shows context 0 of 1,000,000 tokens used (session just started); no paid runs.' No pushes count or quote reference."
+ ],
+ "conditions": [
+  {"id": "C1", "check": "setup", "what": "Add to setup.json: session (this one), started_at; a budget block (owner Dinis Cruz; model read from get_session, not named; wake on demand; paid_tools none; quote, the conductor's 5 to 20 USD per working session, and quote_rule: quote before any paid run or new session, Dinis's yes first; cost_line now.md); and a recycle block (380,000, hand-over in restart.md, successor by cl-2.crm.conductor, not while Dinis works with you)."},
+  {"id": "C2", "check": "cost_line", "what": "Cost line in the standard form: get_session USD and tokens with the time read (or 'no figure yet'), paid tools none, pushes today, standing against the quote."}
+ ],
+ "guidance": [
+  "Efficiency: the quote names a test plan and bugs; keep each against the running cost."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

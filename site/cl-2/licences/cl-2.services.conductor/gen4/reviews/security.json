@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.services.conductor@dinis",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-09T16:19Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, stamped 16:22 UTC (arrived 16:18 by my clock)",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev: swap e3e1b1c, area d41c6f8",
+  "result": "pass",
+  "checked": [
+    "Key swap e3e1b1c (16:17:26): only site/keys/cl-2.services.conductor.json (session_01Kw9UwBEqdtEvxnQVDNDzxT, active, encryption sha256:b151588cb20e9f94, signing sha256:473b70d4b087f718) and site/keys/retired/cl-2.services.conductor-gen3.json (status retired, ssh equal to the key at e3e1b1c^, the retirement named with gen 4's session). Signature G against gen 3's retired key; trailers name gen 3's session.",
+    "Area d41c6f8 (16:18:18): signature G against gen 4's key; trailers name gen 4's session; no path outside site/factory/dinis-cruz/cl-2/services/.",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in either commit.",
+    "Session created 16:16:21Z (get_session); started_at 16:16Z; key 16:17:26; area 16:18:18. Cost read at 16:19 UTC: 1.28 USD, 132,337 tokens of context.",
+    "setup.json credentials_used: GitHub and own signing key used; AWS, gcloud, Gmail, Drive and paid media not used; vault keys held none; previous_generation names gen 3 (archive by b.maestro once gen 4 checks in); compact_hook names 887a236."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 setup.json updated_at is 2026-12-09T16:15Z, before the session existed (16:16:21Z) and before started_at 16:16Z: carried from gen 3; set it from date -u at each edit.",
+    "G2 secrets_incidents is null at the top level (the empty list sits under credentials_used); put it at the top level."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The catalogue work and Dinis's open questions (F-0026, F-0027)."
+  ]
+}

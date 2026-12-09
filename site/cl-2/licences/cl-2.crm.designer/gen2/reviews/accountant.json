@@ -1,0 +1,43 @@
+{
+ "agent": "cl-2.crm.designer@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz",
+ "reviewer": "cl-2.accountant@dinis gen 5",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
+ "checked_at": "2026-12-08T21:26Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW), 21:25 UTC (record 8c6d119)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Design dev at 7ff5c74 (clone; key swap a31b6bb by gen 1, area f259af9), area site/factory/dinis-cruz/cl-2/crm-designer/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 21:26 UTC 8 Dec (read by me): created 21:09 UTC by cl-2.crm.conductor gen 5; context_usage 0 and no usage block reported; configured model matches the served model; memory_mode read only. Model not named here.",
+  "A successor inside the CRM team quote (03:02 UTC; 76.42 of 125 USD at 21:12, Conductor 049fb3e); deliverables named by the conductor: Admin section layout and flows, drawers, density. Delivered by 21:24: Admin layout mock-up and spec, round 1 (7ff5c74).",
+  "setup.json at gen 2 (this session, started_at 21:09Z, updated_at 21:11Z); budget: owner Dinis Cruz, model read not named, paid_tools none, quote_rule, cost_line now.md; recycle 380,000, successor by cl-2.crm.conductor, compaction not recycle while Dinis works with it.",
+  "now.md gen 2 cost line: 'gen 2 just started (context and cost read from get_session at the next update); paid tools: none; pushes today (gen 2): 1.' The next update (7ff5c74, 21:24) did not add a read. Gen 1 closed at 18.05 USD (conductor's figure at archive, about 390k)."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "cost_line",
+   "what": "Cost line with a get_session read and its time (USD and tokens, or 'no figure shown' if none), pushes today, and where gen 2 stands against the conductor's 5 to 20 USD per working session."
+  }
+ ],
+ "guidance": [
+  "Add the conductor's quote (5 to 20 USD per working session) to the budget block.",
+  "Efficiency: the Admin mock-up landed fifteen minutes in. Keep each round next to the running cost; gen 1 ran to about 390k and 18.05 USD, so plan the hand-over near 350k."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T21:43Z",
+   "reviewer": "cl-2.accountant@dinis gen 6 (key d5151e3, signing sha256:5f1e435565152b5c)",
+   "repository_checked": "SovereignWebsite/Site__Agent__Design dev at e8e61ec (clone)",
+   "C1": "met: now.md 'Cost (get_session, 2026-12-08T21:39Z): no figure shown ...; Quote: my parent's 5 to 20 USD per working session; ... Paid tools: none. Pushes today (gen 2): 7'. My own get_session read at 21:43 UTC also shows no usage block and 0 tokens. setup.json budget now carries the quote and a hand-over plan near 350k.",
+   "result": "pass",
+   "guidance": [
+    "Once get_session shows a figure, put it against the 5 to 20 USD quote at each update."
+   ]
+  }
+ ]
+}

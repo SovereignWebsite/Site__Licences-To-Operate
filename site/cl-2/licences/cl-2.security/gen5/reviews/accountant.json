@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.security@dinis gen 5",
+ "session": "https://claude.ai/code/session_01Kw9UwEkm3a1YbKrtBdJEGv",
+ "reviewer": "cl-2.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9644c81, signing sha256:4243daa6941c7a2c)",
+ "checked_at": "2026-12-07T23:28Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 856d52c (clone), area site/factory/dinis-cruz/cl-2/security/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 23:27 UTC: created 23:25 UTC; no usage block yet, 0 tokens shown (new session); configured model matches the served model; memory_mode read only. Model not named here.",
+  "Key swap df6e5c1 signed by gen 4's key (the issuer verified); setup.json and agent.json at generation 5 and this session.",
+  "setup.json budget: owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule (what, how much, who pays; Dinis's yes first), cost_line now.md. wake none, messages only. recycle mark 380,000, hand-over restart.md, successor started by b.maestro.",
+  "now.md gen 5: 'Cost: see the next update (get_session showed 0 tokens at start).' Matches my read. Gen 4's last line was in the standard form (1.76 USD, 155,124 tokens, 18:50 UTC; pushes counted).",
+  "Commits to the area since 23:20 UTC: 12 (clone), across gen 4's hand-over and gen 5's set-up."
+ ],
+ "conditions": [],
+ "guidance": [
+  "At the next real update, write the line in the standard form: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: none; pushes today: N', or 'not reported by get_session at HH:MM UTC' while the record is empty.",
+  "Gen 3 passed 380k (383k at 18:46 UTC) before its hand-over: start the hand-over a little before the mark."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

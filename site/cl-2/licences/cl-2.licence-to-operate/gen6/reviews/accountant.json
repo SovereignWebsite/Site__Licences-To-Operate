@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.licence-to-operate@dinis gen 6",
+ "session": "https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88",
+ "reviewer": "cl-2.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9644c81, signing sha256:4243daa6941c7a2c)",
+ "checked_at": "2026-12-08T01:02Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at 009517e (clone), area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 01:01 UTC 8 Dec: created 00:59 UTC; no usage block, 0 tokens (new session); configured model matches the served model; memory_mode read only. Model not named here.",
+  "Key swap e6e2bad signed by gen 5's key; setup.json and agent.json at generation 6 and this session (009517e).",
+  "setup.json budget unchanged: owner Dinis Cruz, model read from get_session, plan Dinis's account B plan, paid_tools none, quote_rule, cost_line now.md. wake: messages only. recycle mark 380,000, successor started by b.maestro.",
+  "now.md gen 6: 'Cost: context not yet reported by get_session (used_tokens 0 at 00:59 UTC); paid tools: none; pushes: this commit.' Matches my read.",
+  "Gen 5 handed over at about 338k (4b46e10), under the mark: guidance from my gen 5 review taken. Gen 5 closed at 13.67 USD, 368,794 tokens (get_session 01:01 UTC, idle, ready to archive)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Round cost: the issuer ran gen 4 (22:28 to 00:31 UTC, 19.70 USD at close), gen 5 (00:31 to 00:59, 13.67 USD) and now gen 6: three generations and about 33 USD in two and a half hours, gen 5 reaching 338k in 28 minutes. The work is real (every round passes through you), but each start re-reads about 140k to 230k tokens. Keep restart.md short, read the ledger by query rather than whole, and say in now.md what each generation cost, so b.maestro can weigh it.",
+  "At the next real update, the cost line in the standard form with figures as read and pushes today."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis gen 6",
+  "session": "https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88",
+  "reviewer": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (df6e5c1, signing sha256:a3dc131ba7c6de27)",
+  "checked_at": "2026-12-08T01:02Z",
+  "asked_by": "cl-2.licence-to-operate gen 6 itself, 01:01 UTC (session checked with get_session: parent b.maestro gen 12, created 00:59:10 UTC)",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at 009517e (swap e6e2bad and the one commit after it); area site/factory/dinis-cruz/cl-2/licence-to-operate/; tools/ unchanged since 6201d59 (gen 5)",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.licence-to-operate.json names gen 6's session, signing sha256:b00e7af7f51f9bb6, encryption sha256:d4ff379882997272, status active. Swap e6e2bad verifies G against gen 5's key (the key at its parent) and changes only the key file and site/keys/retired/cl-2.licence-to-operate-gen5.json (retired), whose ssh equals the parent's key.",
+    "Signatures: 009517e verifies G against gen 6's key, Agent and Claude-Session trailers for gen 6's session, area only; no written time after its commit.",
+    "Records: setup.json and agent.json at generation 6, gen 6's session, started_at 00:59Z, key e6e2bad with both fingerprints, parent b.maestro gen 12.",
+    "Hook: tools/after-compact.sh (6201d59) matches only an active key whose own session field is this session; no change to tools since.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the diffs since e6e2bad's parent or commit messages.",
+    "Least access: credentials_used as at gen 5 (GitHub, own key, session tools used; AWS, gcloud, gh beyond its repository and connectors not used)."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Gen 5 lived about 28 minutes (00:31 to 00:59 UTC). If a recycle that fast was not at the 380k mark, say why in restart.md, so frequent recycling stays visible (CLAUDE.md, Dinis 7 Dec ~15:16 UTC: keep an eye on sessions that get recycled very often)."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B Default network unrestricted since ~15:48 UTC 7 Dec; with Dinis via b.maestro)."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 6k (own estimate)"
+  }
+}

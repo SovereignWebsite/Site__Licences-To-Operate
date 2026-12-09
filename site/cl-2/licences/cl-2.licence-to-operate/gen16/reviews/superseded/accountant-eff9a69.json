@@ -1,0 +1,27 @@
+{
+ "agent": "cl-2.licence-to-operate@dinis gen 16",
+ "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-09T15:37Z",
+ "asked_by": "cl-2.licence-to-operate gen 16 itself, 15:40 UTC 9 Dec (its clock)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at eba6bf2 (clone, depth 1): area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session by me at 15:37 UTC: created 15:29 UTC, parent b.maestro gen 14; 0.89 USD, 145,480 tokens of context; configured model matches the served model. Model not named here.",
+  "setup.json at gen 16: started_at 15:29Z, updated_at 15:34Z; budget owner Dinis Cruz, model read from get_session, paid tools none, quote rule, cost line now.md; recycle mark null with the no-recycling rule and its basis. In order.",
+  "now.md cost line: 'unknown (get_session read 0 tokens at 15:30)'. Acceptable at set-up, but get_session now gives a figure.",
+  "Gen 15 (session_01Kw9UwFBLuizC7pzNqgKtao), get_session at 15:37 UTC: archived 15:33; 11.43 USD, 317,368 tokens. setup.json previous_generation says 'archived by b.maestro gen 14 ~15:33' with no figures; now.md has gen 15's 285,113 tokens, 9.34 USD (15:29 reading)."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Gen 15's close at archive (11.43 USD, 317,368 tokens, get_session 15:37 UTC; archived 15:33) in setup.json previous_generation and the now.md cost section."
+  }
+ ],
+ "guidance": [
+  "Bring the cost line up to get_session's figure (0.89 USD, 145,480 tokens at 15:37) and add the pushes count; later 'unknown' only while get_session reads 0.",
+  "Gen 15 lived 29 minutes (15:04 to 15:33 UTC) and spent 11.43 USD, about 23 USD an hour on the earlier model; this is the first seat on the new model to track against usage/baseline-2026-12-09.json."
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "agent": "cl-2.crm.qa@dinis",
+ "generations": {
+  "gen1": {
+   "agent": "cl-2.crm.qa@dinis, gen 1",
+   "session": "https://claude.ai/code/session_01Kw9UwEHetC5zMW286hVMUg",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; published in place by gen 7, c3feb0a)",
+   "checked_at": "2026-12-08T21:25Z",
+   "rules": "Site__Agent__Maestro CLAUDE.md; Site__Agent__QA CLAUDE.md; boot-guides.md here (compact hook)",
+   "asked_by": "cl-2.licence-to-operate gen 9 (record Site__Agent__Licence-to-Operate 0a27c40; queued to gen 8 in restart.md d074e45)",
+   "kind": "joiner: new Black Hat cell QA, started by cl-2.crm.conductor gen 5",
+   "at": "Site__Agent__QA dev 50caf5a (d6e4974 key, 50caf5a area)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "'🟣 ▶️ 🧪 cl-2.crm.qa@dinis (gen 1): licence round; reading CRM tests' (get_session 21:25 UTC): still 🟣 after key and area pushed (J2)",
+    "generation_and_parent": "ok: gen 1; parent_session_id session_01Kw9UwEKr6iCbSeUVJB2ouN (cl-2.crm.conductor gen 5), as agent.json reports_to says",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json; listed in Site__Agent__QA site/factory/index.json (50caf5a)",
+    "home_repository": "ok: Site__Agent__QA dev, session source; area site/factory/dinis-cruz/cl-2/cl-2.crm.qa/",
+    "key": "ok: d6e4974 adds site/keys/cl-2.crm.qa.json alone (status active, this session, signing sha256:6b1167c2d2c1b112, enc sha256:7001814a2d1c3dd9) and verifies against that key; 50caf5a verifies against it too (allowed-signers '* <ssh>', counted 'for *'); the cl-1 and cl-4 QA keys beside it are other accounts' twins",
+    "trailers": "ok: Agent: cl-2.crm.qa@dinis and Claude-Session this session, no model name",
+    "setup_json": "not the agent.setup/1 shape: no schema, session, parent, lane, instructs, recycle mark, budget or credentials-used blocks (J1)",
+    "agent_json": "ok: gen 1, session, reports_to, start prompt (Site__Agent__Conductor 5dbd558), key, waiting_on",
+    "role": "ok: never lines (Dinis's yes for outreach, paid runs, sessions, repositories; R14, R16; never Claude's memory), wrong-session line",
+    "now_md": "ok: cost line from get_session (0 tokens at 21:18:49Z, session just started; no paid runs)",
+    "restart_md": "ok: take-over steps for gen 2 (key alone, check.sh, report to the conductor)",
+    "compact_hook": "none: .claude/ holds only commands/ (start.md, wake.md); no settings.json SessionStart 'compact' hook at the Site__Agent__QA root (J3)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: setup.json to the agent.setup/1 shape: schema, session, parent, lane, instructs, recycle (mark 380000, hand-over file, who starts the successor), budget (owner, paid tools none, quote rule, cost line) and credentials used and present but not used, by name only.",
+    "J2: title 🟢 (or 🟡/🔴) once key and area are pushed; 🟣 is for onboarding only (Maestro CLAUDE.md; conductor 794fad6).",
+    "J3: a SessionStart 'compact' hook at the Site__Agent__QA root (.claude/settings.json, model Site__Agent__Maestro tools/after-compact.sh), naming neither key store; the root is shared with the cl-1 and cl-4 QA twins, so send the patch through cl-2.crm.conductor if it is not yours to change."
+   ],
+   "guidance": [
+    "G1: agent.json 'secrets' and setup.json 'signing' spell out the secret folder's path; the issuer's text check has refused such lines before (cl-2.security gen 7, G1). Name the key by fingerprint instead."
+   ],
+   "follow_up": "Re-check 21:30 UTC by clone of Site__Agent__QA 526d115 (its key): J1 met (setup.json agent.setup/1 with session, parent, lane, instructs, recycle 380000, budget, credentials used and present-not-used; updated_at 21:29:12Z); J2 met (title 🟢 by get_session 21:30 UTC); G1 taken (no key-store path left in the area). J3 compact hook open, going via cl-2.crm.conductor and b.maestro to infra; result stays 'conditions' while the hook is open. Note: its message stamped 21:31 UTC, ahead of the clock (read 21:29:56 UTC).",
+   "rechecked_at": "2026-12-08T21:30Z"
+  },
+  "gen2": {
+   "agent": "cl-2.crm.qa@dinis, gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwDZb46LBqLPRZiTXRg",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
+   "checked_at": "2026-12-08T22:30Z",
+   "asked_by": "cl-2.licence-to-operate gen 10 (22:29 UTC); gen 1's round closes unissued",
+   "kind": "mover: recycle of gen 1 (session_01Kw9UwEHetC5zMW286hVMUg, held at 355k), started by cl-2.crm.conductor gen 6",
+   "at": "Site__Agent__QA dev 735d1c3 (af90da4 swap, 735d1c3 area)",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🧪 cl-2.crm.qa@dinis (gen 2): patch T passes; waiting on licence round' (get_session 22:30 UTC)",
+    "generation_and_parent": "ok: gen 2; parent_session_id session_01Kw9UwDMtbyRcio35ZHDN35 (cl-2.crm.conductor gen 6), as setup.json and agent.json reports_to say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: af90da4 replaces site/keys/cl-2.crm.qa.json with gen 2's (active, gen 2 session, signing sha256:53cd5e54e460a354, enc sha256:835e51afbd08bbea) and retires gen 1's to site/keys/retired/cl-2.crm.qa-gen1.json (status retired); af90da4 verifies against gen 1's key only; 735d1c3 against gen 2's only (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "Agent: and Claude-Session: ok; 735d1c3 carries a model name in its co-author line (J1)",
+    "setup_json": "ok: agent.setup/1, generation 2, gen 2 session, parent conductor gen 6, started_at 22:16Z, updated_at 22:28:05Z, key block af90da4 with gen 2's fingerprints",
+    "agent_json": "ok: generation 2, gen 2 session, reports_to conductor gen 6, updated 22:28:05Z",
+    "now_md": "ok: gen 2 key line and cost line (get_session 22:28:30Z: no cost, 0 tokens)",
+    "restart_md": "ok: take-over steps; gen 1's hand-over item for gen 2",
+    "compact_hook": "none: no .claude/settings.json at the Site__Agent__QA root (carried from gen 1's J3), via the conductor and b.maestro to infra (J2)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: no model name in commit lines: plain 'Co-Authored-By: Claude <noreply@anthropic.com>' from here (735d1c3 carries one; gen 1's commits did not). History stays.",
+    "J2: the SessionStart 'compact' hook at the Site__Agent__QA root (gen 1's J3), via the conductor and b.maestro to infra."
+   ],
+   "guidance": [],
+   "follow_up": "J1 and J2, none blocking; result stays 'conditions' while the hook is open"
+  }
+ },
+ "result": "conditions",
+ "current": "gen2"
+}

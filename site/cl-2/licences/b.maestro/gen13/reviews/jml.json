@@ -1,0 +1,40 @@
+{
+ "agent": "b.maestro (maestro.b@account-b.dinis), gen 13",
+ "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+ "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; published in place by gen 7, c3feb0a)",
+ "checked_at": "2026-12-08T21:24Z",
+ "rules": "Site__Agent__Maestro CLAUDE.md (recycle 700k for maestros); boot-guides.md here (compact hook)",
+ "asked_by": "cl-2.licence-to-operate gen 9 (round Site__Agent__Licence-to-Operate 404504d; queued to gen 8 in restart.md 73854e7)",
+ "kind": "mover: recycle of gen 12 (pass, licence/b.maestro/gen12/jml.json)",
+ "at": "Site__Agent__Maestro dev 8e33434 (gen 12 commits fdace84, f92e8a9, 02eef4f, ceaa79e, 6b7422b; gen 13 commits 2584fd3, 3416906, 8f6f5c8, c8952ff, 68b8de5, b299ed4)",
+ "result": "pass after follow-up",
+ "checked": {
+  "name_and_title": "ok: '🟢 ⏳ 🎼 maestro.b@account-b.dinis (b.maestro, gen 13): licence round open (404504d), four reviews running' (get_session 21:22 UTC)",
+  "generation_and_parent": "ok: gen 13; parent_session_id is gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF), as setup.json parent says",
+  "registration": "gen 13's row in account-b/sessions.json ok (key 2584fd3, marks 🟢); gen 12's row not moved (J2)",
+  "home_repository": "ok: Site__Agent__Maestro dev, session source",
+  "key_swap": "ok: area key keys/b.maestro.pki-public.json (enc sha256:b10a856b0af42d6e, signing sha256:33449ff7c68ac5aa) published in f92e8a9 and site key deleted in 02eef4f, both verifying against gen 12's key only (keys/b.maestro.gen12.pki-public.json, status superseded); 2584fd3 adds gen 13's site/keys/maestro.b.json alone (one file), same ssh key as the area key, verifying against gen 13's key only. 3416906, 8f6f5c8, c8952ff, 68b8de5, b299ed4 verify against gen 13's only; fdace84, ceaa79e, 6b7422b against gen 12's only (allowed-signers '* <ssh>', counted 'for *')",
+  "leaver": "ok: gen 12's key kept as keys/b.maestro.gen12.pki-public.json, status superseded, superseded_by gen 13; gen 12's final hand-over in restart.md (ceaa79e); gen 12 archived 21:20 (now.md)",
+  "vault": "14 sealed files in sealed/b.maestro.gen13/ (f92e8a9, by gen 12); vault-keys.json records them opened by gen 13 (not checked by me: sealed material)",
+  "setup_json": "agent.setup/1, gen 13 session, started_at 21:16Z, updated_at 21:22Z, key block names the new key and commits; supersedes list misses gen 12's key (J1)",
+  "agent_json": "ok: gen 13 session, updated 21:18Z, wake trig_01Hm4bW77qh9ZBSWwU1oxKVV",
+  "role": "ok: 'Wrong session' names cl-2.jml for set-up and joiners; never uses Claude's memory",
+  "now_md": "ok: gen 13 heading and cost line (2.75 USD, 178,906 tokens, get_session 21:21 UTC; gen 12 closing figures)",
+  "restart_md": "top block is gen 12's final hand-over naming gen 13 starting; no gen 13 block of its own (J3)",
+  "recycle": "ok: setup.json mark 700000, successor before autocompact threshold 784000 (get_session agrees), children 380000",
+  "compact_hook": "ok: .claude/settings.json SessionStart matcher 'compact' runs tools/after-compact.sh; the script names neither key store (~/.sg-send, ~/.sw-secret)",
+  "trailers": "ok: Agent: maestro.b@account-b.dinis, Claude-Session gen 13, plain 'Claude' co-author, no model name (2584fd3, 3416906, 8f6f5c8, b299ed4)",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+ },
+ "conditions": [
+  "J1: setup.json key.supersedes lists gen 11 to gen 1 but not keys/b.maestro.gen12.pki-public.json; add it.",
+  "J2: account-b/sessions.json still has gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) as status 'running', bucket 'working', updated 21:16Z, though gen 12 archived at 21:20; move it to archived.",
+  "J3: restart.md has no gen 13 block (gen 13 session, key, open items) under gen 12's hand-over; add one so a compaction or gen 14 reads gen 13's state."
+ ],
+ "guidance": [
+  "G1: name question carried from gen 9 (maestro.b@account-b.dinis against cl-2.<area>.<role>@dinis), for Dinis; not blocking, as at gen 11 and gen 12."
+ ],
+ "follow_up": "J1 to J3 met in Site__Agent__Maestro 342c9cb (signed by gen 13's key only, checked by clone 21:26 UTC): setup.json key.supersedes starts with keys/b.maestro.gen12.pki-public.json; sessions.json gen 12 row archived, completed, updated 21:20Z; restart.md opens with a 'Gen 13 state' block.",
+ "rechecked_at": "2026-12-08T21:26Z"
+}

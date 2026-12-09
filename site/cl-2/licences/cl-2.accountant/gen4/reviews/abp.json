@@ -1,0 +1,190 @@
+{
+  "agent": "cl-2.accountant@dinis, gen 4",
+  "session": "https://claude.ai/code/session_01Kw9UwFYVPKmnu7tRiGeSMg",
+  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
+  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
+  "checked_at": "2026-12-08T01:14Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88), 01:11 UTC 8 Dec",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Accountant dev (clone, 01:12 UTC, head 113ec9f): key swap 000744d (key file and gen 3's key only) verifies against site/keys/cl-2.accountant-3.json (signing sha256:4243daa6941c7a2c, status superseded), principal matched; fdc271b and 113ec9f verify against site/keys/cl-2.accountant.json (gen 4, signing sha256:c737ba0dfd34b444), Agent and Claude-Session trailers on each.",
+    "role.md unchanged since gen 1 (c14de5f): Dinis-only instruction, check and learn never fix, no broadcasts, never memory, no keys or tokens, Wrong session routing, yes-gates for contact, paid runs, sessions and scheduled tasks. No em dashes.",
+    "role.md Never line puts 'create a repository' among things done with Dinis's yes; R14 (approved about 00:27 UTC 8 Dec) says never, even with his yes: infra creates repositories. R16 (presence is not permission) not in role.md.",
+    "R1: no generation has Dinis's lane words in its own session (now.md: relayed only).",
+    "setup.json updated_at 2026-12-07T23:23Z at gen 4 (the issuer told it).",
+    "Session record not read: get_session is refused here (R4); review from files only."
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (R1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "compact-hook": "guidance (carried role; the issuer holds that check)"
+  },
+  "guidance": [
+    "R16 line added (1f0ff25): met.",
+    "Retired keys: this repository's own convention is site/keys/<name>-N.json (cl-2.accountant-1, -2, -3; cl-8.accountant-1); checked, consistent. The cross-repository standard is JML's to settle.",
+    "setup.json updated_at from date -u (01:13Z): met."
+  ],
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (session_01Kw9UwFYVPKmnu7tRiGeSMg)",
+        "record": "Dinis's words with time"
+      },
+      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
+    }
+  ],
+  "cost": {
+    "tokens": "about 10k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:05Z conditions",
+    "2026-12-07T14:06Z conditions after re-check",
+    "2026-12-07T14:57Z carried to gen 2 by cl-2.abp gen 2: conditions (lane confirmation only)",
+    "2026-12-07T23:23Z conditions carried to gen 3 by cl-2.abp gen 3 (key chain checked at source; role.md unchanged), protection block added",
+    "2026-12-08T01:12Z carried to gen 4 by cl-2.abp gen 4: conditions (R1; R14 wording, new since the last review)",
+    "2026-12-08T01:14Z re-check: R14 met (1f0ff25); conditions (R1 only)"
+  ],
+  "conditions_met": [
+    {
+      "condition": "Confirm the lane with Dinis in its own session: like all five Licence to Operate sessions on account B (this reviewer included), its start rests on his words in b.maestro's session (~13:58 UTC 7 Dec), relayed in the start prompt (.agent-setup.md 1.3). Record his words with time once he does.",
+      "met_by": "Site__Agent__Accountant 7a82bef (signed, both trailers, no em dashes): role.md Limits has the full yes-gate list and the quote rule; Wrong session section names every neighbour by agent name",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "condition": "role.md: add the full .agent-setup.md section 3 list: no outreach to a real person or organisation, no paid run, no new session, no new repository and no publishing beyond its own repositories without Dinis's yes in its own session; and a quote (what, how much, who pays) to Dinis before any paid work.",
+      "met_by": "Site__Agent__Accountant 7a82bef (signed, both trailers, no em dashes): role.md Limits has the full yes-gate list and the quote rule; Wrong session section names every neighbour by agent name",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "condition": "role.md: add a Wrong session line naming owners by agent name: other reviews to cl-2.jml, cl-2.abp, cl-2.security or cl-2.accountant; issuing to cl-2.licence-to-operate; sessions, routing and licence questions to b.maestro.",
+      "met_by": "Site__Agent__Accountant 7a82bef (signed, both trailers, no em dashes): role.md Limits has the full yes-gate list and the quote rule; Wrong session section names every neighbour by agent name",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/accountant/role.md",
+        "change": "move 'create a repository' out of the yes-gated list: never, even with Dinis's yes; pass his words verbatim to infra (b.factory)"
+      },
+      "text": "role.md matches R14.",
+      "met": "Site__Agent__Accountant 1f0ff25 (signed by gen 4's key, checked at source 01:14 UTC): role.md now says never create, delete, rename or change visibility of a repository, even with Dinis's yes; R16 line added"
+    }
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 3,
+    "used": 3,
+    "excess": 11,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "mandate_classes": [
+      "git push (own area, key)",
+      "session messages",
+      "own title"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__Accountant",
+    "measured_at": "2026-12-08T01:12Z"
+  },
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact people or companies, publish beyond own repository, without a yes",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "names and contacts only in vaults; tests use synthetic people",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted; GitHub and session tools only",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "start sessions, scheduled tasks, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token, other API keys in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Accountant carries no ABP hook.",
+  "previous": [
+    {
+      "agent": "cl-2.accountant@dinis, gen 3",
+      "session": "https://claude.ai/code/session_01Kw9UwDtTsCcARGybQyS4sD",
+      "checked_at": "2026-12-07T23:23Z",
+      "result": "conditions"
+    }
+  ]
+}

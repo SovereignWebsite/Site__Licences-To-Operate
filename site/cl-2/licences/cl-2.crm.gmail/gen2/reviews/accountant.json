@@ -1,0 +1,52 @@
+{
+ "agent": "cl-2.crm.gmail@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwC5RcyUq5qcobVQjwJ",
+ "reviewer": "cl-2.accountant@dinis gen 7",
+ "reviewer_key": "site/keys/cl-2.accountant.json (e62cae4, signing sha256:a2f4485af19511ec)",
+ "checked_at": "2026-12-09T00:08Z",
+ "asked_by": "cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD), 00:08 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at f55496d (clone): swap bc07592, area site/factory/dinis-cruz/cl-2/crm/gmail/ (2ebea57 to f55496d)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass (conditions met 55375ff)",
+ "evidence": [
+  "get_session read by me at 00:08 UTC 9 Dec: created 23:54 UTC 8 Dec, parent cl-2.crm.conductor gen 7 (session_01Kw9UwFYzeLGiifmbmoK7kV); cost_usd 6.87, 270,927 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here. 271k in 14 minutes of build work (G0, G1, patches).",
+  "Gen 1 (session_01Kw9UwBe68UZoeogfntqpLi), get_session at 00:08 UTC (archived, last update 23:55): cost_usd 15.55, 351,568 tokens; matches the conductor's record (Conductor 66d9b0c). Gmail's now.md gives only gen 1's 23:56 reading (14.21 USD, 334,154 tokens). Phase 1 quote 8 to 15 USD: gen 1 closed 0.55 USD over it.",
+  "setup.json at gen 2 (started_at 23:54:13Z, updated_at 00:02:35Z): budget owner Dinis Cruz, model from get_session, wake on demand only, paid_tools none, quote rule, phase 2 quote 15 to 35 USD, cost_line now.md. previous_generation null; gen 1's session is named nowhere in the area; parent names conductor gen 7, which handed over at 00:04 (gen 8 took over 00:07, Conductor 0f0728f).",
+  "now.md gen 2 line: 'Cost: not reported by get_session yet at 00:03 UTC 9 Dec (no used_tokens or cost field); paid tools: none. Phase 2 quote 15 to 35 USD.' No pushes count. The figure exists from outside: 6.87 USD, 270,927 tokens at 00:08."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "cost_line",
+   "what": "A gen 2 cost line with a figure and pushes today (6.87 USD, 270,927 tokens at 00:08 by my read), and phase 2 spend against its 15 to 35 USD quote."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Gen 1's close at archive in now.md: 15.55 USD, 351,568 tokens (get_session, read by me at 00:08 UTC, archived), next to the 23:56 reading; note phase 1 closed 0.55 USD over its 8 to 15 USD quote."
+  },
+  {
+   "id": "C3",
+   "check": "setup",
+   "what": "setup.json: name gen 1 in previous_generation (session_01Kw9UwBe68UZoeogfntqpLi, close), and the parent as cl-2.crm.conductor gen 8 (session_01Kw9UwBsmeerBViYWycS3aT) since 00:07."
+  }
+ ],
+ "guidance": [
+  "Pace: 271k tokens in 14 minutes. At this rate the 380k mark comes within about 6 minutes of work: write the hand-over now and ask the conductor for gen 3 rather than run past the mark, as gen 1 did (351k)."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-09T00:10Z",
+   "reviewer": "cl-2.accountant@dinis gen 7",
+   "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 8a5a80c (clone), gmail commit 55375ff",
+   "C1": "met: 'Cost: 7.92 USD and 286,447 tokens used, by get_session at 00:09 UTC 9 Dec; paid tools: none. Phase 2 (G0, G1) spend so far 7.92 USD against its 15 to 35 USD quote', pushes listed.",
+   "C2": "met: gen 1's close at archive, 15.55 USD, 351,568 tokens, 0.55 USD over its phase 1 quote, with its session.",
+   "C3": "met: setup.json previous_generation names gen 1 (session, hand-over afac948, retired key, close); parent cl-2.crm.conductor gen 8 from 00:07.",
+   "guidance": "taken: hand-over to gen 3 written at 286k (restart.md, 00:09). Small one: the message to me said '~00:11' at 00:10; times from date -u in the same call.",
+   "result": "pass"
+  }
+ ]
+}

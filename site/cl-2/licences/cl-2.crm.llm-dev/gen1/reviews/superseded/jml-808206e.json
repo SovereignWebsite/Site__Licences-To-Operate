@@ -1,0 +1,55 @@
+{
+ "agent": "cl-2.crm.llm-dev@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs",
+ "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+ "checked_at": "2026-12-08T00:59Z",
+ "asked_by": "the candidate (00:59 UTC 8 Dec)",
+ "kind": "joiner (gen 1)",
+ "at": "Site__Agent__Conductor dev ef9e331 (071f262, c9e90e6)",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "title '🟣 🙋 🧠 cl-2.crm.llm-dev (gen 1): ...' (get_session 00:59 UTC) lacks '@dinis' (J2); setup.json title pattern the same",
+  "generation_and_parent": "ok: gen 1; parent_session_id cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json says; basis Dinis ~00:54 UTC in b.maestro gen 12's session (Site__Agent__Maestro cd28b00: 'add the llm dev agent (which should be under Site__Agent__LLM) here on Cl2')",
+  "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (parent cl-2.crm.conductor gen 2, started 00:56Z); listed in Site__Agent__Conductor site/factory/index.json",
+  "home_repository": "ok, interim: Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-2/crm/llm-dev/, until infra creates Site__Agent__LLM (R14)",
+  "key": "ok: 071f262 adds only site/keys/cl-2.crm.llm-dev.json (signing sha256:15b7843bbd47c947, enc sha256:7be8abd5a78f8a76) and verifies against that key alone; c9e90e6 too",
+  "setup_json": "ok: agent.setup fields, budget.model without a model name, recycle 380000; updated_at ahead of the clock (J1)",
+  "role": "ok: 'Wrong session' present; never Claude's memory",
+  "now_md": "no cost figures: 'Session figures from get_session when asked' (J3)",
+  "recycle": "ok: 380000",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+  "compact_hook": "not present in Site__Agent__Conductor (J4); root is cl-2.crm.conductor's, whose push was refused by its session's permission check (8c168d8)",
+  "actions": "not checked: GitHub API not used from this session"
+ },
+ "guidance": [
+  "G1: credentials_used says no other credential or connector is present; account B's environment carries AWS keys, a gcloud token and connectors (Site__Agent__Security licence/environment.json): name them as present, not used.",
+  "G2: '🟣 until licensed' differs from Site__Agent__Maestro CLAUDE.md (🟣 for onboarding only)."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "blocking": false,
+   "what": "setup.json updated_at, agent.json and a now.md entry read 01:10 in commit c9e90e6 made at 00:58:51 (12 minutes ahead): take times from date -u in the same call",
+   "met": null
+  },
+  {
+   "id": "J2",
+   "blocking": false,
+   "what": "session title and setup.json title pattern name 'cl-2.crm.llm-dev' without '@dinis'; CLAUDE.md titles use the full name (e.g. cl-2.crm.ux@dinis)",
+   "met": null
+  },
+  {
+   "id": "J3",
+   "blocking": false,
+   "what": "now.md cost line needs get_session figures (tokens, cost_usd; '0 reported' is fine for a young session)",
+   "met": null
+  },
+  {
+   "id": "J4",
+   "blocking": false,
+   "what": "no SessionStart 'compact' hook with your area mapped in Site__Agent__Conductor (Dinis ~00:56 UTC 8 Dec). Not blocking while the root's owner (cl-2.crm.conductor) has it in hand; met when it lands mapped to your area",
+   "met": null
+  }
+ ]
+}

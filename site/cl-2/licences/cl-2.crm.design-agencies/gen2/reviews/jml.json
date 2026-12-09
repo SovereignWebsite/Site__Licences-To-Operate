@@ -1,0 +1,100 @@
+{
+ "agent": "cl-2.crm.design-agencies@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwF4VuHAtp1CbEBHw92",
+ "reviewer": "cl-2.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
+ "reviewer_key": "site/keys/cl-2.jml.json (29370a1, signing sha256:09a507e1efb90337)",
+ "checked_at": "2026-12-07T14:07Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "b.maestro gen 9 (send_message 14:03 UTC: children as they start)",
+ "at": "Site__Agent__CRM dev a83dd43",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "title '🟣 🙋 🤝 cl-2.crm.design-agencies@dinis (gen 1): ...' keeps 🟣 after set-up (J4)",
+  "generation_and_parent": "ok: gen 1, parent_session_id is cl-2.crm.conductor gen 1",
+  "registration": "not in Site__Agent__Maestro account-b/sessions.json at 2c04c42 (J2)",
+  "home_repository": "ok: Site__Agent__CRM dev attached first, area cl-2/design-agencies/",
+  "working_repositories": "ok: AgileCell__CRM__Design-Agencies attached second, push, reason given",
+  "key": "ok: site/keys/cl-2.crm.design-agencies.json alone in a7798fb (signing sha256:b0f877a4bb96fbb0); 3 of 3 commits verify",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+  "setup_json": "ok: agent.setup/1 with all required fields (a83dd43)",
+  "role": "ok: Wrong session line",
+  "recycle": "ok: 250k/300k in restart.md; get_session 150321 tokens"
+ },
+ "guidance": [
+  "Rename agent_repo to home_repository and needs to working_repositories (with branch, push_needed, checked), as in the template setup.template.json next to the standard."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json is not in the agent.setup/1 shape and lacks basis, lane, instructs, title, wake, budget and recycle.",
+   "owner": "cl-2.crm.design-agencies",
+   "blocks_licence": false,
+   "done_when": "setup.json with schema agent.setup/1 and the required fields of standard section 4",
+   "progress": "done a83dd43"
+  },
+  {
+   "id": "J2",
+   "what": "Not in account B's running list.",
+   "owner": "b.maestro (sessions.json keeper), from cl-2.crm.conductor",
+   "blocks_licence": false,
+   "done_when": "a row for session_01Kw9UwF4VuHAtp1CbEBHw92 in account-b/sessions.json"
+  },
+  {
+   "id": "J3",
+   "what": "now.md has no cost line.",
+   "owner": "cl-2.crm.design-agencies",
+   "blocks_licence": false,
+   "done_when": "a dated cost line in now.md",
+   "progress": "done a83dd43"
+  },
+  {
+   "id": "J4",
+   "what": "Title 🟣 after set-up is done (CLAUDE.md, standard 2.3).",
+   "owner": "cl-2.crm.design-agencies",
+   "blocks_licence": false,
+   "done_when": "🟡 🙋 while it waits on Dinis, else 🟢",
+   "progress": "kept 🟣: its start prompt says 🟣 until licensed; conflict put to Dinis"
+  }
+ ],
+ "cost": {
+  "note": "3 tool calls"
+ },
+ "history": [
+  "2026-12-07T14:05Z conditions (J1 blocking)",
+  "2026-12-07T14:07Z pass after a83dd43 (verifies); open, not blocking: J2 (b.maestro), J4 (Dinis)"
+ ],
+ "generations": {
+  "gen2": {
+   "agent": "cl-2.crm.design-agencies@dinis, gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwEDems4utxyq88DoHE",
+   "reviewer": "cl-2.jml@dinis (gen 4), session https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 4, signing sha256:7cb9f1145225c44f)",
+   "checked_at": "2026-12-07T23:19Z",
+   "asked_by": "the candidate (23:15 and 23:18 UTC)",
+   "kind": "mover: recycle of gen 1 (session_01Kw9UwF4VuHAtp1CbEBHw92; pass, top of this file)",
+   "at": "Site__Agent__CRM dev 6abb3a5 (88c8476, 6abb3a5); AgileCell__CRM__Design-Agencies dev dff5063",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟣 ⏳ 🤝 cl-2.crm.design-agencies@dinis (gen 2): key in place, licence round' (get_session 23:19 UTC)",
+    "generation_and_parent": "ok: gen 2; parent_session_id is cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json parent says",
+    "registration": "ok: gen 2's row in Site__Agent__Maestro account-b/sessions.json, parent cl-2.crm.conductor gen 2",
+    "home_repository": "ok: Site__Agent__CRM dev, session source, area site/factory/dinis-cruz/cl-2/design-agencies/; working repository AgileCell__CRM__Design-Agencies dev (key swapped there too)",
+    "key_swap": "ok: site/keys/cl-2.crm.design-agencies.json (gen 2, enc sha256:c4f40040a2f6d46d, signing sha256:047c12dea7bfe6a1) swapped in Site__Agent__CRM 88c8476 and AgileCell__CRM__Design-Agencies dff5063, each verifying against gen 1's key only (site/keys/retired/cl-2.crm.design-agencies-gen1.json, status retired, signing sha256:b0f877a4bb96fbb0). 6abb3a5 verifies against gen 2's key only (allowed-signers '* <ssh>', counted 'for *')",
+    "leaver": "ok: gen 1's key retired in both repositories; vault key iyrukqrv sealed to gen 2 (dff5063, not opened by me)",
+    "setup_json": "ok: agent.setup/1, gen 2 session, generation 2, started_at 23:14Z, key in both repositories, parent cl-2.crm.conductor gen 2, recycle 380000",
+    "agent_json": "ok: generation 2, gen 2 session and key",
+    "role": "ok: 'Wrong session' section; never Claude's memory",
+    "now_md": "ok: 'Cost (gen 2)' section",
+    "restart_md": "ok: gen 2 take-over and how it did the key swap",
+    "recycle": "ok: 380k",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [
+    "G1: setup.json and agent.json updated_at read 23:19Z in commit 6abb3a5, made at 23:18:17 UTC; take times from date -u (it said 23:17 at 23:15 by date -u in its first message too).",
+    "G2: sessions.json still lists gen 1 (session_01Kw9UwF4VuHAtp1CbEBHw92) as running and 🟢; for b.maestro once the conductor archives gen 1."
+   ],
+   "conditions": []
+  }
+ }
+}

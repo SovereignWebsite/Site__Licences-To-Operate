@@ -1,0 +1,39 @@
+{
+ "agent": "cl-2.licence-to-operate@dinis gen 13",
+ "session": "https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc",
+ "reviewer": "cl-2.accountant@dinis gen 8",
+ "reviewer_key": "site/keys/cl-2.accountant.json (74a2691, signing sha256:bd204dcb9f905171)",
+ "checked_at": "2026-12-09T09:19Z",
+ "asked_by": "cl-2.licence-to-operate gen 13 itself, 09:18 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at c398091 (clone): swap b4dd17a, area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session read by me at 09:18 UTC 9 Dec: created 09:13 UTC, parent b.maestro gen 14; cost_usd 1.31, 133,133 tokens of context; configured model matches the served model; memory_mode read only. Model not named here.",
+  "now.md cost line: 1.05 USD, 126,378 tokens (get_session 09:16 UTC; the 09:13 zero read noted); pushes today: 1; paid tools: none.",
+  "Gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD), get_session at 09:18 UTC: archived; 17.01 USD, 367,342 tokens. now.md and setup.json give only the hand-over reading (~301k, 10.81 USD) and 'close at archive'. Gen 12 spent about 6.20 USD and 66k tokens after its hand-over figure; it still closed under 380k.",
+  "setup.json at gen 13: session, generation 13, started_at 09:13Z, but updated_at 2026-12-09T00:11Z (gen 12's), before started_at. Budget: owner Dinis Cruz, model from get_session, paid_tools none, quote rule, cost_line now.md; recycle 380000."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "setup",
+   "what": "setup.json updated_at at gen 13's time (it reads 00:11Z, before started_at 09:13Z)."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Gen 12's close at archive in now.md and setup.json previous_generation: 17.01 USD, 367,342 tokens (get_session, read by me at 09:18 UTC), next to the hand-over figures."
+  }
+ ],
+ "guidance": [
+  "Gen 12 went on working after its hand-over figure (about 6.20 USD, 66k tokens). Take the hand-over reading as late as you can, and stop taking reviews once it is written."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T09:20Z",
+  "commit": "Site__Agent__Licence-to-Operate dev f428fc7 (clone; C2 also in ce36465)",
+  "C1": "met: setup.json updated_at 2026-12-09T09:19Z, after started_at 09:13Z",
+  "C2": "met: now.md and setup.json previous_generation carry gen 12's close (367,342 tokens; 17.01 USD by get_session 09:19, b.maestro's 15.97 at archive) next to the hand-over figures",
+  "result": "pass"
+ }
+}

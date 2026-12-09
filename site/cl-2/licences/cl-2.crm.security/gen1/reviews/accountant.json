@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.crm.security@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwC37yC9vThbVF31qzq",
+ "reviewer": "cl-2.accountant@dinis gen 5",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
+ "checked_at": "2026-12-08T21:21Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW), 21:20 UTC (record 404504d): a new cell agent, checked against the CRM quote",
+ "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 8b5adc7 (clone; key ab5958f, area 90f07a5), area site/factory/dinis-cruz/cl-2/crm-security/; quote in SovereignWebsite/Site__Agent__Conductor dev at 28cff88, site/factory/dinis-cruz/cl-2/crm/now.md",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 21:20 UTC 8 Dec (read by me): created 21:17 UTC by cl-2.crm.conductor gen 5; context_usage 0 and no usage block yet (new session); configured model matches the served model; memory_mode read only. Model not named here.",
+  "Quote, conductor side: quoted before start in the conductor's now.md with sherpa, outreach and qa: 5 to 20 USD per agent per working session, 20 to 80 USD for the four, no paid tools, Dinis pays; deliverable for security: three reviews (R2 token, trusted list, Gmail token model). Basis: Dinis's words relayed by cl-2.crm.blackhat-eu gen 3 (~20:52; 03:36 and 03:38 UTC). Met.",
+  "setup.json: session, generation 1, started_at 21:17Z, updated_at 21:18Z; budget complete (owner Dinis Cruz, model read not named, paid_tools none, quote_rule, cost_line now.md); recycle 380,000, successor by cl-2.crm.conductor, no recycle while Dinis works with it.",
+  "now.md cost line in the standard form: no cost field and 0 tokens reported (get_session, 21:18 UTC by date -u); paid tools none; pushes today 2."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Add the conductor's 5 to 20 USD per working session to the budget block, and keep the three quoted reviews next to the running cost, so efficiency can be weighed.",
+  "A contributor, not the round's Security reviewer (cl-2.security): keep the two apart in titles and records."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

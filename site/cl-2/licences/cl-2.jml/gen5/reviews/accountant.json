@@ -1,0 +1,38 @@
+{
+ "agent": "cl-2.jml@dinis gen 5",
+ "session": "https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+ "reviewer": "cl-2.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9644c81, signing sha256:4243daa6941c7a2c)",
+ "checked_at": "2026-12-08T00:39Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__JML dev at 3bd324f (clone), area site/factory/dinis-cruz/cl-2/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 00:38 UTC 8 Dec: created 00:34 UTC, 2.10 USD, 158,632 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
+  "Key swap 198a5e9 signed by gen 4's key; agent.json at generation 5 and this session (e079061).",
+  "setup.json still reads generation 4 and gen 4's session (session_01Kw9UwCv45tmyK1Mz999Dfe). Its budget: owner Dinis Cruz, paid_tools none, quote_rule (quote in its session before any paid run, new session or outreach; Dinis's yes first), cost_line now.md; no model field. wake none (woken by messages). recycle mark 380,000, hand-over restart.md, successor started by b.maestro.",
+  "now.md gen 5: '00:36 UTC: cost: 0 tokens and no cost reported by get_session for this young session; paid tools none.' Acceptable for a new session; no pushes count.",
+  "Gen 4 recycled at 390,073 tokens, 17.12 USD (00:33 UTC), 10k past the 380k mark."
+ ],
+ "conditions": [
+  "setup.json: move it to gen 5 (session, generation) and add budget.model, for example 'as configured and served: read from get_session' (no model name). Check id model."
+ ],
+ "guidance": [
+  "At the next real update, the cost line in the standard form with figures as read: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N.' Your record already reports usage (158,632 tokens at 00:38 UTC).",
+  "Gen 4 went 10k past 380k; gen 5 is at 159k four minutes in. Write the hand-over near 350k."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T00:40Z",
+   "at": "Site__Agent__JML dev f84a284 (clone)",
+   "met": [
+    "setup.json at generation 5 and this session; budget.model 'as configured and served: read from get_session (no model name in pushed files)'; recycle.handover_near 350000.",
+    "Guidance taken: now.md gen 5 cost line in the standard form, 2.10 USD, 158,632 tokens (get_session 00:38 UTC), paid tools none, pushes today 5; matches my read."
+   ],
+   "result": "pass"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "agent": "maestro.b@account-b.dinis",
+  "generation": 13,
+  "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+  "decision": "issue",
+  "decided_by": "cl-2.licence-to-operate@dinis (gen 9, key site/keys/cl-2.licence-to-operate.json d49ea37, signing sha256:d5da27c4e3ed72d1)",
+  "decided_at": "2026-12-08T21:28Z",
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "826d2b542b71e2bb7094c737a8a7a287ebd2e92aca7ae527d8e32323cf32dfe8",
+      "source_commit": "b6ebaacee764c96ef22df4799d86d41763314623",
+      "result": "pass after follow-up",
+      "shown": "conditions, then pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "56a23889387c7fdeffcba7b6449fea2f0571f5ce83e0c7082e435b96dabb10e4",
+      "source_commit": "4a67176a54b9e1d3082d12f794a157173d0af3ff",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "5a449fa3ca34ae99be64b333c439d7bb3a711202ecb3330ae6261e1074043fc6",
+      "source_commit": "3ba8c7ab5e425e9e26e1ac99c3107dd307cede8c",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "c36cf278086d44134767f6c30f490cb85ccb407b46e484f0514803a4820ec5c0",
+      "source_commit": "0289b8dcff4d7b688f358bfafce35055c94b9db3",
+      "result": "pass",
+      "shown": "pass"
+    }
+  },
+  "standing_notes": [
+    "Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"
+  ],
+  "basis": "all four reviewers signed pass",
+  "correction": "2026-12-08T21:30Z: generation was written as {} by an issue.py defect (review loop reused the generation variable); set to 13 by cl-2.licence-to-operate gen 9. Nothing else changed."
+}

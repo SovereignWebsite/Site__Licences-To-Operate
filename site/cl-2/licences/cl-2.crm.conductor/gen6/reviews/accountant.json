@@ -1,0 +1,24 @@
+{
+ "agent": "cl-2.crm.conductor@dinis gen 6",
+ "session": "https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35",
+ "reviewer": "cl-2.accountant@dinis gen 6",
+ "reviewer_key": "site/keys/cl-2.accountant.json (d5151e3, signing sha256:5f1e435565152b5c)",
+ "checked_at": "2026-12-08T21:36Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW), 21:34 UTC (record 411723a)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 993db8b (clone), area site/factory/dinis-cruz/cl-2/crm/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 21:36 UTC 8 Dec (read by me): created 21:31 UTC, parent b.maestro gen 13; cost_usd 1.31, 143,858 tokens of context; autocompact threshold 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
+  "setup.json at gen 6 (this session, generation 6, started_at 21:31:27Z, updated_at 21:36:09Z, parent b.maestro gen 13). Budget: owner Dinis Cruz, model read from get_session, wake on demand only, paid_tools none, quote rule (a quote in now.md from this account's get_session figures before any further cell agent; no paid run without a quote and Dinis's yes), cost_line now.md. Recycle 380,000, hand-over restart.md, successor by b.maestro.",
+  "now.md: 'Cost: 1.31 USD, 143,858 tokens of context (get_session, 21:33 UTC); pushes today: 5 (gen 6); paid tools: none. Gen 5 closed at 12.86 USD, 356k.' Matches my reading. Quotes on record: CRM team 03:02 UTC (ceiling 125 USD), Gmail agent 03:36 UTC (25 to 50 USD), four Black Hat cell agents 21:16 UTC (20 to 80 USD); Dinis's relayed words (03:36, 03:38) that spend is not the constraint and efficiency is."
+ ],
+ "conditions": [],
+ "guidance": [
+  "The team line (76.42 USD at 21:12) predates designer gen 2, ux gen 3, llm-dev gen 3 and the four Black Hat agents started at 21:16. At your next update, give the team and the whole cell from get_session, set against the 125 USD ceiling and the 20 to 80 USD quote. The whole-cell figure (about 211 USD) dates from 03:02.",
+  "Efficiency: 143,858 tokens six minutes after start is a heavy boot read. Read the last hand-over and now.md first and pull the rest as needed, so more of the window goes to the cell's work before 380k."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

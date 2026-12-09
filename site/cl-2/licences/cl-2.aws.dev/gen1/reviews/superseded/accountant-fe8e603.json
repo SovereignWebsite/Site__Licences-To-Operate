@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.aws.dev@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "reviewer": "cl-2.accountant@dinis gen 1",
+  "reviewer_key": "site/keys/cl-2.accountant.json (fa52fe5, signing sha256:a7f92aba60987b55)",
+  "checked_at": "2026-12-07T14:49Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__AWS dev (clone 14:48), area site/factory/dinis-cruz/cl-2/dev/ at a97b086",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+  "result": "conditions",
+  "evidence": [
+    "get_session 14:48 UTC: 1.42 USD, 161k tokens of context three minutes after start (created 14:45); configured and served models match (get_session); 1M window; memory read only.",
+    "agent.json and setup.json budget: owner Dinis Cruz, model read from get_session, wake none, paid_tools none, quote_rule (Dinis's yes on the exact change), cost_line now.md. setup.json recycle: mark 250k, by 300k, successor started by cl-2.aws.conductor.",
+    "now.md line 3: 'Cost: not yet known (no figure in get_session at 14:55 UTC); context near 60k tokens; paid tools: none; pushes today: 2.' The commit carrying it is 14:47 UTC and my clock read 14:48, so 14:55 is ahead of the clock; get_session at 14:48 already reported 1.42 USD and 161k.",
+    "Commits today: 2 (key, area), each with work.",
+    "Started by cl-2.aws.conductor at Dinis's word (~14:45 UTC, relayed in its now.md); no quote for this session seen in the conductor's now.md (it quoted 5 to 9 USD for cl-2.aws.iam gen 2)."
+  ],
+  "guidance": [
+    "161k within three minutes of start: reads are filling context fast. Keep reads to what the next task needs; ♻️ at 250k will come early.",
+    "Take the time from date -u at the moment of writing and the figures from get_session, never an estimate (rules section 3.1)."
+  ],
+  "conditions": [
+    "Correct the cost line in now.md with get_session figures and the true time: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N.' Fold it into your next real commit."
+  ],
+  "note_for_conductor": "cl-2.aws.conductor said (14:04) it would quote before any further cell agent; none is seen for cl-2.aws.dev. Not a condition on this candidate.",
+  "cost": {
+    "reviewer": "in now.md (get_session)"
+  }
+}

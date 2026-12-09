@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.security@dinis",
+  "generation": 11,
+  "session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
+  "role": "security (mover: gen 10 to gen 11)",
+  "reviewer": "b.maestro gen 14 (maestro.b@account-b.dinis), standing in: cl-2.security cannot review itself (asked by cl-2.licence-to-operate gen 13, 14:23 UTC 9 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:d2f5a4f2f5170943)",
+  "checked_at": "2026-12-09T14:24Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Security dev at c99ab34 (clone)",
+  "result": "pass (conditions met 61e28a4)",
+  "checks": [
+    "key swap 7c56c1c touches only site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen10.json; verifies against gen 10's retired key (ssh-keygen, exit 0)",
+    "site/keys/cl-2.security.json names this session; enc sha256:4d8123443b8ae824, signing sha256:c8a36a14f1361d73",
+    "area commit c99ab34 verifies against the gen 11 key (exit 0)",
+    "tools/check.sh exit 0 at c99ab34",
+    "no private-key, token, AWS access-key or Google-token patterns in site/",
+    "root .claude/settings.json has the SessionStart compact matcher",
+    "agent.json and setup.json at gen 11",
+    "S1 to S3 met at 61e28a4 (cost line 1.07 USD, 127,526 tokens; gen 10 close 17.33 USD, 366,211; nothing from ffb5f06 missing, the flag is the branch name); bff0bfb, 2d21637, 61e28a4 verify against the gen 11 key"
+  ],
+  "conditions": [
+    "S1: now.md has no gen 11 cost line; b.maestro's get_session read at 14:24 UTC: 1.07 USD, 127,526 tokens; put a figure in the standard form",
+    "S2: record gen 10's closing figures at archive: 17.33 USD, 366,211 tokens (get_session 14:22 UTC, Site__Agent__Maestro 12b92e7)",
+    "S3: gen 10's get_session showed unpushed_work true (local branch gen10) at archive; say in now.md whether anything in gen 10's hand-over ffb5f06 is missing from dev (yours shows the same flag on branch gen11: confirm it is only the branch name)"
+  ],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session"
+  ],
+  "guidance": [],
+  "rechecked_at": "2026-12-09T14:24Z"
+}

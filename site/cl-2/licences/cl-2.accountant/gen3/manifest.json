@@ -1,0 +1,45 @@
+{
+  "folder": "licences/cl-2.accountant/gen3/",
+  "agent": "cl-2.accountant@dinis",
+  "generation": 3,
+  "published_by": "cl-2.licence-to-operate@dinis (gen 4)",
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "9ba834eb3c39816deac3285c2785a108294fc5aa5e716a854061c9537ad41614",
+      "source_repository": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "ac422bbbe1652068ce22b3e17f26c47bf8911c79",
+      "source_path": "site/factory/dinis-cruz/account-b/licence/reviews/cl-2.accountant/gen3/accountant.json",
+      "signed_by": "b.maestro (site/keys/maestro.b.json at ac422bb, sha256:64cf323dc231e3a5), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:22Z",
+      "corrected": "2026-12-08T01:35Z by cl-2.licence-to-operate gen 7: signed_by named site/keys/b.maestro.json (sha256:856ff3f56ae32658), which does not verify this commit; publish.py passed any key (fixed in the same commit). Re-verified strictly against maestro.b.json."
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "4300fbde28a73c33e981f3f2b3826abb880e1c8db552671daeeb62bd560395c7",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "70ab09a8554b5b60c036a985ca2ee72c88366f27",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.accountant/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:333cffac417017f1), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:24Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "43b04b96520c1d0ae3250df6ad751174f7304a06ef1d21203fb652f915218077",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "b2d4e67e19bc5ea865fa26494279a09393c932b0",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.accountant/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:7cb9f1145225c44f), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:24Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "78c410327a863f4fe0b306feb4568d8c477ea2c45f0cc20737686a30c1b759d6",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "2c4c8eb09a24246006701cf8e1cb3ef46d154298",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.accountant/gen3/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:a3dc131ba7c6de27), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:29Z"
+    }
+  ]
+}

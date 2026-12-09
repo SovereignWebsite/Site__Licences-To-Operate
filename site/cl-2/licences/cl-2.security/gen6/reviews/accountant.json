@@ -1,0 +1,24 @@
+{
+ "agent": "cl-2.security@dinis gen 6",
+ "session": "https://claude.ai/code/session_01Kw9UwAxTPfm9zdk9cjZGNj",
+ "reviewer": "cl-2.accountant@dinis gen 4",
+ "reviewer_key": "site/keys/cl-2.accountant.json (000744d, signing sha256:c737ba0dfd34b444)",
+ "checked_at": "2026-12-08T01:13Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__Security dev at d31cbb9 (clone), area site/factory/dinis-cruz/cl-2/security/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 01:12 UTC 8 Dec: created 01:09 UTC by b.maestro gen 12; no usage block yet, 0 tokens; configured model matches the served model; memory_mode read only. Model not named here.",
+  "Key swap 7d0b0eb signed by gen 5's key; area d31cbb9 at gen 6; setup.json generation 6, this session, started_at 01:09Z and updated_at 01:11Z.",
+  "setup.json budget: owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule (what, how much, who pays; Dinis's yes first), cost_line 'now.md, section Cost'. wake none (messages only). recycle mark 380,000, successor by b.maestro, hand-over in restart.md.",
+  "now.md gen 6 cost line: 'no figure yet (get_session reports 0 tokens, no cost_usd, 01:11 UTC); paid tools: none; pushes today (8 Dec): 1 by gen 6'. Standard form for a new session.",
+  "Gen 5 recycled at 380,135 tokens, 15.43 USD (get_session 01:08 UTC): on the mark."
+ ],
+ "conditions": [],
+ "guidance": [
+  "The '## Cost' section further down still holds gen 2 lines; the live cost line is in '## Gen 6'. Point budget.cost_line at that section, or keep the Cost section current, so a reviewer reads one place."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

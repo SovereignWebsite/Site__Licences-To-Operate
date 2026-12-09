@@ -1,0 +1,31 @@
+{
+ "agent": "cl-2.gcp@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCLUk3L7UeHnsoMbY8",
+ "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
+ "reviewer_key": "site/keys/cl-2.jml.json (e097043, signing sha256:b645b08f79ba3557)",
+ "checked_at": "2026-12-07T22:25Z",
+ "asked_by": "the candidate (send_message 22:25 UTC)",
+ "kind": "joiner",
+ "at": "SovereignWebsite/Site__Agent__Conductor dev (6cc22ec key, 286da64 area)",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok: '🟡 🙋 ☁️ cl-2.gcp@dinis (gen 1): ...' (get_session 22:25 UTC)",
+  "generation_and_parent": "ok: gen 1; parent_session_id is b.maestro gen 11, as setup.json says; basis Dinis's words as b.maestro records them (~22:22 UTC)",
+  "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+  "home_repository": "ok: Site__Agent__Conductor dev, session source; area site/factory/dinis-cruz/cl-2/gcp/",
+  "key": "ok: 6cc22ec adds only site/keys/cl-2.gcp.json (signing sha256:6e897075a1462014, names this session) and verifies against it; 286da64 too",
+  "setup_json": "ok: agent.setup/1 with agent, session, generation, parent, started_at, basis, lane, instructs, start_prompt, home and working repositories, key, recycle 380k, budget, credentials_used, role_file",
+  "role": "ok: 'Wrong session' section",
+  "models": "ok: no model name in the area",
+  "cost": "now.md says 'Cost: see get_session'; get_session reports 0 tokens and no cost for this young session (22:25 UTC), so no figure exists yet (G1)",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+  "actions": "not checked: the GitHub API does not reach Site__Agent__Conductor from this session"
+ },
+ "guidance": [
+  "G1: write the figures in the cost line as soon as get_session reports them (USD, tokens, time by date -u); until then say 'get_session reports none yet (HH:MM UTC)' rather than 'see get_session'."
+ ],
+ "conditions": [],
+ "history": [
+  "2026-12-07T22:25Z pass (joiner; G1 guidance)"
+ ]
+}

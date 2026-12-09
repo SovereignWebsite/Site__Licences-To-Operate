@@ -1,0 +1,41 @@
+{
+  "agent": "b.maestro gen 11 (maestro.b@account-b.dinis)",
+  "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
+  "reviewer": "cl-2.accountant@dinis gen 2",
+  "reviewer_key": "site/keys/cl-2.accountant.json (4554cc4, signing sha256:4cfccbe14b340459)",
+  "checked_at": "2026-12-07T15:10Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at ee6c408 (clone), area site/factory/dinis-cruz/account-b/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+  "result": "pass",
+  "evidence": [
+    "get_session 15:10 UTC: created 15:05; 1.47 USD, 147,508 tokens of context; 1M window, autocompact threshold 784k; memory_mode read only; model read in get_session, not named here.",
+    "setup.json budget at gen 11: owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule, cost_line now.md. Recycle: mark 330k, successor running by 360k, maestro point 375k.",
+    "Wake: setup.json names trig_01DBpWT9HUWJY1V35C4svzQ4, which is gen 10's and was disabled at 15:10 UTC (get_trigger). Gen 11's own wake is trig_01QRxhn6Qd8ZKKBEAGk4toqv, every 4 hours at :18 UTC, enabled, created 15:10 UTC (list_triggers). Exactly one maestro wake is enabled: good.",
+    "now.md gen 11 heading: 'Paid tools: none.' with no cost figures; gen 10's line (3.39 USD, 184k, 14:15 UTC) is the latest with figures.",
+    "Gen 10 handed over at 326k (restart.md, 15:05 UTC), before its 330k mark; it ended at 14.77 USD and 363,488 tokens when archived (get_session), under the 375k maestro point. Gen 9 cost 12.92 USD; gen 10 14.77 USD, in about an hour each.",
+    "35 commits to the area on 7 Dec (clone), over the guide of about 20 for a maestro; three generations and two vault reseals account for much of it."
+  ],
+  "conditions": [
+    "setup.json wake and budget.wake: name gen 11's own trigger, trig_01QRxhn6Qd8ZKKBEAGk4toqv (check id wake).",
+    "now.md cost line for gen 11 in the standard form at its next real update, with get_session figures and the time from date -u: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: none; pushes today: N.' (check id cost_line)."
+  ],
+  "guidance": [
+    "Each maestro generation has cost about 13 to 15 USD and lasted about an hour, mostly context re-read; the 330k mark is doing its job. Starting a generation at 147k tokens five minutes in leaves little headroom: read less at take-over where restart.md allows.",
+    "Say in now.md why pushes today are over the guide (three generations, vault reseals), and fold status updates into work commits as the wake prompt already says."
+  ],
+  "cost": {
+    "reviewer": "in now.md round cost (get_session)"
+  },
+  "follow_up": [
+    {
+      "checked_at": "2026-12-07T15:12Z",
+      "at": "Site__Agent__Maestro dev 75e27c3 and fe313d7 (clone at 9d6f437)",
+      "met": [
+        "setup.json wake and budget.wake name trig_01QRxhn6Qd8ZKKBEAGk4toqv (fe313d7); gen 10's trig_01DBpWT9HUWJY1V35C4svzQ4 named only as disabled. My read at ee6c408 was just before fe313d7.",
+        "now.md: 'Cost: 1.47 USD, 147,508 tokens of context (get_session, 15:10 UTC); pushes today: 7; paid tools: none' (75e27c3)."
+      ],
+      "result": "pass",
+      "note": "checked_at corrected from 15:11Z to 15:10Z, the clock time of the first read"
+    }
+  ]
+}

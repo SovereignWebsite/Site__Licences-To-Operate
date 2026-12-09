@@ -18,8 +18,8 @@
       "revocations": "/cl-2/revocations.json",
       "decision_folders": "/cl-2/licences/index.json",
       "issuer_now": "cl-2.licence-to-operate@dinis (switch-over recorded)",
-      "licences": 4,
-      "issued": 3
+      "licences": 30,
+      "issued": 11
     },
     {
       "account": "cl-3",
@@ -28,13 +28,13 @@
       "revocations": "/cl-3/revocations.json",
       "decision_folders": null,
       "issuer_now": "cl-3.maestro@dinis (until the switch-over line below is set)",
-      "licences": 9,
+      "licences": 11,
       "issued": 6
     }
   ],
   "halt": "/halt.json",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "26801c2"
+    "commit": "e7aff3a"
   }
 }

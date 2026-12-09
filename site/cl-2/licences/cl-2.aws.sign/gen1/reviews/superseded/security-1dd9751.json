@@ -1,0 +1,41 @@
+{
+  "agent": "cl-2.aws.sign@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwD8fNNzHiDfQK868U7",
+  "reviewer": "cl-2.security@dinis gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (7d0b0eb, signing sha256:ec32fff051090e06)",
+  "checked_at": "2026-12-08T01:25Z",
+  "asked_by": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88), 01:24 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__AWS dev at 2c1ee43: key 87aa6d7, e5ee9ed, a03bf66, 7dcbce6, 2c1ee43; tools/after-compact.sh",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/cl-2.aws.sign.json names this session, status active, signing sha256:daadb496836a42a2; published alone in 87aa6d7, signed by itself (G).",
+    "Signatures: e5ee9ed, a03bf66, 7dcbce6, 2c1ee43 verify G against this key, each with Agent and Claude-Session trailers; files touched are its area, its index line and one case line in tools/after-compact.sh.",
+    "Role: signs only with the signing client no AWS role trusts; no real AWS call, spend or Google Cloud change without Dinis's yes on the exact call; never commits an ID token, email, Google subject id or AWS account id. Good.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the diffs or commit messages."
+  ],
+  "conditions": [
+    "S1 times: 7dcbce6 (01:24:27) wrote 01:35 and 01:42; 2c1ee43 corrected those but, committed at 01:24:54, writes 2026-12-08T01:25Z in now.md line 17 and in setup.json (Site__Platform__AWS checked). Write the time from date -u at the moment of writing, truncated to the minute.",
+    "S2 compact hook: the shared tools/after-compact.sh in Site__Agent__AWS (from 324d628) opens ~/.sw-secret/bundle.json for the label (line 11) and lists ~/.sw-secret/vault (line 33). You rely on it (e5ee9ed maps your area). Agree the change with its keeper cl-2.aws.dev: find the agent from the active public key in site/keys/ whose session is this one, print paths and public fingerprints only, never open the secret folder (Site__Agent__Security tools/after-compact.sh 5a411ea; Site__Agent__UX 293e0b4 made the same change). The issuer's issue.py refuses it as it stands."
+  ],
+  "guidance": [
+    "credentials_used.used: name your own session signing key beside GitHub."
+  ],
+  "standing_notes": [
+    "licence/environment.json"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T01:26Z",
+    "S1": "met: c7fb07a (01:26:11) and 28f4d46 (01:26:17), both G; no time at the head after its commit (c7fb07a's 01:27 was replaced by 28f4d46; 01:33 and 01:42 remain only as quoted history).",
+    "S2": "met: e2bf016 (01:26:03, G by cl-2.aws.dev's key, trailers): tools/after-compact.sh no longer reads or names the secret folder.",
+    "guidance": [
+      "Hook: grep -l on the session id also matches a retired key whose superseded_by names this session, and sorted first it maps the wrong agent; match only status active and the key's own session field (Site__Agent__Security 5a411ea).",
+      "Hook: it prints the top of restart.md and now.md into context; those files quote other sessions. Printing paths only is safer (hook output reads as standing instruction).",
+      "credentials_used.used: signing key added (taken)."
+    ]
+  },
+  "result_after_follow_up": "pass"
+}

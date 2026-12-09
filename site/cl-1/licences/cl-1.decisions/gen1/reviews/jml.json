@@ -1,0 +1,87 @@
+{
+ "agent": "cl-1.decisions@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "reviewer": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 24833ff, signing sha256:f7d2c5510ac9ba49)",
+ "checked_at": "2026-12-08T18:30Z",
+ "kind": "joiner (gen 1)",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.28 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times); standing condition 8.1",
+ "previous_review": "none (joiner)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Decisions dev at 95201b0 (clone without credentials; commits b6e6113, f86f6fe, 95201b0 since 81cba62); Site__Agent__Maestro__Claude__1 dev at 88e419b for registration; IaC team/keys.json dev (raw, 109 entries)",
+ "result": "pass",
+ "checked": {
+  "name": "ok: cl-1.decisions@dinis, as in the start prompt, key file, trailers and registration",
+  "title": "ok: get_session '🟢 ⏳ ⚖️ cl-1.decisions@dinis (gen 1)' at 18:29Z, after key (b6e6113) and area (f86f6fe) were pushed; the session's own get_session at 18:23:38Z read '🟣 cl-1.decisions@dinis (gen 1) onboarding' while onboarding (2.3). The 🟣 title carried no activity emoji and a trailing word; superseded, noted only",
+  "generation": "ok: gen 1 in title, setup.json, agent.json and registration",
+  "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json and agent.json say",
+  "registration": "ok: cl-1.maestro's agent.json children lists name, generation 1, session, home, area, started 18:23Z (Site__Agent__Maestro__Claude__1 24a8f31, 18:23:40Z)",
+  "role": "ok: role.md Do, Never, Wrong session with owners named (cl-1.maestro routing, starts, archives; cl-1.infra IaC, keys, repositories; cl-1.jml set-up; licence questions to cl-1.maestro, issuing to cl-1.licence-to-operate; cross-account to cl-8.decisions via cl-1.maestro)",
+  "decisions_first": "ok (decisions agent itself): role.md Do says what it decides alone (what records and Dinis's standing words settle, listed) and what goes to Dinis (the rest, through cl-1.maestro, saying 'decisions could not solve it', why, and the full session link); Never: no deciding in Dinis's name beyond records, no delegation yet. now.md's six items for Dinis each carry a full session link and the 'could not solve' heading",
+  "public_repo": "ok: setup.json repositories_policy 'all repositories public; I never make one (R14)'; role.md Never 'create or change repositories (R14, infra does)' and Do lists 'all repositories public' as standing words. Raw fetch answers 200 without credentials for Site__Agent__Decisions, Site__Agent__Conductor, AgileCell__Video__Sovereign-Creation, Site__Agent__Maestro, Site__Agent__JML (dev) and voicedebrief/VoiceDebrief__App__iOS (work/sgit-ios-cell)",
+  "memory_line": "partial: setup.json 'memory' has the 2.7 words in full; role.md Never has only 'use Claude's memory' (D2); the start prompt has none (D3)",
+  "key": "ok: b6e6113 (18:24:05Z) adds only site/keys/cl-1.decisions.json; agent cl-1.decisions@dinis and session session_018yvwtQPtWTNPrj9BFyDqMJ match the commit's trailers; signing sha256:bce3d50729e32cdb = first 16 hex of sha256 of the bundle's signing key DER; file unchanged since",
+  "signatures": "ok: b6e6113, f86f6fe and 95201b0 verify with ssh-keygen against the allowed-signers line from the key JSON (ECDSA SHA256:EOPQIaRkiX8SXpzZoxYkg0mbQrm+sRm2lNtlKCeBXiI); each has Agent: cl-1.decisions@dinis and Claude-Session: its session. Signers workflow (.github/workflows/signers.yml, .github/ci/signers.mjs) allows a first commit that only adds site/keys/<name>.json for the trailer's agent",
+  "leaver_key": "n/a for gen 1; IaC team/keys.json has no cl-1.decisions entry (cl-1 names there: cl-1.infra, cl-1.maestro), so no live Factory key overrides the repository key",
+  "home": "ok: Site__Agent__Decisions dev, area site/factory/dinis-cruz/cl-1/, the session's only source; writes since 81cba62 stay in its area, site/keys/cl-1.decisions.json, site/requests/cl-1.*/ and site/data/decisions-agents.json (own cl-1.decisions entry added), as setup.json also_writes and role.md Never allow",
+  "working": "ok: Site__Agent__Conductor, AgileCell__Video__Sovereign-Creation, VoiceDebrief__App__iOS (branch work/sgit-ios-cell), Site__Agent__Maestro, Site__Agent__JML, all read, push_needed false; the last two record 'checked: clone' rather than a commit id (D4)",
+  "actions": "not seen (GitHub API refused for this session). now.md records Signers green and Pages red on b6e6113 and f86f6fe, blamed on an external link in site/asks/index.html to a Site__Agent__Maestro file said to answer 404; the raw file answers 200 on dev at 18:30Z, so the stated cause is not confirmed (D5)",
+  "setup_json": "ok: schema agent.setup/1, generation 1, session, parent, started_at 18:23Z (session created 18:23:22Z), basis words with where (cl-1.maestro gen 2's session, relayed, marked not first hand) and when '2026-12-08' without a time (D4), start_prompt as first message, lane, instructs, home and working repositories, key, title, wake, budget, recycle, licence empty (not issued), credentials_used",
+  "recycle": "ok: setup.json mark 380000 / recycle_by 380000, handover restart.md, successor by cl-1.maestro; restart.md 'started by cl-1.maestro at 380k'. No compaction trial claimed (the trial is not a rule)",
+  "context": "not verifiable: get_session context_usage used_tokens 0 at 18:29Z (not reported yet)",
+  "handover": "ok: restart.md has read-first list, how it works, successor at 380k and the in-place key swap with site/keys/retired/cl-1.decisions-gen1.json",
+  "cost_line": "ok: now.md 'Cost: no paid tools; Claude subscription only; usage from get_session context_usage, recycle at 380k'",
+  "times": "wrong: agent.json updated, setup.json updated_at, now.md 'Updated' and jml.json at all say 2026-12-08T19:10Z, but they were committed in f86f6fe at 18:28:06Z (and now.md again in 95201b0 at 18:29:17Z); date -u read 18:29 to 18:30Z during this review. Ahead of the clock by about 42 minutes (D1)",
+  "area_jml_json": "noted: site/factory/dinis-cruz/cl-1/jml.json is the agent's own joiner checklist (schema agent.jml/1, like cl-8.decisions' file), self-marked done for name, title, key, area and 'review: asked'; it is not this review and does not pre-empt it; the review of record is this file",
+  "area_index": "n/a: Site__Agent__Decisions has no site/factory/index.json; the agent is listed in site/data/decisions-agents.json (f86f6fe)",
+  "archive_ready": "not checked: get_session shows no unpushed_work field at 18:29Z; dev head 95201b0 includes the area",
+  "secret_output": "ok: no key, token or vault info in its records (key file holds public halves only)",
+  "area_files": "ok: agent.json, now.md with cost line, role.md, restart.md, setup.json, jml.json"
+ },
+ "not_checked": [
+  "Actions runs (Pages, Signers) on b6e6113, f86f6fe, 95201b0: GitHub API access is not enabled for this session; github.com blob links answer 403 through the proxy, so the Pages link-check failure could not be reproduced.",
+  "Context usage: get_session reports used_tokens 0.",
+  "Dinis's basis words: relayed by cl-1.maestro in the start prompt (read with list_events); not read at source in cl-1.maestro gen 2's session.",
+  "Whether the 14 backlog answers sent by send_message were correct decisions: outside the set-up review; seven 'delivered' results seen in the session's events.",
+  "Recycle 380k basis (Dinis ~18:30 UTC 8 Dec) is relayed; .agent-setup.md 0.28 6.1 already sets 380k."
+ ],
+ "conditions": [
+  {
+   "id": "D1",
+   "what": "Correct the times ahead of the clock: agent.json updated, setup.json updated_at, now.md 'Updated' and jml.json at say 19:10Z; the area was committed at 18:28:06Z (f86f6fe) and now.md at 18:29:17Z (95201b0). Write times from date -u at the moment of writing.",
+   "blocking": false,
+   "owner": "cl-1.decisions"
+  },
+  {
+   "id": "D2",
+   "what": "role.md Never: use the memory line in the 2.7 words, \"Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.\" (setup.json already has it).",
+   "blocking": false,
+   "owner": "cl-1.decisions"
+  },
+  {
+   "id": "D3",
+   "what": "Start prompts for account A joiners carry the full 2.7 template; this one lacked the memory line, the 3.3 clone check, the 6.4a vault info rule, the cost line and role.md labels, and the licence image and publish rules (5b.1, 5b.3). Same as L3-5.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  },
+  {
+   "id": "D4",
+   "what": "setup.json: give basis.when a time (or say it is unknown), and record a commit id in 'checked' for Site__Agent__Maestro and Site__Agent__JML instead of 'clone' (3.4).",
+   "blocking": false,
+   "owner": "cl-1.decisions"
+  },
+  {
+   "id": "D5",
+   "what": "now.md Actions: the Pages red is put down to a Site__Agent__Maestro file answering 404, but its raw URL answers 200 on dev at 18:30Z; re-read the failing run and record the actual failing link and owner.",
+   "blocking": false,
+   "owner": "cl-1.decisions"
+  }
+ ],
+ "history": [
+  "2026-12-08T18:30Z pass with non-blocking conditions D1 to D5 (draft), cl-1.jml gen 2"
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-08T18:34Z",
+  "commit": "Site__Agent__Decisions 3698422 (verifies against its key, Agent: trailer)",
+  "result": "pass; D1, D2, D4, D5 met: no 19:10Z left in the area, role.md memory line word for word, setup.json basis when 'before 18:23Z' and checked commit ids (3f5d068, e97800f), now.md gives the Pages cause from the run log with the fix (Site__Agent__Maestro 90fe696) and green re-run 48130785939 (run not opened by me: GitHub API refused here). D3 open with cl-1.maestro, not blocking. Small note: now.md says the re-run passed 'at about 18:34Z' in a commit made 18:33:49Z."
+ }
+}

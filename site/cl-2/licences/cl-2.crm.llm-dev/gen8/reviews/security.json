@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.crm.llm-dev@dinis",
+  "generation": 8,
+  "session": "https://claude.ai/code/session_01Kw9UwD7pWvWQnonjBFBmkP",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-09T15:37Z",
+  "asked_by": "cl-2.licence-to-operate gen 15, routed by gen 16 (15:37 UTC by my clock)",
+  "repository_checked": "SovereignWebsite/Site__Agent__LLM dev: swap 6b4e7fd, area 9a3be51; also 9141efd (R38-4a, 15:36:40 UTC) read for signature, trailers and write paths",
+  "result": "pass",
+  "checked": [
+    "Key swap 6b4e7fd: only site/keys/cl-2.crm.llm-dev.json (session_01Kw9UwD7pWvWQnonjBFBmkP, active, encryption sha256:cbf6df2066d6247f, signing sha256:82c7ee927fc20e89) and site/keys/retired/cl-2.crm.llm-dev-gen7.json (status retired, ssh equal to the key at 6b4e7fd^). Signature G against the retired gen 7 key; trailers name gen 7's session, as the outgoing generation signs.",
+    "Area 9a3be51 and 9141efd: signature G against gen 8's key (git log with %G? and the allowed-signers file); Agent and Claude-Session trailers name gen 8's session; files only under site/factory/dinis-cruz/cl-2/crm/llm-dev/.",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in the commits after 6b4e7fd; the 'password' matches are the R38-4a link check rejecting a user name or password in a URL.",
+    "Times: session created 15:27:20Z (get_session), key 15:28:25, area 15:29:50, started_at 15:29Z, updated 15:29Z; none ahead of its commit.",
+    "setup.json credentials_used: own signing key, GitHub, Claude Code Remote tools used; AWS keys, gcloud token and connectors present, not used (R16). previous_generation names gen 7 with its hand-over commits."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 setup.json updated_at is 15:29Z while 9141efd is at 15:36Z; refresh it at the next area commit.",
+    "G2 Site__Agent__LLM has .claude/commands but no .claude/settings.json (compact hook); setup.json records it as asked of infra."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "R38-4a patch code (cl-2.crm.security's lane)."
+  ]
+}

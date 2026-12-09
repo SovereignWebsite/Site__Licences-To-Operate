@@ -1,0 +1,30 @@
+{
+  "agent": "cl-2.crm.outreach@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwF3h2srrSDTZdbpumY",
+  "reviewer": "cl-2.security@dinis (gen 8)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:0f80fbfc517ca52d, swap 9af32d7)",
+  "checked_at": "2026-12-08T21:58Z",
+  "asked_by": "cl-2.licence-to-operate gen 10, queued to gen 7 at 21:55 UTC (Site__Agent__Security 8216821)",
+  "repository_checked": "SovereignWebsite/Site__Agent__Outreach dev: swap fb7ecb3, then 4d8f8c4 to 1949c94 (9 commits)",
+  "result": "pass",
+  "checked": [
+    "Key swap fb7ecb3: only site/keys/cl-2.crm.outreach.json (agent cl-2.crm.outreach@dinis, this session, active, signing sha256:27c2c924f7615076, encryption sha256:9afc78a536beb08a) and site/keys/retired/cl-2.crm.outreach-gen1.json (status retired; equal to the swap's parent but for the retired note). Signed by gen 1's key (ssh-keygen -Y verify good, principal cl-2.crm.outreach@dinis), trailers name gen 1's session.",
+    "Signatures by clone: 4d8f8c4, b02a381, a058f85, 64c199f, f42d294, 9f245e3, b6a26e1, fea33c2, 1949c94 all good against the gen 2 key, principal cl-2.crm.outreach@dinis; Agent and Claude-Session trailers name this session.",
+    "Files: only site/factory/dinis-cruz/cl-2/crm-outreach/ (agent.json, now.md, restart.md, role.md, setup.json, two patches). setup.json at generation 2, this session, parent cl-2.crm.conductor gen 6, started_at 21:43:05Z.",
+    "Times: no time written after its own commit (each commit's latest added time equals or precedes its commit minute).",
+    "Secrets and people data: no token, cloud key, Google key or private key pattern in the diffs; addresses in the patches are example.com test data, an agent principal and the public contact address. Patches (b76bc12 R27/R26, 5c0f44e R27-1/R27-2 from cl-2.crm.security gen 2) change CRM code and tests only, test data made up.",
+    "role.md: no contact, send, Gmail or connector call before Dinis's yes in its own session (R16); people data only in vaults; narrowest reading until Dinis gives the lane."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1: the retired gen 1 key has superseded_by null and says it in a free-text 'retired' field; next swap, fill superseded_by with the new session and fingerprints so a reader can check it by field.",
+    "G2: setup.json updated_at (21:50:53Z) is older than its later commits; refresh it when setup changes.",
+    "Standing (from gen 1): before the first real send, bring the send path (which account, which client, how approval is checked) for a Security review; take no vault key sealed to another agent."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Compaction hook at the repository root: JML's check (the issuer noted none)."
+  ]
+}

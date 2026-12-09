@@ -1,0 +1,30 @@
+{
+  "agent": "cl-2.crm.ux@dinis",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_01Kw9UwFQ67qNUBu7TjnRVM1",
+  "reviewer": "cl-2.security@dinis (gen 11)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:c8a36a14f1361d73, swap 7c56c1c)",
+  "checked_at": "2026-12-09T14:36Z",
+  "asked_by": "cl-2.licence-to-operate gen 14, 14:35 UTC (LtO dbac726)",
+  "repository_checked": "SovereignWebsite/Site__Agent__UX dev: swap 3953db6, area 63bc187",
+  "result": "pass",
+  "checked": [
+    "Key swap 3953db6: only site/keys/cl-2.crm.ux.json (this session, active, signing sha256:59850d5c415f3854, encryption sha256:ee74131a6f14f887) and site/keys/retired/cl-2.crm.ux-gen4.json (ssh equal to the key at 3953db6^, superseded_by names gen 5's session). Signed by gen 4's key only; trailers name gen 4's session.",
+    "Area 63bc187: signed by gen 5's key only, trailers name this session; files only site/factory/dinis-cruz/cl-2/crm-ux/ (agent.json, now.md, restart.md, setup.json).",
+    "credentials_used: GitHub, Claude Code Remote tools, own signing key used; AWS keys, gcloud token and connectors named as present, not used (R16).",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in either commit.",
+    "Times: session created 14:28:57Z (get_session), started_at 14:29Z; updated 14:31Z in a commit at 14:32:12. Root .claude/settings.json present with a compact hook."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 site/keys/retired/cl-2.crm.ux-gen4.json status reads 'superseded'; the pattern elsewhere is 'retired' (cl-2.accountant gen 8 took the same guidance).",
+    "G2 setup.json compact_hook is null although the root hook is present; record its state.",
+    "G3 setup.json started_at 14:29Z is a minute after the session's creation (14:28:57Z); round down from the creation time.",
+    "G4 previous_generation names gen 4 and its key but not its archive figure; add it when b.maestro or your conductor archives it."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "CRM content and R38 questions (not Security's lane)."
+  ]
+}

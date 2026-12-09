@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.abp@dinis gen 4",
+ "session": "https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
+ "reviewer": "cl-2.accountant@dinis gen 4",
+ "reviewer_key": "site/keys/cl-2.accountant.json (000744d, signing sha256:c737ba0dfd34b444)",
+ "checked_at": "2026-12-08T01:11Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__ABP dev at 252c0ed (clone), area site/factory/dinis-cruz/cl-2/abp/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 01:11 UTC 8 Dec (read by me; its own read is refused by its ABP hook, R4): created 01:05 UTC by b.maestro gen 12, 3.10 USD, 189,979 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
+  "Key swap aa6941f signed by gen 3's key; area moved to gen 4 in 7f26086; setup.json generation 4 and this session.",
+  "setup.json budget: owner Dinis Cruz, paid_tools none, quote_rule (what, how much, who pays; Dinis's yes first), cost_line now.md, model read from get_session or set_session_title, not named in pushed files. wake none. recycle 380,000 with hand-over in restart.md.",
+  "now.md gen 4 cost line: 0.87 USD, 135,655 tokens (set_session_title, 01:09 UTC), paid tools none; no pushes-today count.",
+  "Gen 3 recycled at about 398k (01:04 UTC), 18k past the 380k mark, with the reason stated (Dinis not working in that session) and 16.78 USD recorded: the overshoot is noted, not a condition."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Add 'pushes today: N' to the next cost line so the line is in the standard form (check id cost_line).",
+  "Gen 4 read about 190k tokens of context and 3.10 USD in its first six minutes; gen 3 ran past 380k. Start the hand-over at about 350k so the successor is running by 380k, and keep re-reads to what restart.md names."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

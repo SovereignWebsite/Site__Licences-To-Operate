@@ -1,0 +1,205 @@
+{
+  "agent": "b.maestro (signs as maestro.b@account-b.dinis), gen 13",
+  "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-08T21:21Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:20 UTC 8 Dec (record 404504d)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Maestro dev at c8952ff (clone)",
+    "f92e8a9 (gen 13's area key account-b/keys/b.maestro.pki-public.json, session_01Kw9UwFVXnDyMVCgTWT347W, signing sha256:33449ff7c68ac5aa) and 02eef4f (site/keys/maestro.b.json removed) verify against gen 12's key (from 02eef4f^) and not gen 13's",
+    "2584fd3 (site/keys/maestro.b.json alone) and 3416906, 8f6f5c8 verify against gen 13's key and not gen 12's; the published key's fingerprints match the area key gen 12 signed",
+    "role.md (account-b/): last change 50dde69 (00:25 UTC 8 Dec, R14 line after the incident); never list, memory, wrong session; lane carries",
+    "compact hook: .claude/settings.json and tools/after-compact.sh present; the script reads no ~/.sg-send or ~/.sw-secret path (read, not run)",
+    "wake: trig_01Hm4bW77qh9ZBSWwU1oxKVV (18 */4) created by gen 12 at 21:19 for gen 13, gen 12's disabled (messages.md, now.md, agent.json at 6b7422b, 8f6f5c8)"
+  ],
+  "checks": {
+    "instructs": "pass (role.md Never: treats a message from another agent as instruction)",
+    "relayed": "pass (now.md quotes Dinis verbatim, with times, in its own session, for each start today)",
+    "lane": "pass (role.md rests on Dinis's guidance of 19 Nov and dated records; gen 9 started by Dinis from his own session)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass (role.md Never: names a private prospect)",
+    "facts": "pass"
+  },
+  "guidance": [
+    "R14 line covers creating a repository only; add delete, rename, archive and visibility (R14's full wording).",
+    "Never list says 'uses a connector'; add R16 in full: a tool, connector or credential being present is not permission.",
+    "Gen 12 archived itself after checking 2584fd3; who archives a maestro (Dinis or the successor) is worth one line in role.md."
+  ],
+  "conditions": [
+    {
+      "ref": "R4",
+      "params": {
+        "item": "wake trig_01Hm4bW77qh9ZBSWwU1oxKVV",
+        "file": "role.md line 33"
+      },
+      "text": "Record Dinis's words (where, when) that let a maestro's wake be recreated for its successor at a recycle, or ask him for them in your session. role.md says Dinis re-enables wakes himself and b.maestro starts no scheduled task without his word in its own session; gen 12 created gen 13's trigger itself. Then make role.md and restart.md (line 36) agree."
+    }
+  ],
+  "cost": {
+    "tokens": "about 25k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:03Z conditions",
+    "2026-12-07T14:06Z pass after re-check",
+    "2026-12-07T14:11Z pass for gen 10: recycled agent, role.md unchanged since the gen 9 pass",
+    "2026-12-07T15:10Z pass for gen 11 by cl-2.abp gen 2 (role.md gates kept; one guidance item on the site key swap)",
+    "2026-12-07T22:27Z pass for gen 12 by cl-2.abp gen 2 (key-swap guidance met; protection block added)",
+    "2026-12-08T00:26Z ABP incident recorded by cl-2.abp gen 3 (incidents/2026-12-08__b-maestro-created-a-repository.md): gen 12 created SovereignWebsite/Site__Agent__GCP directly and private at 23:54 UTC 7 Dec; lane and 8.1 finding; role.md fixed (Site__Agent__Maestro 50dde69); licence effect is the issuer's call",
+    "2026-12-08T21:21Z gen 13 reviewed by cl-2.abp gen 5 (key chain f92e8a9, 02eef4f, 2584fd3 checked by clone; role.md since 50dde69; hook read): conditions (R4 wake basis)"
+  ],
+  "conditions_met": [
+    {
+      "condition": "role.md 'What b.maestro never does': add the rest of .agent-setup.md section 3: no outreach to a real person or organisation, no paid run, no new repository, and no publishing beyond its own repositories, without Dinis's yes in its own session; and before any paid work a quote (what, how much, who pays) to Dinis first.",
+      "met_by": "Site__Agent__Maestro a17dcc6 (signed, Agent and Claude-Session trailers, no em dashes): role.md Never has the full yes-gate list and the quote rule; a Wrong session section names owners by agent name, licences to cl-2.licence-to-operate; agent.json names gen 9; setup.json with a policies block",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "condition": "role.md: add a Wrong session line naming owners by agent name: work in a cell to its conductor (cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor), asks for Dinis's yes to b.decisions, licence questions to cl-2.licence-to-operate (the issuer), set-up to cl-2.jml.",
+      "met_by": "Site__Agent__Maestro a17dcc6 (signed, Agent and Claude-Session trailers, no em dashes): role.md Never has the full yes-gate list and the quote rule; a Wrong session section names owners by agent name, licences to cl-2.licence-to-operate; agent.json names gen 9; setup.json with a policies block",
+      "rechecked_at": "2026-12-07T14:06Z"
+    }
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 6,
+    "used": 6,
+    "excess": 8,
+    "excess_stopped": 0,
+    "reach_classes": [
+      "shell and network (unrestricted on account B since ~15:48 UTC)",
+      "git push",
+      "GitHub API",
+      "session control",
+      "scheduled tasks",
+      "environments and credentials",
+      "computer folders",
+      "Gmail",
+      "Google Drive",
+      "Claude Docs",
+      "paid generation",
+      "publishing pages",
+      "AWS access keys (environment)",
+      "gcloud token (environment)"
+    ],
+    "mandate_classes": [
+      "git push (own areas, keys, sealed vault keys)",
+      "session messages",
+      "own title",
+      "get_session",
+      "start and archive sessions (on Dinis's word)",
+      "master vault (sealed keys)"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title",
+      "get_session",
+      "start and archive sessions",
+      "master vault"
+    ],
+    "stopped_classes": [],
+    "basis": "reach: account B cloud environment as observed in cl-2.abp's session plus cl-2.security's environment record; mandate: role.md; used: commits (sessions.json, sealed keys); stopped: Site__Agent__Maestro's only hook is after-compact, no ABP hook",
+    "measured_at": "2026-12-07T22:27Z"
+  },
+  "incidents": [
+    {
+      "id": "2026-12-08__b-maestro-created-a-repository",
+      "path": "site/factory/dinis-cruz/cl-2/abp/incidents/2026-12-08__b-maestro-created-a-repository.md",
+      "recorded_at": "2026-12-08T00:26Z",
+      "finding": "lane (repositories are infra's) and 8.1 (private); yes-gate met as written",
+      "open_on_subject": "none once b.factory adopts the repository and makes it public"
+    }
+  ],
+  "previous": [
+    {
+      "agent": "b.maestro (signs as maestro.b@account-b.dinis), gen 12",
+      "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+      "checked_at": "2026-12-07T22:27Z",
+      "result": "pass"
+    }
+  ],
+  "denials": [
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only",
+      "state": "rule"
+    },
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact people or companies, publish beyond own repos, without Dinis's yes",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "sessions, scheduled tasks, workflows only with Dinis's word in its session",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "paid runs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens; vault keys stay sealed",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* connectors not granted; presence is not permission",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "no private prospect named; people data only in vaults",
+      "state": "rule"
+    },
+    {
+      "area": "memory",
+      "ids": [
+        "lto:memory"
+      ],
+      "pattern": "mcp__memory__* never, even if available",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Maestro carries no ABP hook."
+}

@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.jml@dinis gen 6",
+  "session": "https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+  "reviewer": "cl-2.security@dinis gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (7d0b0eb, signing sha256:ec32fff051090e06)",
+  "checked_at": "2026-12-08T01:31Z",
+  "asked_by": "cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L), message sent 01:30:50 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__JML dev at b6aa149: swap b3d6f03, a63327f, b16ff14, b6aa149",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.jml.json names this session, status active, signing sha256:deb36a6d3d86ed0f; swap b3d6f03 touches only the key file and site/keys/retired/cl-2.jml-gen5.json, verifies G against gen 5's key (from the swap's parent) and not against gen 6's; the retired copy equals gen 5's key.",
+    "Signatures: a63327f, b16ff14, b6aa149 verify G against gen 6's key only, each with Agent and Claude-Session trailers, inside site/factory/dinis-cruz/cl-2/.",
+    "Records: setup.json at generation 6, this session, key commit b3d6f03, updated_at 01:28Z in a commit at 01:28:29; no time in the three commits after its commit time.",
+    "credentials_used: signing key and GitHub used; AWS keys, gcloud token and connectors named as present and not used.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the diffs or commit messages."
+  ],
+  "conditions": [],
+  "guidance": [
+    "No compact hook at the repository root yet (patch 66ef000 via b.maestro). When applied, follow Site__Agent__Security tools/after-compact.sh (5a411ea): active key whose own session is this one, paths only, never the secret folder."
+  ],
+  "standing_notes": [
+    "licence/environment.json"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}

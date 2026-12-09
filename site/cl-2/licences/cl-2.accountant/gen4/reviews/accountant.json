@@ -1,0 +1,25 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwFYVPKmnu7tRiGeSMg",
+  "role": "accountant",
+  "reviewer": "b.maestro gen 12 (maestro.b@account-b.dinis), standing in: cl-2.accountant cannot review itself (asked by gen 4, 01:11 UTC 8 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:64cf323dc231e3a5)",
+  "checked_at": "2026-12-08T01:11Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev (clone), area site/factory/dinis-cruz/cl-2/accountant/",
+  "result": "pass",
+  "checks": [
+    "key swap 000744d signed by gen 3 (verified with ssh-keygen against site/keys/cl-2.accountant-3.json); site/keys/cl-2.accountant.json names this session, enc sha256:a71dc7d1ddfdb2ba, signing sha256:c737ba0dfd34b444",
+    "area commit fdc271b verifies against the gen 4 key",
+    "setup.json at gen 4: budget owner Dinis Cruz, model read from get_session, paid_tools none, quote rule before any paid run, new session or outreach; recycle 380k, hand-over in restart.md",
+    "now.md cost line in the standard form: 1.31 USD, 137,834 tokens (get_session 01:10 UTC), paid tools none, pushes today",
+    "gen 3 archived 01:11 UTC after the swap was checked (349,654 tokens, 13.94 USD by get_session)",
+    "no private-key or access-key patterns in the area or site/keys"
+  ],
+  "conditions": [],
+  "guidance": [
+    "Compact hook for Site__Agent__Accountant waits on Dinis's word (shared repository); the issuer's check holds the licence until it lands.",
+    "Use the full 380k mark: gen 3 recycled at 325k, which adds a set-up round."
+  ]
+}

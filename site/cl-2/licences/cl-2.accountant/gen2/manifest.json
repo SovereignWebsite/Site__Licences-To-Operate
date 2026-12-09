@@ -1,0 +1,44 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.accountant/gen2",
+  "agent": "cl-2.accountant",
+  "generation": "gen2",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/abp.json",
+      "sha256": "c0bf079ece3c5b93b918c91bb8c89c18eaf624f81d5be90274c65c17af3493fe",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "db3f25e419bad05568350ea3a6fbf08d5d1bc6a7",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.accountant/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:a4563ec1db6bd6b3), verified with ssh-keygen",
+      "copied_at": "2026-12-07T15:02Z"
+    },
+    {
+      "path": "reviews/superseded/jml-42f01ea.json",
+      "sha256": "0101266daa7850c14f1cf6c1cc8b0038e8176f6d70fb248106af3ab0de407b19",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "42f01ea38183398257beb73378f1c28e4bd6493e",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.accountant/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:40f7610749326a38), verified with ssh-keygen",
+      "copied_at": "2026-12-07T15:04Z"
+    },
+    {
+      "path": "reviews/superseded/jml-42f01ea.json",
+      "sha256": "0101266daa7850c14f1cf6c1cc8b0038e8176f6d70fb248106af3ab0de407b19",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "42f01ea38183398257beb73378f1c28e4bd6493e",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.accountant/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:40f7610749326a38), verified with ssh-keygen",
+      "copied_at": "2026-12-07T15:04Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "3ca88ea7b0c49cbe44b9ca06419ce9623f6f13e2087ed92fb69f6372b780483b",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "89587465fb8a343b17e8ad6104345e66f2fc7345",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.accountant/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:40f7610749326a38), verified with ssh-keygen",
+      "copied_at": "2026-12-07T15:05Z"
+    }
+  ]
+}

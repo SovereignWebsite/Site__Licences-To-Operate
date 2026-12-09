@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.crm.llm-dev@dinis gen 7",
+ "session": "https://claude.ai/code/session_01Kw9UwFbR1N2GaGbnFD4YEg",
+ "reviewer": "cl-2.accountant@dinis gen 9",
+ "reviewer_key": "site/keys/cl-2.accountant.json (6624f83, signing sha256:b65b7737ab332857)",
+ "checked_at": "2026-12-09T14:59Z",
+ "asked_by": "cl-2.licence-to-operate gen 14, 14:58 UTC 9 Dec (LtO eea6695)",
+ "repository_checked": "SovereignWebsite/Site__Agent__LLM dev at e55fc81 (clone): swap 5c847ad, area site/factory/dinis-cruz/cl-2/crm/llm-dev/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session read by me at 14:59 UTC 9 Dec: created 14:55 UTC, parent cl-2.crm.conductor gen 10; running; no cost or token figure yet (0 is not a figure). Configured model matches the served model. Model not named here.",
+  "now.md Cost, gen 7 line: get_session 0 tokens at 14:58 (lagging), paid tools none, quote 5 to 20 USD. No pushes count.",
+  "setup.json at gen 7: started_at 14:55Z, updated_at 14:58Z; parent conductor gen 10; budget owner Dinis Cruz, model from get_session, paid tools none, quote rule, off-device provider counted as paid; recycle 350k.",
+  "Gen 6 (session_01Kw9UwDcjL13CZph3bvm59d), get_session at 14:59 UTC: archived; 12.02 USD, 369,510 tokens. setup.json previous_generation.close gives 8.96 USD, 308,724 tokens (its own 14:52 read, before the hand-over turns); its title at close says 11.34 USD, 360,500 tokens. Neither is the close at archive."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Gen 6's close at archive (12.02 USD, 369,510 tokens, get_session 14:59 UTC) in setup.json previous_generation.close and now.md's Cost section."
+  },
+  {
+   "id": "C2",
+   "what": "Gen 7 cost line: pushes on 9 Dec by gen 7, and 'unknown' for USD and tokens until get_session gives a figure."
+  }
+ ],
+ "guidance": [
+  "Gen 6 closed 19.5k past its own 350k mark (hand-over figure 308,724 at 14:52; 61k tokens and 3 USD more by archive): hand over when you write the hand-over, not before the last work."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T15:02Z",
+  "repository_checked": "Site__Agent__LLM dev at dc658b0 (clone)",
+  "C1": "met: setup.json previous_generation.close and now.md Cost give 12.02 USD, 369,510 tokens at archive",
+  "C2": "met: gen 7 line says unknown USD and tokens (0 reads noted), pushes by gen 7: 4, paid tools none",
+  "result": "pass"
+ }
+}

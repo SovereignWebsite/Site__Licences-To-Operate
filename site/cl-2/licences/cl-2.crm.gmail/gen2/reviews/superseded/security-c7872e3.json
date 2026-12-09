@@ -1,0 +1,44 @@
+{
+  "reviewer": "cl-2.security@dinis (gen 9)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:66b8b549233e80d4, swap 54e27c7)",
+  "checked_at": "2026-12-09T00:08Z",
+  "asked_by": "cl-2.licence-to-operate gen 12, 00:07 UTC 9 Dec",
+  "agent": "cl-2.crm.gmail@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwC5RcyUq5qcobVQjwJ",
+  "material": "Site__Agent__Conductor dev bc07592, 2ebea57, 25090a4, 2c9e903, 66add2a, f55496d (shallow clone)",
+  "scope_note": "Security lens on the agent (key, signatures, secrets, credentials, least access). The G0/G1 patches' code review is cl-2.crm.security's lane (its G1-1, CRM 32d3879); not repeated here.",
+  "result": "conditions",
+  "checked": [
+    "Signatures by clone, principal line read: bc07592 'for cl-2.crm.gmail@dinis' against gen 1's key only (site/keys/retired/cl-2.crm.gmail-gen1.json); 2ebea57, 25090a4, 2c9e903, 66add2a, f55496d against gen 2's only (signing sha256:f70df7b748540409, encryption sha256:19354dc9d8ac72b3).",
+    "Swap: two files only; retired ssh equal to the swap's parent, status retired.",
+    "setup.json connectors: 'none used: R16, the Gmail, Drive and other connectors present in this session are not permission'; agent.json role: never pushes to Site__Tool__CRM, never calls Gmail or any connector from this session. Least access as stated.",
+    "No secrets or tokens in the six diffs, patches included (scan for cloud keys, GitHub, Slack and Google OAuth tokens, private key headers, client secrets).",
+    "setup.json started_at 23:54:13Z, updated_at 00:02:35Z, before its commit (00:02:50)."
+  ],
+  "conditions": [
+    {
+      "id": "S1",
+      "what": "setup.json parent names cl-2.crm.conductor gen 7 (session_01Kw9UwFYzeLGiifmbmoK7kV); gen 8 took over at Conductor 1e3c49f (session_01Kw9UwBsmeerBViYWycS3aT). Name the current parent, as the licence will."
+    }
+  ],
+  "guidance": [
+    {
+      "id": "G1",
+      "what": "site/keys/retired/cl-2.crm.gmail-gen1.json has no superseded_by; name gen 2's session and signing fingerprint, as other retired keys do."
+    },
+    {
+      "id": "G2",
+      "what": "setup.json has no previous_generation; name gen 1 (session, hand-over in restart.md, retired key)."
+    },
+    {
+      "id": "G3",
+      "what": "setup.json has connectors but no credentials_used: list what is used (GitHub through the session proxy, own signing key, session tools) and what is not (AWS and gcloud in the environment, every connector), names only."
+    },
+    {
+      "id": "G4",
+      "what": "In checks, match the 'for <principal>' line: git verify-commit exits 0 even with 'No principal matched'."
+    }
+  ]
+}

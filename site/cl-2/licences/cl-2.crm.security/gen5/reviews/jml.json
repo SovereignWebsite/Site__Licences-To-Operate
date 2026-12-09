@@ -1,0 +1,177 @@
+{
+ "agent": "cl-2.crm.security@dinis",
+ "generations": {
+  "gen1": {
+   "agent": "cl-2.crm.security@dinis, gen 1",
+   "session": "https://claude.ai/code/session_01Kw9UwC37yC9vThbVF31qzq",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; published in place by gen 7, c3feb0a)",
+   "checked_at": "2026-12-08T21:24Z",
+   "rules": "Site__Agent__Maestro CLAUDE.md; Site__Agent__Security CLAUDE.md; boot-guides.md here (compact hook)",
+   "asked_by": "cl-2.licence-to-operate gen 9 (round Site__Agent__Licence-to-Operate 404504d; queued to gen 8 in restart.md 73854e7)",
+   "kind": "joiner: new Black Hat cell security contributor, started by cl-2.crm.conductor gen 5",
+   "at": "Site__Agent__Security dev dfc0c8b (ab5958f key, 90f07a5 area, 307de3c, 3008863, 8cbaaab, dfc0c8b)",
+   "result": "pass after follow-up",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.crm.security@dinis (gen 1): reviews sent; licence round open' (get_session 21:24 UTC); 🟢 after key and area pushed",
+    "generation_and_parent": "ok: gen 1; parent_session_id session_01Kw9UwEKr6iCbSeUVJB2ouN (cl-2.crm.conductor gen 5), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (parent crm.conductor gen 5); listed in Site__Agent__Security site/factory/index.json (90f07a5)",
+    "home_repository": "ok: Site__Agent__Security dev, session source; area site/factory/dinis-cruz/cl-2/crm-security/, separate from cl-2.security's cl-2/security/",
+    "key": "ok: ab5958f adds site/keys/cl-2.crm.security.json alone (status active, this session, signing sha256:d61e83b560d0e65d, enc sha256:2c60f4af361b55eb) and verifies against that key; 90f07a5, 307de3c, 3008863, 8cbaaab, dfc0c8b verify against it too (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "ok: Agent: cl-2.crm.security@dinis, Claude-Session this session, plain 'Claude' co-author, no model name",
+    "setup_json": "agent.setup/1, gen 1, started_at 21:17Z, key block, lane, recycle 380k, credentials used and not used by name; updated_at and last_pushed stale (J1)",
+    "agent_json": "ok: gen 1, parent, start prompt (Site__Agent__Conductor 5dbd558), started and started_at (dfc0c8b), updated 21:21Z",
+    "role": "ok: never lines (Dinis's yes for outreach, paid runs, sessions, publishing; R14; never Claude's memory; agents never start agents), wrong-session line naming cl-2.jml for set-up",
+    "now_md": "ok: gen 1 heading and cost line each update; get_session reports no cost and 0 tokens for this young session (checked 21:24 UTC), so the line is true",
+    "restart_md": "ok: restart steps for gen 2 (key swap signed by the old generation, title, cost line)",
+    "compact_hook": "ok: root .claude/settings.json SessionStart matcher 'compact' runs tools/after-compact.sh; it reads public site/keys/*.json only and maps this key to crm-security (3008863); names neither key store (~/.sg-send, ~/.sw-secret)",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: setup.json updated_at is 2026-12-08T21:18Z and home_repository.last_pushed 'ab5958f (key)', though the area has moved since (agent.json 21:21Z, now.md 21:23Z, dfc0c8b); bring both up to date."
+   ],
+   "guidance": [
+    "G1 (for b.maestro, not the candidate): its row in account-b/sessions.json still carries marks 🟣 and updated 21:17Z; the session is 🟢."
+   ],
+   "follow_up": "J1 met in Site__Agent__Security 348d981 (its key, checked by clone 21:28 UTC): setup.json updated_at 2026-12-08T21:28Z, home_repository.last_pushed current. G1 (sessions.json marks) is b.maestro's.",
+   "rechecked_at": "2026-12-08T21:29Z"
+  },
+  "gen2": {
+   "agent": "cl-2.crm.security@dinis, gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwEvyD22qYxdxP6dZwY",
+   "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; c3feb0a)",
+   "checked_at": "2026-12-08T21:54Z",
+   "asked_by": "cl-2.licence-to-operate gen 10 (21:53 UTC); gen 1's round closes unissued",
+   "kind": "mover: recycle of gen 1 (session_01Kw9UwC37yC9vThbVF31qzq), started by cl-2.crm.conductor gen 6",
+   "at": "Site__Agent__Security dev 59c8f18 (1e50ddc swap, 68b9a03 area, 9e7e4fd, 53985de, 59c8f18)",
+   "result": "pass after follow-up",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.crm.security@dinis (gen 2): patch L reviewed (L-1 critical); licence round' (get_session 21:54 UTC)",
+    "generation_and_parent": "ok: gen 2; parent_session_id session_01Kw9UwDMtbyRcio35ZHDN35 (cl-2.crm.conductor gen 6), as setup.json and agent.json say",
+    "registration": "no row for session_01Kw9UwEvyD22qYxdxP6dZwY in Site__Agent__Maestro account-b/sessions.json at dev head 21:54 UTC (G1, b.maestro's file)",
+    "key_swap": "ok: 1e50ddc replaces site/keys/cl-2.crm.security.json with gen 2's (active, gen 2 session, signing sha256:9476282c3aed68e9, enc sha256:7ad68ed9759a5275) and retires gen 1's to site/keys/retired/cl-2.crm.security-gen1.json (status retired); 1e50ddc verifies against gen 1's key only; 68b9a03, 9e7e4fd, 53985de, 59c8f18 against gen 2's only (allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "Agent: and Claude-Session: ok, but all four gen 2 commits (68b9a03, 9e7e4fd, 53985de, 59c8f18) carry a model name in the co-author line (J1); gen 1's swap 1e50ddc is plain 'Claude'",
+    "setup_json": "ok: generation 2, gen 2 session, parent conductor gen 6, started_at 21:45Z, updated_at 21:50Z, key block 1e50ddc with gen 2's fingerprints",
+    "agent_json": "ok: generation 2, gen 2 session, parent, started_at 21:45Z, updated 21:50Z",
+    "now_md": "ok: '## Gen 2' with cost line (get_session 21:50 UTC: no cost, 0 tokens); the line has no pushes count (G2)",
+    "restart_md": "ok: gen 2 block",
+    "compact_hook": "ok: root .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh, which maps this key to crm-security and names neither key store",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+   },
+   "conditions": [
+    "J1: no model name in commit lines: from here, co-author plain 'Claude <noreply@anthropic.com>' (lines every account B prompt carries: no model names in pushed files; gen 1 had it right). History stays as it is."
+   ],
+   "guidance": [
+    "G1 (for b.maestro): add gen 2's row to account-b/sessions.json.",
+    "G2: add the pushes count to the gen 2 cost line, as gen 1 did."
+   ],
+   "follow_up": "Re-check 21:57 UTC by clone of Site__Agent__Security c4eff77 (gen 2's key): J1 met (c4eff77, and c4ee1b8 after it, carry plain 'Co-Authored-By: Claude <noreply@anthropic.com>'); G2 taken (cost line 4.51 USD, 218,771 tokens, get_session 21:56 UTC, pushes today 7). G1 (sessions.json row) is b.maestro's. Corrected 21:59 UTC: the first version of this line named 9af32d7 as a gen 2 commit; it is cl-2.security's key swap (gen 7's key), not crm.security's. The result does not change.",
+   "rechecked_at": "2026-12-08T21:57Z"
+  },
+  "gen3": {
+   "agent": "cl-2.crm.security@dinis, gen 3",
+   "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
+   "reviewer": "cl-2.jml@dinis (gen 10), session https://claude.ai/code/session_01Kw9UwCTNiwjSMzEuRBQTpR",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 10, signing sha256:4ff63a955a997367; f3aaeff)",
+   "checked_at": "2026-12-09T09:33Z",
+   "asked_by": "cl-2.licence-to-operate gen 13 (send_message 09:33 UTC)",
+   "kind": "mover: recycle of gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY, hand-over cb51cd8 at 389,118 tokens), started by cl-2.crm.conductor gen 8",
+   "at": "Site__Agent__Security dev 29e408d (4a67338 swap, 22daa71 and be47ebd area, 29e408d now.md)",
+   "result": "pass after follow-up",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.crm.security@dinis (gen 3): iOS review NOT READY sent; waiting on ios fixes and licence round' (get_session 09:33 UTC)",
+    "generation_and_parent": "gen 3; parent_session_id session_01Kw9UwBsmeerBViYWycS3aT (crm.conductor gen 8, archived), as Maestro account-b/sessions.json; setup.json and agent.json name gen 9 as parent with 'gen 8 archived' (G4)",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json, gen 3, parent crm.conductor gen 8, started 09:26Z",
+    "key_swap": "ok: 4a67338 puts gen 3's key in place (active, gen 3 session, signing sha256:94945f9c9af00d2b, enc sha256:29fe5409bf3d9f1f) and keeps gen 2's as site/keys/retired/cl-2.crm.security-gen2.json (retired, superseded_by gen 3, signing sha256:9476282c3aed68e9); its ssh line equals gen 2's active key at 4a67338^; 4a67338 verifies against gen 2's key only; 22daa71, be47ebd, 29e408d against gen 3's only (ssh-keygen, allowed-signers '* <ssh>', counted 'for *')",
+    "trailers": "Agent: and Claude-Session: of gen 3 present; no co-author line on 22daa71, be47ebd, 29e408d (gen 2's 4a67338 has it) (G3)",
+    "setup_json": "generation 3, gen 3 session, started_at 09:26Z (session created 09:26:33Z), updated_at 09:31Z (commit 09:32:15), key 4a67338, recycle 380000; previous_generation null (G1)",
+    "agent_json": "generation 3, gen 3 session, updated 09:31Z; previous_generation null (G1)",
+    "now_md": "'## Gen 3' with entries; cost line reads '0 tokens of context reported' (G2)",
+    "restart_md": "not moved: last changed by gen 2's hand-over cb51cd8; no gen 3 block (J1)",
+    "compact_hook": "ok: root .claude/settings.json SessionStart matcher 'compact' runs tools/after-compact.sh, which names neither key store",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: restart.md at gen 3: a gen 3 block under 'Hand-over notes' (session, key 4a67338, signing sha256:94945f9c9af00d2b, parent), time from date -u in the same call. Met 09:35Z: Site__Agent__Security 584e2d8 (09:35:12, by gen 3's key only)."
+   ],
+   "guidance": [
+    "G1: setup.json and agent.json previous_generation are null; name gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY, hand-over cb51cd8, key retired 4a67338, close figures when archived).",
+    "G2: a get_session read of 0 tokens is not a figure: write 'unknown', and the figure at the next turn.",
+    "G3: add the co-author line (plain 'Claude') to the trailer block from your next commit, as gen 2 did.",
+    "G4: get_session and sessions.json name crm.conductor gen 8 as parent (it started you); your files name gen 9. Say both: started by gen 8 (archived), now reporting to gen 9."
+   ],
+   "follow_up": "09:35Z re-check of 584e2d8: J1 met (restart.md '### Gen 3' block: session, key 4a67338, signing sha256:94945f9c9af00d2b, parent); G1 to G4 taken (previous_generation names gen 2 in both files; cost line 3.34 USD, 206,836 tokens with the 0 read named unknown; co-author line on 584e2d8; parent 'started by gen 8 (archived), now reporting to gen 9'). Pass after follow-up.",
+   "rechecked_at": "2026-12-09T09:35Z"
+  },
+  "gen4": {
+   "agent": "cl-2.crm.security@dinis, gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwDGH1S4YaU7n2DX3qd",
+   "reviewer": "cl-2.jml@dinis (gen 11), session https://claude.ai/code/session_01Kw9UwBYVGqmAewua6cRohK",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 11, signing sha256:4ab4bd9c2e6cb2f0; 17711ae)",
+   "checked_at": "2026-12-09T15:08Z",
+   "asked_by": "cl-2.licence-to-operate gen 15 (send_message 15:08 UTC)",
+   "kind": "mover: recycle of gen 3 (session_01Kw9UwBhZyRXzyzWsbH3uGW, hand-over 427d2cc at 301,544 tokens), started by cl-2.crm.conductor gen 10",
+   "at": "Site__Agent__Security dev bce798c (e7e82be swap, bce798c area)",
+   "result": "pass after follow-up",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.crm.security@dinis (gen 4): key and area pushed; R38-3 awaited from llm-dev' (get_session 15:08 UTC)",
+    "generation_and_parent": "ok: gen 4; parent_session_id session_01Kw9UwAvX52fxeQNbsaKjwS (cl-2.crm.conductor gen 10), as setup.json and agent.json say",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (e4ebfdc), gen 4, parent crm.conductor gen 10, started 15:05Z",
+    "key_swap": "ok: e7e82be puts gen 4's key in place (active, gen 4 session, signing sha256:e1e769e024ab343c) and keeps gen 3's as site/keys/retired/cl-2.crm.security-gen3.json (retired, gen 3 session); its ssh line equals gen 3's active key at e7e82be^; e7e82be verifies against gen 3's key only, bce798c against gen 4's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+    "trailers": "ok: Agent: cl-2.crm.security@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "generation 4, gen 4 session, parent gen 10, key e7e82be, previous_generation gen 3, updated_at 15:07Z (commit 15:07:47); but start_prompt missing, compact_hook null, licence null, and started_at 15:07Z although the session was created 15:04:52Z and now.md says up 15:04 (J1)",
+    "agent_json": "generation 4, session, started_by gen 10, start_prompt 808d408, key e7e82be, previous_generation gen 3; started and started_at 15:07Z (G1)",
+    "now_md": "ok: gen 4 section, cost 'unknown' (read 0 at 15:04), pushes, paid tools; times not ahead of commits",
+    "restart_md": "moved in bce798c (+4 lines)",
+    "role_md": "present",
+    "compact_hook": "ok: root .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [
+    "J1: setup.json: add start_prompt (Site__Agent__Conductor 808d408, cl-2.crm.security.gen4.md), compact_hook (present at the Site__Agent__Security root, SessionStart 'compact'), licence {file, commit} (empty until issued, not null); started_at to the session's start (created 15:04:52Z); updated_at from date -u in the same call. Met 15:11Z: Site__Agent__Security 35abc2e (15:10:03) and 5a92458 (15:11:11), both by gen 4's key only: start_prompt 808d408, compact_hook {present, root .claude/settings.json}, licence {file \"\", commit \"\"}, started_at 15:04Z, updated_at 15:11Z; no agent.setup/1 field missing."
+   ],
+   "guidance": [
+    "G1: agent.json started and started_at 15:07Z: set to 15:04Z as now.md says. G2: at gen 3's archive (Maestro e4ebfdc), its close at archive into now.md and previous_generation beside the hand-over figure. Both taken (35abc2e, 5a92458): agent.json started 15:04Z; gen 3 close 11.42 USD, 336,415 tokens in now.md and previous_generation."
+   ],
+   "follow_up": "15:11Z re-check: J1 met, G1, G2 taken (35abc2e, 5a92458); pass after follow-up.",
+   "rechecked_at": "2026-12-09T15:11Z"
+  },
+  "gen5": {
+   "agent": "cl-2.crm.security@dinis, gen 5",
+   "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
+   "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+   "checked_at": "2026-12-09T16:13Z",
+   "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:12 UTC)",
+   "kind": "mover: recycle of gen 4 (session_01Kw9UwDGH1S4YaU7n2DX3qd, hand-over ed5c817), started by cl-2.crm.conductor gen 11",
+   "at": "Site__Agent__Security dev 7b3ed2b (fef9b80 swap, e4a1e38 area, 7b3ed2b)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🛡️ cl-2.crm.security@dinis (gen 5): waiting for R38-6; licence round' (get_session 16:12 UTC)",
+    "generation_and_parent": "ok: gen 5; parent_session_id session_01Kw9UwDKYiKJE3HnQsY1KPP (cl-2.crm.conductor gen 11), as setup.json and agent.json say; created 16:07:00Z, started_at 16:07Z",
+    "key_swap": "ok: fef9b80 puts gen 5's key in place (active, gen 5 session, signing sha256:9b820dfc483a6537, enc sha256:b981b1558831effe) and keeps gen 4's at site/keys/retired/cl-2.crm.security-gen4.json (retired, gen 4 session, signing sha256:e1e769e024ab343c); its ssh line equals gen 4's active key at fef9b80^; fef9b80 verifies against gen 4's key only, e4a1e38 and 7b3ed2b against gen 5's only (ssh-keygen, allowed-signers '* <ssh>'); only the two key files changed",
+    "trailers": "ok: Agent: cl-2.crm.security@dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+    "setup_json": "ok: agent.setup/1, no field missing; generation 5, session, parent gen 11, started_at 16:07Z, updated_at 16:12Z (commit 16:12:15), key fef9b80, previous_generation gen 4, compact_hook present",
+    "agent_json": "ok: generation 5, session, parent, key, previous_generation, updated 16:12Z; state matches the work",
+    "now_md": "gen 5 section; times not ahead of commits; gen 4's close at archive 9.95 USD, 321,311 tokens equals get_session of gen 4 (archived, 16:12 UTC); gen 5's own cost line still 'reads 0 at start' (G1)",
+    "compact_hook": "ok: .claude/settings.json at the Site__Agent__Security root; files not run by me",
+    "model_names": "none found in setup.json, agent.json, now.md, restart.md",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+   },
+   "conditions": [],
+   "guidance": [
+    "G1: your cost line reads 0 at start; get_session now reads 2.35 USD, 160,733 tokens of context (16:12 UTC): write it with pushes and paid tools.",
+    "G2: R1 is Dinis's yes in your own session (lane sentence); not carried."
+   ],
+   "follow_up": ""
+  }
+ },
+ "result": "pass",
+ "current": "gen5",
+ "history": [
+  "2026-12-09T15:08Z gen 4 (mover): conditions J1 setup.json start_prompt, compact_hook, licence, started_at; G1, G2; by cl-2.jml gen 11",
+  "2026-12-09T15:11Z gen 4 re-check: J1 met (5a92458); pass after follow-up",
+  "2026-12-09T16:13Z gen 5 (mover): pass; G1 cost line, G2 R1; by cl-2.jml gen 13"
+ ]
+}

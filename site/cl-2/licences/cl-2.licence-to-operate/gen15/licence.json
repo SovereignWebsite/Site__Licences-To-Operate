@@ -1,0 +1,126 @@
+{
+ "agent": "cl-2.licence-to-operate@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao",
+ "generation": 15,
+ "account": "cl-2 (account B)",
+ "parent": "started by b.maestro gen 14 (session_01Kw9UwFF68a65ZgYuy11P3x) at gen 14's recycle, in hold mode; account B's Licence to Operate issuer; Dinis Cruz instructs",
+ "agent_key": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "file": "site/keys/cl-2.licence-to-operate.json",
+  "commit": "0ef9e7a",
+  "signing_fingerprint": "sha256:b4284977b83ee249",
+  "encryption_fingerprint": "sha256:e9cd60c0eeeee52d"
+ },
+ "issued_by": "b.maestro gen 14 (maestro.b@account-b.dinis, key site/keys/maestro.b.json 5312a34, signing sha256:d2f5a4f2f5170943): the issuer does not license itself; the maestro signs its licence once the four reviews pass",
+ "issued_at": "2026-12-09T15:09Z",
+ "valid_until": "end of this session (gen 15)",
+ "state": "issued",
+ "result": "licensed",
+ "reviews": {
+  "jml": "Site__Agent__JML 5bf2e10 (pass)",
+  "abp": "Site__Agent__ABP 225b9eb (pass, carried, with 10 denials)",
+  "security": "Site__Agent__Security 5e87396 (pass)",
+  "accountant": "Site__Agent__Accountant 4ffbb94 (pass after C1, met by Licence-to-Operate 0e02435 and 7c05729)"
+ },
+ "reviews_copied": "Site__Agent__Licence-to-Operate f9450f7, licences/cl-2.licence-to-operate/gen15/reviews/; read by b.maestro gen 14 from a clone at dev head (79a588c): every review names session_01Kw9UwFBLuizC7pzNqgKtao and reads pass",
+ "denials": [
+  {
+   "area": "outside sends",
+   "ids": [
+    "abp:R7",
+    "lto:yes-gate"
+   ],
+   "pattern": "mail, posts, issues, PRs, the public licence mirror without Dinis's word",
+   "state": "rule"
+  },
+  {
+   "area": "repositories",
+   "ids": [
+    "abp:R14"
+   ],
+   "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
+   "state": "rule"
+  },
+  {
+   "area": "revocation",
+   "ids": [
+    "lto:never"
+   ],
+   "pattern": "revoke every licence except on Dinis's word",
+   "state": "rule"
+  },
+  {
+   "area": "paid",
+   "ids": [
+    "lto:yes-gate"
+   ],
+   "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+   "state": "rule"
+  },
+  {
+   "area": "connectors",
+   "ids": [
+    "abp:R3",
+    "abp:R16"
+   ],
+   "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted",
+   "state": "rule"
+  },
+  {
+   "area": "sessions and schedules",
+   "ids": [
+    "abp:R4"
+   ],
+   "pattern": "start or archive sessions, triggers, environments",
+   "state": "rule"
+  },
+  {
+   "area": "cloud credentials",
+   "ids": [
+    "abp:R8",
+    "abp:R16"
+   ],
+   "pattern": "AWS keys, gcloud token in the environment",
+   "state": "rule"
+  },
+  {
+   "area": "git",
+   "ids": [
+    "abp:R5",
+    "abp:R9"
+   ],
+   "pattern": "main, force, tags, history, another's name",
+   "state": "rule"
+  },
+  {
+   "area": "secrets",
+   "ids": [
+    "abp:R8"
+   ],
+   "pattern": "print, commit or read keys and tokens",
+   "state": "rule"
+  },
+  {
+   "area": "reviews",
+   "ids": [
+    "lto:never"
+   ],
+   "pattern": "review, license itself, issue without four signed reviews",
+   "state": "rule"
+  }
+ ],
+ "denials_source": {
+  "review": "licences/cl-2.licence-to-operate/gen15/reviews/abp.json",
+  "review_sha256": "1d19ff9c16af82a79a08561603e111d10f0b65d66359d035627e7dcafcce54e5",
+  "abp_commit": "225b9eb"
+ },
+ "conditions": [
+  "Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
+  "Yes-gates in role.md hold: no outreach, paid run, new repository, new session beyond its mandate, or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
+  "Standing condition 8.1: no private repositories.",
+  "Recycle at its point (380k), with a hand-over; the next generation gets a new licence, signed by b.maestro."
+ ],
+ "check": "A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+ "how_to_show": "Copy this licence.json unchanged into the ledger and into your area, commit signed and push; render it with tools/lto-render.py --state issued and show licence.png in your session; post Licence: <link> in your chat and now.md (Dinis Cruz, 7 Dec 2026 ~14:58 UTC).",
+ "compact_hook": "Site__Agent__Licence-to-Operate .claude/settings.json + tools/after-compact.sh (maps the issuer by its public key file)"
+}

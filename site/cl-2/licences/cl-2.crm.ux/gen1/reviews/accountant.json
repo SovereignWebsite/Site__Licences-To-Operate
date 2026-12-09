@@ -1,0 +1,23 @@
+{
+ "reviewer": "cl-2.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9644c81, signing sha256:4243daa6941c7a2c)",
+ "checked_at": "2026-12-08T01:03Z",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "agent": "cl-2.crm.ux@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at ceee11d (clone), area site/factory/dinis-cruz/cl-2/crm/ux/",
+ "result": "pass",
+ "evidence": [
+  "get_session 01:02 UTC 8 Dec: created 00:56 UTC by cl-2.crm.conductor gen 2, 2.94 USD, 174,445 tokens of context; configured model matches the served model; autocompact threshold 784k; memory_mode read only. Model not named here.",
+  "setup.json budget: owner Dinis Cruz, model read from get_session, wake on demand (no scheduled task), paid_tools none, the parent's quote about 5 to 20 USD per working session, quote before any paid run (role.md). recycle mark 380,000, successor started by cl-2.crm.conductor, exception: no recycle while Dinis is actively working with it (as cited from Site__Agent__Maestro CLAUDE.md).",
+  "now.md cost line: '2026-12-08T00:59Z, get_session: 150,101 tokens in context; cost_usd 1.69 so far; no paid tools; parent's quote about 5 to 20 USD per working session.'"
+ ],
+ "conditions": [],
+ "guidance": [
+  "Add 'pushes today: N' to the cost line at the next update.",
+  "The no-recycle exception lets a session grow past 380k while Dinis works with it; say in now.md when it is in force and the context at that time, so the cost stays visible."
+ ]
+}

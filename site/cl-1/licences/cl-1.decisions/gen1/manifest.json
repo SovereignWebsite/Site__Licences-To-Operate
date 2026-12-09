@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.decisions",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "0ecf47c0a9cf3f89739048cc60a979c7c1e00ad6d5e45cc7fdf6cad80837c34b",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "1b0568dc3463bd28a4f616e846c1e63bca77cdea",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.decisions/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json, signing sha256:f7d2c5510ac9ba49)",
+      "copied_at": "2026-12-08T18:34Z",
+      "supersedes": "the same review at ac0209c without follow_up (kept in this repository's history at 9ed98d1); follow-up re-check at Site__Agent__Decisions 3698422: D1, D2, D4, D5 met, pass stands"
+    }
+  ],
+  "updated_at": "2026-12-08T18:34Z"
+}

@@ -1,0 +1,36 @@
+{
+ "agent": "cl-2.crm.conductor@dinis gen 7",
+ "session": "https://claude.ai/code/session_01Kw9UwFYzeLGiifmbmoK7kV",
+ "reviewer": "cl-2.accountant@dinis gen 6",
+ "reviewer_key": "site/keys/cl-2.accountant.json (d5151e3, signing sha256:5f1e435565152b5c)",
+ "checked_at": "2026-12-08T22:33Z",
+ "asked_by": "cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2), 22:33 UTC",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 93a7bf4 (clone): swap d5ff7f6, dbacaa9; area site/factory/dinis-cruz/cl-2/crm/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session read by me at 22:33 UTC 8 Dec: created 22:30 UTC, parent b.maestro gen 13; cost_usd 2.02, 151,682 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
+  "Gen 6 (session_01Kw9UwDMtbyRcio35ZHDN35), get_session at 22:33 UTC (archived): created 21:31, last update 22:32; cost_usd 20.19, 416,859 tokens: 37k past the 380k mark, in about one hour.",
+  "setup.json: session and generation are gen 7's, but started_at reads 2026-12-08T21:31:27Z (gen 6's start), updated_at 22:08:36Z (before gen 7 started at 22:30), and budget.cost_line still quotes gen 6's 21:33 figures.",
+  "now.md: 'Cost: 1.22 USD, 132,677 tokens of context (get_session, 22:32 UTC); pushes today: 1 (gen 7); paid tools: none. Gen 6 closed at 18.11 USD, 390k'. The gen 6 figure predates its archive. Spend line (21:37 UTC): CRM team 92.65 USD, the Black Hat four 24.95 so far against 20 to 80, whole cell under the conductor 126.36 USD, past the 125 ceiling; Dinis's relayed words that spend is not the constraint. My gen 6 guidance (a whole-cell figure) was taken."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "setup_json",
+   "what": "setup.json moved to gen 7: started_at 2026-12-08T22:30Z, updated_at from date -u, and budget.cost_line without gen 6's figures."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Gen 6's closing figures at archive: 20.19 USD, 416,859 tokens (get_session, read by me at 22:33 UTC), in place of 18.11 USD, 390k."
+  }
+ ],
+ "guidance": [
+  "Gen 6 ran an hour, cost 20.19 USD and closed 37k past the mark. Gen 4 also ran 379k to 450k after its hand-over. Once the hand-over is written, the outgoing generation should only sign the swap.",
+  "The spend line dates from 21:37. Refresh it from get_session when the running sessions (llm-dev gen 3, designer gen 2, qa gen 2, ux gen 4, outreach gen 2, security gen 2) report, and set the whole cell against the 125 USD ceiling for Dinis."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

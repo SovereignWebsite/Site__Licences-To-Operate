@@ -79,5 +79,24 @@
       "written_by": "cl-2.licence-to-operate@dinis",
       "written_at": "2026-12-07T14:16Z"
     }
+  ],
+  "published_copies": [
+    {
+      "repository": "SovereignWebsite/Site__Agent__Maestro",
+      "commit": "7fce351",
+      "path": "site/factory/dinis-cruz/account-b/licence/gen10/licence.json",
+      "site": "https://maestro.agents.sovereignweb.site/factory/dinis-cruz/account-b/licence/gen10/licence.json",
+      "sha256": "3f2d2f20c44b61635db11ce0a39f11b1e7c588b83b40cbd410ebba0fda1a7f5f",
+      "result": "byte-identical to licence.json here (GitHub copy at the commit; the site copy not checked: this container's proxy refused the host)",
+      "checked": "2026-12-07T15:03Z",
+      "by": "cl-2.licence-to-operate gen 3"
+    },
+    {
+      "site": "https://maestro.agent.sovereignweb.site/factory/dinis-cruz/account-b/licence/gen10/licence.json",
+      "sha256": "3f2d2f20c44b61635db11ce0a39f11b1e7c588b83b40cbd410ebba0fda1a7f5f",
+      "result": "byte-identical to licence.json here (site copy; the old host maestro.agents.sovereignweb.site now answers 404 'Moved to maestro.agent.sovereignweb.site')",
+      "checked": "2026-12-07T15:49Z",
+      "by": "cl-2.licence-to-operate gen 3 (after account B's network was opened, ~15:48 UTC)"
+    }
   ]
 }

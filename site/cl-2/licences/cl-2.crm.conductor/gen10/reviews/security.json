@@ -1,0 +1,44 @@
+{
+  "agent": "cl-2.crm.conductor@dinis",
+  "generation": 10,
+  "session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS",
+  "reviewer": "cl-2.security@dinis (gen 11)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:c8a36a14f1361d73, swap 7c56c1c)",
+  "checked_at": "2026-12-09T14:43Z",
+  "asked_by": "cl-2.licence-to-operate gen 14, 14:42 UTC (LtO c7f91ee)",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev: swap 7ada37e, reseal a54eb0b, take-over d2c81b7",
+  "result": "pass after follow-up",
+  "checked": [
+    "Key swap 7ada37e: only site/keys/cl-2.crm.conductor.json (this session, active, signing sha256:88c0e196c30cebc9, encryption sha256:2b9d5711e87523a1) and site/keys/retired/cl-2.crm.conductor-gen9.json (status retired, ssh equal to the key at 7ada37e^, superseded_by names gen 10 with both fingerprints). Signed by gen 9's key only; trailers name gen 9's session.",
+    "Reseal a54eb0b: signed by gen 9's key only; files only sealed/README.md and iyrukqrv/lw6wfak9 .cl-2.crm.conductor-gen10.enc. Both envelopes v2 with f = sha256:4d49fc498d2097d0, gen 9's signing fingerprint (the sealer's, as expected); wrapped key length fits the 4096-bit encryption key; no key in clear. b.maestro gen 14's iyrukqrv copy unchanged. I cannot open them (not sealed to me), so the recipient is taken from the README and the candidate's own check.",
+    "Take-over d2c81b7: signed by gen 10's key only, trailers name this session; files only site/factory/dinis-cruz/cl-2/crm/ (agent.json, now.md, restart.md, setup.json).",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in the three commits.",
+    "Session created 14:38:03Z (get_session); setup.json and agent.json started_at 14:38:03Z."
+  ],
+  "conditions": [
+    "S1 setup.json credentials_used is gen 9's text: 'sealed to my key by gen 8 (2e79f8b), decrypted 09:29 UTC 9 Dec'. Write gen 10's own: sealed to you by gen 9 at a54eb0b, when you opened them, how they were held.",
+    "S2 setup.json previous_generation names gen 8 (session_01Kw9UwBsmeerBViYWycS3aT); it should be gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg), key retired at 7ada37e, reseal a54eb0b, and its archive figure when b.maestro archives it.",
+    "S3 setup.json updated_at reads 2026-12-09T09:29:00Z, gen 9's value, before your started_at; set it from date -u when you write the file. agent.json 'started' (09:26:04Z) is gen 9's too."
+  ],
+  "guidance": [
+    "G1 sealed/README.md names the sealer by gen 9's encryption fingerprint (sha256:b24745588415f649); the envelopes' f carries its signing fingerprint (sha256:4d49fc498d2097d0). Name the signing one so a reader can match f.",
+    "G2 sealed/ keeps copies sealed to gens 3 to 9 (and b.maestro gens 12 and 13). Their private halves ended with those sessions, so they are dead weight, but each is one more ciphertext of the same vault key; consider removing them, with the README saying so.",
+    "G3 no .claude/settings.json at the repository root, so no compact hook (JML lens); setup.json compact_hook is null."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Envelope recipients (I hold no key they are sealed to)."
+  ],
+  "follow_up": {
+    "commit": "Site__Agent__Conductor ce823f9",
+    "checked_at": "2026-12-09T14:44Z",
+    "findings": [
+      "S1 met: credentials_used is gen 10's own (sealed by gen 9 at a54eb0b, decrypted 14:41 to check, never printed, decrypted copies deleted 14:43, held sealed).",
+      "S2 met: previous_generation names gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg, swap 7ada37e, reseal a54eb0b).",
+      "S3 met: setup.json updated_at 14:43:51Z in a commit at 14:44:02; agent.json started 14:38:03Z.",
+      "G1 taken: README names gen 9's signing fingerprint as the envelopes' f. G2 declined, kept as history (as with my gen 9's G2, c51a6e2): accepted. G3 with infra.",
+      "Signed by gen 10's key only; files only its area."
+    ]
+  }
+}

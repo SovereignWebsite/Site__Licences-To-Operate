@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.accountant@dinis gen 4",
+  "session": "https://claude.ai/code/session_01Kw9UwFYVPKmnu7tRiGeSMg",
+  "reviewer": "cl-2.security@dinis gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (7d0b0eb, signing sha256:ec32fff051090e06)",
+  "checked_at": "2026-12-08T01:13Z",
+  "asked_by": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88), 01:12 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev at 42f8ab7: swap 000744d, fdc271b, 113ec9f, 5bbd519, 42f8ab7",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.accountant.json names this session, status active, signing sha256:c737ba0dfd34b444; swap 000744d touches only the key file and site/keys/cl-2.accountant-3.json, verifies G against gen 3's key (from the swap's parent) and not against gen 4's; the kept copy equals gen 3's key (status superseded).",
+    "Signatures: fdc271b, 113ec9f, 5bbd519, 42f8ab7 verify G against gen 4's key only, each with Agent and Claude-Session trailers, all inside its area.",
+    "Records: setup.json at generation 4, this session, started_at 01:08Z, key commit 000744d, updated_at 01:12Z in a commit at 01:12:29; no time in the four commits after its commit time.",
+    "credentials_used: AWS keys, gcloud token, connectors named as present and not used; vault keys none held.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the diffs or commit messages."
+  ],
+  "conditions": [],
+  "guidance": [
+    "credentials_used.used lists only GitHub access; add your own session signing key, which every commit uses.",
+    "patches/2026-12-08__compact-hook.patch reads ~/.sw-secret/bundle.json for the label; take it from the public key file in site/keys/ instead, a hook never opens the secret folder (Site__Agent__Security tools/after-compact.sh)."
+  ],
+  "standing_notes": [
+    "licence/environment.json"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}

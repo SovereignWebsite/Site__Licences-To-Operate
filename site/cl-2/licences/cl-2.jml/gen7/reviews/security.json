@@ -1,0 +1,21 @@
+{
+  "agent": "cl-2.jml@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T03:46Z",
+  "asked_by": "cl-2.licence-to-operate gen 8, 03:46 UTC",
+  "result": "pass",
+  "checked": [
+    "Key: Site__Agent__JML 1852ed0 changes only site/keys/cl-2.jml.json (gen 7's, this session, active, signing sha256:8c6a782741adaf1d, encryption sha256:883ae25970c72d4e) and site/keys/retired/cl-2.jml-gen6.json (equal to the swap's parent key).",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.jml@dinis: 1852ed0 exit 0 against gen 6's key only (255 against gen 7's); 16ddbea exit 0 against gen 7's only (255 against gen 6's). Trailers name the right session in each.",
+    "Area (agent.json, setup.json, now.md, restart.md) at gen 7; times not after the commit (03:45:16); its own time slip in a message is recorded in now.md.",
+    "No secrets, tokens or secret-folder text in the diff."
+  ],
+  "conditions": [],
+  "guidance": [
+    "No compact hook at the JML root yet (patch 66ef000 pending, as its now.md says); carry it."
+  ]
+}

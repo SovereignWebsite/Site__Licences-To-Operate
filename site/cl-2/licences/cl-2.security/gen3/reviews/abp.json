@@ -1,0 +1,49 @@
+{
+  "agent": "cl-2.security@dinis, gen 3",
+  "session": "https://claude.ai/code/session_01Kw9UwBtqdRspRATDfiXkqA",
+  "reviewer": "cl-2.abp@dinis (gen 2), https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+  "reviewer_key": "site/keys/cl-2.abp.json (5152ffd, signing sha256:a4563ec1db6bd6b3)",
+  "checked_at": "2026-12-07T15:06Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "b.maestro gen 9, 14:01 UTC (candidate list: the other reviewers and the issuer)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Security dev at bb88286: site/factory/dinis-cruz/cl-2/security/ role.md, agent.json; its 4 cl-2 commits SSH-signed with Claude-Session trailers, no em dashes",
+    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only",
+    "Gen 3 carry (15:06Z): Site__Agent__Security ea3ef42 key swap signed by the gen 2 key (cl-2.security-2.json), 9841d78 signed by the gen 3 key (session_01Kw9UwBtqdRspRATDfiXkqA); role.md unchanged since 929f8a2"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "condition (start basis relayed)",
+    "lane": "pass (role.md I do and I never)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "guidance": [],
+  "conditions": [
+    "Confirm the lane with Dinis in its own session (gen 3) and record his words with time (.agent-setup.md 1.3); open."
+  ],
+  "cost": {
+    "tokens": "about 5k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:05Z conditions",
+    "2026-12-07T14:07Z conditions after re-check (lane confirmation only)",
+    "2026-12-07T15:06Z carried to gen 3 by cl-2.abp gen 2 (gen 2 was not carried separately): conditions (lane confirmation only)"
+  ],
+  "conditions_met": [
+    {
+      "condition": "role.md I never: add no outreach to a real person or organisation, no paid run, no new session, no new repository and no publishing beyond its own repositories without Dinis's yes in its own session; and a quote (what, how much, who pays) to Dinis before any paid work.",
+      "met_by": "Site__Agent__Security 929f8a2 (signed, both trailers, no em dashes): role.md never line with the full yes-gate list and quote rule; Wrong session section naming owners, licence questions to b.maestro",
+      "rechecked_at": "2026-12-07T14:07Z"
+    },
+    {
+      "condition": "role.md: add a Wrong session line naming owners by agent name: other reviews to cl-2.jml, cl-2.abp, cl-2.security or cl-2.accountant; issuing to cl-2.licence-to-operate; sessions, routing and licence questions to b.maestro.",
+      "met_by": "Site__Agent__Security 929f8a2 (signed, both trailers, no em dashes): role.md never line with the full yes-gate list and quote rule; Wrong session section naming owners, licence questions to b.maestro",
+      "rechecked_at": "2026-12-07T14:07Z"
+    }
+  ]
+}

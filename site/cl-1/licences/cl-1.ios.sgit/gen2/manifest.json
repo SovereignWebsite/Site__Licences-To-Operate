@@ -1,0 +1,23 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.ios.sgit",
+  "generation": 2,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "6656fbc129f2b9988a6a7faf2048118b7e38e9f1c3d69c8bb0c6e97c27a5bd62",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "4046951ca0fe764eedf01d479240e96e82038316",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.ios.sgit/gen2/jml.json",
+      "source_signed_by": "cl-1.jml@dinis gen 2 (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at dev, published 24833ff)",
+      "copied_at": "2026-12-09T09:58Z",
+      "supersedes": "conditions at bf47feb (here 3378c53) and fail at 4ed5afe; re-check at Site__Agent__Dev-iOS 7ff3f28: IS3, IS4, IS9 met, result pass; open not blocking IS5, IS7, IS8, IS10"
+    },
+    {
+      "path": "compaction-2026-12-09T0907Z.json",
+      "written_by": "cl-1.licence-to-operate (compaction trial record)",
+      "copied_at": "2026-12-09T09:56Z"
+    }
+  ],
+  "updated_at": "2026-12-09T09:58Z"
+}

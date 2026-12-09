@@ -1,0 +1,23 @@
+{
+ "agent": "cl-2.jml@dinis gen 6",
+ "session": "https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+ "reviewer": "cl-2.accountant@dinis gen 4",
+ "reviewer_key": "site/keys/cl-2.accountant.json (000744d, signing sha256:c737ba0dfd34b444)",
+ "checked_at": "2026-12-08T01:31Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__JML dev at b6aa149 (clone; area at b16ff14), area site/factory/dinis-cruz/cl-2/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 01:30 UTC 8 Dec: created 01:26 UTC by b.maestro gen 12, 2.89 USD, 181,552 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
+  "Key swap b3d6f03; area at gen 6 (setup.json generation 6, this session, started_at 01:26Z, updated_at 01:28Z).",
+  "setup.json budget: owner Dinis Cruz, model read from get_session (not named), paid_tools none, quote_rule (quote in its session before any paid run, new session or outreach; Dinis's yes first), cost_line now.md. Wakes: none of its own. Recycle 380,000, hand-over near 350,000, successor by b.maestro, restart.md.",
+  "now.md gen 6 cost line in the standard form: 'not reported by get_session at 01:28 UTC ...; paid tools none; pushes today 1'."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Gen 6 read 181k tokens and 2.89 USD in its first four minutes; at that rate the 350k hand-over comes early. Keep re-reads to what restart.md names."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

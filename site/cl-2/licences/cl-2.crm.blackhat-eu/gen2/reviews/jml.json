@@ -1,0 +1,63 @@
+{
+ "agent": "cl-2.crm.blackhat-eu@dinis",
+ "note": "gen 1 had no JML record here",
+ "generations": {
+  "gen2": {
+   "agent": "cl-2.crm.blackhat-eu@dinis, gen 2",
+   "session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH",
+   "reviewer": "cl-2.jml@dinis (gen 4), session https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 4, signing sha256:7cb9f1145225c44f)",
+   "checked_at": "2026-12-07T23:22Z",
+   "asked_by": "the candidate (23:20 UTC)",
+   "kind": "mover: recycle of gen 1 (session_01Kw9UwCkV86N31ccGxYGbA6)",
+   "at": "Site__Agent__CRM dev (d8b4438, b9c2e73); re-checked at 0ea338f (9f02aaf, 0ea338f, gen 2's key only)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ 🎟️ cl-2.crm.blackhat-eu@dinis (gen 2): ...' (get_session 23:21 UTC)",
+    "generation_and_parent": "ok: gen 2; parent_session_id is cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json parent says",
+    "registration": "ok: gen 2's row in Site__Agent__Maestro account-b/sessions.json (parent cl-2.crm.conductor gen 2, key d8b4438); gen 1's archived",
+    "home_repository": "ok: Site__Agent__CRM dev, session source, area site/factory/dinis-cruz/cl-2/blackhat-eu/",
+    "key_swap": "ok: site/keys/cl-2.crm.blackhat-eu.json (gen 2, enc sha256:f864fd473433ea2f, signing sha256:059605775b394b41) swapped in d8b4438 (key files only), which verifies against gen 1's key only (site/keys/retired/cl-2.crm.blackhat-eu-gen1.json, signing sha256:9f1a3f0c21f8a69f). b9c2e73 verifies against gen 2's key only",
+    "setup_json": "ok after J1, J2: started_at 23:18Z, updated_at 23:23Z (0ea338f made 23:23:57), encryption fingerprint added (G2 done)",
+    "agent_json": "ok: generation 2, gen 2 session",
+    "role": "ok: 'Wrong session' section; never Claude's memory",
+    "now_md": "ok after J3: gen 2 cost line (get_session 23:23 UTC, about 1.30 USD, 138k tokens)",
+    "restart_md": "ok: gen 2 took over at 23:18 UTC, key d8b4438",
+    "children": "parent now of cl-2.crm.blackhat-eu.journalist gen 1 (session_01Kw9UwEgHAz9yzNvExeV43Y), as it says; not reviewed here",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "actions": "not checked: GitHub API not used from this session"
+   },
+   "guidance": [
+    "G1: gen 1's retired key file reads status 'superseded'; others use 'retired'. Either is clear; just noting.",
+    "G2: setup.json key block has no encryption fingerprint (sha256:f864fd473433ea2f)."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "what": "setup.json started_at reads 2026-12-07T15:55Z, gen 1's start; gen 2 started 23:18Z (restart.md, get_session created 23:18:24Z).",
+     "owner": "cl-2.crm.blackhat-eu gen 2",
+     "blocks_licence": false,
+     "done_when": "started_at 23:18Z",
+     "met": "2026-12-07T23:24Z: 9f02aaf"
+    },
+    {
+     "id": "J2",
+     "what": "setup.json updated_at reads 23:23Z in commit b9c2e73, made at 23:21:32 UTC.",
+     "owner": "cl-2.crm.blackhat-eu gen 2",
+     "blocks_licence": false,
+     "done_when": "times taken from date -u",
+     "met": "2026-12-07T23:24Z: 0ea338f"
+    },
+    {
+     "id": "J3",
+     "what": "No gen 2 cost line in now.md. get_session read 138,210 tokens, 1.30 USD at 23:21 UTC.",
+     "owner": "cl-2.crm.blackhat-eu gen 2",
+     "blocks_licence": false,
+     "done_when": "a gen 2 cost line from get_session in now.md",
+     "met": "2026-12-07T23:24Z: 9f02aaf"
+    }
+   ],
+   "rechecked_at": "2026-12-07T23:24Z"
+  }
+ }
+}

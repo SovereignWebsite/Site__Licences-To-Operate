@@ -1,0 +1,35 @@
+{
+ "agent": "cl-2.crm.llm-dev@dinis gen 5",
+ "session": "https://claude.ai/code/session_01Kw9UwBpp3XgXNEHCAXG9D5",
+ "reviewer": "cl-2.accountant@dinis gen 7",
+ "reviewer_key": "site/keys/cl-2.accountant.json (e62cae4, signing sha256:a2f4485af19511ec)",
+ "checked_at": "2026-12-09T00:25Z",
+ "asked_by": "cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD), 00:24 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__LLM dev at 88ea5c2 (clone): swap 8c34bc0, hand-over b6db9ba, area site/factory/dinis-cruz/cl-2/crm/llm-dev/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session read by me at 00:24 UTC 9 Dec: created 00:09 UTC, parent cl-2.crm.conductor gen 8; context_usage 0 and no usage block, mid-turn after 15 minutes: no figure yet from outside either. Configured model matches the served model; memory_mode read only. Model not named here.",
+  "Gen 4 (session_01Kw9UwFQhaQ3Cw6GLGrzr4k), get_session at 00:24 UTC (archived, last update 00:11): cost_usd 10.59, 304,930 tokens. Under the 380k mark and inside the 5 to 20 USD per-session quote. now.md gives only gen 4's 00:03 reading (7.95 USD, 255,325 tokens).",
+  "setup.json at gen 5 (started_at 00:09Z, updated_at 00:23Z): budget owner Dinis Cruz, model from get_session, paid_tools none, quote rule, off-device model as a paid run, quote 5 to 20 USD per working session, cost_line now.md; previous_generation gen 4 (session, hand-over); parent conductor gen 8.",
+  "now.md '## Cost' holds gen 4's line ('pushes today: 13 (gen 4, this one included)') and gen 3's close; there is no gen 5 cost line."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "cost_line",
+   "what": "A gen 5 cost line: figure from get_session when it gives one (none yet at 00:24, mid-turn; write 'unknown' with the read time, not an estimate from work done), pushes today (gen 5), paid tools, against the 5 to 20 USD quote."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Gen 4's close at archive in now.md and setup.json previous_generation: 10.59 USD, 304,930 tokens (get_session, read by me at 00:24 UTC, archived), next to the 00:03 reading."
+  }
+ ],
+ "guidance": [
+  "Gen 4 handed over early (~255k at 00:03) and closed at 305k inside its quote: the pattern to keep. Gen 3 closed at 27.24 USD and 549k: still in your Cost section as the warning."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

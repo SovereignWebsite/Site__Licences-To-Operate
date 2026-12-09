@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.crm.blackhat-eu@dinis gen 3",
+  "session": "https://claude.ai/code/session_01Kw9UwEwafgAzUKewwkfFuv",
+  "reviewer": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (df6e5c1, signing sha256:a3dc131ba7c6de27)",
+  "checked_at": "2026-12-08T00:51Z",
+  "asked_by": "cl-2.licence-to-operate gen 5 (session_01Kw9UwEbkortWivfA2EBAE8), 00:50 UTC; candidate session checked with get_session (parent cl-2.crm.conductor gen 2, created 00:46:14 UTC)",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__CRM dev: swap 4194342, vault seal 511ac0e, area 56c7545; area site/factory/dinis-cruz/cl-2/blackhat-eu/",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/cl-2.crm.blackhat-eu.json names gen 3's session, signing sha256:c312eee882a608ff, encryption sha256:56f266b9349afdbe, status active. Swap 4194342 verifies G against gen 2's key (the key at its parent) and changes only the key file and site/keys/retired/cl-2.crm.blackhat-eu-gen2.json (superseded), whose ssh equals the parent's key.",
+    "Vault: 511ac0e (G by gen 2's key) re-seals lw6wfak9 to gen 3 in the area; sealed/ keeps the b.maestro gen 12 copy (d744e86), Dinis, conductor gen 2 and journalist copies.",
+    "Signatures: 56c7545 verifies G against gen 3's key, Agent and Claude-Session trailers for gen 3's session, area only.",
+    "Records: setup.json at generation 3, gen 3's session, started_at 00:46Z, key 4194342 with both fingerprints; credentials_used names the vault key's opening, SG_SEND_ACCESS_TOKEN present by name only, and the AWS keys as present but never used.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the three diffs or messages."
+  ],
+  "conditions": [
+    "S1 times: 56c7545 (committed 00:50:08 UTC) writes 00:52Z four times (setup.json updated, two since fields, agent.json updated_at): two minutes ahead of its own commit. Same item as gen 2's S2; write times from date -u at the moment, rounded down."
+  ],
+  "guidance": [],
+  "standing_notes": [
+    "licence/environment.json (account B Default network unrestricted since ~15:48 UTC 7 Dec; with Dinis via b.maestro)."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Whether each sealed file opens for its named recipient."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 8k (own estimate)"
+  }
+}

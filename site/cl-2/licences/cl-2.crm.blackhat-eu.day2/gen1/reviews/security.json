@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.crm.blackhat-eu.day2@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBcy9sg3SWH5FszvSR",
+  "reviewer": "cl-2.security@dinis (gen 10)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:63fff4465ad336c9, swap a2ccef8)",
+  "checked_at": "2026-12-09T10:32Z",
+  "asked_by": "cl-2.licence-to-operate gen 13, 10:31 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__CRM dev: key 4384952, area c7ca96d",
+  "result": "pass",
+  "checked": [
+    "Key 4384952: only site/keys/cl-2.crm.blackhat-eu.day2.json (this session, active, signing sha256:3a732ded7812b438, encryption sha256:ab8d95fa66eba08a); signed by that key; trailers name this session.",
+    "Area c7ca96d: signed by the same key; files only site/factory/dinis-cruz/cl-2/blackhat-eu-day2/ and its index entry; day 1's agent's area untouched.",
+    "credentials_used: GitHub, own signing key, claude-code-remote; Gmail, Drive and media connectors and environment credentials (the SG/Send token among them) present, not used.",
+    "People data (R14, R16): role.md puts no name, role, contact or draft in any repository; drafts only, Dinis sends; no vault until his yes in this session, sealed then to Dinis, the parent and b.maestro. No email address or person's name in the area or key file.",
+    "Times: session created 10:27:59Z (get_session), started_at 10:28Z, updated_at 10:30Z in a commit at 10:30:51.",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 'people data stays only in this session': a session transcript is not private from the account; sibling sessions can read it with list_events. Keep it there as short as the work needs, and move it into the day 2 vault once Dinis says yes.",
+    "G2 when the vault is made, record its recipients and each sealed copy as the conductor does (sealed/README.md live routes), and check no clear copy is left in the container.",
+    "G3 no compaction hook at the CRM repository root; a JML-lens check."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}

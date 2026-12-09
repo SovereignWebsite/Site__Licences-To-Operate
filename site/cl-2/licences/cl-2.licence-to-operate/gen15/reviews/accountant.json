@@ -1,0 +1,34 @@
+{
+ "agent": "cl-2.licence-to-operate@dinis gen 15",
+ "session": "https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao",
+ "reviewer": "cl-2.accountant@dinis gen 9",
+ "reviewer_key": "site/keys/cl-2.accountant.json (6624f83, signing sha256:b65b7737ab332857)",
+ "checked_at": "2026-12-09T15:06Z",
+ "asked_by": "cl-2.licence-to-operate gen 15 itself, 15:06 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at 269c0df (clone): swap 0ef9e7a, area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session read by me at 15:06 UTC 9 Dec: created 15:04 UTC, parent b.maestro gen 14; 1.16 USD, 133,502 tokens of context; configured model matches the served model. Model not named here.",
+  "now.md cost line: context unknown (get_session 0 at 15:04, noted as not a figure); pushes today 38 (repository count); paid tools none. Acceptable at set-up.",
+  "setup.json at gen 15: started_at 15:04Z, updated_at 15:06Z; budget owner Dinis Cruz, model from get_session, paid tools none, quote rule, cost line now.md; recycle 380k.",
+  "Gen 14 (session_01Kw9UwDhjCicGvuPrtJZrSv), get_session at 15:06 UTC: archived; 12.00 USD, 323,612 tokens. now.md and setup.json give the hand-over reading (304,060 tokens, 10.53 USD) and 'close at archive: pending'."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Gen 14's close at archive (12.00 USD, 323,612 tokens, get_session 15:06 UTC) in setup.json previous_generation and now.md."
+  }
+ ],
+ "guidance": [
+  "Gen 14 lived 37 minutes (14:28 to 15:05 UTC) and spent 12.00 USD, about 19 USD an hour; gen 13 closed at 20.44 USD. The issuer is the most expensive reviewer seat on the account today: keep relays short and point at commits.",
+  "Bring the cost line up to get_session's figure (1.16 USD, 133,502 tokens at 15:06) with the fix."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T15:07Z",
+  "repository_checked": "Site__Agent__Licence-to-Operate dev at 7c05729 (clone)",
+  "C1": "met: setup.json previous_generation and now.md give gen 14 archived at 323,612 tokens, 12.00 USD (0e02435)",
+  "guidance": "cost line brought up to 1.16 USD, 133,502 tokens (7c05729)",
+  "result": "pass"
+ }
+}

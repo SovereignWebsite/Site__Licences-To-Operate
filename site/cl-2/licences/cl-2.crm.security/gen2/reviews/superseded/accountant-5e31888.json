@@ -1,0 +1,32 @@
+{
+ "agent": "cl-2.crm.security@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwEvyD22qYxdxP6dZwY",
+ "reviewer": "cl-2.accountant@dinis gen 6",
+ "reviewer_key": "site/keys/cl-2.accountant.json (d5151e3, signing sha256:5f1e435565152b5c)",
+ "checked_at": "2026-12-08T21:54Z",
+ "asked_by": "cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2), 21:53 UTC",
+ "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 53985de (clone): swap 1e50ddc, area site/factory/dinis-cruz/cl-2/crm-security/; root .claude/settings.json has the compact hook",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 21:53 UTC 8 Dec (read by me): created 21:45 UTC by cl-2.crm.conductor gen 6; no usage block, 0 tokens reported; configured model matches the served model; memory_mode read only. Model not named here.",
+  "Gen 1 (session_01Kw9UwC37yC9vThbVF31qzq), get_session at 21:54 UTC (archived): created 21:17 UTC, last update 21:47; cost_usd 11.42, 365,213 tokens. restart.md gives 343k and 9.71 USD at 21:38. Every gen 1 cost line in now.md reads 'no figure, 0 tokens', so its spend was never shown while it ran.",
+  "setup.json at gen 2 (this session, started_at 21:45Z, updated_at 21:50Z, parent cl-2.crm.conductor gen 6): budget owner Dinis Cruz, model from get_session, paid_tools none, quote rule, cost_line now.md; recycle 380,000 (not while Dinis works with it). Gen 1 sits inside the conductor's quote of 20 to 80 USD for four agents (21:16 UTC), but the quote is not in setup.json.",
+  "now.md gen 2 line: 'Cost: get_session gives no cost figure; context 0 tokens reported (21:50 UTC); paid tools: none.' It has no pushes count, no gen 1 closing figures and no standing against the quote."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "cost_line",
+   "what": "A gen 2 cost line in standard form: 'Cost: <USD or no figure shown>, <tokens> tokens of context (get_session, HH:MM UTC); pushes today: N (gen 2); paid tools: none', plus gen 1's closing figures at archive (11.42 USD, 365,213 tokens) and where the agent stands against the conductor's quote (20 to 80 USD for the four Black Hat agents; 5 to 20 USD per working session)."
+  }
+ ],
+ "guidance": [
+  "Put the conductor's quote in setup.json budget.",
+  "When your own get_session shows 0 tokens and no cost, the figure is missing, not zero; gen 1 spent 11.42 USD with every line reading 0. If it stays empty, ask your conductor for a reading at each update.",
+  "Efficiency: gen 1 reached 365k in 30 minutes and handed over at 343k. Name in now.md what each working session delivers (patch L review, R27) next to its cost."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

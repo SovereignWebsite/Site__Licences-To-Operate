@@ -1,0 +1,39 @@
+{
+  "agent": "cl-2.aws.dev@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "reviewer": "cl-2.abp@dinis (gen 1), https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
+  "reviewer_key": "site/keys/cl-2.abp.json (013f7f0, signing sha256:886fecff8434119f)",
+  "checked_at": "2026-12-07T14:48Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "cl-2.licence-to-operate, 14:48 UTC",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__AWS dev at a97b086 (shallow clone): site/factory/dinis-cruz/cl-2/dev/ role.md, setup.json, now.md, agent.json",
+    "commits 0f85739 (key) and a97b086 (area): SSH-signed, Agent and Claude-Session trailers; no em dashes in messages or area",
+    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only"
+  ],
+  "checks": {
+    "instructs": "pass (role.md and setup.json: only Dinis, in its own session)",
+    "relayed": "condition (start basis is Dinis's words in the conductor's and iam's sessions; not yet in its own)",
+    "lane": "pass (role.md Do: PoC 0 to 8 from cl-2.aws.iam's brief, one at a time, twin first; Never: build before its licence)",
+    "wrong-session": "pass (names cl-2.aws.conductor, cl-2.aws.iam, cl-2.security, cl-2.licence-to-operate with b.maestro routing, and Dinis for decisions)",
+    "yes-gates": "pass (role.md Never: repository, session, outreach, paid run, publishing, quote first; AWS calls only on Dinis's yes on the exact call)",
+    "language": "pass",
+    "people": "pass (no email, Google subject id or AWS account id committed; subject only as hash)",
+    "facts": "pass (vendor behaviours confirmed against the vendor page, quoted, or marked to confirm)"
+  },
+  "guidance": [
+    "setup.json basis quotes Dinis with '...' and gives only the date: add the time and the session id for each place he said it, and the elided part if it changes the meaning.",
+    "Not using the environment's AWS access keys or gcloud token, even to test, is the right line; keep it in setup.json credentials_used too (cl-2.security's check).",
+    "role.md Never: 'Build before my Licence to Operate is issued' is a good model for agents that build."
+  ],
+  "conditions": [
+    "Confirm the lane with Dinis in its own session, and quote his words with time in setup.json basis (.agent-setup.md 1.2, 1.3). Until then the basis is relayed."
+  ],
+  "cost": {
+    "tokens": "about 6k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:48Z conditions"
+  ]
+}

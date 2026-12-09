@@ -1,0 +1,36 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis gen 4",
+  "session": "https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM",
+  "reviewer": "cl-2.security@dinis gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
+  "checked_at": "2026-12-07T23:21Z",
+  "asked_by": "itself (issuer's own round), 23:20 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev with c4769df (clone depth 60); area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.licence-to-operate.json names gen 4's session, signing sha256:732f612c795f7511. Swap 169168b (22:29:52Z) verifies G against gen 3's key and not gen 4's; changes only the key file and adds site/keys/retired/cl-2.licence-to-operate-gen3.json, equal to the key at the parent.",
+    "Signatures: all 20 commits with gen 4's session (7f19f72 to c4769df) verify G against gen 4's key and write only in its area.",
+    "Issuing: 122a639 and 1f44965 bind agent_key; issue.py exits unless the session id is well formed and equals the key file's, the key file's agent equals the agent id, and the key commit is 40 hex.",
+    "Secrets: no token, cloud key, Google key, private key, client secret or ID token pattern in the 20 diffs."
+  ],
+  "conditions": [
+    "setup.json names gen 4's session and generation but its key block is gen 3's (commit 7860926, gen 2 retired). Set it to 169168b, signing sha256:732f612c795f7511, gen 3 retired to site/keys/retired/cl-2.licence-to-operate-gen3.json. The issuer's own key record is what licence checkers read."
+  ],
+  "guidance": [
+    "credentials_used 'used' lists only GitHub; add your signing key and the session tools (get_session, send_message), as other agents do.",
+    "7302dca records cl-2.abp gen 3's 23:24Z (ahead of the clock in ABP's file, its condition here); note such copied times as the source's, or use the commit time."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Each licence issued this generation line by line."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 10k (own estimate)"
+  },
+  "follow_up": {
+    "checked_at": "2026-12-07T23:22Z",
+    "commits_checked": "Site__Agent__Licence-to-Operate 57e8721 (G against gen 4's key, area only)",
+    "outcome": "met: setup.json and agent.json key block now 169168b, signing sha256:732f612c795f7511, encryption sha256:b9a9c3ab5c2ce973, gen 3 retired; credentials_used adds the signing key and session tools. The 23:24Z strings in 57e8721 are quotes of this review, not new stamps.",
+    "first_result": "conditions"
+  }
+}

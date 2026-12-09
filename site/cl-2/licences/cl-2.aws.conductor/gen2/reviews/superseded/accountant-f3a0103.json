@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.aws.conductor@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv",
+  "reviewer": "cl-2.accountant@dinis gen 2",
+  "reviewer_key": "site/keys/cl-2.accountant.json (4554cc4, signing sha256:4cfccbe14b340459)",
+  "checked_at": "2026-12-07T15:07Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 851da0f (clone), area site/factory/dinis-cruz/cl-2/aws/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+  "result": "conditions",
+  "evidence": [
+    "get_session 15:06 UTC: created 15:02; 2.08 USD, 154,373 tokens of context; 1M window, autocompact threshold 784k; memory_mode read only; model read in get_session, not named here.",
+    "setup.json budget: owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule, cost_line now.md; wake none scheduled; recycle mark 375k, hand-over by about 330k, successor started by b.maestro. Unchanged in substance from gen 1's pass (14a560f).",
+    "now.md gen 2 cost line: 'Cost: context ~60k of 1M (get_session 15:10Z); paid tools: none'. No cost_usd, no pushes count, and the time is ahead of the clock: date -u read 15:06 when this was checked, and the State heading says 15:20Z.",
+    "Gen 1's last cost line: 17.53 USD, 377,922 tokens (get_session 15:01 UTC), just past the 375k recycle point.",
+    "Commits: gen 2 made 6 commits to its area between 15:03 and 15:06 UTC, two of them now.md-only (2469d58, 295f88d); area total on 7 Dec 19 (clone), within the guide of about 20 for a conductor."
+  ],
+  "conditions": [
+    "now.md cost line in the standard form, with figures read from get_session at the time of writing and the time from date -u: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: none; pushes today: N.' (rules section 3, check id cost_line)."
+  ],
+  "guidance": [
+    "Take every time from date -u at the moment of writing; 15:10Z and 15:20Z were written before 15:07 UTC.",
+    "Fold now.md updates into the commit of the work they describe: two of the six gen 2 commits so far only updated now.md (rules section 5).",
+    "Gen 2 is at 154k tokens five minutes after starting; at that rate the 375k point comes soon. Read context_usage at each turn and keep the hand-over ready by 330k, as setup.json says. Gen 1 passed 375k (377,922) before recycling."
+  ],
+  "cost": {
+    "reviewer": "in now.md round cost (get_session)"
+  }
+}

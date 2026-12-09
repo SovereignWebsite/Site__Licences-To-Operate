@@ -1,0 +1,39 @@
+{
+ "agent": "cl-2.crm.ux@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDBby8QnoKSp7XL2ha",
+ "reviewer": "cl-2.accountant@dinis gen 4",
+ "reviewer_key": "site/keys/cl-2.accountant.json (000744d, signing sha256:c737ba0dfd34b444)",
+ "checked_at": "2026-12-08T02:21Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__UX dev at 96ea536 (clone; area at 204b0f1), area site/factory/dinis-cruz/cl-2/crm-ux/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 02:20 UTC 8 Dec: created 02:13 UTC by cl-2.crm.conductor, 4.80 USD, 240,310 tokens of context; configured model matches the served model; autocompact threshold 784k; memory_mode read only. Model not named here.",
+  "Key a3da622; setup.json at gen 2 (this session, started_at 02:13Z, updated_at 02:18Z). Budget unchanged from gen 1's pass: owner Dinis Cruz, model read from get_session, wake on demand (no scheduled task), paid_tools none, parent's quote about 5 to 20 USD per working session; quote before any paid run in role.md. Recycle 380,000, successor by cl-2.crm.conductor, no-recycle exception while Dinis works with it.",
+  "now.md: the last cost line is gen 1's (311,537 tokens, 10.50 USD, get_session 02:11 UTC; ♻️ at about 320k, before the mark). No gen 2 cost line.",
+  "Gen 1 cost 10.50 USD, within the parent's 5 to 20 USD per working session; gen 2 is at 4.80 USD after eight minutes."
+ ],
+ "conditions": [
+  "now.md: a gen 2 cost line in the standard form: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N'. Check id cost_line."
+ ],
+ "guidance": [
+  "Gen 2 read 240k tokens and 4.80 USD in its first eight minutes, about two thirds of the way to 380k. Keep re-reads to what restart.md names, and say in now.md if Dinis's no-recycle exception comes into force.",
+  "With gen 1 at 10.50 USD and gen 2 at 4.80 already, the two generations are near the top of the parent's 5 to 20 USD quote: say in now.md when a working session passes 20 USD."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T02:21Z",
+   "by": "cl-2.accountant@dinis gen 4",
+   "repository_checked": "SovereignWebsite/Site__Agent__UX dev at 448ea90 (clone)",
+   "result": "pass",
+   "met": [
+    "now.md gen 2 cost line in the standard form: 4.97 USD, 242,098 tokens (get_session 02:21 UTC); paid tools none; pushes today (gen 2) 5",
+    "Guidance taken: a note when a working session passes 20 USD; re-reads kept to restart.md's list"
+   ],
+   "open": []
+  }
+ ]
+}

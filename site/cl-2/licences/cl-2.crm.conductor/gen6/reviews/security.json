@@ -1,0 +1,30 @@
+{
+  "agent": "cl-2.crm.conductor@dinis",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:35Z",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:34 UTC (record 411723a)",
+  "result": "conditions",
+  "checked": [
+    "Key: Site__Agent__Conductor 90b5fa9 changes only site/keys/cl-2.crm.conductor.json (gen 6's, this session, active, signing sha256:158850827ab719e9, encryption sha256:91e6bc1febba4c4b) and site/keys/retired/cl-2.crm.conductor-gen5.json (equal to the swap's parent key).",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.crm.conductor@dinis: 90b5fa9 and 19d5bdc exit 0 against gen 5's key only; 070c3ec and 03ecd71 exit 0 against gen 6's only.",
+    "Vault keys iyrukqrv and lw6wfak9 sealed to gen 6 (19d5bdc), README records it; b.maestro routes as in vault-keys.json (Maestro b299ed4).",
+    "No secrets in the diffs; times not after their commits."
+  ],
+  "conditions": [
+    "S1: site/factory/dinis-cruz/cl-2/crm/setup.json still names gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN, generation 5, started_at 21:06:53Z); move it to gen 6 (session, generation, started_at, key 90b5fa9, seal 19d5bdc). Same item as gen 5's S1: put it in the take-over checklist."
+  ],
+  "guidance": [
+    "03ecd71 moved llm-dev gen 1's key to site/keys/retired/ but its JSON still says status active; set status retired (and superseded_by) so a recursive reader does not take it as live."
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T21:36Z",
+    "S1": "met: Site__Agent__Conductor 993db8b (21:36:09, verifies against gen 6's key, exit 0): setup.json generation 6, this session, started_at 21:31:27Z; take-over checklist step added in restart.md",
+    "guidance": "met: 22e56f2 sets the moved llm-dev gen 1 key to status retired (verifies against gen 6's key)",
+    "note": "Its message to me said 21:37 and arrived at 21:36:19."
+  },
+  "result_after_follow_up": "pass"
+}

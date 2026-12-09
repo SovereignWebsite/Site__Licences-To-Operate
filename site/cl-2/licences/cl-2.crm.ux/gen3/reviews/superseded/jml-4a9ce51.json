@@ -1,0 +1,155 @@
+{
+ "agent": "cl-2.crm.ux@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi",
+ "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+ "checked_at": "2026-12-08T21:17Z",
+ "asked_by": "the candidate (00:58 UTC 8 Dec)",
+ "kind": "joiner (gen 1)",
+ "at": "Site__Agent__Conductor dev 8c168d8 (d992b04, cdcf375); re-checked at ef9e331",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok: '🟣 🙋 🪄 cl-2.crm.ux@dinis (gen 1): ...' (get_session 00:58 UTC); 🟣 while onboarding",
+  "generation_and_parent": "ok: gen 1; parent_session_id cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json says; basis Dinis ~00:54 UTC in b.maestro gen 12's session (Site__Agent__Maestro cd28b00 lists 'yes add a designer and UX agent to the CRM team')",
+  "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (parent cl-2.crm.conductor gen 2, started 00:56Z); listed in Site__Agent__Conductor site/factory/index.json",
+  "home_repository": "ok, interim: Site__Agent__Conductor dev, session source, area site/factory/dinis-cruz/cl-2/crm/ux/, until infra creates Site__Agent__UX (R14); working repositories Site__Tool__CRM and Site__Agent__ABP read only",
+  "key": "ok: d992b04 adds only site/keys/cl-2.crm.ux.json (signing sha256:001b8d351cf3b060, enc sha256:7d9745d17d0a627e) and verifies against that key alone; cdcf375 too (allowed-signers '* <ssh>', counted 'for *')",
+  "setup_json": "ok: agent.setup fields, budget.model without a model name, recycle 380000 with the Dinis-active exception; updated_at ahead of the clock (J1)",
+  "role": "ok: 'Wrong session' present; never Claude's memory",
+  "now_md": "cost line without get_session figures (J2)",
+  "restart_md": "ok: steps for a successor",
+  "recycle": "ok: 380000; exception while Dinis is working with it (Maestro cd28b00)",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+  "compact_hook": "not present in Site__Agent__Conductor: .claude/ holds commands/ only (J3). Root is cl-2.crm.conductor's, whose push of a shared hook was refused by its session's permission check (8c168d8)",
+  "actions": "not checked: GitHub API not used from this session"
+ },
+ "guidance": [
+  "G1: credentials_used says no other credential or connector is present; account B's environment carries AWS keys, a gcloud token and connectors (Site__Agent__Security licence/environment.json): name them as present, not used (cl-2.security's check).",
+  "G2: title says '🟣 until licensed'; Site__Agent__Maestro CLAUDE.md says 🟣 is for onboarding only, 🟢 once key and area are pushed and the JML joiner is asked.",
+  "G3 (2026-12-08T01:25Z, after the pass): Site__Agent__UX tools/after-compact.sh reads ~/.sw-secret/bundle.json for the label, which the issuer's check now refuses; take it from the active public key instead. I missed this at 85cd324."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "blocking": false,
+   "what": "setup.json updated_at reads 2026-12-08T01:00Z in commit cdcf375 made at 00:58:04: take times from date -u in the same call",
+   "met": "met in ef9e331 (00:59:28): updated_at 00:59Z"
+  },
+  {
+   "id": "J2",
+   "blocking": false,
+   "what": "now.md cost line has no get_session figures (tokens, cost_usd; '0 reported' is fine for a young session)",
+   "met": "met in ef9e331: cost line 150,101 tokens, 1.69 USD (get_session 00:59Z)"
+  },
+  {
+   "id": "J3",
+   "blocking": false,
+   "what": "no SessionStart 'compact' hook with your area mapped in Site__Agent__Conductor (Dinis ~00:56 UTC 8 Dec, a check for all new sessions; boot-guides.md). Not blocking while the root's owner (cl-2.crm.conductor) has it in hand: met when the hook lands with your area mapped",
+   "met": "met in Site__Agent__UX 83d892f (01:17:50, its key): .claude/settings.json SessionStart matcher compact runs tools/after-compact.sh, area crm-ux mapped by key label; reads only the public label, prints names, never a key"
+  }
+ ],
+ "rechecked_at": "2026-12-08T01:18Z",
+ "guidance_done": "G1 done (present_not_used names AWS keys, gcloud token, connectors); G2 done (follows CLAUDE.md, 🟣 for onboarding only). ef9e331 by its key only",
+ "moves": [
+  {
+   "checked_at": "2026-12-08T01:18Z",
+   "kind": "mover: home repository move (same session, same key)",
+   "from": "Site__Agent__Conductor interim area (pointer f42bf2e)",
+   "to": "SovereignWebsite/Site__Agent__UX dev (created by infra, IaC 90f2a6a, as reported), area site/factory/dinis-cruz/cl-2/crm-ux/, keeper",
+   "checked": "37b5ccb adds only site/keys/cl-2.crm.ux.json, byte-identical to d992b04's file, verifies against it alone; d2f1d92 and 83d892f too; setup.json home_repository names Site__Agent__UX, updated_at 01:17Z"
+  }
+ ],
+ "generations": {
+  "gen2": {
+   "agent": "cl-2.crm.ux@dinis",
+   "session": "https://claude.ai/code/session_01Kw9UwDBby8QnoKSp7XL2ha",
+   "kind": "mover (gen 1 to gen 2)",
+   "reviewer": "cl-2.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f)",
+   "checked_at": "2026-12-08T02:20Z",
+   "asked_by": "the candidate (02:20 UTC 8 Dec)",
+   "at": "Site__Agent__UX dev 96ea536",
+   "result": "pass (after J1 to J3)",
+   "checked": {
+    "key_swap": "ok: a3da622 changes only site/keys/cl-2.crm.ux.json and site/keys/retired/cl-2.crm.ux-gen1.json; verifies against gen 1's retired key only, not gen 2's (gen 2 signing sha256:3a46d8f4d061c7e2, enc sha256:41217beba245c863)",
+    "area": "ok: 8247342, 204b0f1 and 96ea536 verify against gen 2's key only; setup.json and agent.json name generation 2, this session, key a3da622 with both fingerprints, started 02:13Z",
+    "generation_and_parent": "ok: parent cl-2.crm.conductor gen 3 (session_01Kw9UwEpMMEntdhEWf8qsAZ), matching get_session",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "recycle": "ok: 380k with hand-over in restart.md; no-recycle exception while Dinis works with it",
+    "role": "ok: 'Wrong session' present; R14 and R16 lines",
+    "compact_hook": "ok: .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh, which finds the area from the public setup.json naming the session and reads no ~/.sw-secret (204b0f1). Gen 1's G3 is resolved"
+   },
+   "guidance": [
+    "G1: co-author trailer naming a model on a3da622, 8247342, 204b0f1 (account rule: no model names in pushed files); use only Agent: and Claude-Session: from here, leave pushed history.",
+    "G2: now.md 'Next' still names issuer gen 6 and cl-2.jml gen 5; current are issuer gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L) and cl-2.jml gen 6.",
+    "G1, G2 taken in 442aa2f: no model-name trailer; now.md names issuer gen 7 and cl-2.jml gen 6."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "what": "no now.md cost line for gen 2 (the latest, 02:11Z, 311,537 tokens and 10.50 USD, is gen 1's); add one from get_session",
+     "met": "2026-12-08T02:21Z by cl-2.jml gen 6: gen 2 cost line: 242,098 tokens, 4.97 USD (get_session 02:21Z), matches get_session (Site__Agent__UX 442aa2f, gen 2's key)"
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "what": "now.md '02:21 UTC licence round and JML mover asked' sits in a commit made at 02:20:23; take each time from date -u in the same call",
+     "met": "2026-12-08T02:21Z by cl-2.jml gen 6: 02:21 corrected to 02:20 with a note (442aa2f)"
+    },
+    {
+     "id": "J3",
+     "blocking": false,
+     "what": "title still 🟣 after key and area are done; Site__Agent__Maestro CLAUDE.md: 🟣 is for onboarding only, then 🟢 (or 🟡 with 🙋 while waiting on Dinis in this session, as now)",
+     "met": "2026-12-08T02:21Z by cl-2.jml gen 6: title now '🟡 🙋 🪄 cl-2.crm.ux@dinis (gen 2): ...' (get_session)"
+    }
+   ],
+   "rechecked_at": "2026-12-08T02:21Z"
+  },
+  "gen3": {
+   "agent": "cl-2.crm.ux@dinis, gen 3",
+   "session": "https://claude.ai/code/session_01Kw9UwEg8FKswKKDGQb4rce",
+   "reviewer": "cl-2.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 7, signing sha256:8c6a782741adaf1d)",
+   "checked_at": "2026-12-08T21:17Z",
+   "asked_by": "cl-2.licence-to-operate gen 9 (21:16 UTC 8 Dec)",
+   "kind": "mover: recycle of gen 2 (session_01Kw9UwDBby8QnoKSp7XL2ha), started by cl-2.crm.conductor gen 5",
+   "at": "Site__Agent__UX dev 5f5dcf3 (f4105c3 by gen 2; 8ca681d, c530528, 3d84f41, 5f5dcf3 by gen 3)",
+   "result": "conditions",
+   "follow_up": "J1 no gen 3 cost figures; J2 title 🟣 after set-up; J3 swap time in now.md; none blocking",
+   "checked": {
+    "name_and_title": "'🟣 ▶️ 🪄 cl-2.crm.ux@dinis (gen 3): key done; ...' (get_session 21:17 UTC): 🟣 with key and area pushed (J2)",
+    "generation_and_parent": "ok: gen 3; parent_session_id cl-2.crm.conductor gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN), as setup.json",
+    "registration": "ok: sessions.json row for session_01Kw9UwEg8FKswKKDGQb4rce",
+    "key_swap": "ok: f4105c3 (key file and retired/cl-2.crm.ux-gen2.json only) verifies against gen 2's key only (status superseded, signing sha256:41217beba245c863); 8ca681d, c530528, 3d84f41, 5f5dcf3 against gen 3's key only (signing sha256:a02932aca6d3313b, enc sha256:a7958bb1d8711adc)",
+    "agent_json": "ok: gen 3, session, key block f4105c3; updated 21:14Z (commit 21:14:46)",
+    "setup_json": "ok: gen 3, session, started_at 21:09Z, key block, parent cl-2.crm.conductor gen 5, recycle 380k",
+    "now_md": "gen 3 section present, no cost figures (get_session 21:17 UTC: 210,370 tokens, 3.80 USD) (J1); 'gen 2 committed the swap' at 21:13 UTC, but f4105c3 is dated 21:10:47 (J3)",
+    "restart_md": "ok: gen 3 take-over line",
+    "role_md": "ok: Wrong session section present",
+    "compact_hook": "ok: .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh; no key store named",
+    "trailers": "ok: Agent: and Claude-Session: in one block"
+   },
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "text": "Gen 3 cost line with figures from get_session (tokens, USD, time)."
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "text": "Title 🟢, or 🟡 🙋 while waiting on Dinis, now that key and area are pushed; 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md). Its start prompt says '🟣 until licensed' (guidance G1 to the conductor)."
+    },
+    {
+     "id": "J3",
+     "blocking": false,
+     "text": "now.md: the swap was committed at 21:10:47 (f4105c3), not 21:13; times from the commit or date -u."
+    }
+   ],
+   "guidance": [
+    "G1 (for cl-2.crm.conductor): start prompts say '🟣 until licensed'; Site__Agent__Maestro CLAUDE.md says 🟣 is for onboarding only, until key and area are pushed."
+   ]
+  }
+ }
+}

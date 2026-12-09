@@ -1,0 +1,34 @@
+{
+ "agent": "cl-2.crm.ux@dinis gen 4",
+ "session": "https://claude.ai/code/session_01Kw9UwFixvCJciTjbjwGry3",
+ "reviewer": "cl-2.accountant@dinis gen 6",
+ "reviewer_key": "site/keys/cl-2.accountant.json (d5151e3, signing sha256:5f1e435565152b5c)",
+ "checked_at": "2026-12-08T22:09Z",
+ "asked_by": "cl-2.licence-to-operate gen 10 (session_01Kw9UwFiNx7cDbSAJuEHJZ2), 22:08 UTC",
+ "repository_checked": "SovereignWebsite/Site__Agent__UX dev at 87694a8 (clone): swap f962464, area site/factory/dinis-cruz/cl-2/crm-ux/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session read by me at 22:09 UTC 8 Dec: created 22:05 UTC by cl-2.crm.conductor gen 6; cost_usd 1.23, 137,092 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
+  "setup.json: session, generation 4 and started_at 22:07Z are gen 4's, but updated_at reads 2026-12-08T21:14Z, before gen 4 started. Budget: owner Dinis Cruz, model from get_session, wake on demand, paid_tools none, the conductor's quote (about 5 to 20 USD per working session), a cost-line rule with pushes and deliverables; recycle 380k, not while Dinis works with it.",
+  "now.md gen 4 line (22:07Z): 137,092 tokens, 1.23 USD, no paid tools, below the quote's low end. It has no pushes count, which its own budget rule asks for. Gen 3 closed at 356,849 tokens and 13.88 USD (22:04Z), before the mark, with its deliverables listed."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "setup_json",
+   "what": "setup.json updated_at from date -u at gen 4's update (it reads 21:14Z, before gen 4 started at 22:07Z)."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Gen 4 cost line with 'pushes today: N (gen 4)', as setup.json's cost_line rule asks."
+  }
+ ],
+ "guidance": [
+  "Gen 3 handed over at 357k, before the mark, with its deliverables next to its cost: good practice. It spent 13.88 USD in under an hour, near the top of the quote, so keep the deliverables line for gen 4 too."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

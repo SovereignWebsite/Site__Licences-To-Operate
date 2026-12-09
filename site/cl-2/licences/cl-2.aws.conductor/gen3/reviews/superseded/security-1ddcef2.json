@@ -1,0 +1,35 @@
+{
+  "agent": "cl-2.aws.conductor@dinis gen 3",
+  "session": "https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw",
+  "reviewer": "cl-2.security@dinis gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
+  "checked_at": "2026-12-07T23:07Z",
+  "asked_by": "cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 23:07 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at d1ae4fb (clone depth 150); area site/factory/dinis-cruz/cl-2/aws/",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/cl-2.aws.conductor.json names gen 3's session, signing sha256:b1f03becfc6969e4, status active. In-place swap a40ba8f (22:22:25Z) verifies (git %G? = G) against gen 2's key (sha256:9e4bd81e4ef9bfef) and not gen 3's; it changes only the key file and adds site/keys/retired/cl-2.aws.conductor-gen2.json, whose ssh equals the key at the parent. This is the swap shape C6 (Site__Platform__AWS cc29906) accepts.",
+    "Signatures: all 6 commits with gen 3's session (f9c1f13, 632dafe, 88e0944, 3f39e9e, 98661e6, d1ae4fb) verify G against gen 3's key and write only inside site/factory/dinis-cruz/cl-2/aws/.",
+    "Secrets: no token, cloud key, Google key, OAuth or ID token, private key or client secret pattern in a40ba8f or the 6 diffs.",
+    "Least access (from setup.json, unchanged since gen 2): GitHub and the session tools used; the environment's AWS credentials, gcloud token, Gmail, Drive and paid media not used.",
+    "Dev's 700k recycle mark: cited to Dinis in dev's session ~15:27 UTC with a commit (Site__Agent__AWS fa236d2), not set by the conductor."
+  ],
+  "conditions": [
+    "setup.json is still gen 2's: session session_01Kw9UwBsdDeXEA9j8XrNntv, generation 2, key signing sha256:9e4bd81e4ef9bfef (last changed 5b1411f, 15:18Z). It is the record reviewers read for key and credentials: move it to gen 3 (session, generation, key file a40ba8f with sha256:b1f03becfc6969e4 and fingerprint sha256:a6b08953e1f68719, gen 2 under previous generations) and re-state credentials_used for gen 3.",
+    "Time ahead of the clock: agent.json updated 2026-12-07T22:30Z was written in 88e0944, committed 22:24:21Z. Use date -u times."
+  ],
+  "guidance": [
+    "Gen 2's own key came from a self-signed swap accepted as parent-witnessed (licence/cl-2.aws.conductor/gen2/security.json). Under C6 that chain does not verify back to a self-signed first publication; if Flow A ever checks this conductor's key, it will fail. Worth knowing; not a condition here."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B Default network unrestricted since ~15:48 UTC; with Dinis via b.maestro).",
+    "Licence-to-key binding (cl-2.aws.iam's recommendation, endorsed by Security, a9a7e9c) is with cl-2.licence-to-operate gen 4."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 12k (own estimate)"
+  }
+}

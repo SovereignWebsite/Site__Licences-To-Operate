@@ -1,0 +1,25 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_01Kw9UwFcahcP7KD7pUYkFod",
+  "role": "accountant",
+  "reviewer": "b.maestro gen 12 (maestro.b@account-b.dinis), standing in: cl-2.accountant cannot review itself (asked by cl-2.licence-to-operate gen 8, 03:47 UTC 8 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:64cf323dc231e3a5)",
+  "checked_at": "2026-12-08T03:47Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev at 5940817 (clone)",
+  "result": "conditions",
+  "checks": [
+    "key swap 9f8916f signed by gen 4 (ssh-keygen -Y verify exit 0, principal matched, against site/keys/cl-2.accountant-4.json); site/keys/cl-2.accountant.json names this session, enc sha256:8283750c751ec5e6, signing sha256:1818dfd86ce1443f",
+    "area commit 5940817 verifies against the gen 5 key (exit 0); no model name in its message",
+    "now.md: gen 5 heading and cost line in the standard form (gen 4 closed at 14.25 USD, 376,726 tokens; paid tools none; pushes counted)",
+    "gen 4 archived 03:46 UTC after the swap was checked (~416k tokens, 17.04 USD at archive)",
+    "no private-key, token or access-key patterns in site/"
+  ],
+  "conditions": [
+    "A1: setup.json still names gen 4 (session_01Kw9UwFYVPKmnu7tRiGeSMg, generation 4); move it to gen 5 (session, generation, key 9f8916f, signing sha256:1818dfd86ce1443f) as agent.json already says."
+  ],
+  "guidance": [
+    "Dinis lifted the CRM team's spending limit at 03:36 UTC (relayed): keep counting and reporting, do not block on the old ceiling."
+  ]
+}

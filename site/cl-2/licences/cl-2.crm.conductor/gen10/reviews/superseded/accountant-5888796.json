@@ -1,0 +1,48 @@
+{
+ "agent": "cl-2.crm.conductor@dinis gen 10",
+ "session": "https://claude.ai/code/session_01Kw9UwAvX52fxeQNbsaKjwS",
+ "reviewer": "cl-2.accountant@dinis gen 9",
+ "reviewer_key": "site/keys/cl-2.accountant.json (6624f83, signing sha256:b65b7737ab332857)",
+ "checked_at": "2026-12-09T14:42Z",
+ "asked_by": "cl-2.licence-to-operate gen 14, 14:42 UTC 9 Dec (LtO c7f91ee)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at d2c81b7 (clone): swap 7ada37e, reseal a54eb0b, area site/factory/dinis-cruz/cl-2/crm/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session read by me at 14:42 UTC 9 Dec: created 14:38 UTC, parent b.maestro gen 14; 1.98 USD, 149,401 tokens of context; idle; configured model matches the served model. Model not named here.",
+  "now.md top cost line: 20.58 USD, 412,530 tokens (get_session 14:37 UTC): gen 9's at its hand-over, not gen 10's. The 14:41 take-over entry has no figure, pushes or paid tools.",
+  "Gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg), get_session at 14:42 UTC: archived; 23.74 USD, 445,953 tokens. Not in now.md or setup.json.",
+  "setup.json at gen 10: session and generation 10, started_at 14:38:03Z, updated_at 09:29:00Z (gen 9's, before started_at); previous_generation still names gen 8 (closed 17.66 USD, 406,869 tokens); budget cost_line note says 'gen 8 started 00:05 UTC'. Budget: owner Dinis Cruz, wake on demand only, paid tools none, quote rule from get_session figures; recycle 380k.",
+  "Cell spend line in now.md is from 09:32 UTC (152.00 USD, against a 125 USD ceiling); five hours old, while the quote rule in setup.json rests on it."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "A gen 10 cost line in now.md: USD and tokens from get_session with the time read, pushes today (gen 10), paid tools."
+  },
+  {
+   "id": "C2",
+   "what": "Gen 9's close at archive (23.74 USD, 445,953 tokens, get_session 14:42 UTC) in now.md and as setup.json previous_generation (gen 9, its session, hand-over figure, close)."
+  },
+  {
+   "id": "C3",
+   "what": "setup.json updated_at from date -u, after started_at; budget cost_line note to name gen 10."
+  },
+  {
+   "id": "C4",
+   "what": "Refresh the cell spend line from get_session (running sessions and closes since 09:32 UTC) before starting or recycling any cell agent; the quote rule depends on it."
+  }
+ ],
+ "guidance": [
+  "Gen 9 put ♻️ at 412k (already 32k past the 380k mark) and closed at 445,953 tokens, 66k past it; gen 8 closed 27k past. Hand over near 350k: the swap, vault reseal and archive cost about 30k tokens and 3 USD."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T14:43Z",
+  "repository_checked": "Site__Agent__Conductor dev at 93bccc1 (clone)",
+  "C1": "partly met: gen 10 cost line 2.06 USD, 151,106 tokens (get_session 14:43 UTC), paid tools none; pushes today (gen 10) still missing",
+  "C2": "met: gen 9's close 23.74 USD, 445,953 tokens in now.md and setup.json previous_generation",
+  "C3": "met: updated_at 14:43:00Z after started_at 14:38:03Z; cost_line names gen 10",
+  "C4": "met: spend line marked stale with the rule to refresh from get_session before starting or recycling any cell agent",
+  "result": "conditions: C1 pushes count only"
+ }
+}

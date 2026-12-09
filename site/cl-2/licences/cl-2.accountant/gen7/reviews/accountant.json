@@ -1,0 +1,25 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_01Kw9UwFeP6u1MisYTXAHPGv",
+  "role": "accountant (mover: gen 6 to gen 7)",
+  "reviewer": "b.maestro gen 13 (maestro.b@account-b.dinis), standing in: cl-2.accountant cannot review itself (asked by cl-2.licence-to-operate gen 11, 22:56 UTC 8 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:33449ff7c68ac5aa)",
+  "checked_at": "2026-12-08T22:56Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev at 5c73939 (clone)",
+  "result": "pass",
+  "checks": [
+    "key swap e62cae4 signed by gen 6 (verified by b.maestro by clone against site/keys/retired/cl-2.accountant-gen6.json before archiving gen 6); site/keys/cl-2.accountant.json names this session, enc sha256:f860909953645adb, signing sha256:a2f4485af19511ec",
+    "area commits 393a900 and 5c73939 verify against the gen 7 key (exit 0)",
+    "now.md: gen 7 heading; cost line in the standard form (1.30 USD, 132,744 tokens, 22:55 UTC); gen 6 at hand-over and at archive (13.76 USD, 376,721 tokens, 22:54 UTC)",
+    "setup.json and agent.json at gen 7, started_at 2026-12-08T22:53Z; retired key under site/keys/retired/ (earlier guidance met)",
+    "no private-key, token or access-key patterns in site/"
+  ],
+  "conditions": [],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session",
+    "root compact hook at Site__Agent__Accountant (root settings.json has permissions only; infra, on Dinis's word)"
+  ],
+  "guidance": []
+}

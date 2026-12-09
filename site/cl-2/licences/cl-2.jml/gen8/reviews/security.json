@@ -1,0 +1,19 @@
+{
+  "agent": "cl-2.jml@dinis",
+  "generation": 8,
+  "session": "https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:27Z",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:26 UTC (record 322f0e9)",
+  "result": "pass",
+  "checked": [
+    "Key: Site__Agent__JML c3feb0a changes only site/keys/cl-2.jml.json (gen 8's, this session, active, signing sha256:b789432d5fb53156, encryption sha256:dd01a170cb930b15) and site/keys/retired/cl-2.jml-gen7.json (equal to the swap's parent key).",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.jml@dinis: c3feb0a exit 0 against gen 7's key only; 18cba54, 0460dab, 09f284a, 29e65d3, b6ebaac, 3be37da exit 0 against gen 8's only.",
+    "Area setup.json at gen 8 (this session, parent b.maestro gen 13, started_at 21:21Z); no written time after its commit in any of the six commits.",
+    "No secrets or tokens in c3feb0a..3be37da; the key-store names appear only inside its reviews' rule text, not as reads."
+  ],
+  "conditions": [],
+  "guidance": []
+}

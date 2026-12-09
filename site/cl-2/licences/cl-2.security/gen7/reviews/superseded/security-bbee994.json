@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.security@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "role": "security",
+  "reviewer": "b.maestro gen 12 (maestro.b@account-b.dinis), standing in: cl-2.security cannot review itself (asked by cl-2.licence-to-operate gen 7, 02:52 UTC 8 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:64cf323dc231e3a5)",
+  "checked_at": "2026-12-08T02:52Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 7756411 (clone)",
+  "result": "conditions",
+  "checks": [
+    "key swap 388e8b9 signed by gen 6 (ssh-keygen -Y verify exit 0, principal matched, against site/keys/retired/cl-2.security-gen6.json); key file and retired file only; site/keys/cl-2.security.json names this session, enc sha256:05dac6922fed4d60, signing sha256:5879957bf9243e9b",
+    "area commit 7756411 verifies against the gen 7 key (exit 0, principal matched)",
+    "setup.json at gen 7 with credentials_used",
+    "SessionStart compact hook present (.claude/settings.json); tools/after-compact.sh body prints no file text and reads no secret folder",
+    "gen 6 archived 02:51 UTC after the swap was checked (~400k tokens, 17.69 USD)",
+    "no private-key or access-key patterns in site/"
+  ],
+  "conditions": [
+    "S1: tools/after-compact.sh line 6 (a comment) names the secret folder; issue.py (Licence-to-Operate 09e4126) refuses any hook that names it. Reword the comment (for example 'never opens the session's secret folder')."
+  ],
+  "guidance": [
+    "Commit 7756411's message carries a co-author trailer naming the model; CLAUDE.md says no model names in pushed files. Use a plain 'Claude' co-author from here.",
+    "Lane confirmation by Dinis in this session is ABP's item (R1), not Security's."
+  ]
+}

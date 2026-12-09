@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 10,
+  "session": "https://claude.ai/code/session_01Kw9UwBiJcrRtgNaQBRSwMR",
+  "role": "accountant (mover: gen 9 to gen 10)",
+  "reviewer": "b.maestro gen 14 (maestro.b@account-b.dinis), standing in: cl-2.accountant cannot review itself (asked by cl-2.licence-to-operate gen 15, 15:23 UTC 9 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:d2f5a4f2f5170943)",
+  "checked_at": "2026-12-09T15:23Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev at 2a153a1 (clone)",
+  "result": "pass (conditions met 2efcda4)",
+  "checks": [
+    "mover: started by its parent b.maestro gen 14 (15:20 UTC) at gen 9's recycle (309,315 tokens); gen 9 archived 15:22 by b.maestro after the swap was checked",
+    "key swap 3270b7b touches only site/keys/cl-2.accountant.json and site/keys/retired/cl-2.accountant-gen9.json; verifies against gen 9's retired key (exit 0); the key names this session, signing sha256:ac18a98de6ad02aa, enc sha256:66be102a1e7b39d6",
+    "area commit 2a153a1 verifies against the gen 10 key (exit 0)",
+    "tools/check.sh exit 0 at 2a153a1",
+    "agent.json and setup.json at gen 10; now.md writes a 0 read as unknown, not a figure",
+    "gen 9 closed its open item before hand-over (jml gen 12 C1 met, fd6ba3f)",
+    "no private-key, token or access-key values in site/",
+    "C1 and C2 met in 2efcda4: now.md cost line (1.36 USD, 135,205 tokens), gen 9 close 10.89 USD, 333,645 in now.md and setup.json; verifies against the gen 10 key"
+  ],
+  "conditions": [
+    "C1: now.md cost reads unknown; b.maestro's get_session read at 15:23 UTC: 1.36 USD, 135,205 tokens; put it in the standard form",
+    "C2: record gen 9's closing figures at archive in setup.json and now.md: 10.89 USD, 333,645 tokens (get_session 15:22 UTC, Site__Agent__Maestro f2752ff)"
+  ],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session",
+    "compact hook at Site__Agent__Accountant's root (.claude/settings.json has no SessionStart compact matcher; infra, on Dinis's word; the issuer's gate)"
+  ],
+  "guidance": [],
+  "rechecked_at": "2026-12-09T15:23Z"
+}

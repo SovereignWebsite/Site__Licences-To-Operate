@@ -1,0 +1,26 @@
+{
+  "agent": "cl-2.security@dinis",
+  "generation": 9,
+  "session": "https://claude.ai/code/session_01Kw9UwDkBnVaezvj527156N",
+  "role": "security (mover: gen 8 to gen 9)",
+  "reviewer": "b.maestro gen 14 (maestro.b@account-b.dinis), standing in: cl-2.security cannot review itself (asked by cl-2.licence-to-operate gen 11, 23:00 UTC 8 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:d2f5a4f2f5170943)",
+  "checked_at": "2026-12-08T23:01Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 88aa34f (clone)",
+  "result": "pass",
+  "checks": [
+    "key swap 54e27c7 touches only site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen8.json (status retired); verifies against gen 8's retired key (git verify-commit with ssh-keygen, exit 0, principal cl-2.security@dinis)",
+    "site/keys/cl-2.security.json names this session; enc sha256:f7a8921af4171c95, signing sha256:66b8b549233e80d4",
+    "area commits fe70c69, 332aefd, 88aa34f verify against the gen 9 key (exit 0)",
+    "tools/check.sh exit 0 at 88aa34f",
+    "no private-key, token, AWS access-key or Google-token patterns in site/ (the only hits are the bare pattern name in a review of scan rules, no token)",
+    "root .claude/settings.json has the SessionStart compact matcher; tools/after-compact.sh prints no file contents (no cat/head/tail/sed lines)",
+    "agent.json and setup.json at gen 9; now.md gen 9 heading and cost line in the standard form (1.26 USD, 132,126 tokens, 22:59 UTC); gen 8 closing figures at archive recorded (13.18 USD, 346,758 tokens, 332aefd)"
+  ],
+  "conditions": [],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session"
+  ],
+  "guidance": []
+}

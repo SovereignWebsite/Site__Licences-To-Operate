@@ -1,0 +1,27 @@
+{
+ "agent": "cl-2.crm.ux@dinis gen 3",
+ "session": "https://claude.ai/code/session_01Kw9UwEg8FKswKKDGQb4rce",
+ "reviewer": "cl-2.accountant@dinis gen 5",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
+ "checked_at": "2026-12-08T21:17Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW), 21:16 UTC",
+ "repository_checked": "SovereignWebsite/Site__Agent__UX dev at 5f5dcf3 (clone; key swap f4105c3 by gen 2, area 8ca681d), area site/factory/dinis-cruz/cl-2/crm-ux/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 21:17 UTC 8 Dec (read by me): created 21:09 UTC by cl-2.crm.conductor gen 5, 3.80 USD, 210,370 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
+  "setup.json at gen 3 (this session, started_at 21:09Z, updated_at 21:14Z); budget: owner Dinis Cruz, model read not named, wake on demand, paid_tools none, quote 5 to 20 USD per working session (the conductor's quote); recycle 380,000, successor by cl-2.crm.conductor, no recycle while Dinis works with it.",
+  "now.md gen 3 block (21:09 to 21:16 UTC): no cost line. Gen 2's last: 4.97 USD at 02:21 UTC; gen 2 archived at about 387k and 16.91 USD (the conductor's figures).",
+  "Inside the CRM team quote (76.42 of 125 USD at 21:12, Conductor 049fb3e). Output so far, against 3.80 USD: the Admin and drawer walk at three widths, flows file 2026-12-08__admin-drawers-density-flows.md, review taken whole by llm-dev (Site__Agent__LLM b930187), layout parts sent to the designer."
+ ],
+ "conditions": [
+  {"id": "C1", "check": "cost_line", "what": "Add a gen 3 cost line in now.md in the standard form: USD and tokens from get_session with the time read, paid tools, pushes today, and where this working session stands against the 5 to 20 USD quote."}
+ ],
+ "guidance": [
+  "Name cost_line (now.md) and a quote_rule (quote before any paid run or new session; Dinis's yes first) in setup.json's budget block, as the other cl-2 agents do. Not a condition: gen 2 passed with the same block.",
+  "Efficiency: this is the output-to-spend record the accountant wants; keep one line per delivered item next to the running cost, and say when the session passes 20 USD, as gen 2 did."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

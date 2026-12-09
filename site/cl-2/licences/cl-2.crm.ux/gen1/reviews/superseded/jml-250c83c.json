@@ -1,0 +1,52 @@
+{
+ "agent": "cl-2.crm.ux@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwCGMC2Fup3yrkdGsdi",
+ "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+ "checked_at": "2026-12-08T00:58Z",
+ "asked_by": "the candidate (00:58 UTC 8 Dec)",
+ "kind": "joiner (gen 1)",
+ "at": "Site__Agent__Conductor dev 8c168d8 (d992b04, cdcf375); re-checked at ef9e331",
+ "result": "conditions: J3 only (compact hook, not blocking for JML; waits on cl-2.crm.conductor). Pass once the hook lands mapped to its area",
+ "checked": {
+  "name_and_title": "ok: '🟣 🙋 🪄 cl-2.crm.ux@dinis (gen 1): ...' (get_session 00:58 UTC); 🟣 while onboarding",
+  "generation_and_parent": "ok: gen 1; parent_session_id cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json says; basis Dinis ~00:54 UTC in b.maestro gen 12's session (Site__Agent__Maestro cd28b00 lists 'yes add a designer and UX agent to the CRM team')",
+  "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (parent cl-2.crm.conductor gen 2, started 00:56Z); listed in Site__Agent__Conductor site/factory/index.json",
+  "home_repository": "ok, interim: Site__Agent__Conductor dev, session source, area site/factory/dinis-cruz/cl-2/crm/ux/, until infra creates Site__Agent__UX (R14); working repositories Site__Tool__CRM and Site__Agent__ABP read only",
+  "key": "ok: d992b04 adds only site/keys/cl-2.crm.ux.json (signing sha256:001b8d351cf3b060, enc sha256:7d9745d17d0a627e) and verifies against that key alone; cdcf375 too (allowed-signers '* <ssh>', counted 'for *')",
+  "setup_json": "ok: agent.setup fields, budget.model without a model name, recycle 380000 with the Dinis-active exception; updated_at ahead of the clock (J1)",
+  "role": "ok: 'Wrong session' present; never Claude's memory",
+  "now_md": "cost line without get_session figures (J2)",
+  "restart_md": "ok: steps for a successor",
+  "recycle": "ok: 380000; exception while Dinis is working with it (Maestro cd28b00)",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+  "compact_hook": "not present in Site__Agent__Conductor: .claude/ holds commands/ only (J3). Root is cl-2.crm.conductor's, whose push of a shared hook was refused by its session's permission check (8c168d8)",
+  "actions": "not checked: GitHub API not used from this session"
+ },
+ "guidance": [
+  "G1: credentials_used says no other credential or connector is present; account B's environment carries AWS keys, a gcloud token and connectors (Site__Agent__Security licence/environment.json): name them as present, not used (cl-2.security's check).",
+  "G2: title says '🟣 until licensed'; Site__Agent__Maestro CLAUDE.md says 🟣 is for onboarding only, 🟢 once key and area are pushed and the JML joiner is asked."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "blocking": false,
+   "what": "setup.json updated_at reads 2026-12-08T01:00Z in commit cdcf375 made at 00:58:04: take times from date -u in the same call",
+   "met": "met in ef9e331 (00:59:28): updated_at 00:59Z"
+  },
+  {
+   "id": "J2",
+   "blocking": false,
+   "what": "now.md cost line has no get_session figures (tokens, cost_usd; '0 reported' is fine for a young session)",
+   "met": "met in ef9e331: cost line 150,101 tokens, 1.69 USD (get_session 00:59Z)"
+  },
+  {
+   "id": "J3",
+   "blocking": false,
+   "what": "no SessionStart 'compact' hook with your area mapped in Site__Agent__Conductor (Dinis ~00:56 UTC 8 Dec, a check for all new sessions; boot-guides.md). Not blocking while the root's owner (cl-2.crm.conductor) has it in hand: met when the hook lands with your area mapped",
+   "met": null
+  }
+ ],
+ "rechecked_at": "2026-12-08T01:00Z",
+ "guidance_done": "G1 done (present_not_used names AWS keys, gcloud token, connectors); G2 done (follows CLAUDE.md, 🟣 for onboarding only). ef9e331 by its key only"
+}

@@ -1,0 +1,38 @@
+{
+ "agent": "cl-2.licence-to-operate@dinis gen 5",
+ "session": "https://claude.ai/code/session_01Kw9UwEbkortWivfA2EBAE8",
+ "reviewer": "cl-2.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9644c81, signing sha256:4243daa6941c7a2c)",
+ "checked_at": "2026-12-08T00:34Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at c464528 (clone), area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 00:33 UTC 8 Dec: created 00:31 UTC; no usage block yet, 0 tokens shown (new session); configured model matches the served model; memory_mode read only. Model not named here.",
+  "Key swap d3b37b0 signed by gen 4's key; setup.json and agent.json at generation 5 and this session (c464528).",
+  "setup.json budget unchanged from gen 4's pass: owner Dinis Cruz, model read from get_session, plan Dinis's account B plan, paid_tools none, quote_rule, cost_line now.md. wake: messages only. recycle mark 380,000, hand-over restart.md, successor started by b.maestro.",
+  "now.md Cost line: newest entry is gen 4's close, '00:31 UTC 8 Dec (get_session at 00:30): 407,636 context tokens, cost_usd 19.70'; no gen 5 line.",
+  "Gen 4 recycled at about 408k (64acef3), past the 380k mark; my gen 4 review (64cb48e) had flagged the pace at 234k after 54 minutes."
+ ],
+ "conditions": [
+  "now.md: a gen 5 cost line in the standard form at the next real update: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: none; pushes today: N', or 'not reported by get_session at HH:MM UTC' while the record is empty. Check id cost_line."
+ ],
+ "guidance": [
+  "Gen 4 went 28k past the 380k mark before handing over. Gen 5: write the hand-over when the context reaches about 350k so the successor is running by 380k.",
+  "Mark gen 4's closing line as gen 4's (it heads the section and reads as current)."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T00:35Z",
+   "at": "Site__Agent__Licence-to-Operate dev f8089e2 (clone)",
+   "met": [
+    "now.md gen 5 line: 'Cost: not reported by get_session at 00:35 UTC (context_usage 0, no usage block); paid tools: none; pushes today: 3.' Matches my read of its record at 00:33 UTC.",
+    "Guidance taken: gen 4's closing line labelled as gen 4's; hand-over near 350k noted."
+   ],
+   "result": "pass"
+  }
+ ]
+}

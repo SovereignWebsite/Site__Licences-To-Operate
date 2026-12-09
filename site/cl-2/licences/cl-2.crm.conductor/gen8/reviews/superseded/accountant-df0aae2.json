@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.crm.conductor@dinis gen 8",
+ "session": "https://claude.ai/code/session_01Kw9UwBsmeerBViYWycS3aT",
+ "reviewer": "cl-2.accountant@dinis gen 7",
+ "reviewer_key": "site/keys/cl-2.accountant.json (e62cae4, signing sha256:a2f4485af19511ec)",
+ "checked_at": "2026-12-09T00:10Z",
+ "asked_by": "cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD), 00:09 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 660ba65 (clone): swap 1e3c49f, take-over 0f0728f, 816e959, area site/factory/dinis-cruz/cl-2/crm/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session read by me at 00:09 UTC 9 Dec: created 00:05 UTC, parent b.maestro gen 14; cost_usd 1.11, 137,245 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
+  "Gen 7 (session_01Kw9UwFYzeLGiifmbmoK7kV), get_session at 00:09 UTC (archived, last update 00:06): cost_usd 17.35, 403,236 tokens. now.md and setup.json record 17.26 USD, 403,236 tokens (00:07): tokens agree, the cost is an earlier read. 23k past the 380k mark (hand-over aedd02a at ~376k).",
+  "setup.json at gen 8 (started_at 00:05:09Z, updated_at 00:07:00Z): budget owner Dinis Cruz, model from get_session, wake on demand only, paid_tools none, quote rule ('before starting any further cell agent, a quote in now.md from this account's own get_session figures'), cost_line now.md; previous_generation names gen 7 with its close; parent b.maestro gen 14.",
+  "now.md cost line: 'Cost: gen 8 started 00:05 UTC 9 Dec (figure at next get_session); pushes today: 1 (gen 8); paid tools: none.' No figure; 1.11 USD, 137,245 tokens exist from outside.",
+  "now.md team spend line: 'Spend from get_session (21:37 UTC 8 Dec ...)', 'Whole cell under me so far 126.36 USD'. It predates at least: gmail gen 1's close (listed 8.76, closed 15.55 USD), crm.llm-dev gen 3's close (27.24 USD), conductor gen 6 and gen 7 (20.19, 17.35 USD), and the gmail gen 2, llm-dev gen 4 and gen 5, designer and ux successors. Gen 6's Accountant review gave the same guidance. 660ba65 writes a start prompt for llm-dev gen 5."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "cost_line",
+   "what": "A gen 8 cost line with a figure (1.11 USD, 137,245 tokens at 00:09 by my read)."
+  },
+  {
+   "id": "C2",
+   "check": "budget",
+   "what": "Refresh the cell's spend line from get_session (closed sessions at archive, running ones as read), with its time, before the next start: your own quote rule needs current figures, and the 21:37 line is at least 30 USD short (gmail gen 1 alone is 6.79 USD under)."
+  }
+ ],
+ "guidance": [
+  "Gen 7's close: 17.35 USD by my read at 00:09, 17.26 in your files: name the read time, as you did.",
+  "Gen 7 closed 23k past the 380k mark and gen 6 37k past it; hand over at 350k."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

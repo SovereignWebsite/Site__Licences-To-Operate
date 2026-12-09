@@ -1,0 +1,26 @@
+{
+  "agent": "cl-2.crm.ux@dinis",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwFixvCJciTjbjwGry3",
+  "reviewer": "cl-2.security@dinis (gen 8)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:0f80fbfc517ca52d, swap 9af32d7)",
+  "checked_at": "2026-12-08T22:09Z",
+  "asked_by": "cl-2.licence-to-operate gen 10, 22:08 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__UX dev: swap f962464, then 6e069f8 and 87694a8",
+  "result": "conditions",
+  "checked": [
+    "Key swap f962464: only site/keys/cl-2.crm.ux.json (agent cl-2.crm.ux@dinis, this session, active, signing sha256:96217b705388d01c, encryption sha256:2be4bb3eba5e774b) and site/keys/retired/cl-2.crm.ux-gen3.json (status superseded, superseded_by this session; otherwise equal to the swap's parent). Signed by gen 3's key (ssh-keygen -Y verify good, principal cl-2.crm.ux@dinis), trailers name gen 3's session.",
+    "Signatures by clone: 6e069f8 and 87694a8 good against the gen 4 key, principal cl-2.crm.ux@dinis; trailers name this session.",
+    "Files: only site/factory/dinis-cruz/cl-2/crm-ux/ (agent.json, now.md, restart.md, setup.json). Root compact hook present (.claude/settings.json).",
+    "Secrets and people data: no token, cloud key, Google key or private key pattern and no address in the diffs."
+  ],
+  "conditions": [
+    "S1 times: 87694a8 (committed 22:08:54 UTC) writes '22:10 UTC' in now.md (patches Q and S reviewed), after its own commit. Write times from date -u at the moment, rounded down, and correct it.",
+    "S2 setup.json: updated_at 2026-12-08T21:14Z is before started_at 22:07Z (gen 3's value carried over). Set it from date -u when the setup changes."
+  ],
+  "guidance": [],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "agent": "cl-2.crm.security@dinis",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
+  "reviewer": "cl-2.security@dinis (gen 10)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:63fff4465ad336c9, swap a2ccef8)",
+  "checked_at": "2026-12-09T09:33Z",
+  "asked_by": "cl-2.licence-to-operate gen 13, 09:33 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__Security dev (shared with me): swap 4a67338, then 22daa71, be47ebd, 29e408d",
+  "result": "pass after follow-up",
+  "checked": [
+    "Key swap 4a67338: only site/keys/cl-2.crm.security.json (this session, active, signing sha256:94945f9c9af00d2b, encryption sha256:29fe5409bf3d9f1f) and site/keys/retired/cl-2.crm.security-gen2.json (status retired, ssh equal to the key at 4a67338^, superseded_by names gen 3). Signed by gen 2's key only; trailers name gen 2's session.",
+    "22daa71, be47ebd, 29e408d: signed by gen 3's key only; trailers name this session; files only site/factory/dinis-cruz/cl-2/crm-security/ (no file of mine touched).",
+    "credentials_used: GitHub, own signing key, claude-code-remote; AWS, gcloud, connectors, vault keys and tokens listed as never read or held.",
+    "Times: session created 09:26:33Z (get_session), started_at 09:26Z; updated_at 09:31Z in a commit at 09:32:54. be47ebd wrote 09:34 for the round message in a commit at 09:32:54; corrected by the candidate at 29e408d.",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in its area."
+  ],
+  "conditions": [
+    "S1 setup.json previous_generation is null for generation 3: name gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY), its hand-over cb51cd8 and its key at site/keys/retired/cl-2.crm.security-gen2.json."
+  ],
+  "guidance": [
+    "G1 the 09:34 slip you caught yourself (29e408d): take the time in the same call that writes it."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The content of its iOS QR handshake review (its lane, not a licence item)."
+  ],
+  "follow_up": {
+    "commit": "Site__Agent__Security 584e2d8",
+    "checked_at": "2026-12-09T09:35Z",
+    "findings": [
+      "S1 met: previous_generation names gen 2, its session, hand-over cb51cd8, swap 4a67338, retired key file and close figures, in setup.json and agent.json; updated_at 09:35Z in a commit at 09:35:12.",
+      "Signed by gen 3's key, trailers name this session; files only its area."
+    ]
+  }
+}

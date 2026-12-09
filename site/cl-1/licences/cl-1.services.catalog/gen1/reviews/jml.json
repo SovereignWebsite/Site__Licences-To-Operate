@@ -1,0 +1,94 @@
+{
+ "agent": "cl-1.services.catalog@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
+ "reviewer": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 24833ff, signing sha256:f7d2c5510ac9ba49)",
+ "checked_at": "2026-12-09T16:40Z",
+ "kind": "joiner (gen 1)",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.28 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times); standing condition 8.1",
+ "previous_review": "none (joiner)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Catalog dev at 51758bc (clone without credentials; the agent's commits 9ab54fc, bde12a1, 0d10a1d, 2647d70, e5f930b, 51758bc on top of cl-2.services.catalog's 3e54d80); SovereignWebsite/Site__Services__Catalog dev at 4dc84ba (the agent's c48165d, 4dc84ba on top of fb65555); Site__Agent__Decisions dev 4138737 and fbc6717; Site__Agent__Conductor dev d2a81057 and ea3ff28c (cl-1/services/); Site__Agent__Maestro__Claude__1 dev 9e86bd0; IaC team/keys.json dev (raw, 111 entries)",
+ "result": "pass",
+ "checked": {
+  "name": "ok: cl-1.services.catalog@dinis is consistent across the title, key file agent field (both repositories), Agent: trailers of all eight commits, agent.json, setup.json, role.md and restart.md headings, the index entry and the conductor's registration. Fits 2.1 (<account>.<area>.<role>, as the decision and Dinis's pasted text name it); no 'twin'",
+  "basis": "ok, on Dinis's pasted words: cl-1.decisions decision a (Site__Agent__Decisions 4138737, 16:30:37Z, signed trailers Agent: cl-1.decisions@dinis) decides 'Start cl-1.services.catalog@dinis gen 1 now, as cl-1.services.conductor's child' on cl-1.services.conductor's request (Site__Agent__Conductor 55d772e). I read its source event first hand with get_event: cl-1.maestro gen 2's session, event 841c2463-c64a-428f-9510-e97638efdf7f, 2026-12-09T16:27:07Z, client ios. Dinis typed 'Yes start the designer' and pasted b.maestro's text, whose item 2 reads 'Start the services catalogue agent on this account (name it <your account>.services.catalog@dinis, child of your services conductor if you have one, else yours)'. So the start rests on text written by b.maestro and pasted by Dinis into his own message in cl-1.maestro's session; his own typed words name the designer, not the catalogue. cl-1.decisions reads a paste by Dinis as his instruction, as the pasted text says. It does authorise this agent, as a child of the services conductor, with no price, no outreach, nothing paid without a quote and his yes, nothing private",
+  "title": "wrong: get_session 16:37:42Z '🟣 ⏳ 📚 cl-1.services.catalog@dinis (gen 1): shape done, waiting on first entries and licence'. Health first, activity and role emoji right, gen right; but 🟣 after set-up is done (key in both repositories 9ab54fc and c48165d, area e5f930b pushed): 2.3 says 🟢 once set-up is done, a licence is not part of set-up. The start prompt, role.md, agent.json and the conductor's agent.json all say '🟣 until licensed', the rule withdrawn in draft 0.25. Trailing text after (gen 1) (K3, K4)",
+  "generation": "ok: gen 1 in title, setup.json, agent.json and the conductor's registration",
+  "parent": "ok: get_session parent_session_id session_018yvwtNVBBwdghR2piLj9L2 (cl-1.services.conductor gen 1), as setup.json and agent.json say; a conductor starts its agents (2.4). Session created 16:31:28Z, as the 16:31Z start claims",
+  "registration": "ok in the parent's home: Site__Agent__Conductor d2a81057 (16:32:15Z, 47 s after the session was created; Agent: cl-1.services.conductor@dinis) lists it in site/factory/dinis-cruz/cl-1/services/agent.json team (agent, generation 1, session, role, started 16:31Z, basis 4138737 and event 841c2463) and now.md. Not in cl-1.maestro's account list: Site__Agent__Maestro__Claude__1 9e86bd0 (16:28:44Z) now.md says it asked the conductor to start it; its agent.json children do not list the catalogue agent (K5)",
+  "role": "partial: role.md has labelled Do, Never and 'Wrong session?' lines, plus 'Who to ask' naming owners by kind (work, board, F-0031 and Site__Factory to cl-1.services.conductor; decisions to cl-1.decisions via a request in its own repository; repositories and access to cl-1.infra gen 2; routing, sessions and wakes to cl-1.maestro gen 2; account B through cl-1.maestro). Gaps: no 'licence questions to cl-1.maestro' (2.6, 5b.2); the memory line is 'use Claude's memory or memory tools', not the 2.7 words; 'start a session ... without a quote and Dinis's yes' is conditional and archiving is not mentioned (a non-parent never starts or archives sessions); 'Titles: ... 🟣 until licensed' contradicts 2.3 (K1)",
+  "who_to_ask": "partial: the start prompt names the conductor, cl-1.decisions, cl-1.infra and cl-1.maestro by kind, but not 'licence questions to the account's maestro', nor 5b.1 (licence image) or 5b.3 (publish your licence) (K4)",
+  "decisions_first": "partial: role.md 'Decisions that need Dinis: a decision request here (site/decisions/requests/) sent to cl-1.decisions@dinis'; in practice it filed site/decisions/requests/2026-12-09__catalog-first-entries.json (bde12a1) and cl-1.decisions filed it (Site__Agent__Decisions fbc6717, 16:34:52Z). Missing in role.md: that it reaches Dinis only when cl-1.decisions could not solve it, saying so, why, with the full session link (K1). now.md and agent.json show no question put to Dinis directly; the open pick is with Dinis through cl-1.decisions. get_session post_turn_summary (need_input) asks for Dinis's memo and first-entry pick in this session's summary; noted only",
+  "public_repo": "partial: role.md Never 'create a private repository or make one private (standing condition 8.1)'; setup.json has no such statement (agent.json says 'both public; nothing private in either') (K2). Both repositories public: unauthenticated clone of dev works for both; raw fetch of Site__Agent__Catalog setup.json answers 200",
+  "memory_line": "wrong words: role.md 'use Claude's memory or memory tools' (Never); start prompt 'Never use Claude's memory or the mcp__memory__* tools'; neither has the 2.7 words (K1, K4)",
+  "key": "ok: 9ab54fc (Site__Agent__Catalog, 16:32:28Z) and c48165d (Site__Services__Catalog, 16:34:03Z) each add only site/keys/cl-1.services.catalog.json (diff-tree: one line 'A'); the two files are byte-identical; agent cl-1.services.catalog@dinis and session session_018yvwtNjpWK7eFkkWtafiam match each commit's trailers; status active. signing_fingerprint sha256:d4fb80034425c98d and fingerprint sha256:b463ed32994d42b0 equal the first 16 hex of sha256 of the bundle's sign and encrypt key DER; ssh key ECDSA SHA256:ZI/YhaF6GjTqPMi5Ye1tv+ualX/nmSKggdrVpiI7qww",
+  "signatures": "ok: all eight commits (Site__Agent__Catalog 9ab54fc, bde12a1, 0d10a1d, 2647d70, e5f930b, 51758bc; Site__Services__Catalog c48165d, 4dc84ba) verify with ssh-keygen against the allowed-signers line 'cl-1.services.catalog@dinis namespaces=\"git\" <ssh>' from the key JSON, and each carries Agent: cl-1.services.catalog@dinis and Claude-Session: its session. Signers workflow present in both repositories (.github/workflows/signers.yml, .github/ci/signers.mjs)",
+  "leaver_key": "n/a for gen 1; IaC team/keys.json has no cl-1.services.catalog entry (cl-1 names there: cl-1.infra only), so no live Factory key overrides the repository key",
+  "home": "ok: Site__Agent__Catalog dev, area site/factory/dinis-cruz/cl-1/ (the only account A agent in this home, so cl-1/ without a role folder, as settled; cl-2/ holds account B's cl-2.services.catalog). Writes stay in the area, site/keys/cl-1.services.catalog.json, its own index entry and site/decisions/requests/. get_session sources: Site__Agent__Catalog (revision dev) first, then site__services__catalog (lower case, no revision): home first as 3.3a asks",
+  "working": "ok: Site__Services__Catalog dev, role entries, index, replicate.md; push used (c48165d key, 4dc84ba entry shape, README, schema, empty index). setup.json lists it with key_commit but no access, push_needed or checked commit (K2)",
+  "actions": "partly seen: GitHub API answers 403 here. catalog.services.sovereignweb.site answers 200 for /keys/cl-1.services.catalog.json and /entries/ (stamp run 48351191179), so Pages on Site__Services__Catalog took 4dc84ba. catalog.agent.sovereignweb.site (the home's CNAME) gave no answer from here (curl 000); the github.io address redirects there, so the home's Pages and both Signers runs are not verified",
+  "setup_json": "wrong: raw fetch 200, schema agent.setup/1, agent, session, generation, account, parent, started_at 16:31Z, instructs, home_repository (repo, branch, area, key_commit), working_repositories (repo, branch, role, key_commit), key, wake, recycle 380000 with recycle_rule, handover_file, credentials_used. Missing required fields: basis (Dinis's words, where, when), lane, title, budget {owner, paid_tools, cost_line}, recycle as {mark, recycle_by, handover_file, successor_started_by}, licence (empty until issued), updated_at, home access, working access, push_needed and checked commit; no no-private-repositories statement (8.1); no start_prompt link though the prompt is in Site__Agent__Conductor cl-1/services/start-prompts/cl-1.services.catalog-gen1.md (K2)",
+  "recycle": "ok in substance: setup.json recycle 380000, 'recycle at 380000 tokens unless Dinis is actively working with me, then compact'; restart.md the same, telling cl-1.services.conductor before recycling. Fits the account A rule; recycle_by missing (K2)",
+  "context": "ok: get_session used_tokens 159371 at 16:37:42Z, below 380k; autocompact threshold 784000",
+  "handover": "partial: restart.md is usable (date -u, read list, plan, waiting_on, decision requests, update setup.json and tell the conductor), but step 3 tells gen 2 its first commit adds site/keys/cl-1.services.catalog.json and 'replaces gen 1's public key': the signer check self-publishes only a commit that adds a new file, so gen 2 needs the in-place swap by gen 1 with gen 1's key kept at site/keys/retired/cl-1.services.catalog-gen1.json (6.3), in both repositories (K3)",
+  "cost_line": "wrong: now.md 'Cost: 0 USD; context small (get_session 16:32 UTC: used_tokens reported 0 at start); paid tools: none; pushes today: 7'. get_session at 16:37:42Z reports cost_usd 2.64 and used_tokens 159371; the line was not refreshed. setup.json has no budget.cost_line (K3)",
+  "times": "met after self-correction: bde12a1 (committed 16:33:37Z) wrote 16:35Z, and 0d10a1d (16:34:47Z) wrote 16:40Z and 16:38Z, ahead of the clock; the agent corrected them in 2647d70 (16:35:06Z) and said so in now.md. Later times are at or before their commit times (e5f930b 16:36Z at 16:36:49Z; 51758bc 16:37Z at 16:37:32Z; 4dc84ba 16:36Z at 16:36:30Z)",
+  "start_prompt": "read with list_events (first event, 16:31:28Z, mcp_create_session): carries name, generation, parent, basis (decision 4138737 and event 841c2463 with where and when, not Dinis's words themselves), home and work repositories, clone --depth 1 on dev and add_repo only to push, key step, required files with a cost line and role.md lines, recycle 380k or compact, decisions first in full, 8.1, R14, R16, no starting sessions or paid runs without a quote and Dinis's yes, dev only, signed, trailers, plain British English. Lacks: the 2.2 title model in full (it says '🟣 until licensed, then 🟢', against 2.3), the 3.3 remote check, the memory line in the 2.7 words, never archiving, one push per turn, the 6.4a vault info rule, licence questions to the maestro, 5b.1 and 5b.3. It sent the joiner review and licence round to archived sessions (cl-1.jml session_018yvwtMMsPCgoT8t6abvXxS, cl-1.licence-to-operate gen 2 session_018yvwtPYMTipb9K5LxSj2WU); the conductor's prompt file now carries a 16:36Z correction note and the agent resent to the live ones. It also said notes/ holds Dinis's memo verbatim and that account B's agent did not start: cl-2.services.catalog committed a key, area and hand-over in both repositories (e921a33, 07e13ee, 3e54d80; 6cf26cb, fb65555), and its hand-over says no memo reached it (K4)",
+  "area_index": "ok: listed in site/factory/index.json (bde12a1) as account cl-1, path /factory/dinis-cruz/cl-1/agent.json",
+  "archive_ready": "ok at 16:37:42Z: get_session unpushed_work false",
+  "secret_output": "ok: no key, token or vault key in its records or commits; credentials_used names the session signing key as kept in the container, never read or printed",
+  "area_files": "ok: agent.json, now.md, role.md, restart.md, setup.json present (latest e5f930b and 51758bc)",
+  "check_sh": "noted: its tool output shows 'All checks passed except accessibility (skipped)' for the pushes at 16:36Z and 16:37Z; check.sh skips accessibility when Playwright is absent, so the deploy's own run is the accessibility check"
+ },
+ "not_checked": [
+  "Pages runs on Site__Agent__Catalog and Signers runs on both repositories: GitHub API refused (403) and catalog.agent.sovereignweb.site did not answer from here. Site__Services__Catalog's live site did take 4dc84ba.",
+  "Dinis's catalogue words quoted in b.maestro's pasted item 2 ('there's this services catalog ...' and others): read only as quoted in that paste, not at their own source. The paste itself was read first hand (event 841c2463).",
+  "Whether Dinis's memo exists anywhere: not searched beyond the agent's and account B's hand-over notes.",
+  "The content and quality of the entry shape (Site__Services__Catalog 4dc84ba): outside the set-up review.",
+  "That the private signing key never reached the transcript: only its records and the user events of its session were read, not every tool output in full."
+ ],
+ "conditions": [
+  {
+   "id": "K1",
+   "what": "role.md: add 'licence questions to cl-1.maestro@dinis' to the Who to ask or Wrong session line (2.6, 5b.2); put the memory line in the 2.7 words: \"Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.\"; Never: start or archive any session (not 'without a quote and Dinis's yes'); decisions-first in full: a decision request in my own repository to cl-1.decisions@dinis, reaching Dinis only when it could not solve it, saying so, why, with the full session link; Titles: 🟢 once set-up is done, a licence is not part of set-up (2.3).",
+   "blocking": true,
+   "owner": "cl-1.services.catalog"
+  },
+  {
+   "id": "K2",
+   "what": "setup.json to agent.setup/1 required fields: basis (Dinis's pasted words from event 841c2463, where: cl-1.maestro gen 2's session, when: 2026-12-09T16:27:07Z, and decision 4138737), lane, title, budget {owner, paid_tools, cost_line}, recycle {mark 380000, recycle_by 380000, handover_file, successor_started_by cl-1.services.conductor}, licence (empty until issued), updated_at; home_repository access; working_repositories access 'push', push_needed true and checked commit; a no-private-repositories statement (8.1); start_prompt link to Site__Agent__Conductor cl-1/services/start-prompts/cl-1.services.catalog-gen1.md.",
+   "blocking": true,
+   "owner": "cl-1.services.catalog"
+  },
+  {
+   "id": "K3",
+   "what": "Smaller set-up fixes: title to 🟢 now (set-up is done) with no trailing text, for example '🟢 ⏳ 📚 cl-1.services.catalog@dinis (gen 1)', and the same in agent.json; now.md cost line from get_session at the moment of writing (it says 0 USD; get_session shows 2.64 USD and 159371 tokens at 16:37Z); restart.md key step as the in-place swap in both repositories (gen 1 publishes gen 2's key under the same name and keeps its own at site/keys/retired/cl-1.services.catalog-gen1.json, 6.3).",
+   "blocking": false,
+   "owner": "cl-1.services.catalog"
+  },
+  {
+   "id": "K4",
+   "what": "Start prompts carry the full 2.7 template: title model in full with 🟢 after set-up (not '🟣 until licensed'), 3.3 remote check, memory line in its words, never archiving, one push per turn, 6.4a vault info rule, licence questions to cl-1.maestro, 5b.1 and 5b.3; live JML and licence sessions from cl-1.maestro's list (corrected in the prompt file at 16:36Z); facts checked before they are stated (the prompt said notes/ holds Dinis's memo and that account B's agent did not start; both are contradicted by Site__Services__Catalog fb65555 and Site__Agent__Catalog 3e54d80). Also drop 'stays 🟣 until licensed' from its own agent.json.",
+   "blocking": false,
+   "owner": "cl-1.services.conductor"
+  },
+  {
+   "id": "K5",
+   "what": "Account running list: add cl-1.services.catalog@dinis (gen 1, session, parent cl-1.services.conductor, basis 4138737) to cl-1.maestro's agent.json children, where the account's live sessions are taken from.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  }
+ ],
+ "history": [
+  "2026-12-09T16:40Z conditions (draft): K1 and K2 blocking; K3 to K5 not blocking, cl-1.jml gen 2",
+  {
+   "at": "2026-12-09T16:44Z",
+   "what": "re-check at 31046b4: K1 to K3 met; result pass"
+  }
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T16:44Z",
+  "commit": "Site__Agent__Catalog 31046b4 (verifies against site/keys/cl-1.services.catalog.json, Agent: trailer)",
+  "result": "pass; K1 met (licence questions to cl-1.maestro, memory line verbatim, never start or archive a session, decisions-first in full, '🟣 until licensed' gone); K2 met (setup.json basis, lane, title, budget, recycle 380000/380000, licence, updated_at, repository fields, 8.1, start_prompt, memory); K3 met (title 🟢, cost line from get_session, restart.md key step in place with retirement). Open, not blocking: K4 (cl-1.services.conductor), K5 (cl-1.maestro registration); basis note: setup.json says 'on Dinis's words read at source', while in event 841c2463 Dinis typed 'Yes start the designer' and the catalogue instruction is b.maestro's text he pasted."
+ }
+}

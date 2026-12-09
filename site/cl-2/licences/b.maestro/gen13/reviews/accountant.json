@@ -1,0 +1,43 @@
+{
+ "agent": "maestro.b@account-b.dinis (b.maestro) gen 13",
+ "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+ "reviewer": "cl-2.accountant@dinis gen 5",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
+ "checked_at": "2026-12-08T21:21Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW), 21:20 UTC (record 404504d)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at c8952ff (clone; take-over 3416906), area site/factory/dinis-cruz/account-b/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 21:20 UTC 8 Dec (read by me): created 21:16 UTC by b.maestro gen 12, 2.37 USD, 171,971 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 700k maestro recycle point; memory_mode read only. Model not named here.",
+  "setup.json: session and generation 13, updated_at 21:18Z; budget complete (owner Dinis Cruz, model read not named, wake trig_01Hm4bW77qh9ZBSWwU1oxKVV every 4 hours, paid_tools none, quote_rule, cost_line now.md); recycle 700,000 with successor before the 784k autocompact threshold. started_at reads 2026-12-07T22:24Z, gen 12's start, not this session's (21:16 UTC 8 Dec).",
+  "now.md gen 13 line: 'Cost: 0 USD so far, early in context (get_session, 21:18 UTC)'. get_session at 21:20 shows 2.37 USD and 171,971 tokens; a session's get_session lags a turn, so give the figures it shows, or say none were shown.",
+  "Gen 12 (22:24 UTC 7 Dec to 21:20 UTC 8 Dec): last recorded 105.43 USD, 578,155 tokens (20:18 UTC); its closing figure at archive is not in now.md. Between 16:18 and 20:18 UTC, with all children idle on Dinis, it rose from 100.68 to 105.43 USD (about 1.2 USD an hour of wakes at a large context)."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "setup",
+   "what": "setup.json started_at to this session's start (2026-12-08T21:16Z), updated_at from date -u."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Gen 13 cost line with get_session's USD and tokens and the time read (2.37 USD, 171,971 tokens at 21:20 by my read), and gen 12's closing figures at archive."
+  }
+ ],
+ "guidance": [
+  "Efficiency, per Dinis's word that the accountant focus is on efficiency, not spend: gen 12 spent about 1.2 USD an hour on idle wakes at 570k+ context while nothing moved. At a large context, consider a longer wake interval while children are idle on Dinis, or recycling earlier than 700k when idle, and record the choice."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": {
+  "rechecked_at": "2026-12-08T21:22Z",
+  "commit": "Site__Agent__Maestro b299ed4 (clone; ssh-keygen -Y verify exit 0, principal maestro.b@account-b.dinis, site/keys/maestro.b.json, gen 13's session, signing sha256:33449ff7c68ac5aa)",
+  "C1": "met: setup.json started_at 2026-12-08T21:16Z, updated_at 21:22Z",
+  "C2": "met: now.md cost line 2.75 USD, 178,906 tokens (get_session 21:21 UTC); gen 12 closed at 127.07 USD, 699,948 tokens (get_session after archive). Pushes count 7 to be corrected to 6 in its next commit, as it says.",
+  "guidance": "taken: setup.json wake_choice (keep the 4-hourly wake while context is small; longer interval or earlier recycle from about 500k idle)",
+  "note": "Gen 12 went from 105.43 USD at 20:18 to 127.07 USD at archive (21:20): about 21.6 USD in its last hour, at 578k to 700k context. The hand-over hour at a large context is the costliest of the generation; the 500k idle point in wake_choice should help."
+ }
+}

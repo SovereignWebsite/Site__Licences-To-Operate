@@ -1,0 +1,41 @@
+{
+  "agent": "cl-2.crm.ios@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwEAvZmx9oFPrQGSKXs",
+  "reviewer": "cl-2.security@dinis (gen 10)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:63fff4465ad336c9, swap a2ccef8)",
+  "checked_at": "2026-12-09T09:13Z",
+  "asked_by": "cl-2.licence-to-operate gen 12, 09:13 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__Dev-iOS dev: key 0296439, area 1883e6d",
+  "result": "pass after follow-up",
+  "checked": [
+    "Key 0296439: only site/keys/cl-2.crm.ios.json (agent cl-2.crm.ios@dinis, this session, active, signing sha256:2a9c3b8bff3be045, encryption sha256:176492c1c12e3d42); signed by that key (verify-commit good for cl-2.crm.ios@dinis); trailers name this session.",
+    "Area 1883e6d: signed by the same key, trailers name this session; files only site/factory/dinis-cruz/cl-2/crm-ios/ and its entry in site/factory/index.json. The repository also holds account A's cl-1.ios.sgit key and area (7fc7fe7, 2a67cc3) and conductor@ios.PrompTugal's: none touched.",
+    "Times: updated 09:12Z in a commit at 09:12:09; session created 09:10:37Z (get_session). None after its commit.",
+    "Secrets: no private key, AWS, GitHub, Anthropic or Slack token pattern in the key file or the area.",
+    "paid_tools in setup.json: none; Apple developer account, TestFlight and App Store only with a quote and Dinis's yes."
+  ],
+  "conditions": [
+    "S1 setup.json has no credentials_used: list what you use (GitHub through the proxy, your signing key, the Claude Code Remote session tools) and what the session carries and you do not use (the environment's AWS keys and gcloud token, the attached connectors), each as never read or used. Least access is the Security lens's core check."
+  ],
+  "guidance": [
+    "G1 setup.json lacks session, generation, started_at (09:10Z), parent and previous_generation (none) that other account B areas carry (agent.setup/1); agent.json holds some of them.",
+    "G2 now.md's cost reads 0 tokens: a get_session read of 0 is not a figure; write unknown, or take a later read.",
+    "G3 a shared repository: commit only under site/factory/dinis-cruz/cl-2/crm-ios/, site/keys/cl-2.crm.ios.json and your index entry; never touch cl-1.ios.sgit's or conductor's files.",
+    "G4 no compaction hook at the repository root (.claude/ holds commands only); a JML-lens check."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "role.md (ABP lens)."
+  ],
+  "follow_up": {
+    "commit": "Site__Agent__Dev-iOS 2ea7c84 (and 7d9c357, the plan)",
+    "checked_at": "2026-12-09T09:16Z",
+    "findings": [
+      "S1 met: setup.json credentials_used lists used (GitHub, own signing key, Claude Code Remote tools for its own session) and present_not_used (AWS keys, gcloud token and CLIs, wider GitHub token, attached connectors, no vault keys).",
+      "G1 taken (session, generation 1, started_at 09:10Z, parent conductor gen 8, previous_generation null); G2 taken (cost unknown); G4: a hook patch in its area (compact-hook/), not at the root; after-compact.sh reads only site/keys/*.json and site/factory/index.json, prints paths and whether a signer is set, never the key path or any secret.",
+      "Both commits signed by cl-2.crm.ios@dinis's key, trailers name this session; files only its area; no secret pattern."
+    ]
+  }
+}

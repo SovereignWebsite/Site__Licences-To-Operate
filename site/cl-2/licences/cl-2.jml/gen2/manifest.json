@@ -1,0 +1,18 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.jml/gen2",
+  "agent": "cl-2.jml",
+  "generation": "gen2",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "b57bbda21523ecc4d5d311262254a455e435ffdbb199a2224696345d7a8cd850",
+      "source_repository": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "f79cbf32929dc10837a4ede67bf10e9687964b13",
+      "source_path": "site/factory/dinis-cruz/account-b/licence/reviews/cl-2.jml/gen2/jml.json",
+      "signed_by": "b.maestro (site/keys/maestro.b.json at f79cbf3, sha256:43fe630c4c18173f), verified with ssh-keygen",
+      "copied_at": "2026-12-07T15:04Z",
+      "corrected": "2026-12-08T01:35Z by cl-2.licence-to-operate gen 7: signed_by named site/keys/b.maestro.json (sha256:856ff3f56ae32658), which does not verify this commit; publish.py passed any key (fixed in the same commit). Re-verified strictly against maestro.b.json."
+    }
+  ]
+}

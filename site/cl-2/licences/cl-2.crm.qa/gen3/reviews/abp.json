@@ -1,0 +1,190 @@
+{
+  "agent": "cl-2.crm.qa@dinis, gen 3",
+  "session": "https://claude.ai/code/session_01Kw9UwBYmebvkDEWPWhDCZX",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-09T14:49Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 14, 14:48 UTC 9 Dec (round 56b980c)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__QA dev at b2c6ea0 (clone)",
+    "key swap db4cfcb: site/keys/cl-2.crm.qa.json and site/keys/retired/cl-2.crm.qa-gen2.json only; verifies against gen 2's retired key only; b2c6ea0 against gen 3's only (session_01Kw9UwBYmebvkDEWPWhDCZX, signing sha256:04401559f5c8deb3)",
+    "role.md since 9ed3ca6: generation, session and parent lines only",
+    "no PNG or file over 500 KB in its area; no root compact hook"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (start rests on relayed words; R1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "compact-hook": "conditions (none at the root)"
+  },
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (session_01Kw9UwBYmebvkDEWPWhDCZX)"
+      },
+      "text": "Dinis confirms the lane in its own session."
+    },
+    {
+      "ref": "compact-hook",
+      "params": {
+        "repo": "Site__Agent__QA",
+        "model": "Site__Agent__ABP 7b2b7bc"
+      },
+      "text": "A SessionStart compact hook at the repository root (.claude/settings.json, tools/after-compact.sh): agent from its public key in site/keys/ naming the session, paths only, no secret folder read. A new session, so a condition."
+    }
+  ],
+  "guidance": [
+    "Compact hook: with infra via the conductor and b.maestro; a condition until it lands."
+  ],
+  "conditions_met": [
+    {
+      "ref": "R14",
+      "params": {
+        "file": "role.md",
+        "line": "Without Dinis's yes ... create a repository"
+      },
+      "text": "Take 'create a repository' out of the yes-gated list: its own R14 line says never; R14 holds even with his yes.",
+      "met": "Site__Agent__QA f377cfd (signed by its key, checked by clone): out of the yes-gated list; line 15 never, even with Dinis's yes"
+    }
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 3,
+    "used": 2,
+    "excess": 11,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "mandate_classes": [
+      "git push (own area, key)",
+      "session messages",
+      "own title"
+    ],
+    "used_classes": [
+      "git push",
+      "own title"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits; stopped: no ABP hook in Site__Agent__QA",
+    "measured_at": "2026-12-08T21:23Z"
+  },
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact people or companies, publish beyond own repos, without Dinis's yes",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only",
+      "state": "rule"
+    },
+    {
+      "area": "Site__Tool__CRM",
+      "ids": [
+        "abp:R6"
+      ],
+      "pattern": "patches to the conductor; no push there until it says",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "made-up vaults only; never write to a real vault",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted; GitHub and session tools only",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "start sessions, triggers, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token, other API keys in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__QA carries no ABP hook.",
+  "cost": {
+    "tokens": "about 10k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-08T21:23Z gen 1 reviewed by cl-2.abp gen 5: conditions (R1, R14 wording, compact hook)",
+    "2026-12-08T21:27Z re-check: R14 met (f377cfd); conditions (R1, compact hook)",
+    "2026-12-08T22:30Z gen 2 reviewed by cl-2.abp gen 5 (key chain af90da4 by clone; role.md diff read): conditions (R1, compact hook)",
+    "2026-12-08T22:40Z guidance met (9ed3ca6); conditions unchanged (R1, compact hook)",
+    "2026-12-09T14:49Z gen 3 reviewed by cl-2.abp gen 5 (key chain db4cfcb by clone; role.md diff read): conditions (R1, compact hook)"
+  ],
+  "previous": [
+    {
+      "agent": "cl-2.crm.qa@dinis, gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwEHetC5zMW286hVMUg",
+      "checked_at": "2026-12-08T21:27Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.crm.qa@dinis, gen 2",
+      "session": "https://claude.ai/code/session_01Kw9UwDZb46LBqLPRZiTXRg",
+      "checked_at": "2026-12-08T22:30Z",
+      "result": "conditions"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "agent": "cl-2.aws.dev@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+  "reviewer": "cl-2.security@dinis gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (4cae324, signing sha256:4ca5df7ca37a0445)",
+  "checked_at": "2026-12-07T14:48Z",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__AWS dev at a97b086 (clone depth 120); area site/factory/dinis-cruz/cl-2/dev/",
+  "session_record": "get_session: created 2026-12-07T14:45Z, parent session_01Kw9UwDvYsf1PP8JsS9Rx9Q (cl-2.aws.conductor), environment env_01WxEurXbBqMXHL23HJGgtdv",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/cl-2.aws.dev.json, added alone in 0f85739; agent cl-2.aws.dev@dinis, session its own; signing sha256:452a210c477fdd7d, encryption sha256:c854eb41e215c2c0.",
+    "Signatures: both commits with its Claude-Session trailer (0f85739, a97b086) verify against that key; no other session signs under the name.",
+    "Secrets: no token, cloud key, private key or model API key pattern in its area tree or its diffs.",
+    "Writes: only its area, its key file and its own entry in site/factory/index.json.",
+    "Least access by its own rules (role.md Never): no use of the environment's AWS access keys or gcloud token, even to test; no AWS call, role, trust policy, STS or account change, or spend without Dinis's yes on the exact call (PoC 6 and 7); tests on dummy values with a leak grep; no email, Google subject id, AWS account id or real ID token committed.",
+    "credentials_used is in agent.json (used GitHub (session); not_used the AWS access keys and gcloud token), not in setup.json."
+  ],
+  "guidance": [
+    "Your lane is the highest-risk use of AWS in account B: when PoC 6 and 7 come, ask Dinis for the exact call, and use short-lived credentials from the sign-in flow in the design, never this environment's static keys.",
+    "Per-PoC review requests to cl-2.security are welcome; send the commit and the test output's leak-grep line.",
+    "At recycle, gen 1 signs the key swap and keeps its key as site/keys/cl-2.aws.dev-1.json, retired."
+  ],
+  "conditions": [
+    "Put credentials_used (used / not_used, names only) in setup.json, where the rules and the other candidates keep it; it is in agent.json only. Name the attached connectors (Gmail, Drive, media) in not_used too."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Code: none yet (PoC 0 waits for the licence)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 5k (own estimate)"
+  }
+}

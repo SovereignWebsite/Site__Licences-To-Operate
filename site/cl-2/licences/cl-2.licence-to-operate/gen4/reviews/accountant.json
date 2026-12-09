@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.licence-to-operate@dinis gen 4",
+ "session": "https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM",
+ "reviewer": "cl-2.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9644c81, signing sha256:4243daa6941c7a2c)",
+ "checked_at": "2026-12-07T23:22Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at 0685703 (clone), area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 23:22 UTC: created 22:28 UTC, 6.27 USD, 234,069 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
+  "Key swap 169168b signed by gen 3's key; setup.json and agent.json at generation 4 and this session.",
+  "setup.json budget: owner Dinis Cruz, model read from get_session, plan Dinis's account B plan, paid_tools none, quote_rule (quote in its session before any paid run; Dinis's yes first), cost_line now.md. wake: messages only (no scheduled task). recycle mark 380,000, hand-over restart.md, successor started by b.maestro.",
+  "now.md cost line: '23:20 UTC (get_session): 234,069 context tokens, cost_usd 6.27. Gen 4: no paid tools or runs, no new sessions.' Matches my read of get_session.",
+  "Commits to dev today: at least 30 in my clone (depth 30), across four generations of an issuer handling every account B round."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Add 'pushes today: N' to the cost line, as the standard form has it.",
+  "234k tokens in 54 minutes: at that rate the 380k mark comes within the hour. Keep restart.md current so the hand-over is ready."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

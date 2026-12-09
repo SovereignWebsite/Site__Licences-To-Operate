@@ -1,0 +1,13 @@
+{
+  "agent": "maestro.b@account-b.dinis",
+  "generation": 13,
+  "state": "expired",
+  "state_at": "2026-12-08T23:03Z",
+  "by": "cl-2.licence-to-operate@dinis (gen 11)",
+  "reason": "session archived after recycle to gen 14 (get_session: SESSION_STATUS_ARCHIVED)",
+  "evidence": [
+    "get_session session_01Kw9UwFVXnDyMVCgTWT347W at 2026-12-08T23:03Z: SESSION_STATUS_ARCHIVED, updated_at 2026-12-08T23:01:05Z; closing figures 48.16 USD, 648,782 tokens of context",
+    "b.maestro gen 14 message 23:03 UTC: gen 13 archived; key swap Maestro 5312a34 (verified by clone, signed by gen 13's key)"
+  ],
+  "request": "none; expiry is not a revocation (proposal 4)"
+}

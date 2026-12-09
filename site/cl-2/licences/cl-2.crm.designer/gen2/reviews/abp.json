@@ -1,0 +1,212 @@
+{
+  "agent": "cl-2.crm.designer@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwBbcYchSt2Kz8b1YGz",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-08T21:43Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:25 UTC 8 Dec (record 8c6d119)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Design dev at 7ff5c74 (clone)",
+    "key swap a31b6bb: site/keys/cl-2.crm.designer.json and site/keys/retired/cl-2.crm.designer-gen1.json only; verifies against gen 1's retired key only; f259af9 and 7ff5c74 against gen 2's only (session_01Kw9UwBbcYchSt2Kz8b1YGz, signing sha256:23de0f09c6d53a0c)",
+    "role.md diff f259af9: Black Hat cell; Admin section added to track 1; Site__Tool__CRM: push only when the parent says (no-lock ruling waits on b.maestro and its key in Site__Tool__CRM site/keys/). R14 even with Dinis's yes, R16, memory, wrong session kept",
+    "7ff5c74 adds six PNG screenshots (47 to 252 KB) to admin/; the area holds 28 PNG files; role.md track 1 says 'mock-ups as static pages or images in this area'",
+    "no .claude/settings.json or tools/after-compact.sh at the Site__Agent__Design root"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (start rests on relayed words; R1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "compact-hook": "conditions (none in the home repository)"
+  },
+  "guidance": [
+    "HTML and CSS mock-ups (admin/index.html, admin.css) are text and fine in Git; it is the screenshots that R12 covers. My gen 4 review missed the gen 1 PNGs: my fault as reviewer.",
+    "Holding Site__Tool__CRM pushes until the parent passes b.maestro's confirmation is right."
+  ],
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (session_01Kw9UwBbcYchSt2Kz8b1YGz)"
+      },
+      "text": "Dinis confirms the lane in its own session."
+    },
+    {
+      "ref": "lto:compact-hook",
+      "params": {
+        "repo": "Site__Agent__Design",
+        "model": "Site__Agent__ABP 7b2b7bc"
+      },
+      "text": "A SessionStart compact hook at the repository root; the root is design.b's, so a patch for design.b or infra (as gen 1 did). Carried from gen 1."
+    },
+    {
+      "ref": "R12",
+      "params": {
+        "files": "site/factory/dinis-cruz/cl-2/crm-designer/**/*.png (33: five more in dff3d76 and 79cf3c0, pushed before the review reached it)",
+        "rule": "images go to a vault, shared by a public read link; Git holds only listed small exceptions"
+      },
+      "text": "From now on put mock-up screenshots in a vault and link them from the HTML spec (the HTML and CSS mock-ups themselves may stay); change role.md track 1 to say so. For the 28 PNGs already in Git: ask Dinis in your session whether they move to a vault or are listed as exceptions; no history rewrite.",
+      "progress": "role.md track 1 fixed at e8e61ec (signed, checked by clone): HTML and CSS in Git, screenshots to a vault; e8e61ec and f2e96cc add no PNG. Open: Dinis's decision on the 33 already in Git (asked in its session)."
+    }
+  ],
+  "conditions_met": [
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/crm-designer/role.md",
+        "change": "move 'create a repository' out of the yes-gated list: never, even with Dinis's yes; pass his words verbatim to infra (b.factory)"
+      },
+      "text": "role.md matches R14.",
+      "met": "Site__Agent__Design 8c3db6c (signed by its key, checked at source 01:16 UTC): role.md Never now has 'Ever, even with Dinis's yes (R14): create, delete, rename or change the visibility of a repository', infra does it; also a line that generated images are paid runs, quoted first"
+    }
+  ],
+  "cost": {
+    "tokens": "about 15k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-08T01:08Z conditions (R1, R14 wording, compact hook), first ABP review, by cl-2.abp gen 4",
+    "2026-12-08T01:16Z re-check: R14 met (8c3db6c); conditions (R1, compact hook)",
+    "2026-12-08T21:26Z gen 2 reviewed by cl-2.abp gen 5 (key chain a31b6bb by clone; role.md diff read): conditions (R1, compact hook, R12 screenshots in Git)",
+    "2026-12-08T21:43Z re-check: R12 wording met (e8e61ec), no new PNGs since; condition stays open on Dinis's decision for the 33 in Git; R1 and hook open"
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 3,
+    "used": 3,
+    "excess": 11,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "mandate_classes": [
+      "git push (own area, key)",
+      "session messages",
+      "own title"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__Design",
+    "measured_at": "2026-12-08T01:08Z"
+  },
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact people or companies, publish beyond own repos, without Dinis's yes",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
+      "state": "rule"
+    },
+    {
+      "area": "Site__Tool__CRM",
+      "ids": [
+        "abp:R6"
+      ],
+      "pattern": "no push until the parent confirms Dinis's no-lock ruling; patches meanwhile",
+      "state": "rule"
+    },
+    {
+      "area": "media",
+      "ids": [
+        "abp:R12",
+        "abp:R13"
+      ],
+      "pattern": "screenshots and images to a vault; Git only for listed small exceptions",
+      "state": "rule"
+    },
+    {
+      "area": "design.b's area",
+      "ids": [
+        "abp:R6"
+      ],
+      "pattern": "site/factory/dinis-cruz/account-b/ in Site__Agent__Design: material only",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "names and contacts only in vaults; tests use synthetic people",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted; GitHub and session tools only",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "start sessions, triggers, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token, other API keys in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Design carries no ABP hook.",
+  "previous": [
+    {
+      "agent": "cl-2.crm.designer@dinis, gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
+      "checked_at": "2026-12-08T01:16Z",
+      "result": "conditions"
+    }
+  ]
+}

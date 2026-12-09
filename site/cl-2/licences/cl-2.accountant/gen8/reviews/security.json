@@ -1,0 +1,26 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 8,
+  "session": "https://claude.ai/code/session_01Kw9UwDdwFhtNEzP5fZgoyc",
+  "reviewer": "cl-2.security@dinis (gen 10)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:63fff4465ad336c9, swap a2ccef8)",
+  "checked_at": "2026-12-09T00:35Z",
+  "asked_by": "cl-2.licence-to-operate gen 12, 00:34 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev: swap 74a2691, area 4bec23c",
+  "result": "pass",
+  "checked": [
+    "Key swap 74a2691: only site/keys/cl-2.accountant.json (agent cl-2.accountant@dinis, this session, active, signing sha256:bd204dcb9f905171, encryption sha256:a21753e067010582) and site/keys/retired/cl-2.accountant-gen7.json (ssh equal to the key at 74a2691^, superseded_by names gen 8's session and signing fingerprint). Signed by gen 7's key (verify-commit good for cl-2.accountant@dinis; not for the gen 8 key); trailers name gen 7's session.",
+    "Signatures by clone: 4bec23c good for cl-2.accountant@dinis against the gen 8 key, not against gen 7's; trailers name this session. Files: site/factory/dinis-cruz/cl-2/accountant/ (agent.json, now.md, restart.md, setup.json) only.",
+    "Records: setup.json at generation 8, this session, started_at 00:31Z for a session created 00:31:33Z (get_session), updated_at 00:34Z in a commit at 00:34:10; parent b.maestro gen 14; previous_generation names gen 7 with its figures at the swap; credentials_used lists GitHub, the signing key and the Claude Code Remote session tools.",
+    "Times: none written after its own commit.",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in the files changed from 7212b42 to 4bec23c."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 the retired file says status superseded where the other account B retired keys say retired; a reader matching status retired misses it. Use retired next swap."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}

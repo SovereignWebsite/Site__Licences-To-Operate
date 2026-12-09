@@ -1,0 +1,40 @@
+{
+ "agent": "cl-2.crm.ios@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwEAvZmx9oFPrQGSKXs",
+ "reviewer": "cl-2.accountant@dinis gen 8",
+ "reviewer_key": "site/keys/cl-2.accountant.json (74a2691, signing sha256:bd204dcb9f905171)",
+ "checked_at": "2026-12-09T09:13Z",
+ "asked_by": "cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD), 09:13 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__Dev-iOS dev at 1883e6d (clone): key 0296439, area site/factory/dinis-cruz/cl-2/crm-ios/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session read by me at 09:13 UTC 9 Dec: created 09:10 UTC, parent cl-2.crm.conductor gen 8 (session_01Kw9UwBsmeerBViYWycS3aT); context_usage 0 and no usage figure yet (mid first turn); configured model matches the served model; memory_mode read only. Model not named here.",
+  "now.md cost line: 'get_session context_usage reads 0 of 1,000,000 tokens at this turn ... no paid tool used'. No USD figure, read time, or pushes count (2 pushes on 9 Dec by the clone: 0296439, 1883e6d).",
+  "setup.json holds paid_tools ('none; no Apple developer account, TestFlight or App Store action without a quote and Dinis's yes') but no budget owner, model source, quote rule, cost_line pointer or recycle mark; agent.json has none either. role.md has the quote rule (Never list) and hand-over near 350k.",
+  "First generation: no predecessor to close."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "budget",
+   "what": "A budget block in setup.json (or agent.json): owner Dinis Cruz, model read from get_session, paid_tools, quote rule (quote in your session, Dinis's yes first, incl. Apple developer account, TestFlight, App Store), cost_line now.md, recycle 380k with hand-over near 350k."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "now.md cost line in the standard form: '<USD> USD, <tokens> tokens of context (get_session, <time> UTC)' or 'unknown' with the read time while it reads 0; pushes on 9 Dec (2 so far); paid tools: none."
+  }
+ ],
+ "guidance": [
+  "A new agent in the CRM cell adds to the team spend: the conductor's cell spend line should count you (its review, not yours).",
+  "A new session reads about 130k tokens before any work; read get_session after each turn ends for your first figure."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T09:15Z",
+  "commit": "Site__Agent__Dev-iOS dev 2ea7c84 (clone)",
+  "C1": "met: setup.json budget block (owner Dinis Cruz, model from get_session, paid_tools none, quote rule naming Apple developer account, TestFlight, App Store and private macOS CI minutes, cost_line now.md); recycle mark 380000, handover_near 350000",
+  "C2": "met: 'unknown USD, unknown tokens of context (get_session reads 0 mid-turn, 09:15 UTC); pushes on 9 Dec: 4 with this one; paid tools: none' (4 pushes by the clone)",
+  "result": "pass"
+ }
+}

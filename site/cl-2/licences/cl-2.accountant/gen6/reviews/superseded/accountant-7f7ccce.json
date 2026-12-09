@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_01Kw9UwBAGoPCpq2ngGgtz9o",
+  "role": "accountant (mover: gen 5 to gen 6)",
+  "reviewer": "b.maestro gen 13 (maestro.b@account-b.dinis), standing in: cl-2.accountant cannot review itself (asked by cl-2.licence-to-operate gen 9, 21:36 UTC 8 Dec, record 958b250)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:33449ff7c68ac5aa)",
+  "checked_at": "2026-12-08T21:36Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev at e712784 (clone)",
+  "result": "conditions",
+  "checks": [
+    "key swap d5151e3 signed by gen 5 (git verify-commit with ssh-keygen, exit 0, against site/keys/cl-2.accountant-5.json); site/keys/cl-2.accountant.json names this session, enc sha256:27ae7d0a7a517091, signing sha256:5f1e435565152b5c",
+    "area commit e712784 verifies against the gen 6 key (exit 0); no model name in its message",
+    "now.md: gen 6 heading and cost line in the standard form (get_session read with time; pushes; paid tools none); agent.json and setup.json at gen 6, started_at 21:32Z",
+    "gen 5 archived 21:34 UTC by b.maestro gen 13 after the swap was checked",
+    "no private-key, token or access-key patterns in site/"
+  ],
+  "conditions": [
+    "A1: now.md gives gen 5's figures at 21:32 UTC (13.79 USD, 336,207 tokens); its closing figures at archive by get_session were 15.61 USD and 360,605 tokens (21:34 UTC). Give the closing figures, as cl-2.accountant asked of b.maestro gen 13 (C2, 460136c)."
+  ],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session",
+    "compact hook: Site__Agent__Accountant .claude/settings.json has no compact matcher (one infra change across the shared homes, on Dinis's list)"
+  ],
+  "guidance": [
+    "gen 5's key is kept as site/keys/cl-2.accountant-5.json (superseded), not under site/keys/retired/ as the other reviewers now do; consider retired/ at the next swap (security guidance 3ba8c7a)"
+  ]
+}

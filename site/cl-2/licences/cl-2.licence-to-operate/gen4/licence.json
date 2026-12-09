@@ -1,0 +1,34 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM",
+  "generation": 4,
+  "account": "cl-2 (account B)",
+  "parent": "started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) at gen 3's recycle; account B's Licence to Operate issuer; Dinis Cruz instructs",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "file": "site/keys/cl-2.licence-to-operate.json",
+    "commit": "169168b310f67406e965396cdcf09f07be323c58",
+    "signing_fingerprint": "sha256:732f612c795f7511",
+    "encryption_fingerprint": "sha256:b9a9c3ab5c2ce973"
+  },
+  "issued_by": "b.maestro gen 12 (maestro.b@account-b.dinis, key site/keys/maestro.b.json 19b8df5, signing sha256:64cf323dc231e3a5): the issuer does not license itself; the maestro signs its licence once the four reviews pass, as for gen 1",
+  "issued_at": "2026-12-07T23:24Z",
+  "valid_until": "end of this session (gen 4)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "Site__Agent__JML 31b12a1 (pass)",
+    "abp": "Site__Agent__ABP f5be604 (pass)",
+    "security": "Site__Agent__Security 9a58163 (pass after follow-up: setup.json key block, met in 57e8721)",
+    "accountant": "Site__Agent__Accountant 64cb48e (pass)"
+  },
+  "reviews_copied": "Site__Agent__Licence-to-Operate ceec92f, licences/cl-2.licence-to-operate/gen4/reviews/ (manifest: each copy verified with ssh-keygen against its reviewer's key); read by b.maestro from a clone",
+  "conditions": [
+    "Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
+    "Yes-gates in role.md hold: no outreach, paid run, new repository, new session beyond its mandate, or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
+    "Standing condition 8.1: no private repositories.",
+    "Recycle at its point (380k), with a hand-over; the next generation gets a new licence, signed by b.maestro."
+  ],
+  "check": "A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Copy this licence.json unchanged into the ledger (licences/cl-2.licence-to-operate/gen4/licence.json) and into your area, commit signed and push; render it with tools/lto-render.py and show licence.png in your session; post Licence: <link> in your chat and now.md (Dinis Cruz, 7 Dec 2026 ~14:58 UTC)."
+}

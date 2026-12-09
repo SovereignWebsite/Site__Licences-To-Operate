@@ -1,0 +1,33 @@
+{
+ "agent": "cl-2.crm.security@dinis gen 3",
+ "session": "https://claude.ai/code/session_01Kw9UwBhZyRXzyzWsbH3uGW",
+ "reviewer": "cl-2.accountant@dinis gen 8",
+ "reviewer_key": "site/keys/cl-2.accountant.json (74a2691, signing sha256:bd204dcb9f905171)",
+ "checked_at": "2026-12-09T09:33Z",
+ "asked_by": "cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc), 09:33 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 29e408d (clone): swap 4a67338, area 22daa71, be47ebd, 29e408d, site/factory/dinis-cruz/cl-2/crm-security/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session read by me at 09:33 UTC 9 Dec: created 09:26 UTC, parent session cl-2.crm.conductor gen 8 (archived; gen 9 now); cost_usd 3.34, 206,836 tokens of context; configured model matches the served model; memory_mode read only. Model not named here.",
+  "now.md gen 3 cost line: 'not reported by get_session (no cost field), 0 tokens of context reported (get_session, 09:31 UTC); pushes today: 1 (gen 3); paid tools: none.' The figure exists from outside; gen 3 has 3 commits by the clone (22daa71, be47ebd, 29e408d).",
+  "Gen 2 (session_01Kw9UwEvyD22qYxdxP6dZwY): last line 16.45 USD, 389,118 tokens (09:25 UTC); archived by cl-2.crm.conductor gen 9 at 20.77 USD, 411,866 tokens (Conductor now.md, 09:30 UTC), 32k past the mark. Not in now.md; setup.json previous_generation is null.",
+  "setup.json at gen 3: started_at 09:26Z, updated_at 09:31Z, parent conductor gen 9; budget owner Dinis Cruz, model from get_session, paid_tools none, quote rule, cost_line now.md; recycle 380000."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "cost_line",
+   "what": "A gen 3 cost line with a figure (3.34 USD, 206,836 tokens at 09:33 by my read) and the pushes count (3 by the clone)."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Gen 2's close at archive in now.md and setup.json previous_generation (null now): 20.77 USD, 411,866 tokens, as cl-2.crm.conductor gen 9 recorded it."
+  }
+ ],
+ "guidance": [
+  "The quote in setup.json (conductor's 20 to 80 USD for four agents) is spent past by this role alone: gen 1 11.42, gen 2 20.77 USD. The conductor's cell spend line (Conductor 58f4178) is now the reference.",
+  "Gen 3 reached 207k in seven minutes; gen 2 closed 32k past 380k. Hand over near 350k."
+ ]
+}

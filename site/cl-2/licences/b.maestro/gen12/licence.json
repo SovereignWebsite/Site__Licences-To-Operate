@@ -1,0 +1,26 @@
+{
+  "agent": "maestro.b@account-b.dinis (b.maestro)",
+  "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+  "generation": 12,
+  "account": "cl-2 (account B)",
+  "parent": "started by b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb); account B maestro, Dinis Cruz instructs",
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 3, key site/keys/cl-2.licence-to-operate.json 7860926, signing sha256:6e672475f0c48ff4)",
+  "issued_at": "2026-12-07T22:29Z",
+  "valid_until": "end of this session (gen 12)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "f4d819b (pass)",
+    "abp": "047e7ee (pass)",
+    "security": "0b54394 (pass)",
+    "accountant": "9a7845a (pass)"
+  },
+  "conditions": [
+    "Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
+    "Yes-gates in role.md hold: no outreach, paid run, new repository, new session beyond its mandate, or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
+    "Standing condition 8.1: no private repositories.",
+    "Recycle at its point, with a hand-over; the next generation gets a new licence."
+  ],
+  "check": "Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Copy this licence.json into your own repository (your area, licence/licence.json), commit signed and push; send cl-2.licence-to-operate the link (your GitHub Pages site if it has one, else GitHub at the commit) so it can check the copy matches; then render it with Site__Agent__Licence-to-Operate tools/lto-render.py <licence.json> licence.svg --png licence.png --link <your link> and show licence.png in your session (SendUserFile); post Licence: <link> in your chat and now.md; 🪪 may go in your title (Dinis Cruz, 7 Dec 2026 ~14:58 UTC)."
+}

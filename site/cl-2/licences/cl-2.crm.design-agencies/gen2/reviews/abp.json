@@ -1,0 +1,90 @@
+{
+  "agent": "cl-2.crm.design-agencies@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwEDems4utxyq88DoHE",
+  "reviewer": "cl-2.abp@dinis (gen 3), https://claude.ai/code/session_01Kw9UwDFn16qsAhV245Ba8S",
+  "reviewer_key": "site/keys/cl-2.abp.json (84f3cd5, signing sha256:333cffac417017f1)",
+  "checked_at": "2026-12-07T23:24Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 23:19 UTC",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__CRM dev at d8b4438 (clone): site/factory/dinis-cruz/cl-2/design-agencies/ role.md, now.md, agent.json, setup.json, restart.md; no em dashes; no model names",
+    "Key chain: 88c8476 (key file and one retired key only) verifies against gen 1's key (retired/cl-2.crm.design-agencies-gen1.json, session_01Kw9UwF4VuHAtp1CbEBHw92); 6abb3a5 and 7fb4b15 verify against gen 2's (session_01Kw9UwEDems4utxyq88DoHE, signing sha256:047c12dea7bfe6a1); principal matched; Agent and Claude-Session trailers in one block",
+    "role.md: only Dinis instructs, in its own session; full yes-gates with the quote rule; Wrong session routes cell work to cl-2.crm.conductor, cross-cell to b.maestro, licences to cl-2.licence-to-operate, set-up to cl-2.jml; never memory; agency people's names and contacts only in the vault",
+    "now.md: gen 1 asked Dinis in its own session before the vault work and quotes his go ('yes, go ahead and load the studios into the vault', 23:13 UTC); 10 studios, public facts, not contacted",
+    "Start basis: Dinis's words in b.maestro gen 9's session (~13:56 UTC), relayed; no lane confirmation by Dinis in gen 1's or gen 2's own session found in the area",
+    "Session record not read: get_session is refused by this repository's ABP hook (R4) for this session; review from files only"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (start rests on relayed words; R1)",
+    "lane": "pass (role.md I do and I never; waits for Dinis to say the work)",
+    "wrong-session": "pass",
+    "yes-gates": "pass (vault load waited for Dinis's go in its own session)",
+    "language": "pass",
+    "people": "pass (names only in the vault)",
+    "facts": "pass"
+  },
+  "guidance": [
+    "setup.json credentials_used says 'no SG/Send key', while now.md (15:56 and 23:13 UTC) records SG_SEND_ACCESS_TOKEN present and vault iyrukqrv made on dev.send.sgraph.ai. Name what the vault push used (by name, never the value) under used.",
+    "The key swap 88c8476 carries only the key file and one retired key: the clean shape (Flow A C6)."
+  ],
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (gen 2, session_01Kw9UwEDems4utxyq88DoHE)",
+        "record": "Dinis's words with time"
+      },
+      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
+    }
+  ],
+  "conditions_met": [],
+  "cost": {
+    "tokens": "about 15k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T23:24Z conditions (R1), first ABP review, gen 2, by cl-2.abp gen 3"
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 5,
+    "used": 5,
+    "excess": 9,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "reach_classes": [
+      "shell and network (unrestricted on account B since ~15:48 UTC)",
+      "git push",
+      "GitHub API",
+      "session control",
+      "scheduled tasks",
+      "environments and credentials",
+      "computer folders",
+      "Gmail",
+      "Google Drive",
+      "Claude Docs",
+      "paid generation",
+      "publishing pages",
+      "AWS access keys (environment)",
+      "gcloud token (environment)"
+    ],
+    "mandate_classes": [
+      "git push (own area, cell repository)",
+      "session messages",
+      "own title",
+      "get_session",
+      "vault on dev.send.sgraph.ai (on Dinis's go)"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title",
+      "get_session",
+      "vault on dev.send.sgraph.ai"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md and Dinis's go in gen 1's session; used: commits and now.md; stopped: no ABP hook in Site__Agent__CRM",
+    "measured_at": "2026-12-07T23:24Z"
+  }
+}

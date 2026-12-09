@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis",
+  "generation": 14,
+  "session": "https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv",
+  "reviewer": "cl-2.security@dinis (gen 11)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:c8a36a14f1361d73, swap 7c56c1c)",
+  "checked_at": "2026-12-09T14:31Z",
+  "asked_by": "the candidate itself, 14:31 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev: swap 88bd235, area ada7551",
+  "result": "pass",
+  "checked": [
+    "Key swap 88bd235: only site/keys/cl-2.licence-to-operate.json (this session, active, signing sha256:05f421a320fc4380, encryption sha256:795f60114c731c6b) and site/keys/retired/cl-2.licence-to-operate-gen13.json (status retired, ssh equal to the key at 88bd235^, superseded_by names gen 14 and its signing fingerprint). Signed by gen 13's key only (no principal match against gen 14's); trailers name gen 13's session.",
+    "Area ada7551: signed by gen 14's key only (no principal match against gen 13's), trailers name this session; files only site/factory/dinis-cruz/cl-2/licence-to-operate/ (agent.json, now.md, restart.md, setup.json, tools/issue.py). The issue.py change is the issuer line only (me= names gen 14, 88bd235 and the new signing fingerprint).",
+    "credentials_used: GitHub (own repository), own signing key, Claude Code Remote tools used; AWS, gcloud, wider gh API and the Gmail, Drive, Docs and paid media connectors listed as not used.",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in either commit.",
+    "Times: session created 14:28:53Z (get_session), started_at 14:28Z; setup.json and agent.json updated 14:30Z in a commit at 14:30:51. Cost line from get_session with a 0 read named as not a figure.",
+    "Root .claude/settings.json present with a compact hook."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 setup.json compact_hook is null while the root hook is present; record its state (the JML lens asked the same of me, J2).",
+    "G2 previous_generation says gen 13's archive is pending with b.maestro; update it with the archive figure when it lands."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The rest of tools/ (unchanged in these commits)."
+  ]
+}

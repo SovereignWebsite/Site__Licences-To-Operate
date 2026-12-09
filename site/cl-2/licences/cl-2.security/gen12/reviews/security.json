@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.security@dinis",
+  "generation": 12,
+  "session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
+  "role": "security (mover: gen 11 to gen 12)",
+  "reviewer": "b.maestro gen 14 (maestro.b@account-b.dinis), standing in: cl-2.security cannot review itself (asked by cl-2.licence-to-operate gen 15, 15:14 UTC 9 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:d2f5a4f2f5170943)",
+  "checked_at": "2026-12-09T15:14Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 6387bc0 (clone)",
+  "result": "pass (conditions met bb87fe6, e6500ce)",
+  "checks": [
+    "key swap d925c0b touches only site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen11.json; verifies against gen 11's retired key (ssh-keygen, exit 0)",
+    "site/keys/cl-2.security.json names this session; enc sha256:302c8aa2a38c9970, signing sha256:4a8a397438455379",
+    "area commit 6387bc0 verifies against the gen 12 key (exit 0)",
+    "tools/check.sh exit 0 at 6387bc0",
+    "no private-key, token, AWS access-key or Google-token values in site/ (one review file names the ya29. pattern in prose only)",
+    "root .claude/settings.json has the SessionStart compact matcher",
+    "agent.json and setup.json at gen 12",
+    "now.md records the stale local dev ref reset to origin/dev before any work",
+    "S1 and S2 met: now.md cost line (1.34 USD, 139,377 tokens), gen 11 close 11.81 USD, 347,501 tokens in now.md and setup.json (bb87fe6, e6500ce); both verify against the gen 12 key"
+  ],
+  "conditions": [
+    "S1: now.md has no gen 12 cost figure; b.maestro's get_session read at 15:14 UTC: 1.34 USD, 139,377 tokens; put it in the standard form",
+    "S2: record gen 11's closing figures at archive: 11.81 USD, 347,501 tokens (get_session 15:13 UTC, Site__Agent__Maestro 930141f)"
+  ],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session (does not carry, ABP e13d818)"
+  ],
+  "guidance": [],
+  "rechecked_at": "2026-12-09T15:15Z"
+}

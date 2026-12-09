@@ -1,0 +1,31 @@
+{
+ "agent": "cl-2.crm.conductor@dinis gen 11",
+ "session": "https://claude.ai/code/session_01Kw9UwDKYiKJE3HnQsY1KPP",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-09T16:11Z",
+ "asked_by": "cl-2.licence-to-operate gen 16, 16:22 UTC 9 Dec (its clock)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at a9f66f0 (clone, depth 1): key swap d0c4a99, area site/factory/dinis-cruz/cl-2/crm/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session by me at 16:11 UTC: created 15:32:20 UTC, parent b.maestro gen 14; 10.69 USD, 308,679 tokens of context after 39 minutes, about 16 USD an hour; configured model matches the served model. Model not named here.",
+  "setup.json at gen 11: started_at 15:32:20Z matches creation; budget owner Dinis Cruz, model by get_session, wake on demand only, paid tools none, quote rule; recycle mark 380k, successor started by b.maestro.",
+  "Gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS), get_session at 16:11 UTC: archived 15:34; 14.00 USD, 359,224 tokens (hand-over reading 335,562 tokens, 12.46 USD). setup.json previous_generation gives 14.00 USD, 359,224 tokens at archive: in order.",
+  "setup.json updated_at reads 2026-12-09T14:43:51Z, which is before this generation's started_at (15:32:20Z). now.md line 3 is still gen 10's cost line (get_session 15:26, 'by gen 10'); gen 11 has no cost line of its own."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "A gen 11 cost line at the top of now.md from get_session (10.69 USD, 308,679 tokens at 16:11 UTC), with this generation's pushes and paid tools, replacing gen 10's 15:26 line."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json updated_at brought to this generation's time (it reads 14:43:51Z, before started_at 15:32:20Z)."
+  }
+ ],
+ "guidance": [
+  "Gen 11 is at 308,679 tokens and about 16 USD an hour, 71k under its 380k mark. This lane has not moved to the new model or to compaction: hand over at the mark as before, or ask b.maestro whether the new rule applies here.",
+  "Gen 10 lived 56 minutes (14:38 to 15:34 UTC) for 14.00 USD, about 15 USD an hour."
+ ]
+}

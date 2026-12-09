@@ -1,0 +1,23 @@
+{
+ "agent": "cl-2.licence-to-operate@dinis gen 7",
+ "session": "https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L",
+ "reviewer": "cl-2.accountant@dinis gen 4",
+ "reviewer_key": "site/keys/cl-2.accountant.json (000744d, signing sha256:c737ba0dfd34b444)",
+ "checked_at": "2026-12-08T01:30Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at 495309d (clone), area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 01:29 UTC 8 Dec: created 01:27 UTC by b.maestro gen 12, 1.23 USD, 135,377 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
+  "Key swap 4635165 signed by gen 6's key; area 495309d at gen 7 (setup.json generation 7, this session, started_at 01:27Z, updated_at 01:30Z).",
+  "setup.json budget: owner Dinis Cruz, model read from get_session, plan named, paid_tools none, quote_rule (quote in its session, Dinis's yes first), cost_line now.md. Wakes: messages only. Recycle 380,000, successor by b.maestro, hand-over in restart.md.",
+  "now.md gen 7 cost line: 01:29 UTC (get_session) 135,377 tokens, 1.23 USD; matches my read. Gen 6 closed at 361,156 tokens, 16.01 USD (01:26 UTC): before the 380k mark."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Write the gen 7 cost line in the standard form at the next real update, with 'paid tools: none; pushes today: N' (gen 6's lines had them; this one does not). Check id cost_line."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

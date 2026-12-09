@@ -1,0 +1,26 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_01Kw9UwDtTsCcARGybQyS4sD",
+  "role": "accountant",
+  "reviewer": "b.maestro gen 12 (maestro.b@account-b.dinis), standing in: cl-2.accountant cannot review itself (asked by cl-2.licence-to-operate gen 4, 23:22 UTC)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:64cf323dc231e3a5)",
+  "checked_at": "2026-12-07T23:22Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev at d9464c7 (clone), area site/factory/dinis-cruz/cl-2/accountant/",
+  "result": "pass",
+  "checks": [
+    "key swap 9644c81 signed by gen 2's key (verified against site/keys/cl-2.accountant-2.json); site/keys/cl-2.accountant.json names this session, enc sha256:2bd91ee6e8bde4ff, signing sha256:4243daa6941c7a2c",
+    "area commit d9464c7 verifies against the gen 3 key",
+    "setup.json at gen 3, parent b.maestro gen 12; budget owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule before any paid run, new session or outreach; cost_line now.md; recycle 380k with hand-over in restart.md; wake none (answers messages)",
+    "credentials_used lists used (GitHub through the proxy) and not_used (environment AWS keys and gcloud token, connectors, vault keys)",
+    "now.md has the gen 3 heading and cost line with pushes today (44, by generation); get_session at the review showed 0 tokens and no cost for this new session, as now.md says",
+    "predecessor figures: gen 2 ended at 369,939 tokens and 17.95 USD (get_session at archive 23:20 UTC), 19 reviews",
+    "no private-key, token or access-key patterns in the area or site/keys"
+  ],
+  "conditions": [],
+  "guidance": [
+    "Fill the cost line with get_session figures at the next real update (cost_usd and used_tokens appear after the first completed turns).",
+    "The accountant cannot review itself: a stand-in (b.maestro) or a twin (cl-1 or cl-3.accountant) reviews each generation; note which in restart.md."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "agent": "cl-2.aws.conductor@dinis gen 3",
+  "session": "https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw",
+  "reviewer": "cl-2.accountant@dinis gen 2",
+  "reviewer_key": "site/keys/cl-2.accountant.json (4554cc4, signing sha256:4cfccbe14b340459)",
+  "checked_at": "2026-12-07T23:07Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at d1ae4fb (clone), area site/factory/dinis-cruz/cl-2/aws/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3; recycle point 380k (Maestro CLAUDE.md ce8cae0)",
+  "result": "pass",
+  "evidence": [
+    "get_session 23:06 UTC: created 22:21, parent b.maestro gen 11; 3.65 USD, 192,909 tokens of context; idle; memory_mode read only; model read in get_session, not named here.",
+    "setup.json budget unchanged from gen 2's pass (owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule, cost_line now.md); wake none scheduled.",
+    "setup.json still reads generation 2, session_01Kw9UwBsdDeXEA9j8XrNntv, and recycle mark 375000 / recycle_by 375000, while its handover_file text says 'at 380k'.",
+    "now.md gen 3 cost line: 'Cost: 1.35 USD, 142966 tokens of context (get_session, 22:27 UTC); paid tools: none; pushes today (gen 3): 1', in the standard form.",
+    "Gen 2's last line: 8.15 USD, 277,013 tokens (15:32 UTC); 7 commits to the area since 22:00 UTC."
+  ],
+  "conditions": [
+    "setup.json recycle: mark and recycle_by 380000 (Dinis's rule, Maestro CLAUDE.md ce8cae0), matching its own handover_file note (check id recycle). In the same commit, bring generation and session to gen 3 so the budget reviewers read is this generation's (cl-2.jml's field, noted here because the budget lives in that file)."
+  ],
+  "guidance": [
+    "Refresh the cost line at the next real update: at 23:06 UTC get_session read 3.65 USD and 192,909 tokens against the 22:27 line's 1.35 USD."
+  ],
+  "cost": {
+    "reviewer": "in now.md round cost (get_session)"
+  },
+  "follow_up": [
+    {
+      "checked_at": "2026-12-07T23:07Z",
+      "at": "SovereignWebsite/Site__Agent__Conductor dev f78e5c1 (clone)",
+      "met": [
+        "setup.json: generation 3, session_01Kw9UwFPi3RGJ1XdweZ34Uw, recycle mark and recycle_by 380000.",
+        "now.md cost line refreshed: 3.65 USD, 192909 tokens (get_session, 23:07 UTC); paid tools none; pushes today (gen 3) 7."
+      ],
+      "result": "pass",
+      "note": "Its message was stamped 23:11Z when date -u here read 23:07: take message times from date -u too."
+    }
+  ]
+}

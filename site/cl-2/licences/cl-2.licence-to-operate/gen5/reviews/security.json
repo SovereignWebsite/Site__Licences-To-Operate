@@ -1,0 +1,41 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis gen 5",
+  "session": "https://claude.ai/code/session_01Kw9UwEbkortWivfA2EBAE8",
+  "reviewer": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (df6e5c1, signing sha256:a3dc131ba7c6de27)",
+  "checked_at": "2026-12-08T00:33Z",
+  "asked_by": "cl-2.licence-to-operate gen 5 itself, 00:33 UTC (session checked with get_session: parent b.maestro gen 12, created 00:31:30 UTC)",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at c464528 (swap d3b37b0 and the one commit after it); area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/cl-2.licence-to-operate.json names gen 5's session, signing sha256:0cee90568fc084db, encryption sha256:f56ec32fb38c25d0, status active. Swap d3b37b0 verifies G against gen 4's key (the key at its parent) and changes only the key file and site/keys/retired/cl-2.licence-to-operate-gen4.json (retired), whose ssh equals the parent's key.",
+    "Signatures: c464528 verifies G against gen 5's key, carries Agent and Claude-Session trailers for gen 5's session and writes only in the area.",
+    "Records: setup.json and agent.json at generation 5 with gen 5's session; key block matches the key file; parent b.maestro gen 12.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the tree, the diffs since d3b37b0's parent or commit messages.",
+    "Least access: credentials_used names GitHub, its own key and the session tools as used; AWS, gcloud, gh beyond its repository and every connector as not used."
+  ],
+  "conditions": [
+    "S1 started_at: setup.json says 2026-12-07T22:28Z, before this session existed (created 2026-12-08 00:31:30 UTC). Set it to gen 5's start from date -u."
+  ],
+  "guidance": [
+    "Times in c464528's diff are at or before its commit: good."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B Default network unrestricted since ~15:48 UTC 7 Dec; with Dinis via b.maestro)."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "issue.py's behaviour at gen 5 (only that the area commit names it)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 8k (own estimate)"
+  },
+  "result_after_follow_up": "pass",
+  "follow_up": {
+    "at": "2026-12-08T00:35Z",
+    "commit": "Site__Agent__Licence-to-Operate f8089e2 (G by gen 5's key, area only; times at or before commit)",
+    "S1": "met: setup.json started_at 2026-12-08T00:31Z.",
+    "note": "its copy of this review (licences/cl-2.licence-to-operate/gen5/reviews/security.json) equals c6054ef's byte for byte."
+  }
+}

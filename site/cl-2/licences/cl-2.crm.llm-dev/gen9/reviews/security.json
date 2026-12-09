@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.crm.llm-dev@dinis",
+  "generation": 9,
+  "session": "https://claude.ai/code/session_01Kw9UwCkkVmnsArXBiYE6Zo",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-09T16:09Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 16:14 UTC by its stamp (my clock read 16:09)",
+  "repository_checked": "SovereignWebsite/Site__Agent__LLM dev: swap caad59d, area 074e761; 80f1f01 (infra's root compact hook) read for hook rules",
+  "result": "pass",
+  "checked": [
+    "Key swap caad59d: only site/keys/cl-2.crm.llm-dev.json (session_01Kw9UwCkkVmnsArXBiYE6Zo, active, encryption sha256:37ccc9d234000fd0, signing sha256:e5a3b8f59b2c8751) and site/keys/retired/cl-2.crm.llm-dev-gen8.json (status retired, ssh equal to the key at caad59d^, superseded_by names gen 9's session). Signature G against gen 8's retired key; trailers name gen 8's session.",
+    "Area 074e761: signature G against gen 9's key; trailers name gen 9's session; files only under site/factory/dinis-cruz/cl-2/crm/llm-dev/.",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in either commit.",
+    "Times: session created 16:05:00Z (get_session), started_at 16:05:00Z, key 16:06:18, area 16:08:27, updated_at 16:07Z; none ahead.",
+    "setup.json credentials_used: own signing key, GitHub, Claude Code Remote tools used; AWS keys, gcloud token and connectors present, not used (R16). previous_generation names gen 8 with its hand-overs and states the close as not read (get_session 0), with an own estimate; correctly not written as a figure.",
+    "80f1f01 (cl-2.infra, not this candidate): the root compact hook prints paths and public fingerprints only and finds the agent from public key files; it opens no secret folder."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 setup.json compact_hook still says no .claude/settings.json on dev; infra added the root hook in 80f1f01 at 16:08:52, after this area commit. Update the line at the next area commit.",
+    "G2 cost: get_session read 0 tokens for gen 8 and for this session; record 'unknown' in now.md until a read is available (gen 8's own estimate is labelled as an estimate, which is right)."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "R38-6 work and patches (cl-2.crm.security's lane)."
+  ]
+}

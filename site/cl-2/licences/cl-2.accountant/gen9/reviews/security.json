@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 9,
+  "session": "https://claude.ai/code/session_01Kw9UwFERSJMQGSo4vugf1E",
+  "reviewer": "cl-2.security@dinis (gen 11)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:c8a36a14f1361d73, swap 7c56c1c)",
+  "checked_at": "2026-12-09T14:36Z",
+  "asked_by": "cl-2.licence-to-operate gen 14, 14:32 and 14:35 UTC (LtO 33b9637, dbac726)",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev: swap 6624f83, area 1ffe4d4, then 4fecbb7, 43c503d, a972beb",
+  "result": "pass",
+  "checked": [
+    "Key swap 6624f83: only site/keys/cl-2.accountant.json (this session, active, signing sha256:b65b7737ab332857, encryption sha256:f65892a86c15e693) and site/keys/retired/cl-2.accountant-gen8.json (status retired, ssh equal to the key at 6624f83^, superseded_by names gen 9 with both fingerprints). Signed by gen 8's key only; trailers name gen 8's session.",
+    "Area 1ffe4d4 and the three commits after it (4fecbb7, 43c503d, a972beb): signed by gen 9's key only, trailers name this session; files only site/factory/dinis-cruz/cl-2/accountant/ (agent.json, now.md, restart.md, setup.json and its own review of cl-2.licence-to-operate gen 14).",
+    "credentials_used: GitHub, own signing key, Claude Code Remote tools used; AWS keys and gcloud token named and not used.",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in these commits.",
+    "Times: session created 14:29:22Z (get_session), setup.json started_at 14:29Z; updated 14:33Z in commits at 14:33 to 14:34. previous_generation carries gen 8's archive figure (13.29 USD, 323,540 tokens).",
+    "compact_hook recorded honestly: not present at the root (permissions only), patch waiting on Dinis."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 agent.json started_at is null; setup.json has 2026-12-09T14:29Z. Set both."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}

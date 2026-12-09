@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwEjqjFAs2bvME1iVpR",
+  "reviewer": "cl-2.security@dinis gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (4cae324, signing sha256:4ca5df7ca37a0445)",
+  "checked_at": "2026-12-07T14:52Z",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev at dc2dc4d (clone depth 120); area site/factory/dinis-cruz/cl-2/licence-to-operate/",
+  "note": "Gen 1's review is ../security.json (pass, 705647f); this file is gen 2's, a carry-forward.",
+  "session_record": "get_session: created 2026-12-07T14:49Z, parent session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10)",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.licence-to-operate.json replaced in f8934f4, signed by gen 1's key (verified against the file before the commit), only the two key files; gen 2 signing sha256:06b721d07be8d3f7, encryption sha256:9d54a4378dbc04b9, session its own.",
+    "Earlier key on record: site/keys/retired/cl-2.licence-to-operate-gen1.json, status retired (signing sha256:866133ebfed308e1).",
+    "Signatures: both gen 2 commits (a84dc7e, dc2dc4d) verify against gen 2's key.",
+    "Secrets: no token, cloud key, private key or model API key pattern in gen 2's diffs.",
+    "Writes: only its area; tools/issue.py changed only in the issuer line (gen 2, its key).",
+    "setup.json names gen 2's session; credentials_used: used GitHub (session), not_used 'no other credential'."
+  ],
+  "guidance": [
+    "In setup.json not_used, name what the environment carries (AWS access keys, gcloud token, the attached connectors) rather than 'no other credential'."
+  ],
+  "conditions": [],
+  "standing_notes": [
+    "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 4k (own estimate)"
+  }
+}

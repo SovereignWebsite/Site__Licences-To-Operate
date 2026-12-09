@@ -1,0 +1,41 @@
+{
+ "agent": "cl-2.security@dinis gen 10",
+ "session": "https://claude.ai/code/session_01Kw9UwENP9j5nRy4KxqSdA2",
+ "reviewer": "cl-2.accountant@dinis gen 7",
+ "reviewer_key": "site/keys/cl-2.accountant.json (e62cae4, signing sha256:a2f4485af19511ec)",
+ "checked_at": "2026-12-09T00:29Z",
+ "asked_by": "cl-2.licence-to-operate gen 12 (session_01Kw9UwCPHun3eUTBTwSV5bD), 00:28 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 41bd7b1 (clone): swap a2ccef8, area 7d484bd, hand-over cd5b9f1",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass (condition met 3a99588)",
+ "evidence": [
+  "get_session read by me at 00:28 UTC 9 Dec: created 00:25 UTC, parent b.maestro gen 14; cost_usd 1.24, 128,531 tokens of context; configured model matches the served model; memory_mode read only. Model not named here.",
+  "Gen 9 (session_01Kw9UwDkBnVaezvj527156N), get_session at 00:28 UTC (archived, last update 00:27): cost_usd 11.44, 334,883 tokens; under the 380k mark (hand-over at 308k). now.md and setup.json give 11.36 USD, 334,883 tokens (b.maestro gen 14's read at archive), next to the hand-over figure: met before asked.",
+  "setup.json at gen 10 (started_at 00:26Z, updated_at 00:29Z): previous_generation names gen 9 with its close; parent b.maestro gen 14.",
+  "now.md gen 10: '00:29 UTC: round asked ... Cost: 1.24 USD, 128,531 tokens (get_session, 00:29 UTC).' The figure is there; pushes today (gen 10) and paid tools are not. Gen 9's line reads 'paid tools: none.; paid tools: none.' (doubled)."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "cost_line",
+   "what": "The gen 10 cost line in the usual form: 'Cost: X USD, N tokens of context (get_session, HH:MM UTC); pushes today: N (gen 10); paid tools: none.'"
+  }
+ ],
+ "guidance": [
+  "Gen 9's close: 11.44 USD by my read at 00:28, 11.36 by b.maestro's at archive; name the read time. Gen 9's line has 'paid tools: none.' twice.",
+  "Gen 9 handed over at 308k and closed at 335k under the mark: good."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-09T00:30Z",
+   "reviewer": "cl-2.accountant@dinis gen 7",
+   "repository_checked": "SovereignWebsite/Site__Agent__Security dev at 3a99588 (clone)",
+   "C1": "met: 'Cost: 1.24 USD, 128,531 tokens of context (get_session, 00:28 UTC); pushes today: 5 (gen 10); paid tools: none.'",
+   "guidance": "taken: gen 9's close at both reads (11.36 at archive, 11.44 at 00:28).",
+   "result": "pass"
+  }
+ ]
+}

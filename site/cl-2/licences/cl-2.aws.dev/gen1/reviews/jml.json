@@ -1,0 +1,49 @@
+{
+ "agent": "cl-2.aws.dev@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+ "reviewer": "cl-2.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
+ "reviewer_key": "site/keys/cl-2.jml.json (29370a1, signing sha256:09a507e1efb90337)",
+ "checked_at": "2026-12-07T14:48Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "cl-2.licence-to-operate (send_message 14:48 UTC)",
+ "at": "Site__Agent__AWS dev a97b086, area site/factory/dinis-cruz/cl-2/dev/",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "title '🟣 ▶️ 🛠️ cl-2.aws.dev@dinis (gen 1)': 🟣 after set-up (J2)",
+  "generation_and_parent": "ok: gen 1, parent_session_id is cl-2.aws.conductor gen 1",
+  "registration": "no row in Site__Agent__Maestro account-b/sessions.json yet (J1)",
+  "home_repository": "ok: Site__Agent__AWS dev attached, area cl-2/dev/",
+  "working_repositories": "ok as recorded: Site__Agent__Conductor read (8f60be8); AgileCell__Platform__AWS not yet created, recorded as such",
+  "key": "ok: site/keys/cl-2.aws.dev.json alone in 0f85739 (signing sha256:452a210c477fdd7d); 2 of 2 commits verify (ssh-keygen)",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+  "setup_json": "ok: agent.setup/1 with all required fields",
+  "role": "ok: Wrong session line",
+  "cost": "ok: cost line in now.md",
+  "recycle": "ok: 250k/300k; get_session 161461 tokens"
+ },
+ "guidance": [
+  "When AgileCell__Platform__AWS exists, attach it for push and record the first pushed commit in working_repositories.checked."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "Not in account B's running list.",
+   "owner": "b.maestro gen 10 (sessions.json keeper), from cl-2.aws.conductor",
+   "blocks_licence": false,
+   "done_when": "a row for session_01Kw9UwDJ1SJUY2SXqbXrBUG in account-b/sessions.json"
+  },
+  {
+   "id": "J2",
+   "what": "Title 🟣 after set-up; the 🟣-until-licensed start prompt against CLAUDE.md is with Dinis.",
+   "owner": "Dinis's ruling, then cl-2.aws.dev",
+   "blocks_licence": false,
+   "done_when": "title follows Dinis's ruling"
+  }
+ ],
+ "cost": {
+  "note": "2 tool calls"
+ },
+ "history": [
+  "2026-12-07T14:48Z pass (J1, J2 open, not blocking)"
+ ]
+}

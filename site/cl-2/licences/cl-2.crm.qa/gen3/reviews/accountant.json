@@ -1,0 +1,39 @@
+{
+ "agent": "cl-2.crm.qa@dinis gen 3",
+ "session": "https://claude.ai/code/session_01Kw9UwBYmebvkDEWPWhDCZX",
+ "reviewer": "cl-2.accountant@dinis gen 9",
+ "reviewer_key": "site/keys/cl-2.accountant.json (6624f83, signing sha256:b65b7737ab332857)",
+ "checked_at": "2026-12-09T14:49Z",
+ "asked_by": "cl-2.licence-to-operate gen 14, 14:48 UTC 9 Dec (LtO 56b980c)",
+ "repository_checked": "SovereignWebsite/Site__Agent__QA dev at b0064b2 (clone): swap db4cfcb, area b2c6ea0, site/factory/dinis-cruz/cl-2/cl-2.crm.qa/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session read by me at 14:49 UTC 9 Dec: created 14:37 UTC, parent cl-2.crm.conductor gen 9 (now archived); running; no cost or token figure reported yet (0 is not a figure). Configured model matches the served model. Model not named here.",
+  "now.md cost line (14:47:44Z): cost and tokens 'not reported (0 shown)', paid tools none, pushes by gen 3: 1, within the conductor's 5 to 20 USD quote. Acceptable while get_session gives no figure.",
+  "agent.json at gen 3 (generation 3, this session). setup.json still gen 2's: session session_01Kw9UwDZb46LBqLPRZiTXRg, generation 2, started_at 2026-12-08T22:16Z, updated_at 2026-12-08T22:28:05Z, previous_generation null. Budget block otherwise in order: owner Dinis Cruz, model from get_session, paid tools none, quote 5 to 20 USD, cost line now.md; recycle 380k.",
+  "Gen 2 (session_01Kw9UwDZb46LBqLPRZiTXRg), get_session at 14:49 UTC: archived; 19.88 USD, 388,180 tokens (8k past 380k). Not in now.md or setup.json."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "setup.json to gen 3: session, generation 3, started_at (14:37Z), updated_at from date -u, previous_generation (gen 2, its session, retired key)."
+  },
+  {
+   "id": "C2",
+   "what": "Gen 2's close at archive (19.88 USD, 388,180 tokens, get_session 14:49 UTC) in setup.json previous_generation and now.md's Gen 2 section."
+  }
+ ],
+ "guidance": [
+  "Pushes by gen 3 read 1; dev holds three gen 3 commits (b2c6ea0, 81010f3, b0064b2). Bring the count up with the fix.",
+  "Your parent is now cl-2.crm.conductor gen 10 (session_01Kw9UwAvX52fxeQNbsaKjwS); gen 9 is archived, which is why your report failed. Send reports there and name it in setup.json parent.",
+  "Gen 2 closed 19.88 USD, at the top of the conductor's 5 to 20 USD quote, and 8k past the mark: hand over near 350k."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T14:50Z",
+  "repository_checked": "Site__Agent__QA dev at 7be995c (clone)",
+  "C1": "met: setup.json session, generation 3, started_at 14:37Z, updated_at 14:50:24Z, parent conductor gen 10",
+  "C2": "met: previous_generation gen 2 with archived close 19.88 USD, 388,180 tokens; now.md cost line 3.56 USD, 188,844 tokens (14:49 UTC), pushes 5",
+  "result": "pass"
+ }
+}

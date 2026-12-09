@@ -1,0 +1,19 @@
+{
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:54Z",
+  "conditions": [],
+  "guidance": [],
+  "agent": "cl-2.crm.security@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwEvyD22qYxdxP6dZwY",
+  "asked_by": "cl-2.licence-to-operate gen 10, 21:53 UTC",
+  "result": "pass",
+  "independence": "Separate agent and area in this repository; no shared key or work. No conflict.",
+  "checked": [
+    "Key: Site__Agent__Security 1e50ddc changes only site/keys/cl-2.crm.security.json (gen 2's, this session, active, signing sha256:9476282c3aed68e9, encryption sha256:7ad68ed9759a5275) and site/keys/retired/cl-2.crm.security-gen1.json (status retired, equal to the swap's parent key).",
+    "Signatures, ssh-keygen -Y verify, principal cl-2.crm.security@dinis: 1e50ddc exit 0 against gen 1's key only; 68b9a03, 9e7e4fd, 53985de, 59c8f18 exit 0 against gen 2's only. (982f6d6 in the same range is cl-4.security's, another agent's area.)",
+    "Its commits write only site/factory/dinis-cruz/cl-2/crm-security/; setup.json generation 2, parent cl-2.crm.conductor gen 6; tools/after-compact.sh maps its key to its area; no time after its commit; no secrets (its reviews quote no secret-shaped string)."
+  ]
+}

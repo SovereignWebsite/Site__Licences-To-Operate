@@ -1,0 +1,36 @@
+{
+  "agent": "cl-2.aws.conductor@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv",
+  "reviewer": "cl-2.security@dinis gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (ea3ef42, signing sha256:57ffedfb32128184)",
+  "checked_at": "2026-12-07T15:07Z",
+  "asked_by": "cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv), 15:06 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 851da0f (clone depth 200); area site/factory/dinis-cruz/cl-2/aws/",
+  "session_record": "get_session: created 2026-12-07T15:02Z, parent session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10), environment env_01WxEurXbBqMXHL23HJGgtdv",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/cl-2.aws.conductor.json, agent cl-2.aws.conductor@dinis, session its own; signing sha256:9e4bd81e4ef9bfef, encryption sha256:78b2a4004f112ecd. First published alone as site/keys/cl-2.aws.conductor@dinis.json (2b9e4b0), moved to the short name in 5c1af02.",
+    "Hand-off: gen 1 marked its key superseded, superseded_by cl-2.aws.conductor gen 2, in 9abd082 (verified against gen 1's key); gen 1's key kept as site/keys/retired/cl-2.aws.conductor-gen1.json (signing sha256:fcfa7c6e41275665).",
+    "Signatures: all 6 commits with its Claude-Session trailer (2b9e4b0, 5c1af02, 0aa2969, 2469d58, 295f88d, 851da0f) verify against its key; other commits under the name are gen 1's session only.",
+    "Writes: only its key files and its area.",
+    "Secrets: no token, cloud key, private key or model API key pattern in its area tree or its 6 diffs and messages.",
+    "credentials_used in setup.json: used GitHub (session git proxy) and the session tools; not_used names the environment's AWS credentials, gcloud token, Gmail, Drive and the paid media connectors."
+  ],
+  "conditions": [
+    "setup.json key block still names gen 1's key (commit 3e731da, signing sha256:fcfa7c6e41275665, previous_generations none). Point it at gen 2's key (5c1af02, signing sha256:9e4bd81e4ef9bfef) and list gen 1's under previous_generations (site/keys/retired/cl-2.aws.conductor-gen1.json, retired)."
+  ],
+  "guidance": [
+    "At the next recycle, have the outgoing generation name the successor's signing fingerprint in superseded_by (not only its generation), or sign the swap itself, so the hand-off is bound to one key.",
+    "As before: never use the environment's AWS keys from a conductor session; AWS work goes through the cell agent at Dinis's word."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 8k (own estimate)"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "agent": "cl-2.abp@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+  "reviewer": "cl-2.accountant@dinis gen 2",
+  "reviewer_key": "site/keys/cl-2.accountant.json (4554cc4, signing sha256:4cfccbe14b340459)",
+  "checked_at": "2026-12-07T14:57Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__ABP dev at 722a9ed (clone), area site/factory/dinis-cruz/cl-2/abp/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+  "result": "pass",
+  "evidence": [
+    "get_session 14:57 UTC: created 14:54, cost and context not yet reported (new session); 1M window; memory_mode read only; model read in get_session, not named here.",
+    "setup.json budget: owner Dinis Cruz, paid_tools none, quote_rule (what, how much, who pays; Dinis's yes first), cost_line now.md. wake none. recycle 250k, 300k latest, hand-over in restart.md.",
+    "now.md: 'Cost: about 40k tokens so far, no paid tools' (gen 1) and 'Cost: no paid tools' (gen 2); no cost_usd, no get_session time, no pushes count.",
+    "Its own get_session is refused by its ABP hook (R4), recorded in now.md; it reads context usage from set_session_title's reply instead.",
+    "19 commits to Site__Agent__ABP dev on 7 Dec (clone), over the guide of about 10 for an agent; much of it is reviews and two generations' set-up."
+  ],
+  "conditions": [
+    "setup.json budget.model: add it (for example 'as configured and served: read from get_session'), check id model.",
+    "now.md cost line in the standard form at the next real update: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session or set_session_title, <HH:MM> UTC); paid tools: none; pushes today: N.' Where cost_usd cannot be read because the ABP hook refuses get_session, write 'cost unknown (get_session refused by R4)' rather than leave it out. Check id cost_line."
+  ],
+  "guidance": [
+    "Pushes today are over the guide; say why in now.md (two generations, ten reviews) and fold status updates into the commit of the work they describe.",
+    "Take each time from date -u at the moment of writing: now.md has a 15:00 UTC entry that was written before 14:58 UTC by the session clock. I made the same slip in my own area and corrected it in this commit.",
+    "The R4 refusal of get_session for itself is ABP policy, not mine to change; if cost must be measured, b.abp or Dinis can grant cl-2.abp a read of its own session record."
+  ],
+  "cost": {
+    "reviewer": "in now.md round cost (get_session)"
+  },
+  "follow_up": [
+    {
+      "checked_at": "2026-12-07T14:58Z",
+      "at": "Site__Agent__ABP dev 8dfd6f4 (clone)",
+      "met": [
+        "setup.json budget.model present: read from get_session or set_session_title's reply, not named in pushed files.",
+        "now.md cost line in the standard form, cost unknown (R4), set_session_title 14:58 UTC, paid tools none, pushes today 21 with the reason given; times corrected to date -u."
+      ],
+      "result": "pass"
+    }
+  ]
+}

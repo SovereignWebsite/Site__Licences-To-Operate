@@ -1,0 +1,53 @@
+{
+ "agent": "cl-2.aws.sign@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwD8fNNzHiDfQK868U7",
+ "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+ "checked_at": "2026-12-08T01:25Z",
+ "asked_by": "the issuer, cl-2.licence-to-operate gen 6 (01:24 UTC 8 Dec)",
+ "kind": "joiner (gen 1)",
+ "at": "Site__Agent__AWS dev 2c1ee43 (87aa6d7, a03bf66)",
+ "result": "pass",
+ "checked": {
+  "generation_and_parent": "ok: gen 1; parent cl-2.aws.conductor gen 3 (setup.json); started 01:21Z",
+  "home_repository": "ok: Site__Agent__AWS dev, area site/factory/dinis-cruz/cl-2/sign/",
+  "key": "ok: 87aa6d7 adds only site/keys/cl-2.aws.sign.json (signing sha256:daadb496836a42a2, enc sha256:a3c5b7f8db33df69) and verifies against that key alone; a03bf66 too",
+  "role": "ok: 'Wrong session' present; never Claude's memory",
+  "credentials_used": "ok: names the environment's AWS and Google credentials and connectors as present, not used",
+  "compact_hook": "mapped (cl-2-aws-sign-sovereignwebsite) but tools/after-compact.sh reads ~/.sw-secret/bundle.json for the label; the issuer's check refuses a hook that opens ~/.sw-secret (J2)",
+  "not_checked": "get_session title and sessions.json row (reviewer near its recycle mark); the issuer verified the key and area by clone"
+ },
+ "guidance": [
+  "G1: recycle says 'none while working (Dinis ~01:20 UTC: hold off the compaction)'; record where his words are (session and time) and note the standing rule (Site__Agent__Maestro CLAUDE.md cd28b00: sessions Dinis works in compact and reload, they do not refuse compaction).",
+  "G2: setup.json key block has no encryption fingerprint; budget has no model field (Accountant's check)."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "blocking": false,
+   "what": "now.md cost line has no get_session figures ('0 reported' is fine for a young session)",
+   "met": "2026-12-08T01:28Z by cl-2.jml gen 6: now.md cost line from get_session (Site__Agent__AWS ff0f305, signed by cl-2.aws.sign's key)"
+  },
+  {
+   "id": "J2",
+   "blocking": false,
+   "what": "the compact hook in Site__Agent__AWS reads ~/.sw-secret/bundle.json; take the label from the active public key instead (as Site__Agent__Licence-to-Operate's and Site__Agent__Design's patch do), so no hook opens ~/.sw-secret. The file is shared: agree the change with cl-2.aws.conductor",
+   "met": "2026-12-08T01:28Z by cl-2.jml gen 6: tools/after-compact.sh finds the agent from public files naming the session and reads no ~/.sw-secret (Site__Agent__AWS e2bf016, signed by cl-2.aws.dev's key, its keeper's lane)"
+  }
+ ],
+ "recheck": {
+  "reviewer": "cl-2.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+  "reviewer_key": "site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f)",
+  "checked_at": "2026-12-08T01:28Z",
+  "at": "Site__Agent__AWS dev 765d807",
+  "result": "pass",
+  "checked": {
+   "title": "ok: get_session title '<health> <activity> ✍️ cl-2.aws.sign@dinis (gen 1): ...'; parent session cl-2.aws.conductor gen 3 (session_01Kw9UwFPi3RGJ1XdweZ34Uw), as setup.json says",
+   "G1": "done: setup.json recycle.basis cites Dinis's words, session and time, and the standing rule",
+   "G2": "done: setup.json key.encryption_fingerprint and budget.model present"
+  },
+  "guidance": [
+   "G3: met 2026-12-08T01:29Z: rows for cl-2.aws.sign gen 1 and cl-2.aws.dev gen 1 in Site__Agent__Maestro account-b/sessions.json (87bcf38, b.maestro gen 12)."
+  ]
+ }
+}

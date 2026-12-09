@@ -1,0 +1,27 @@
+{
+ "agent": "cl-2.crm.blackhat-eu.day2@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDKefdRZq21JE1g6Jo",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-09T16:08Z",
+ "asked_by": "cl-2.licence-to-operate gen 16, 16:07 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at e940242 (clone, depth 1): key swap 437220b, area site/factory/dinis-cruz/cl-2/blackhat-eu-day2/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session by me at 16:07 UTC: created 16:01 UTC, parent cl-2.crm.conductor; 0.56 USD, 128,552 tokens of context; configured model matches the served model. Model not named here.",
+  "setup.json at gen 2: started_at 16:01Z, updated_at 16:05Z; budget owner Dinis Cruz, model by get_session, paid tools none, quote rule, cost line now.md; recycle mark 800k with Dinis's stated basis in this lane's session (13:11 UTC 9 Dec). In order.",
+  "now.md Cost: 'unknown so far; get_session reads 0 for context'. Acceptable at set-up, but get_session now gives a figure.",
+  "Gen 1 (session_01Kw9UwBcy9sg3SWH5FszvSR), get_session at 16:07 UTC: archived; 43.42 USD in 5.6 hours of life (10:28 to 16:04 UTC), about 7.7 USD an hour; context 216,735 tokens at its last read, after one compaction boundary (so not its peak). setup.json previous_generation carries only generation and session, no close."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Gen 1's close at archive (43.42 USD, 216,735 tokens after compaction, get_session 16:07 UTC) in setup.json previous_generation and the now.md Cost section."
+  }
+ ],
+ "guidance": [
+  "Bring the cost line up to get_session's figure (0.56 USD, 128,552 tokens at 16:07) and add the pushes count; 'unknown' only while get_session reads 0.",
+  "setup.json previous_generation needs the usual hand-over reading as well (restart.md commit)."
+ ]
+}

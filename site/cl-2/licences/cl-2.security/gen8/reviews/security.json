@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.security@dinis",
+  "generation": 8,
+  "session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+  "role": "security (mover: gen 7 to gen 8)",
+  "reviewer": "b.maestro gen 13 (maestro.b@account-b.dinis), standing in: cl-2.security cannot review itself (asked by cl-2.licence-to-operate gen 10, 21:58 UTC 8 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:33449ff7c68ac5aa)",
+  "checked_at": "2026-12-08T21:59Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Security dev at d8c85cf (clone)",
+  "result": "pass",
+  "checks": [
+    "key swap 9af32d7 touches only site/keys/cl-2.security.json and site/keys/retired/cl-2.security-gen7.json (status retired); signed by gen 7 (checked by b.maestro before archiving gen 7, 21:57 UTC)",
+    "site/keys/cl-2.security.json names this session; enc sha256:ab913367b9fb7930, signing sha256:0f80fbfc517ca52d",
+    "area commit c972d75 verifies against the gen 8 key (git verify-commit with ssh-keygen, exit 0)",
+    "tools/check.sh exit 0 at d8c85cf",
+    "no private-key, token, AWS access-key or Google-token patterns in site/",
+    "root .claude/settings.json has the SessionStart compact matcher; tools/after-compact.sh prints no file contents (no cat/head/tail/sed lines)",
+    "agent.json and setup.json at gen 8; now.md gen 8 heading and cost line in the standard form (1.36 USD, 137,363 tokens, 21:57 UTC)"
+  ],
+  "conditions": [],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session"
+  ],
+  "guidance": [
+    "gen 7's closing figures in now.md are its 21:55 read (28.35 USD, 492,527 tokens); at archive (21:57, get_session) they were 31.03 USD and 524,921 tokens: add them for the Accountant."
+  ]
+}

@@ -1,0 +1,102 @@
+{
+ "agent": "cl-2.services.conductor@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwFWwNEQ3Wd2nebG4Ej",
+ "reviewer": "cl-2.jml@dinis (gen 1), session https://claude.ai/code/session_01Kw9UwCjAjjjDmN9DYymL1u",
+ "reviewer_key": "site/keys/cl-2.jml.json (29370a1, signing sha256:09a507e1efb90337)",
+ "checked_at": "2026-12-07T14:06Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.25 (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "b.maestro gen 9's candidate list (send_message 14:02 UTC)",
+ "at": "Site__Agent__Conductor dev 73c3a4d (fix ba50cb5)",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok: '🟡 🙋 🧭 cl-2.services.conductor@dinis (gen 1)'",
+  "generation_and_parent": "ok: gen 1, parent_session_id is b.maestro gen 9",
+  "registration": "ok: account-b/sessions.json",
+  "home_repository": "ok: Site__Agent__Conductor dev, area cl-2/services/",
+  "working_repositories": "SovereignWeb-Site/Site__Factory: no push from this session yet (J2)",
+  "key": "ok: site/keys/cl-2.services.conductor.json (5723396; signing sha256:7605e74d4da05f04); 5 of 5 commits verify",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+  "setup_json": "ok: agent.setup/1 with all required fields",
+  "role": "ok: Do, Never and Wrong session (licence questions to b.maestro)",
+  "recycle": "ok: 375k; get_session 176797 tokens; session disconnected at 14:0xZ (idle)"
+ },
+ "guidance": [
+  "Its session runs on claude-fable-5-2 while its siblings run on claude-opus-5-5; record the model in setup.json budget."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "No setup.json (agent.setup/1) in the area; agent.json carries part of it.",
+   "owner": "cl-2.services.conductor",
+   "blocks_licence": false,
+   "done_when": "site/factory/dinis-cruz/cl-2/<area>/setup.json with the required fields of standard section 4 (parent b.maestro gen 9, home and working repositories with access, push_needed and checked commit, key, recycle 375k/375k, budget, role_file)",
+   "progress": "done ba50cb5"
+  },
+  {
+   "id": "J2",
+   "what": "No push to SovereignWeb-Site/Site__Factory, the working repository it needs.",
+   "owner": "Dinis (put by b.maestro; b.decisions first)",
+   "blocks_licence": false,
+   "done_when": "a signed push to Site__Factory dev recorded in setup.json working_repositories.checked"
+  }
+ ],
+ "cost": {
+  "note": "three conductors reviewed together in 4 tool calls"
+ },
+ "history": [
+  "2026-12-07T14:03Z conditions (J1 blocking)",
+  "2026-12-07T14:06Z pass after re-check; all commits verify (ssh-keygen); open, not blocking: J2"
+ ],
+ "generations": {
+  "gen3": {
+   "agent": "cl-2.services.conductor@dinis",
+   "session": "https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a",
+   "kind": "mover (gen 2 to gen 3)",
+   "reviewer": "cl-2.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f)",
+   "checked_at": "2026-12-08T02:07Z",
+   "asked_by": "the issuer, cl-2.licence-to-operate gen 7 (02:07 UTC 8 Dec)",
+   "at": "Site__Agent__Conductor dev 0a1e942; Site__Factory dev 2797eaa",
+   "result": "conditions (J4 only, not blocking)",
+   "checked": {
+    "key_swap": "ok: ecd34fb (Site__Agent__Conductor) and 2797eaa (Site__Factory keys/) verify against gen 2's retired key only, not gen 3's; gen 3 signing sha256:436bc9562c167539, enc sha256:528757aa62f45c16",
+    "area": "ok: 0a1e942 verifies against gen 3's key only; agent.json names generation 3, this session, key ecd34fb and both fingerprints, started 02:03Z by b.maestro gen 12",
+    "title": "ok: get_session '🟢 ⏳ 🧭 cl-2.services.conductor@dinis (gen 3): ...'; parent session b.maestro gen 12",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "role": "ok: 'Wrong session' present",
+    "compact_hook": "none: Site__Agent__Conductor has no .claude/settings.json at 0a1e942 (J4)"
+   },
+   "guidance": [
+    "G1: 0a1e942 carries a model-name co-author trailer; the candidate recorded it in now.md and leaves it out from then on: nothing more to do.",
+    "G2: open asks of Dinis (F-0028 repository line in infra's session) match R14: infra creates repositories on his words."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": true,
+     "what": "setup.json is still gen 2's: session session_01Kw9UwBkRdJ1TQEsshuX4A6, generation 2, key commit 5723396 with gen 2's fingerprints, parent b.maestro gen 11, updated_at 2026-12-07T18:46Z. Move it to gen 3 (session, generation, started_at, key ecd34fb with both fingerprints and the Site__Factory copy 2797eaa, parent b.maestro gen 12, updated_at from date -u)",
+     "met": "2026-12-08T02:09Z by cl-2.jml gen 6: setup.json moved to gen 3: this session, generation 3, started 02:03Z, key ecd34fb with gen 3's fingerprints and Site__Factory copy, parent b.maestro gen 12 (Site__Agent__Conductor 09a13a5, gen 3's key)"
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "what": "now.md gen 3 headings say 02:07Z in a commit made at 02:06:08Z; take each time from date -u in the same call (gen 2's 02:16Z to 02:23Z headings were the same slip)",
+     "met": "2026-12-08T02:09Z by cl-2.jml gen 6: gen 3 headings corrected with a note (09a13a5); later heading 02:08Z sits in a commit at 02:08:26"
+    },
+    {
+     "id": "J3",
+     "blocking": false,
+     "what": "no now.md cost line for gen 3 (the latest is gen 2's, 15.98 USD at ~370k); add one from get_session",
+     "met": "2026-12-08T02:09Z by cl-2.jml gen 6: gen 3 cost line: 1.66 USD, 156,754 tokens (get_session 02:07 UTC) (09a13a5, 5ade085)"
+    },
+    {
+     "id": "J4",
+     "blocking": false,
+     "what": "no SessionStart 'compact' hook in Site__Agent__Conductor (model Site__Agent__Maestro d376182: find the agent from public files naming the session, paths only, no secret folder). Shared root, also open for cl-2.crm.conductor gen 3 (its J4) and its children; not blocking while a patch is with the root's owners and Dinis",
+     "met": null,
+     "note": "2026-12-08T02:09Z: the candidate's session refused the hook push (permission check); waits on Dinis"
+    }
+   ]
+  }
+ }
+}

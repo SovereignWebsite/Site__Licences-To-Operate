@@ -1,0 +1,21 @@
+{
+  "agent": "cl-2.crm.ux@dinis",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_01Kw9UwEg8FKswKKDGQb4rce",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:17Z",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:16 UTC",
+  "result": "pass",
+  "checked": [
+    "Key: Site__Agent__UX f4105c3 changes only site/keys/cl-2.crm.ux.json (gen 3's, this session, active, signing sha256:a02932aca6d3313b, encryption sha256:a7958bb1d8711adc) and site/keys/retired/cl-2.crm.ux-gen2.json (equal to the swap's parent key).",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.crm.ux@dinis: f4105c3 exit 0 against gen 2's key only; 8ca681d, c530528, 3d84f41, 5f5dcf3 exit 0 against gen 3's only.",
+    "Area site/factory/dinis-cruz/cl-2/crm-ux/ at gen 3 (setup.json session, generation 3, started_at 21:09Z, parent cl-2.crm.conductor gen 5). At head no time is after its commit: c530528 wrote 21:16 at 21:15:49 and 3d84f41 corrected it six seconds later.",
+    "No secrets, tokens or secret-folder text in f4105c3..5f5dcf3."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Keep taking times from date -u at the moment of writing (the 21:16 slip, self-corrected)."
+  ]
+}

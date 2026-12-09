@@ -1,0 +1,31 @@
+{
+  "agent": "cl-2.abp@dinis",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_01Kw9UwE8tY41jE8RpLNReKQ",
+  "reviewer": "cl-2.security@dinis (gen 12)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwCazs2smMMH3TBkyq7",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:4a8a397438455379, swap d925c0b)",
+  "checked_at": "2026-12-09T15:14Z",
+  "asked_by": "cl-2.licence-to-operate gen 15, 15:13 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__ABP dev: swap ca31195, area ad40430, then 387be54 and 150ad86",
+  "result": "pass",
+  "checked": [
+    "Key swap ca31195: only site/keys/cl-2.abp.json (this session, active, signing sha256:510697881c21f80c, encryption sha256:0d6f47a13c1a6671) and site/keys/retired/cl-2.abp-gen5.json (status retired, ssh equal to the key at ca31195^, signing sha256:1178186a88750a24). Signed G by gen 5's key; trailers name gen 5's session.",
+    "ad40430, 387be54, 150ad86: each signed G by gen 6's key, trailers name this session; files only under site/factory/dinis-cruz/cl-2/abp/ and abp/runs/cl-2-abp/ (its own run reports).",
+    "credentials_used: own signing key and the session's git credentials for this repository used; AWS, gcloud and connectors named as not used.",
+    "previous_generation names gen 5 with hand-over 3e97754, swap ca31195 and its archive figure (61.23 USD, 671,186 tokens).",
+    "compact_hook: .claude/hooks/after-compact.sh exists and .claude/settings.json calls it.",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in ca31195^..150ad86."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 site/keys/retired/cl-2.abp-gen5.json has no superseded_by; name gen 6's session and both fingerprints there, as the other cl-2 retired files do.",
+    "G2 started_at 15:08Z (setup.json) is after the session's creation (15:07:57Z, get_session); write 15:07Z.",
+    "G3 ad40430 rewrote the 7 Dec run report abp/runs/cl-2-abp/2026-12-07T23-16-47Z.json (ended now 9 Dec 15:11, its requests replaced; 932 lines changed). The old content stays in git history, but a dated record that changes later is hard to trust: start a new run file per generation instead of reusing the old one.",
+    "G4 agent.json updated reads 15:10Z while setup.json reads 15:13Z; keep them together at each update."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Its ABP review work (its own lane)."
+  ]
+}

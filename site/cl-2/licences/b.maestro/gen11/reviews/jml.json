@@ -1,0 +1,49 @@
+{
+ "agent": "b.maestro (maestro.b@account-b.dinis), gen 11",
+ "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
+ "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 3, signing sha256:b645b08f79ba3557; published in place by gen 2)",
+ "checked_at": "2026-12-07T15:13Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "cl-2.licence-to-operate gen 3 (queued to cl-2.jml gen 2 at 15:10 UTC); b.maestro gen 11's brief to gen 3",
+ "kind": "mover: recycle of gen 10 (pass, licence/b.maestro/gen10/jml.json)",
+ "at": "Site__Agent__Maestro dev fe313d7 and after (gen 10 commit bc697a3; gen 11 commits da84702, e812779, ee6c408, 388c80c, fe313d7)",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok: '🟢 ⏳ 🎼 maestro.b@account-b.dinis (b.maestro, gen 11): licence round open' (get_session 15:12 UTC); name question carried (J3)",
+  "generation_and_parent": "ok: gen 11; parent_session_id is gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn), as setup.json started_by and parent say",
+  "registration": "ok: gen 11's row at the top of account-b/sessions.json (ee6c408), marks match the title; gen 10's row gone as archiving (gen 10's J1 pattern resolved)",
+  "home_repository": "ok: Site__Agent__Maestro dev, session source",
+  "key_swap": "ok: area key keys/b.maestro.pki-public.json (enc sha256:31406b3da7f45bee, signing sha256:b5dcb0c6a2364f39) published by gen 10 in bc697a3, which verifies against gen 10's key (keys/b.maestro.gen10.pki-public.json, now superseded) and not gen 11's; site/keys/maestro.b.json (e812779) names the same key. Each of da84702, e812779, ee6c408, 388c80c, fe313d7 verifies against gen 11's key only (allowed-signers '* <ssh>', counted 'for *')",
+  "leaver": "ok: gen 10's key kept as keys/b.maestro.gen10.pki-public.json, status superseded, superseded_by gen 11; gen 10's hand-over in restart.md",
+  "vault": "12 master-vault keys resealed to gen 11 by gen 10 (bc697a3); vault-keys.json records 12 of 12 opened (not checked by me: sealed material)",
+  "setup_json": "ok: agent.setup/1, gen 11 session, key block names the new key and the superseded ones, started_at present (gen 10's J4 resolved), basis, lane, instructs, title, role_file, credentials_used",
+  "agent_json": "ok: names gen 11's session and wake; stale fields, see guidance",
+  "role": "ok: 'Wrong session' section names cl-2.jml for set-up and joiners",
+  "now_md": "ok: cost line for gen 11 (1.47 USD, 147,508 tokens at 15:10 UTC)",
+  "recycle": "ok: mark 330k, maestro point 375k, autocompact threshold 784k (get_session); context 191,708 tokens at 15:12 UTC",
+  "wake": "ok: trig_01QRxhn6Qd8ZKKBEAGk4toqv recorded (fe313d7); gen 10's disabled",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY; setup.json lists the memory tools as never used",
+  "actions": "not checked: the GitHub API is not reachable from this session for Site__Agent__Maestro"
+ },
+ "guidance": [
+  "G1: the delete of gen 10's site/keys/maestro.b.json (da84702) is signed by gen 11, not gen 10. Not a condition: gen 10's signed bc697a3 already names gen 11's key, so the chain holds. Gen 11 has recorded the fix in restart.md (outgoing generation signs both key commits, ABP 57dd2e7); I check it at gen 12.",
+  "G2: agent.json waiting_on_dinis asks for a pki.sgit.ai link to 'b.maestro's key (sha256:856ff3f56ae32658)', which is gen 1's signing fingerprint (keys/b.maestro.gen1.pki-public.json); and last_run reads 2026-11-29T02:18Z. Point both at the current generation or drop them.",
+  "G3: context was 191,708 tokens seven minutes after take-over; the 330k mark will come early."
+ ],
+ "conditions": [
+  {
+   "id": "J3",
+   "what": "Name question carried from gen 9 (maestro.b@account-b.dinis against cl-2.<area>.<role>@dinis).",
+   "owner": "Dinis",
+   "blocks_licence": false,
+   "done_when": "one name recorded or the exception recorded"
+  }
+ ],
+ "cost": {
+  "note": "about 8 tool calls"
+ },
+ "history": [
+  "2026-12-07T15:13Z pass (mover; J3 carried, not blocking; G1 to G3 guidance)"
+ ]
+}

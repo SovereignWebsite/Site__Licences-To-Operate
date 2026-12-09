@@ -1,0 +1,44 @@
+{
+ "agent": "cl-2.crm.sherpa@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwDyG6gV854eeFQXjtS",
+ "reviewer": "cl-2.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 7, signing sha256:8c6a782741adaf1d)",
+ "checked_at": "2026-12-08T21:19Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (21:19 UTC 8 Dec)",
+ "kind": "joiner, started by cl-2.crm.conductor gen 5 (prompt Site__Agent__Conductor 5dbd558)",
+ "at": "Site__Agent__Sherpa dev d56d748 (1f44caf, d56d748)",
+ "result": "conditions",
+ "follow_up": "J1 title 🟣 after set-up; J2 setup.json updated_at and agent.json time missing; J3 compact hook at the Sherpa root; none blocking",
+ "checked": {
+  "name_and_title": "'🟣 ▶️ 🧗 cl-2.crm.sherpa@dinis (gen 1): starting' (get_session 21:19 UTC): 🟣 although key and area are pushed (J1)",
+  "generation_and_parent": "ok: gen 1; parent_session_id cl-2.crm.conductor gen 5 (session_01Kw9UwEKr6iCbSeUVJB2ouN), as setup.json",
+  "registration": "ok: sessions.json row for session_01Kw9UwDyG6gV854eeFQXjtS (Site__Agent__Maestro dev, read 21:19 UTC)",
+  "key": "ok: 1f44caf adds site/keys/cl-2.crm.sherpa.json alone and verifies against that key (signing sha256:922a85f1d15fcaee, enc sha256:3be5ea010b6eed67, status active, session matches)",
+  "area": "ok: d56d748 by its key: agent.json, setup.json, now.md, role.md, restart.md; listed in site/factory/index.json",
+  "setup_json": "generation, session, started_at 21:17:08Z, key block, parent, home (push) and working repositories present; no updated_at (J2)",
+  "agent_json": "generation and session present; no updated time (J2)",
+  "working_repositories": "Site__Tool__CRM 'read; signed patches sent to the conductor, no push until told': consistent while the no-lock rule waits for Dinis's confirmation (Site__Agent__JML outbox 0ef8840)",
+  "now_md": "ok: cost line 'get_session shows no cost figure; context used 0' at 21:18Z, which get_session at 21:19 UTC bears out",
+  "role_md": "ok: Wrong session section present",
+  "compact_hook": "absent: no .claude/ at the Site__Agent__Sherpa root (J3; root shared with cl-4.sherpa: a patch to the root owner is enough for JML)",
+  "trailers": "ok: Agent: and Claude-Session: in one block"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "blocking": false,
+   "text": "Title 🟢, or 🟡 🙋 while waiting on Dinis, once key and area are pushed; 🟣 is for onboarding only."
+  },
+  {
+   "id": "J2",
+   "blocking": false,
+   "text": "setup.json updated_at and agent.json updated, from date -u."
+  },
+  {
+   "id": "J3",
+   "blocking": false,
+   "text": "SessionStart 'compact' hook in Site__Agent__Sherpa (.claude/settings.json and tools/after-compact.sh, no key store read; model Site__Agent__Maestro tools/after-compact.sh), or a patch sent to the root's owner."
+  }
+ ],
+ "guidance": []
+}

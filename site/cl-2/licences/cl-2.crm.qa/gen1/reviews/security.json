@@ -1,0 +1,21 @@
+{
+  "agent": "cl-2.crm.qa@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwEHetC5zMW286hVMUg",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:22Z",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:21 UTC (record 0a27c40)",
+  "result": "pass",
+  "checked": [
+    "Key: Site__Agent__QA d6e4974 adds only site/keys/cl-2.crm.qa.json (agent cl-2.crm.qa@dinis, this session, active, signing sha256:6b1167c2d2c1b112, encryption sha256:7001814a2d1c3dd9); its only commit.",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.crm.qa@dinis: d6e4974 and 50caf5a exit 0; trailers name this session.",
+    "50caf5a writes only site/factory/dinis-cruz/cl-2/cl-2.crm.qa/ and its own index row; times not after the commit (21:18:54); read-only work repositories; secrets named by place only (agent.json), never printed; role: read only or made-up vaults, never a real vault.",
+    "No secrets or tokens in the diffs."
+  ],
+  "conditions": [],
+  "guidance": [
+    "setup.json is thin next to the shared shape: add session, parent (cl-2.crm.conductor gen 5 and its session), started_at and credentials_used (today in agent.json 'secrets') so checkers find them in one place."
+  ]
+}

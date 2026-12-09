@@ -1,0 +1,22 @@
+{
+  "agent": "cl-2.crm.outreach@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwDPoSjsM193oVh3Tdk",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:23Z",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:22 UTC (record a16e16d)",
+  "result": "pass",
+  "checked": [
+    "Key: Site__Agent__Outreach 4873bae adds only site/keys/cl-2.crm.outreach.json (agent cl-2.crm.outreach@dinis, this session, active, signing sha256:1c24947742851f58, encryption sha256:655e301a95ac6312); its only commit.",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.crm.outreach@dinis: 4873bae, 073f48f, e9d193c exit 0; trailers name this session.",
+    "073f48f and e9d193c write only site/factory/dinis-cruz/cl-2/crm-outreach/ and its own row in site/factory/index.json (the index was empty before). setup.json complete (session, parent cl-2.crm.conductor gen 5, started_at 21:17:08Z, basis, start prompt, repositories). Times not after their commits.",
+    "No people data in flow.md: record types, states and counts only; the one address named is the public contact address agent@riskmandate.ai. It has not opened vault lw6wfak9 (not sealed to it) and made no connector call. No secrets or tokens in the diffs.",
+    "role.md: no contact, send or Gmail/connector call before Dinis's yes in its own session (R16); people data only in vaults; R14."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Before the first real send, bring the send path (which account, which client, how approval is checked) for a Security review, and do not take a vault key sealed to another agent: ask the conductor for one sealed to you."
+  ]
+}

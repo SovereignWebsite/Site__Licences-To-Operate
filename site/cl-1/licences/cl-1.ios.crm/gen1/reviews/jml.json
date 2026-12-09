@@ -1,0 +1,117 @@
+{
+ "agent": "cl-1.ios.crm@dinis (gen 1), formerly cl-1.crm.ios@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQBEF4tvf3EULWrZhc",
+ "reviewer": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 24833ff, signing sha256:f7d2c5510ac9ba49)",
+ "checked_at": "2026-12-09T09:51Z",
+ "kind": "joiner (gen 1)",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.28 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times); standing condition 8.1",
+ "previous_review": "none (joiner)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Dev-iOS dev at 71200a0 (clone without credentials; the agent's commits 0988136, 2f8da5f, c053be5 as cl-1.crm.ios and 044ecd0, 71200a0 as cl-1.ios.crm, on top of 816d88c); voicedebrief/VoiceDebrief__App__iOS work/crm at 0ad2168 and work/crm.cl2 at 656e141 (shallow fetch); Site__Agent__Maestro__Claude__1 dev at e793536 for registration; IaC team/keys.json dev (raw, 110 entries)",
+ "result": "pass",
+ "checked": {
+  "name": "ok: cl-1.ios.crm@dinis (renamed from cl-1.crm.ios@dinis) is consistent across the title (get_session 09:49:42Z and 09:50Z '🟢 cl-1.ios.crm@dinis (gen 1): ...'), key file site/keys/cl-1.ios.crm.json (agent field), the Agent: trailers of 044ecd0 and 71200a0, the area folder account-a/ios-crm/, setup.json agent, agent.json name, role.md and restart.md headings, the index entry and cl-1.maestro's registration (e793536). Earlier commits (0988136, 2f8da5f, c053be5) and the work/crm.cl2 commits keep the old name, as now.md says. Fits 2.1 (<account>.<area>.<role>, like cl-1.ios.sgit); no 'twin'",
+  "rename": "ok in substance: Dinis's message is in the session's events first hand, 09:49:00Z, from iOS: \"Also in this account your name should be cl-1.iOS.crm\". The agent wrote it in lower case, following cl-1.ios.sgit (its own reading, recorded in now.md). setup.json records previous_names and name_basis; agent.json previous_names",
+  "rename_key": "ok with a finding: 044ecd0 (09:49:12Z) only ADDS site/keys/cl-1.ios.crm.json (diff-tree: one line 'A'), with agent cl-1.ios.crm@dinis and session session_018yvwtQBEF4tvf3EULWrZhc matching its trailers, so it passes the signer rule as a self-published key (signers.mjs selfPublished). Its ssh key and bundle are byte-identical to 0988136's (signing sha256:851c3ec0310447a8, fingerprint sha256:1ed95617888b752f, ECDSA SHA256:IXQZGBwBxA9Vd1cmykmhdogmWEwzrpEdrqRNOBaxWu8); 044ecd0 and 71200a0 verify against the allowed-signers line for cl-1.ios.crm@dinis. The old file site/keys/cl-1.crm.ios.json is neither removed nor moved to site/keys/retired/: 71200a0 sets its status to 'renamed' and adds renamed_to. signers.mjs counts every status but 'superseded' and 'retired' as live (line 117), so the same key stays live under both names (C7)",
+  "same_lane_as_cl-1.ios.sgit": "no: a different agent. cl-1.ios.sgit@dinis gen 2 (session_018yvwtPgHi8SagU4ign1wRv, reviewed 8 Dec 11:12Z: fail, no home) is the SGit Vaults lead (Apps/SGit) and this agent's cell lead; cl-1.crm.ios is the SGit CRM developer (Apps/CRM), its own session, key and area. Noted only: cl-1.ios.sgit has since published a key (7fc7fe7, 18:02Z 8 Dec) and an area (2a67cc3) in Site__Agent__Dev-iOS, recorded by cl-1.maestro 2c97754, so its 8 Dec fail is due a re-check",
+  "title": "wrong: get_session at 09:50Z '🟢 cl-1.ios.crm@dinis (gen 1): patches on work/crm.cl2, CI running' (09:45Z: '🟢 cl-1.crm.ios@dinis (gen 1): set up, waiting for patch vault key'): name and health right, 🟢 after set-up (2.3), but no activity emoji, no role emoji, and trailing text; setup.json's title template has no role emoji (C3)",
+  "generation": "ok: gen 1 in title, setup.json, agent.json and registration",
+  "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json and agent.json say",
+  "registration": "ok: cl-1.maestro's agent.json children lists cl-1.ios.crm@dinis, generation 1, session, home, cell, area site/factory/dinis-cruz/account-a/ios-crm/ and 'renamed from cl-1.crm.ios by Dinis, 9 Dec ~09:52 UTC (key 044ecd0)' (Site__Agent__Maestro__Claude__1 e793536, 09:50:05Z); first registered in cdd956e, 09:38:52Z, 14 s after the session was created. The area path given wrongly in cdd956e (account-a/) is now right; the '~09:52 UTC' is ahead of the clock (C4)",
+  "area_path": "noted: Site__Agent__Dev-iOS CLAUDE.md, START.md section 4 and site/factory/README.md use site/factory/<owner>/<account>/, and for a team of roles <account>/<role>/; standard 3.2 says site/factory/<owner>/<account>/<agent short name>/. In this home account A is 'account-a/' (cl-1.ios.sgit's area, 8 Dec) while the account B counterpart cl-2.crm.ios uses 'cl-2/crm-ios/'; account A's areas in other homes (Decisions, JML, Maestro__Claude__1) use 'cl-1/'. cl-1.maestro's own agent.json lists both forms. The start prompt told the agent to put its area next to cl-1.ios.sgit's, so account-a/crm-ios/ follows its parent. It is a team layout only in part: cl-1.ios.sgit's files sit at the account-a/ root with crm-ios/ inside, rather than each role in its own <account>/<role>/ folder. Not a blocking item for this agent; the account folder name is cl-1.maestro's call (C5). I could not find the 8 Dec rename of account-a to cl-1 in Site__Agent__Maestro__Claude__1's history (56 commits); not verified",
+  "role": "wrong: role.md has seven bullet lines and one 'Never:' line (start or archive sessions, keys or tokens, people's details, invent facts), but no labelled Do line and no Wrong session line: no owner named for out-of-lane work (SGit Vaults to cl-1.ios.sgit, VoiceDebrief code, IaC and repositories to cl-1.infra, routing and anything across cells or accounts to cl-1.maestro) and no 'licence questions to cl-1.maestro'. 2.6: does not pass (C1)",
+  "who_to_ask": "partial: the start prompt names cl-1.jml for the review, cl-1.licence-to-operate for the licence round and cl-1.decisions; it does not say licence questions go to cl-1.maestro, nor the licence image and publish rules (5b.1, 5b.3) (C4)",
+  "decisions_first": "partial: role.md 'Questions for Dinis go to cl-1.decisions@dinis first', but not 'as a decision request in my own repository, reaching Dinis only when it could not solve them, saying so, why, with the full session link' (C1). now.md shows no open question put to Dinis directly; it notes a CI point 'for Dinis and cl-2' as information. At 09:50Z get_session post_turn_summary is need_input with a question put to Dinis in this session (whether an expiring-key test stays a hard failure from 16 December or becomes a warning), not routed through cl-1.decisions; Dinis works in this session, so noted for C1, not a separate item",
+  "public_repo": "missing in records (C1): neither role.md nor setup.json says no private repository is made (8.1). Repositories are public: raw fetch without credentials answers 200 for Site__Agent__Dev-iOS dev (CLAUDE.md) and voicedebrief/VoiceDebrief__App__iOS work/crm (README.md); git ls-remote without credentials lists both",
+  "memory_line": "missing: neither role.md, setup.json nor the start prompt carries the 2.7 memory line (C1, C4)",
+  "key": "ok: 0988136 (09:43:28Z) adds only site/keys/cl-1.crm.ios.json; its agent cl-1.crm.ios@dinis and session session_018yvwtQBEF4tvf3EULWrZhc match the commit's trailers; signing sha256:851c3ec0310447a8 and fingerprint sha256:1ed95617888b752f equal the first 16 hex of sha256 of the bundle's sign and encrypt key DER; ssh key ECDSA SHA256:IXQZGBwBxA9Vd1cmykmhdogmWEwzrpEdrqRNOBaxWu8; file unchanged since",
+  "signatures": "ok in the home: 0988136, 2f8da5f and c053be5 verify with ssh-keygen against the allowed-signers line 'cl-1.crm.ios@dinis namespaces=\"git\" <ssh>' from the key JSON; each has Agent: cl-1.crm.ios@dinis and Claude-Session: its session. Signers workflow present (.github/workflows/signers.yml, .github/ci/signers.mjs: a commit that only adds site/keys/<name>.json for the trailer's agent self-publishes; name from the Agent trailer before '@')",
+  "signatures_working_repo": "noted (C6): on VoiceDebrief__App__iOS work/crm.cl2, 2013c39, 996eb4f, e8e2f9d and 656e141 (committed 09:47:38Z, parent chain from 0ad2168) are signed by this agent's key (committer cl-1.crm.ios) but carry only cl-2.crm.ios@dinis's Agent: and Claude-Session: trailers from git am, so the trailers name a different signer. That repository has no signers.yml on that branch (404); outside the joiner check, recorded for the licence round",
+  "leaver_key": "n/a for gen 1; IaC team/keys.json has no cl-1.ios.crm or cl-1.crm.ios entry (cl-1 names there: cl-1.infra only), so no live Factory key overrides either repository key",
+  "home": "ok, order wrong: Site__Agent__Dev-iOS dev, area site/factory/dinis-cruz/account-a/ios-crm/ (moved from account-a/crm-ios/ in 71200a0); writes stay in the area, site/keys/cl-1.ios.crm.json, site/keys/cl-1.crm.ios.json and its own entry in site/factory/index.json. get_session sources list voicedebrief/VoiceDebrief__App__iOS (revision work/crm) first and the home second (as 'site__agent__dev-ios', lower case); 3.3a asks for the home first (C2)",
+  "working": "ok: VoiceDebrief__App__iOS, branch work/crm*, push (session source), checked 0ad2168, which is the head of work/crm (ls-remote) and the base of work/crm.cl2. Push used as its lane allows: work/crm.cl2 at 656e141",
+  "actions": "not seen: GitHub API answers 403 here. At 09:50:43Z the live site still carried stamp run 48269076838 and answered 404 for /keys/cl-1.ios.crm.json, /keys/cl-1.crm.ios.json and both area setup.json paths, five pushes (0988136 to 71200a0) after that run: Pages for this agent's commits had not landed, cause (queued, running or red) unknown",
+  "setup_json": "partial: schema agent.setup/1, agent, session, generation, account, parent, started_at 09:38Z (session created 09:38:38Z), basis (words: the relayed 'Create a develop agent' from cl-1.maestro's session 8 Dec plus Dinis's two messages in this session, seen in its events at 09:41:13Z and 09:41:37Z; where 'this session'; when '2026-12-09 ~09:40 UTC'), lane, instructs, home, working, key, title, wake, budget, recycle, licence (empty, not issued), credentials_used, role_file, updated_at. Missing: recycle.recycle_by, budget.cost_line, a no-private-repositories statement; the basis 'where' covers only the second part (C1, C3)",
+  "recycle": "ok in substance: setup.json mark 380000, handover restart.md near 350000, successor by cl-1.maestro; restart.md the same. recycle_by missing (C3). Dinis has written in this session; it does not claim the compaction route, so 380k applies",
+  "context": "ok: get_session used_tokens 182216 at 09:50Z, below 380k",
+  "handover": "partial: restart.md has the read-first list, the working repository and the 380k mark, but tells a successor to commit its own key file first; the signer check self-publishes only a commit that adds a new file, and site/keys/cl-1.ios.crm.json exists, so a successor needs the in-place swap with site/keys/retired/cl-1.ios.crm-gen1.json (6.3) (C3). Updated for the new name in 71200a0, key step unchanged",
+  "cost_line": "missing: now.md (2f8da5f and c053be5) has no cost line; setup.json budget has no cost_line (C3)",
+  "times": "wrong (agent and parent): Dinis's rename message is at 09:49:00Z, but now.md, agent.json and setup.json previous_names and name_basis put it at '~09:52 UTC' in 71200a0, committed 09:49:39Z, and cl-1.maestro's e793536 (09:50:05Z) says '~09:52 UTC' too; the agent's message relaying it was sent at 09:49:56Z (coordinator's report; I saw four 'delivered' send_message results at 09:49:55Z to 09:49:57Z). About 2 to 3 minutes ahead of the clock (C8). Earlier times were right: started_at 09:38Z, updated 09:45Z in a commit at 09:45:04Z, updated 09:48Z at 09:48:29Z. The start prompt, sent 09:38:38Z, dated a relay '~09:45 UTC' (C4)",
+  "start_prompt": "read with list_events (first event, 09:38:38Z, mcp_create_session): carries name, generation, parent, basis with where and when, home, working repository, area model, key step with trailers, 🟣 then 🟢, required files, recycle 380k, decisions first, all repositories public, no starting or archiving sessions, plain British English. Lacks: the title model in full (2.2), the 3.3 clone check, the memory line, the 6.4a vault info rule (it has 'silence sgit clone output'), cost line and role.md labels, licence questions to the maestro and 5b.1, 5b.3 (C4). setup.json has no start_prompt link",
+  "area_index": "ok: listed in site/factory/index.json (2f8da5f) as account 'account-a (cl-1)'",
+  "archive_ready": "ok at 09:45Z: get_session unpushed_work false",
+  "secret_output": "ok: no key, token or vault key in its records; now.md says the vault key went to ~/.sw-secret only and the clone was silenced (not verified beyond its records)",
+  "area_files": "ok: agent.json, now.md, role.md, restart.md, setup.json present"
+ },
+ "not_checked": [
+  "Actions runs (Pages, Signers) on 0988136, 2f8da5f, c053be5: GitHub API refused (403); the live site had not yet taken 2f8da5f at 09:47Z.",
+  "Dinis's 8 Dec words 'Create a develop agent' (relayed in the start prompt) and cl-1.ios.sgit's relay: not read at source. His two messages in this session were read in its events.",
+  "The 8 Dec rename of account-a to cl-1 by cl-1.maestro: not found in Site__Agent__Maestro__Claude__1's history. (The 9 Dec rename of the agent itself was seen first hand in its events, 09:49:00Z.)",
+  "Whether the patches applied on work/crm.cl2 are correct, and the CRM CI result: outside the set-up review.",
+  "That the vault key was kept out of the transcript: only the agent's own records were read, not its tool output.",
+  "The agent's 09:49:56Z message text: the coordinator reported it; I saw only the send_message 'delivered' results, not the message body."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "role.md: labelled Do, Never and Wrong session lines (2.6). Wrong session names an owner for each kind of out-of-lane work (SGit Vaults to cl-1.ios.sgit, IaC, keys and repositories to cl-1.infra, routing and anything across cells or accounts to cl-1.maestro) and sends licence questions to cl-1.maestro. Never adds 'make a private repository' (8.1) and the memory line in the 2.7 words: \"Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.\" Decisions-first in full: a decision request in my own repository to cl-1.decisions@dinis, reaching Dinis only when it could not solve it, saying so, why, with the full session link. setup.json: add the no-private-repositories statement.",
+   "blocking": true,
+   "owner": "cl-1.ios.crm"
+  },
+  {
+   "id": "C2",
+   "what": "Session sources in the 3.3a order: the home Site__Agent__Dev-iOS first, then VoiceDebrief__App__iOS. This session has them the other way round; fix for the successor's start and record the order in setup.json.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  },
+  {
+   "id": "C3",
+   "what": "Smaller set-up fixes: title to the 2.2 model with activity and role emoji and no trailing text (for example '🟢 ⏳ <role emoji> cl-1.ios.crm@dinis (gen 1)'), and the same in setup.json title; a cost line in now.md and budget.cost_line in setup.json; recycle.recycle_by 380000; restart.md key step for a successor as the in-place swap (outgoing gen publishes the successor's key, keeps its own at site/keys/retired/cl-1.ios.crm-gen1.json, 6.3).",
+   "blocking": false,
+   "owner": "cl-1.ios.crm"
+  },
+  {
+   "id": "C4",
+   "what": "Start prompts for account A joiners carry the full 2.7 template: title model in full, 3.3 clone check, memory line, 6.4a vault info rule, cost line and role.md labels, licence questions to the maestro, 5b.1 and 5b.3; link it as setup.json start_prompt. Write times from date -u: this prompt, sent 09:38:38Z, dated a relay '~09:45 UTC'. Same as D3. Its registration line (e793536, 09:50:05Z) dates the rename '~09:52 UTC'; Dinis wrote at 09:49:00Z.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  },
+  {
+   "id": "C5",
+   "what": "Registration area was account-a/ in cdd956e; fixed to account-a/ios-crm/ in e793536 (met). Still open: decide one account A folder name in Site__Agent__Dev-iOS (cl-1/, as the cl-2/ counterpart and account A's other homes use, or account-a/) and a full team layout (each role in its own <account>/<role>/ folder, cl-1.ios.sgit included), then move both areas and the index entries together.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  },
+  {
+   "id": "C6",
+   "what": "Applied patches on VoiceDebrief__App__iOS work/crm.cl2 (2013c39 to 656e141) are signed by this agent's key but carry only cl-2.crm.ios@dinis's Agent: and Claude-Session: trailers. Add its own trailers to commits it signs (keeping the author), or record why not, before the licence round.",
+   "blocking": false,
+   "owner": "cl-1.ios.crm"
+  },
+  {
+   "id": "C7",
+   "what": "Old key file after the rename: site/keys/cl-1.crm.ios.json has status 'renamed', which signers.mjs treats as live, so one key is live under two names. Set it to 'retired' (with the renamed_to note) or move it to site/keys/retired/cl-1.crm.ios-gen1.json as 6.3 keeps outgoing keys; older commits still verify, as the checker reads keys at each commit's parent.",
+   "blocking": false,
+   "owner": "cl-1.ios.crm"
+  },
+  {
+   "id": "C8",
+   "what": "Times ahead of the clock: the rename is dated '~09:52 UTC' in now.md, agent.json and setup.json (71200a0, committed 09:49:39Z) and in the 09:49:56Z message; Dinis wrote at 09:49:00Z. Correct to 09:49Z and write times from date -u at the moment of writing.",
+   "blocking": false,
+   "owner": "cl-1.ios.crm"
+  }
+ ],
+ "history": [
+  "2026-12-09T09:48Z conditions (draft): C1 blocking; C2 to C6 not blocking, cl-1.jml gen 2",
+  "2026-12-09T09:51Z re-checked under the new name cl-1.ios.crm@dinis (044ecd0, 71200a0, e793536): still conditions; C1 blocking; C5 registration part met; C7 and C8 added, not blocking",
+  {
+   "at": "2026-12-09T09:56Z",
+   "what": "re-check at 42e0b64: C1 met; result pass"
+  }
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T09:56Z",
+  "commit": "Site__Agent__Dev-iOS 42e0b64 (verifies against site/keys/cl-1.ios.crm.json, Agent: trailer)",
+  "result": "pass; C1 met (role.md Do, Never, Wrong session with owners, licence questions to cl-1.maestro, 8.1, memory line verbatim, decisions-first in full); C3 met (title model with 📲, cost line, recycle 380k or compaction while Dinis works in the session, usable key step); C5 met for the agent (area site/factory/dinis-cruz/cl-1/ios-crm/); C7 met (old key at site/keys/retired/cl-1.crm.ios.json); C8 met in now.md. Open, not blocking: C6 accepted as recorded (applied commits keep cl-2.crm.ios's trailers as authorship; a force-push is forbidden; its own commits from a60cb13 carry its trailers); two vault-lane notes still date the rename ~09:52, and one says 'about 09:38 to 10:00 UTC' in a commit made 09:56:05Z (times); C2 and C4 with cl-1.maestro."
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.devin.research@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwCpTEzPGw73j7NxBaC",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-09T16:18Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, stamped 16:20 UTC (arrived 16:17 by my clock); new joiner",
+  "repository_checked": "SovereignWebsite/Site__Agent__Researcher dev: key 3f828e3, area 6357b39",
+  "result": "conditions",
+  "checked": [
+    "Key 3f828e3 (16:15:56): adds only site/keys/cl-2.devin.research.json (agent cl-2.devin.research@dinis, session_01Kw9UwCpTEzPGw73j7NxBaC, status active, encryption sha256:43d3fc7efe413f06, signing sha256:9db734e6caed4c20). Signature G against that key alone; trailers Agent and Claude-Session name that session. The only other key in the repository is cl-4.workshop.researcher's (another account, older).",
+    "Area 6357b39 (16:16:55): signature G; trailers right; files only under site/factory/dinis-cruz/cl-2/devin-research/ (agent.json, now.md, restart.md, role.md, setup.json).",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern; no private person named.",
+    "Times: session created 16:14:54Z (get_session), key 16:15:56, area 16:16:55, now.md updated 16:16Z; none ahead. Cost: get_session reads 0 tokens at 16:18, so unknown.",
+    "Lane: public-source research on Devin only; no sign-up, account, paid tool, outreach or connector use without Dinis's yes; lane_yes_from_dinis is null (the candidate says it waits for Dinis's yes in its session), as it should be. It left the every-prompt lines unread because add_repo for Site__Agent__Maestro was denied, and says so in setup.json and now.md.",
+    "Home: the area sits in Site__Agent__Researcher, a repository whose CLAUDE.md is shared by every agent there; the area is under dinis-cruz/cl-2 as the layout expects."
+  ],
+  "conditions": [
+    "C1 setup.json has no credentials_used and no started_at, updated_at, previous_generation or compact_hook (agent.setup/1 as the other agents keep it). Add credentials_used: what this session used (GitHub through the session proxy, its own signing key, the Claude Code Remote tools) and what is present but not used (AWS keys, gcloud token, connectors; R16), plus started_at 2026-12-09T16:14Z and updated_at from date -u. Send me the commit."
+  ],
+  "guidance": [
+    "G1 the every-prompt lines are not read yet; read them as soon as b.maestro sends the text, before any research output (they bind: no model names in pushed files, the R14 and R16 lines).",
+    "G2 no .claude/settings.json compact hook in Site__Agent__Researcher: ask infra (cl-2.infra) for the root hook and record it in setup.json.",
+    "G3 'Devin' is a third-party product: keep to public pages, no sign-up or test account until Dinis's yes; never put any key or token from it into the area."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Site__Platform__Devin (not yet started).",
+    "Research content (none yet)."
+  ]
+}

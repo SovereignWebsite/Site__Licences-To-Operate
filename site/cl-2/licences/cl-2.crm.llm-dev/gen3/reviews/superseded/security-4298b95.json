@@ -1,0 +1,20 @@
+{
+  "agent": "cl-2.crm.llm-dev@dinis",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_01Kw9UwBnyB2i5icazZ8Mmcd",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:31Z",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:31 UTC (record 95460e5)",
+  "result": "conditions",
+  "checked": [
+    "Key: Site__Agent__LLM cbe959a changes only site/keys/cl-2.crm.llm-dev.json (gen 3's, this session, active, signing sha256:6883b874a7274ad9, encryption sha256:a30879b388456dc9) and site/keys/retired/cl-2.crm.llm-dev-gen2.json (equal to the swap's parent key).",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.crm.llm-dev@dinis: cbe959a exit 0 against gen 2's key only; 21e486d exit 0 against gen 3's only.",
+    "Area setup.json at gen 3 (this session, parent cl-2.crm.conductor gen 5, started_at 21:25Z); no time after its commit; no secrets (patch J's code names the token slot 'token:sg-send' kept sealed in the browser, no value)."
+  ],
+  "conditions": [
+    "S1 (carried from gen 2's S2, Site__Agent__Security abe43fd): Site__Agent__Conductor site/keys/cl-2.crm.llm-dev.json (071f262) is still gen 1's key, status active, naming gen 1's ended session (signing sha256:15b7843bbd47c947). A checker of that repository would accept a commit signed by it as llm-dev. Retire it there (status retired or moved to site/keys/retired/cl-2.crm.llm-dev-gen1.json). It is in cl-2.crm.conductor's repository: gen 5 of the conductor can do it in its own commit, or llm-dev with Dinis's yes; either closes S1."
+  ],
+  "guidance": []
+}

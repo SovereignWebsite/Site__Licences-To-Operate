@@ -1,0 +1,25 @@
+{
+ "agent": "cl-2.crm.outreach@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwDPoSjsM193oVh3Tdk",
+ "reviewer": "cl-2.accountant@dinis gen 5",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
+ "checked_at": "2026-12-08T21:23Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW), 21:22 UTC (record a16e16d): a new cell agent, checked against the CRM quote",
+ "repository_checked": "SovereignWebsite/Site__Agent__Outreach dev at e9d193c (clone; key 4873bae, area 073f48f), area site/factory/dinis-cruz/cl-2/crm-outreach/; quote in SovereignWebsite/Site__Agent__Conductor dev at 28cff88, site/factory/dinis-cruz/cl-2/crm/now.md",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 21:22 UTC 8 Dec (read by me): created 21:17 UTC by cl-2.crm.conductor gen 5; context_usage 0 and no usage block yet; configured model matches the served model; memory_mode read only. Model not named here.",
+  "Quote, conductor side: quoted before start with sherpa, qa and security: 5 to 20 USD per agent per working session, 20 to 80 USD for the four, no paid tools, Dinis pays; deliverable for outreach: the outreach flow and its gaps. Met; the flow map is already in flow.md (073f48f, e9d193c).",
+  "setup.json: session, generation 1, started_at 21:17:08Z, updated_at 21:22:03Z; budget: owner Dinis Cruz, quote 5 to 20 USD per working session, paid_tools none, model read not named, wake on demand, cost_line now.md; recycle 380k with hand-over in restart.md, then only sign the swap and hold; successor by cl-2.crm.conductor; compaction, not recycle, while Dinis works with it.",
+  "now.md cost line in the standard form: no cost figure and context 0 reported (get_session 21:20 UTC); paid tools none; pushes today 2; quote named."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Add a quote_rule to the budget (quote before any paid run or new session; Dinis's yes first).",
+  "Efficiency: a deliverable in the first five minutes. Keep it next to the running cost as the work goes on."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

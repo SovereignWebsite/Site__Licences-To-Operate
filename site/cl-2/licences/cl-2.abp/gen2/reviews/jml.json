@@ -1,0 +1,75 @@
+{
+ "agent": "cl-2.abp@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_01Kw9UwF1YJM4paFXY9np9mx",
+ "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
+ "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
+ "checked_at": "2026-12-07T14:52Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
+ "at": "Site__Agent__ABP dev b43153f, area site/factory/dinis-cruz/cl-2/abp/",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok: '🟣 ⏳ ⚖️ cl-2.abp@dinis (gen 1)'; 🟣 after set-up is the open question with Dinis (as J2 for cl-2.aws.dev)",
+  "generation_and_parent": "ok: gen 1, parent_session_id b.maestro gen 9; setup.json names gen 9",
+  "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+  "home_repository": "ok: Site__Agent__ABP dev, area cl-2/abp/",
+  "key": "ok: site/keys/cl-2.abp.json (013f7f0, signing sha256:886fecff8434119f); 12 of 12 area commits verify for the published key (ssh-keygen, principal match)",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+  "setup_json": "ok since Site__Agent__ABP 3f7477e (signed, verifies): agent.setup/1 with all required fields",
+  "role": "ok: Do, Never, Wrong session",
+  "cost": "ok: cost line in now.md",
+  "recycle": "250k/300k in setup.json; get_session 241954 tokens at 14:52 UTC, close to the mark (guidance)"
+ },
+ "guidance": [
+  "At 241954 tokens: ♻️ and a hand-over in restart.md at 250k, as setup.json says.",
+  "Lane confirmation by Dinis in its own session is the same open item it raised for the other reviewers."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json field names differ from agent.setup/1: home_repository and working_repositories (as 'repositories'), account, started_at, title, updated_at.",
+   "owner": "cl-2.abp",
+   "blocks_licence": false,
+   "done_when": "the required fields present under their standard names",
+   "met": "2026-12-07T14:54Z, Site__Agent__ABP 3f7477e"
+  }
+ ],
+ "cost": {
+  "note": "shared run for four candidates: 4 get_session, 1 shallow clone each"
+ },
+ "history": [
+  "2026-12-07T14:52Z pass (J1 open, not blocking)",
+  "2026-12-07T14:54Z re-check: J1 met (3f7477e); pass, no open conditions",
+  "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)",
+  "2026-12-07T15:03Z gen 2 (mover): pass"
+ ],
+ "generations": {
+  "gen2": {
+   "agent": "cl-2.abp@dinis (gen 2), mover from gen 1",
+   "session": "https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+   "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
+   "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
+   "checked_at": "2026-12-07T15:03Z",
+   "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, 6.3); Site__Agent__Maestro CLAUDE.md",
+   "asked_by": "cl-2.licence-to-operate gen 3 (send_message, read 15:03 UTC)",
+   "at": "Site__Agent__ABP dev afe97c5",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 ⏳ ⚖️ cl-2.abp@dinis (gen 2)'",
+    "generation_and_parent": "ok: gen 2, parent_session_id b.maestro gen 10; setup.json and agent.json agree",
+    "registration": "ok: row in account-b/sessions.json",
+    "key": "ok: 5152ffd puts gen 2's key in place (signing sha256:a4563ec1db6bd6b3), signed by gen 1's key; 5 area commits since verify for gen 2's key, the other 2 (3f7477e, 5152ffd) for gen 1's",
+    "leaver_key": "gen 1's key at site/keys/retired/cl-2.abp.gen1.json; the standard (6.3) spells it cl-2.abp-gen1.json (guidance). IaC team/keys.json not checked",
+    "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+    "setup_json": "ok: agent.setup/1, gen 2, all required fields",
+    "role": "ok: Do, Never, Wrong session",
+    "cost": "ok",
+    "recycle": "ok: get_session 176766 tokens at 15:03 UTC"
+   },
+   "guidance": [
+    "Retired key name: site/keys/retired/cl-2.abp-gen1.json per 6.3 (either verifies)."
+   ],
+   "conditions": []
+  }
+ }
+}

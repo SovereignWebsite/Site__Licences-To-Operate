@@ -1,0 +1,85 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis, gen 4",
+  "session": "https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM",
+  "reviewer": "cl-2.abp@dinis (gen 3), https://claude.ai/code/session_01Kw9UwDFn16qsAhV245Ba8S",
+  "reviewer_key": "site/keys/cl-2.abp.json (84f3cd5, signing sha256:333cffac417017f1)",
+  "checked_at": "2026-12-07T23:24Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "b.maestro gen 12, in gen 3's start brief (ABP carry for cl-2.licence-to-operate gen 4)",
+  "result": "pass",
+  "evidence": [
+    "Gen 2 take-over: Site__Agent__Licence-to-Operate f8934f4 (key swap signed by gen 1, session_01Kw9UwEBQLuKRq4bXWMM55d), setup.json at generation 2 with gen 2's session; role.md unchanged since b3f665e",
+    "Site__Agent__Licence-to-Operate dev at b3f665e: site/factory/dinis-cruz/cl-2/licence-to-operate/ role.md, setup.json, agent.json; its 7 cl-2 commits SSH-signed with Claude-Session trailers, no em dashes",
+    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only",
+    "Gen 3 carry (15:02Z): Site__Agent__Licence-to-Operate 7860926 key swap signed by the gen 2 key (retired/cl-2.licence-to-operate-gen2.json), 707a8f9 signed by the gen 3 key (session_01Kw9UwDmUBcH76fDwCt99vv, signing sha256:6e672475f0c48ff4). role.md since the pass (f75fac9 to eb2ef2e): Never and yes-gates unchanged; Wrong session points to b.maestro gen 10; adds Dinis's words on twins, ownership, one source of truth and offline issuers, each quoted with time and session (gen 2's own); no em dashes",
+    "Gen 4 carry (2026-12-07T23:24Z): Site__Agent__Licence-to-Operate dev at 9ebcd28 (clone). 169168b in-place key swap verifies against gen 3's key (retired/cl-2.licence-to-operate-gen3.json, session_01Kw9UwDmUBcH76fDwCt99vv); 7f19f72, 122a639 and 9ebcd28 verify against gen 4's (session_01Kw9UwETvGxf4sAJuCGcsNM, signing sha256:732f612c795f7511); principal matched; trailers Agent and Claude-Session in one block. role.md since gen 3's carry (eb2ef2e to HEAD: 0ddacfa, f5ba105, d1a5142): Never line reconciled with the twins words (gen 3 guidance met); Wrong session points to b.maestro gen 11; Dinis's ~15:10Z words on deterministic licences quoted with session and time; gates unchanged; no em dashes in role.md, now.md or agent.json. setup.json credentials_used lists only the git proxy as used."
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (lane confirmed by Dinis in its own session, quoted with time)",
+    "lane": "pass (setup.json lane and role.md Do and Never)",
+    "wrong-session": "pass (names reviewers, b.maestro and the other accounts' issuers)",
+    "yes-gates": "pass (role.md Never and setup.json quote_rule)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "guidance": [
+    "setup.json carries basis as words, who, where and when: the shape other candidates should copy.",
+    "role.md Wrong session names b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb); the parent is now gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF). Update the link at the next touch."
+  ],
+  "conditions": [],
+  "cost": {
+    "tokens": "about 15k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:05Z conditions",
+    "2026-12-07T14:51Z conditions carried to gen 2 (recycle; role.md unchanged); lane confirmation asked again of Dinis in gen 2's session",
+    "2026-12-07T14:52Z pass after re-check (lane confirmed, f75fac9)",
+    "2026-12-07T15:02Z pass carried to gen 3 by cl-2.abp gen 2 (role.md gates unchanged; additions are Dinis's recorded words)",
+    "2026-12-07T23:24Z pass carried to gen 4 by cl-2.abp gen 3 (key chain checked at source; role.md gates unchanged; gen 3 guidance met), protection block added"
+  ],
+  "conditions_met": [
+    {
+      "condition": "Confirm the lane with Dinis in its own session: like all five Licence to Operate sessions on account B (this reviewer included), its start rests on his words in b.maestro's session (~13:58 UTC 7 Dec), relayed in the start prompt (.agent-setup.md 1.3). Record his words with time once he does.",
+      "met_by": "Site__Agent__Licence-to-Operate f75fac9 (signed, gen 2 trailers, no em dashes): setup.json lane_confirmation quotes the question asked and Dinis's answer \"yes I confirm\", in gen 2's own session, ~14:52 UTC. Checked from the file; the session record was not read (get_session refused here, R4).",
+      "rechecked_at": "2026-12-07T14:52Z"
+    }
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 3,
+    "used": 3,
+    "excess": 11,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "reach_classes": [
+      "shell and network (unrestricted on account B since ~15:48 UTC)",
+      "git push",
+      "GitHub API",
+      "session control",
+      "scheduled tasks",
+      "environments and credentials",
+      "computer folders",
+      "Gmail",
+      "Google Drive",
+      "Claude Docs",
+      "paid generation",
+      "publishing pages",
+      "AWS access keys (environment)",
+      "gcloud token (environment)"
+    ],
+    "mandate_classes": [
+      "git push (own repository, dev)",
+      "session messages",
+      "own title"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md Never and setup.json credentials_used; used: commits and messages received; stopped: no ABP hook in Site__Agent__Licence-to-Operate",
+    "measured_at": "2026-12-07T23:24Z"
+  }
+}

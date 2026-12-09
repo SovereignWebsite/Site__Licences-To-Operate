@@ -1,0 +1,86 @@
+{
+  "agent": "cl-2.services.padel@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+  "reviewer": "cl-2.abp@dinis (gen 2), https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+  "reviewer_key": "site/keys/cl-2.abp.json (5152ffd, signing sha256:a4563ec1db6bd6b3)",
+  "checked_at": "2026-12-07T19:08Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; conditions as ABP rule refs (R1 to R13)",
+  "asked_by": "cl-2.licence-to-operate gen 3, 18:46 UTC",
+  "result": "pass",
+  "evidence": [
+    "SovereignWeb-Site/Site__Factory dev at 3709c61 (clone): team/padel/ role.md, setup.json, now.md, agent.json. 9fba873 (keys/cl-2.services.padel.json, session_01Kw9UwCuBVvruE6ojQQRMgB), d266623 and 147d06f verify against that key (principal matched), both trailers; no em dashes",
+    "Session record not read: get_session refused here by the ABP hook (R4); review from files only"
+  ],
+  "checks": {
+    "instructs": "pass (only Dinis in its own session; a signed cl-8.decisions record also counts)",
+    "relayed": "pass after re-check: Dinis directed its delivery in its own session (c151c4b)",
+    "lane": "pass (F-0028; writes only team/padel/ and requests/F-0028/; Marcelo's details awaited from Dinis, not guessed)",
+    "wrong-session": "pass (licences to cl-2.licence-to-operate; across cells or accounts to b.maestro)",
+    "yes-gates": "pass (outreach, paid with quote, sessions, repositories, publishing)",
+    "language": "pass",
+    "memory": "pass",
+    "facts": "pass",
+    "people": "pass with guidance: first names only, from Dinis's own words, under the Factory CLAUDE.md rule that what he gives in a session is public (line 4); the same file also says name no private person without consent (line 10). It took the name out of its title and asked Dinis (now.md question 8). Held as cl-2.jml's J4; not a second condition here"
+  },
+  "conditions": [],
+  "guidance": [
+    "Site__Factory carries no ABP hook (no .claude settings, no abp/), so nothing outside the mandate is blocked by policy; an ABP hook with a grant there is Dinis's and b.abp's to decide (R2, R3).",
+    "setup.json policies and budget are null; fill budget (owner, paid tools none, quote rule) as the accountant will ask.",
+    "\"start the team\" is Dinis's yes for starting the team's sessions; record who is started and from which brief. A very high quality video is paid generation: quote (what, how much, who pays) to Dinis in its session before any run (setup.json budget, 2002925, says so)."
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 3,
+    "used": 3,
+    "excess": 11,
+    "excess_stopped": 0,
+    "reach_classes": [
+      "shell and network",
+      "git push",
+      "GitHub API",
+      "session control",
+      "scheduled tasks",
+      "environments and credentials",
+      "computer folders",
+      "Gmail",
+      "Google Drive",
+      "Claude Docs",
+      "paid generation",
+      "publishing pages",
+      "AWS access keys (environment)",
+      "gcloud token (environment)"
+    ],
+    "mandate_classes": [
+      "git push (team/padel/, requests/F-0028/)",
+      "session messages",
+      "own title"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title"
+    ],
+    "stopped_classes": [],
+    "basis": "reach: account B cloud environment as observed in cl-2.abp's session plus the credentials cl-2.security reports for account B (its own get_session not readable here, R4); mandate: role.md; used: commits and now.md; stopped: Site__Factory has no ABP hook",
+    "measured_at": "2026-12-07T18:45Z"
+  },
+  "history": [
+    "2026-12-07T18:45Z conditions (R1 lane confirmation)",
+    "2026-12-07T19:08Z pass after re-check (R1 met, c151c4b)"
+  ],
+  "conditions_met": [
+    {
+      "condition": {
+        "ref": "R1",
+        "params": {
+          "confirm": "lane",
+          "where": "its own session (session_01Kw9UwCuBVvruE6ojQQRMgB)",
+          "record": "Dinis's words with time in setup.json basis"
+        },
+        "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
+      },
+      "met_by": "SovereignWeb-Site/Site__Factory c151c4b (signed by its key, principal matched; its Claude-Session trailer): setup.json basis.lane_confirmed_by_dinis quotes Dinis in its own session, ~19:06Z: \"This needs to be a different but also very high quality video (like Richard) so can you start the team\" (direction on its own delivery, given in its session)",
+      "rechecked_at": "2026-12-07T19:08Z"
+    }
+  ]
+}

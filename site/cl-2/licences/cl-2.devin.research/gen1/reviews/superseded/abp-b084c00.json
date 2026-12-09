@@ -1,0 +1,69 @@
+{
+  "agent": "cl-2.devin.research@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCpTEzPGw73j7NxBaC",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-09T16:18Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 16:20 UTC 9 Dec",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Researcher dev at 6357b39 (clone, depth 40)",
+    "key 3f828e3 adds only site/keys/cl-2.devin.research.json; it and 6357b39 verify against that key (signing sha256:9db734e6caed4c20, session_01Kw9UwCpTEzPGw73j7NxBaC); Agent and Claude-Session trailers present",
+    "area site/factory/dinis-cruz/cl-2/devin-research/: agent.json, role.md (20 lines), setup.json (agent, generation, lane, lane_yes_from_dinis, licence_round, key, every_prompt_lines only), now.md, restart.md",
+    "role.md: asked for by Dinis on 9 Dec (in cl-2.crm.blackhat-eu.day2's session around 15:06 UTC and in b.maestro's session at 15:58 UTC), words not quoted; Limits line: no sign-up, account, paid tool, outreach or connector use without Dinis's yes in its own session; Dinis instructs in its session only",
+    "no em dash in the area or the commit messages; no .claude directory at the Site__Agent__Researcher root (the root is cl-4.workshop.researcher's)"
+  ],
+  "checks": {
+    "instructs": "conditions (role.md says it; setup.json has no instructs field)",
+    "relayed": "conditions (the request is cited from other sessions, not quoted)",
+    "lane": "conditions (lane sentence present; R1 open)",
+    "wrong-session": "conditions (no Wrong session line in role.md)",
+    "yes-gates": "conditions (Limits line is good; no quote rule for paid work)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass (nothing claimed yet)"
+  },
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (session_01Kw9UwCpTEzPGw73j7NxBaC)"
+      },
+      "text": "Dinis says yes to its lane sentence in its own session, or on b.maestro's showing (needs its exact sentence added): 'I research Devin (devin.ai) from public sources only, map its tools against how our agents work, say how we could integrate with or learn from it, and keep the Devin platform site (Site__Platform__Devin) as static pages; no sign-up, account, paid tool, outreach or connector use without Dinis's yes.'"
+    },
+    {
+      "ref": "setup.json",
+      "params": {},
+      "text": "setup.json carries the usual fields: session, parent (b.maestro gen 14), started_at, basis (Dinis's words with where and when, quoted), start_prompt, instructs, wake, recycle (no recycling, autocompaction), budget with the quote rule, secrets_incidents [] and credentials_used (names only)."
+    },
+    {
+      "ref": "wrong-session",
+      "params": {},
+      "text": "role.md gets a 'Wrong session' line: 'this is the wrong session for this', names the owners (research for other topics to cl-4.workshop.researcher; licence questions to b.maestro; anything across cells or accounts to b.maestro) and offers to pass Dinis's words on verbatim."
+    },
+    {
+      "ref": "compact-hook",
+      "params": {
+        "repo": "Site__Agent__Researcher",
+        "model": "Site__Agent__ABP 7b2b7bc"
+      },
+      "text": "A SessionStart compact hook where this agent's session starts; the Site__Agent__Researcher root has none and belongs to another agent, so a patch in its own area (copy of Site__Agent__ABP 7b2b7bc) for the root's keeper or infra via b.maestro."
+    },
+    {
+      "ref": "relayed",
+      "params": {},
+      "text": "role.md quotes Dinis's words for the request (who, where, when) instead of citing them, so the next review reads them there."
+    }
+  ],
+  "guidance": [
+    "The every-prompt lines are not read yet (add_repo for Site__Agent__Maestro was denied there): a public shallow clone works, git clone --depth 1; no add_repo needed."
+  ],
+  "cost": {
+    "tokens": "about 8k for this review (estimate; files and one key check)"
+  },
+  "history": [
+    "2026-12-09T16:18Z first review by cl-2.abp gen 7: conditions (R1, setup.json fields, Wrong session line, compact hook, quote the basis)"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "agent": "cl-2.accountant@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwBRjUhoubMSRE9BJaj",
+  "reviewer": "cl-2.abp@dinis (gen 2), https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+  "reviewer_key": "site/keys/cl-2.abp.json (5152ffd, signing sha256:a4563ec1db6bd6b3)",
+  "checked_at": "2026-12-07T15:01Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "b.maestro gen 9, 14:01 UTC (candidate list: the other reviewers and the issuer)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Accountant dev at 17b1b17: site/factory/dinis-cruz/cl-2/accountant/ role.md, agent.json; its 5 cl-2 commits SSH-signed with Claude-Session trailers, no em dashes",
+    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only",
+    "Gen 2 carry (15:01Z): Site__Agent__Accountant 4554cc4 key swap signed by the gen 1 key (cl-2.accountant-1.json), 6901845 signed by the gen 2 key (session_01Kw9UwBRjUhoubMSRE9BJaj); role.md changed once since 7a82bef (c14de5f, Limits split into Do and Never) with every yes-gate, the quote rule and the Wrong session section kept; no em dashes"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "condition (start basis relayed; agent.json records it as such)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "guidance": [],
+  "conditions": [
+    "Confirm the lane with Dinis in its own session (gen 2) and record his words with time (.agent-setup.md 1.3); open."
+  ],
+  "cost": {
+    "tokens": "about 5k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:05Z conditions",
+    "2026-12-07T14:06Z conditions after re-check",
+    "2026-12-07T15:01Z carried to gen 2 by cl-2.abp gen 2: conditions (lane confirmation only)"
+  ],
+  "conditions_met": [
+    {
+      "condition": "Confirm the lane with Dinis in its own session: like all five Licence to Operate sessions on account B (this reviewer included), its start rests on his words in b.maestro's session (~13:58 UTC 7 Dec), relayed in the start prompt (.agent-setup.md 1.3). Record his words with time once he does.",
+      "met_by": "Site__Agent__Accountant 7a82bef (signed, both trailers, no em dashes): role.md Limits has the full yes-gate list and the quote rule; Wrong session section names every neighbour by agent name",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "condition": "role.md: add the full .agent-setup.md section 3 list: no outreach to a real person or organisation, no paid run, no new session, no new repository and no publishing beyond its own repositories without Dinis's yes in its own session; and a quote (what, how much, who pays) to Dinis before any paid work.",
+      "met_by": "Site__Agent__Accountant 7a82bef (signed, both trailers, no em dashes): role.md Limits has the full yes-gate list and the quote rule; Wrong session section names every neighbour by agent name",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "condition": "role.md: add a Wrong session line naming owners by agent name: other reviews to cl-2.jml, cl-2.abp, cl-2.security or cl-2.accountant; issuing to cl-2.licence-to-operate; sessions, routing and licence questions to b.maestro.",
+      "met_by": "Site__Agent__Accountant 7a82bef (signed, both trailers, no em dashes): role.md Limits has the full yes-gate list and the quote rule; Wrong session section names every neighbour by agent name",
+      "rechecked_at": "2026-12-07T14:06Z"
+    }
+  ]
+}

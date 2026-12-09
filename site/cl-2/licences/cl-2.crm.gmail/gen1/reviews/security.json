@@ -1,0 +1,24 @@
+{
+  "agent": "cl-2.crm.gmail@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T03:43Z",
+  "asked_by": "cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL), 03:42 UTC",
+  "result": "pass",
+  "checked": [
+    "Key: Site__Agent__Conductor c9ef7cc adds only site/keys/cl-2.crm.gmail.json (agent cl-2.crm.gmail@dinis, this session, active, signing sha256:dec39cd3b20c271b, encryption sha256:3b33175c838a27ae); its only commit.",
+    "Signatures by clone, ssh-keygen -Y verify against that key, principal cl-2.crm.gmail@dinis: c9ef7cc, 0fcdc89, cdde16f, 631a8c9 all exit 0; trailers name this session.",
+    "Writes only in site/factory/dinis-cruz/cl-2/crm/gmail/ and its own row in site/factory/index.json.",
+    "setup.json: started_at 03:37:59Z, basis (Dinis's words as relayed by cl-2.crm.blackhat-eu gen 3), read-only working repositories (never pushes Site__Tool__CRM), connectors none used (R16), memory never. Times in the diffs not after their commit times.",
+    "No secrets or tokens in the area (pattern scan). The plan keeps every Google token in the person's browser only, sealed to the page key, sent only to Google; no agent holds a token or reads mail; narrowest scopes on separate presses; a test to fail on any send call."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Commits c9ef7cc and 0fcdc89 carry a co-author trailer naming the model; use plain Claude.",
+    "Before the Gmail page ships, send it for Security review: CSP of /app/gmail/, the scope refusal, the no-send test, sandboxed message HTML, and the token's expiry and revoke on Disconnect.",
+    "Keep the client id the only Google value committed; no client secret anywhere (the plan says so)."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "agent": "b.maestro gen 11 (signs as maestro.b@account-b.dinis)",
+  "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
+  "reviewer": "cl-2.security@dinis gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (ea3ef42, signing sha256:57ffedfb32128184)",
+  "checked_at": "2026-12-07T15:10Z",
+  "asked_by": "cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv), 15:10 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at 388c80c (clone depth 300); area site/factory/dinis-cruz/account-b/",
+  "session_record": "get_session: created 2026-12-07T15:05Z, parent session_01Kw9UwCDZmnbveBZZbDH8vn (b.maestro gen 10), environment env_01WxEurXbBqMXHL23HJGgtdv",
+  "result": "pass",
+  "evidence": [
+    "Key: account-b/keys/b.maestro.pki-public.json names gen 11's session, generation 11, signing sha256:b5dcb0c6a2364f39, encryption sha256:31406b3da7f45bee; published in bc697a3, which verifies against gen 10's key (sha256:43fe630c4c18173f). So the hand-over is signed by the outgoing generation.",
+    "site/keys/maestro.b.json: gen 10's removed (da84702) and gen 11's published (e812779), same key as the area file; both commits by gen 11's key. Gen 10's key kept as keys/b.maestro.gen10.pki-public.json (superseded); setup.json key.supersedes lists gen 10 back to gen 1.",
+    "Signatures: all 4 commits with gen 11's Claude-Session trailer (da84702, e812779, ee6c408, 388c80c) verify against its key.",
+    "Vault: vault-keys.json master_vault names gen 11, sealed_to encryption sha256:31406b3da7f45bee, resealed by gen 10 in bc697a3, checked_opens 15:09Z 12 of 12; sealed/b.maestro.gen11/ holds the .enc files only. This meets gen 9's vault condition for this generation.",
+    "Secrets: no token, cloud key or private key pattern in gen 11's 4 diffs and messages or in bc697a3; no private key block anywhere in the area.",
+    "credentials_used present in setup.json (GitHub, own signing key, master vault keys held mode 600, session only)."
+  ],
+  "guidance": [
+    "sealed/ still holds earlier generations' folders (gen 8 to gen 10). Their private halves ended with their sessions, so they are dead weight rather than exposure; prune or mark them retired when convenient.",
+    "Keep site/keys/maestro.b.json's replacement signed by the outgoing generation where it can be (as bc697a3 does for the area key), so both key files carry the same chain."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B environment least access: the maestro's and Dinis's, carried once outside this result)"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Vault contents (sealed; not opened by this reviewer)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 9k (own estimate)"
+  }
+}

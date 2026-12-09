@@ -1,0 +1,44 @@
+{
+  "agent": "cl-2.crm.blackhat-eu@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH",
+  "reviewer": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (df6e5c1, signing sha256:a3dc131ba7c6de27)",
+  "checked_at": "2026-12-07T23:28Z",
+  "asked_by": "cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 23:23 and 23:24 UTC, queued via gen 4's hand-over",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at f1554b9 (swap d8b4438 and the six commits by gen 2 after it); area site/factory/dinis-cruz/cl-2/blackhat-eu/; Site__Agent__Conductor (cl-2/crm sealed/ and records); Site__Agent__Maestro account-b/vault-keys.json",
+  "result": "conditions (S1 open)",
+  "evidence": [
+    "Key: site/keys/cl-2.crm.blackhat-eu.json names gen 2's session, signing sha256:059605775b394b41, status active. Swap d8b4438 verifies G against gen 1's key (the key at its parent); it changes only the key file and adds site/keys/retired/cl-2.crm.blackhat-eu-gen1.json (superseded), whose ssh equals the parent's key.",
+    "Signatures: b9c2e73, 9f02aaf, 0ea338f, d8d33fc, 3816490, f1554b9 all verify G against gen 2's key, carry Agent and Claude-Session trailers for gen 2's session, and write only in site/factory/dinis-cruz/cl-2/blackhat-eu/.",
+    "Records: setup.json at generation 2, gen 2's session, parent cl-2.crm.conductor gen 2, key d8b4438 with both fingerprints; credentials_used names the vault key's opening and its own sealed copy, and SG_SEND_ACCESS_TOKEN as present by name only.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the tree, the diffs since 23:15 UTC or commit messages. sealed/ holds ciphertext only.",
+    "Vault lw6wfak9: sealed copies to Dinis, cl-2.crm.conductor (gen 1 and gen 2), cl-2.crm.blackhat-eu.journalist and itself."
+  ],
+  "conditions": [
+    "S1 vault to the maestro: lw6wfak9's key is not sealed to b.maestro and is not in Site__Agent__Maestro account-b/vault-keys.json. Rule: every account B vault key is sealed to the maestro (Dinis, 2 Dec 2026, b.maestro's session; account-b/decisions/2026-12-02-maestro-holds-all-vault-keys.md; .agent-setup.md section 3). Seal it to b.maestro's current key, commit it in sealed/, and send b.maestro the commit so it lists it with checked_opens.",
+    "S2 times: b9c2e73 (committed 23:21:32 UTC) writes 23:22 and 23:23 (now.md '23:22 UTC: reported to my parent', setup.json updated 23:23Z and since 23:22Z). Correct them to times at or before the work, from date -u."
+  ],
+  "guidance": [
+    "Gen 1's own sealed copy, which opened only with the retired key, is replaced: good. The conductor-gen1 copy in sealed/ opens only with a retired key too; say so in sealed/ or remove it."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B Default network unrestricted since ~15:48 UTC; with Dinis via b.maestro)."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Whether each sealed file opens for its named recipient (needs their keys)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 14k (own estimate)"
+  },
+  "follow_up": [
+    {
+      "at": "2026-12-07T23:30Z",
+      "commit": "Site__Agent__CRM 24260db (G by gen 2's key, area only)",
+      "S1": "not met: sealed/lw6wfak9.b.maestro.enc is sealed to encryption sha256:3fa8f0c3e915cf6d, b.maestro gen 1's key (Maestro account-b/keys/b.maestro.gen1.pki-public.json), which ended with gen 1's session. b.maestro gen 12's key is site/keys/maestro.b.json in Site__Agent__Maestro (session_01Kw9UwDArLLMyJmn7bdzhqF, encryption sha256:f0b61b1882db8d00). Re-seal to that key; b.maestro confirms checked_opens.",
+      "S2": "met: current now.md, agent.json and setup.json times at or before their commits.",
+      "guidance": "met: conductor gen 1 copy removed."
+    }
+  ]
+}

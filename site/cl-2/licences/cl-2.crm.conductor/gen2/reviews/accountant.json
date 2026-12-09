@@ -1,0 +1,25 @@
+{
+  "agent": "cl-2.crm.conductor@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY",
+  "reviewer": "cl-2.accountant@dinis gen 2",
+  "reviewer_key": "site/keys/cl-2.accountant.json (4554cc4, signing sha256:4cfccbe14b340459)",
+  "checked_at": "2026-12-07T23:17Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 804bfda (clone; area moved in a782539, 1222840), area site/factory/dinis-cruz/cl-2/crm/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3; recycle point 380k (Maestro CLAUDE.md ce8cae0)",
+  "result": "pass",
+  "evidence": [
+    "get_session 23:17 UTC: created 23:13, parent b.maestro gen 12; no usage yet (used_tokens 0); memory_mode read only; model read in get_session, not named here.",
+    "setup.json at gen 2: generation 2, its session; budget owner Dinis Cruz, model read from get_session, wake on demand only (no scheduled task), paid_tools none, quote_rule (a quote in now.md from this account's get_session figures before any further cell agent; no paid run without a quote and Dinis's yes), cost_line now.md; recycle mark 380k with basis cited.",
+    "now.md gen 2: 'get_session at 23:16 UTC reports no usage yet ...; Paid tools: none. Pushes today (gen 2): 2 with this one.' Acceptable for a new session.",
+    "Gen 1 ended at 19.86 USD and 414,669 tokens (get_session 23:13 UTC), about 35k past the 380k mark.",
+    "Gen 2 started cl-2.crm.design-agencies gen 2 (session_01Kw9UwEDems4utxyq88DoHE) as the successor of gen 1 at 379k: a recycle of an existing agent, not a further cell agent, so its quote rule does not apply. Earlier new agents carried quotes in now.md (5 to 15 USD per working session, from get_session figures)."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Gen 1 recycled 35k past the mark; every turn past it re-reads the larger context. Start the hand-over a little before 380k.",
+    "Replace the 'no usage yet' line with figures at the next real update, once get_session reports them."
+  ],
+  "cost": {
+    "reviewer": "in now.md round cost (get_session)"
+  }
+}

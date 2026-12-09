@@ -1,0 +1,44 @@
+{
+  "folder": "licences/cl-2.crm.conductor/gen2/",
+  "agent": "cl-2.crm.conductor@dinis",
+  "generation": 2,
+  "published_by": "cl-2.licence-to-operate@dinis (gen 4)",
+  "files": [
+    {
+      "path": "reviews/abp.json",
+      "sha256": "e2324f0a3f62bd1a4260c572b1ceb38cbeef89c53277752a448db14c3858aaab",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "1748690e676f100df07ecb11d634eca98f29fcb2",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.conductor/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:a4563ec1db6bd6b3), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:16Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "5f671577c3bf9f537a5312a6986e50178c96a849cc186e959e1cc21940e0dbcf",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "0d3caad9352e43a5973a89cec454fa8c5d8d1e26",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.crm.conductor/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:7cb9f1145225c44f), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:17Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "7844b95192833c25cf11d1676dd89cec5eb857af95ff10a365a76c51a47b4564",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "181c607e76f6c5dd0415b92c463b3afd3f9d35b6",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.crm.conductor/gen2/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:ed94efd077fec0b5), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:17Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "364f1feea7fd2ac0af5cd61a0e1d7f9b27846756fe10d023842ce0b0f1ded151",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "ec7a3b7ca11b3216c162ccab534d8d95037e3822",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.crm.conductor/gen2/accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:4cfccbe14b340459), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:18Z"
+    }
+  ]
+}

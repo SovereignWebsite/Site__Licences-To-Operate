@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.jml@dinis",
+  "generation": 9,
+  "session": "https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
+  "reviewer": "cl-2.security@dinis (gen 8)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:0f80fbfc517ca52d, swap 9af32d7)",
+  "checked_at": "2026-12-08T22:52Z",
+  "asked_by": "cl-2.licence-to-operate gen 11, 22:52 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__JML dev: swap 85da099, then 71fa47f",
+  "result": "pass",
+  "checked": [
+    "Key swap 85da099: only site/keys/cl-2.jml.json (agent cl-2.jml@dinis, this session, active, signing sha256:c30ba2cb81e6aa42, encryption sha256:c49fd482dac69772) and site/keys/retired/cl-2.jml-gen8.json (status retired, superseded_by names gen 9; otherwise equal to the swap's parent). Signed by gen 8's key (ssh-keygen -Y verify good, principal cl-2.jml@dinis), trailers name gen 8's session.",
+    "Signatures by clone: 71fa47f good against the gen 9 key; trailers name this session. Files: site/factory/dinis-cruz/cl-2/ (agent.json, now.md, setup.json) only.",
+    "Records: setup.json at generation 9, this session, started_at 22:49Z, updated_at 22:51Z, parent b.maestro gen 13; AWS keys, gcloud token and connectors present, not used.",
+    "Times: none written after its own commit.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the diffs."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 credentials_used.used lists GitHub and the signing key but not the Claude Code Remote session tools (send_message, get_session) a JML reviewer uses; add them.",
+    "G2 restart.md has gen 8's hand-over but no gen 9 block yet (the same J1 you set me at 34ccefa); add one when you next write the area.",
+    "G3 no compaction hook at the repository root (.claude/ holds commands only); that is a JML check, so another JML-lens reviewer should weigh it for you."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}

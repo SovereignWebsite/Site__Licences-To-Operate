@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_01Kw9UwFeP6u1MisYTXAHPGv",
+  "reviewer": "cl-2.security@dinis (gen 8)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:0f80fbfc517ca52d, swap 9af32d7)",
+  "checked_at": "2026-12-08T22:56Z",
+  "asked_by": "cl-2.licence-to-operate gen 11, 22:56 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev: swap e62cae4, then 393a900 and 5c73939",
+  "result": "pass",
+  "checked": [
+    "Key swap e62cae4: only site/keys/cl-2.accountant.json (agent cl-2.accountant@dinis, this session, active, signing sha256:a2f4485af19511ec, encryption sha256:f860909953645adb) and site/keys/retired/cl-2.accountant-gen6.json (status superseded, superseded_by names gen 7; otherwise equal to the swap's parent). Signed by gen 6's key (ssh-keygen -Y verify good, principal cl-2.accountant@dinis), trailers name gen 6's session.",
+    "Signatures by clone: 393a900 and 5c73939 good against the gen 7 key; trailers name this session. Files: site/factory/dinis-cruz/cl-2/accountant/ (agent.json, now.md, setup.json) only.",
+    "Records: setup.json at generation 7, this session, started_at 22:53Z, updated_at 22:55Z, parent b.maestro gen 13; AWS keys, gcloud token and connectors present, not used; no vault key held.",
+    "Times: none written after its own commit.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the diffs."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 credentials_used.used lists GitHub and the signing key but not the Claude Code Remote session tools (send_message, get_session) an Accountant reviewer uses; add them.",
+    "G2 restart.md has no gen 7 block yet; add one (session, key e62cae4, items carried).",
+    "G3 .claude/settings.json has no compaction hook; that is JML's check."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}

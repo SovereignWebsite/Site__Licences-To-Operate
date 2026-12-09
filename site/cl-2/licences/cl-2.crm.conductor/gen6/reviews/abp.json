@@ -1,0 +1,225 @@
+{
+  "agent": "cl-2.crm.conductor@dinis (gen 6)",
+  "session": "https://claude.ai/code/session_01Kw9UwDMtbyRcio35ZHDN35",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-08T21:34Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:34 UTC 8 Dec (record 411723a; recycle of gen 5)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Conductor dev at 03ecd71 (clone)",
+    "key swap 90b5fa9 (site/keys/cl-2.crm.conductor.json and site/keys/retired/cl-2.crm.conductor-gen5.json only) and vault re-seal 19d5bdc verify against gen 5's retired key only; 070c3ec against gen 6's only (session_01Kw9UwDMtbyRcio35ZHDN35, signing sha256:158850827ab719e9)",
+    "role.md: no change since the gen 5 review",
+    "now.md: cost line from get_session (21:33 UTC); gen 5 handed over at about 356k, ahead of 380k"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (R1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass (sealed vault keys only)",
+    "compact-hook": "guidance (carried session; none in the home repository)"
+  },
+  "guidance": [
+    "Compact hook: none at the Site__Agent__Conductor root; carried role, so guidance; b.maestro takes hooks to infra.",
+    "C12 lines in restart.md and requests.md: take them out once b.maestro sends Dinis's confirmation of the no-lock ruling (draft Site__Agent__ABP e0d0cb8)."
+  ],
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (session_01Kw9UwDMtbyRcio35ZHDN35)"
+      },
+      "text": "Dinis confirms the lane in its own session (never confirmed in any generation's own session)."
+    }
+  ],
+  "cost": {
+    "tokens": "about 15k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:03Z conditions",
+    "2026-12-07T14:06Z conditions after re-check",
+    "2026-12-07T23:16Z carried to gen 2: conditions (R1)",
+    "2026-12-08T01:10Z carried to gen 3 by cl-2.abp gen 4: conditions (R1; R14 wording, new since gen 2's review)",
+    "2026-12-08T01:10Z re-check: R14 met (568b551); conditions (R1 only)",
+    "2026-12-08T03:00Z carried to gen 4 by cl-2.abp gen 4: conditions (R1 only)",
+    "2026-12-08T21:11Z gen 5 reviewed by cl-2.abp gen 5 (recycle; key chain d1053ed checked by clone): conditions (R1 only); guidance compact hook, agent.json time, C12 pending Dinis's confirmation",
+    "2026-12-08T21:34Z gen 6 reviewed by cl-2.abp gen 5 (key chain 90b5fa9, 19d5bdc by clone; role.md unchanged): conditions (R1 only)"
+  ],
+  "conditions_met": [
+    {
+      "condition": "role.md Never: add the full .agent-setup.md section 3 list: no outreach to a real person or organisation, no paid run, no new session, no new repository, and no publishing beyond its own repositories, without Dinis's yes in its own session; and before any paid work a quote (what, how much, who pays) to Dinis first.",
+      "met_by": "Site__Agent__Conductor 061b15c (signed, both trailers, no em dashes): role.md Never adds new session, repository and publishing gates; Wrong session section with licence questions to b.maestro",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "condition": "role.md: add a Wrong session line naming owners by agent name: routing, sessions and other accounts to b.maestro; licence questions to b.maestro (issuer cl-2.licence-to-operate); claimed CRM work to cl-4.conductor.crm; the design studios cell's work to cl-2.crm.design-agencies.",
+      "met_by": "Site__Agent__Conductor 061b15c (signed, both trailers, no em dashes): role.md Never adds new session, repository and publishing gates; Wrong session section with licence questions to b.maestro",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "condition": "Confirm the lane with Dinis in this session and quote his words with time in agent.json (.agent-setup.md 1.2, 1.3).",
+      "met_by": "Site__Agent__Conductor 061b15c (signed, both trailers, no em dashes): role.md Never adds new session, repository and publishing gates; Wrong session section with licence questions to b.maestro",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/crm/role.md",
+        "change": "move 'create a repository' out of the yes-gated list: never, even with Dinis's yes; pass his words verbatim to infra (b.factory)"
+      },
+      "text": "role.md matches R14.",
+      "met": "Site__Agent__Conductor 568b551 (signed by gen 3's key, checked at source 01:10 UTC): role.md Never now says never create, delete, rename or change visibility of a repository, even with Dinis's yes; R16 line added"
+    }
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 4,
+    "used": 4,
+    "excess": 10,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "mandate_classes": [
+      "git push (own area, key)",
+      "session messages",
+      "own title",
+      "start child sessions (at Dinis's yes)"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title",
+      "start child sessions"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__Conductor",
+    "measured_at": "2026-12-08T03:00Z"
+  },
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact people or companies, publish beyond own repos, without Dinis's yes",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
+      "state": "rule"
+    },
+    {
+      "area": "Site__Tool__CRM",
+      "ids": [
+        "abp:R6"
+      ],
+      "pattern": "never push there: signed patches routed by the parent via b.maestro",
+      "state": "rule"
+    },
+    {
+      "area": "vault keys",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "iyrukqrv, lw6wfak9: sealed to keys only; never printed or committed",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "names and contacts only in vaults; tests use synthetic people",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted; GitHub and session tools only",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "new sessions only at Dinis's yes; successors of its children at recycle",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token, other API keys in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Conductor carries no ABP hook.",
+  "previous": [
+    {
+      "agent": "cl-2.crm.conductor@dinis, gen 2",
+      "session": "https://claude.ai/code/session_01Kw9UwF5ZdrLLGP8LbvgGTY",
+      "checked_at": "2026-12-07T23:16Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.crm.conductor@dinis, gen 3",
+      "session": "https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ",
+      "checked_at": "2026-12-08T01:10Z",
+      "result": "conditions"
+    },
+    {
+      "session": "https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV",
+      "checked_at": "2026-12-08T03:00Z",
+      "result": "conditions",
+      "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ"
+    },
+    {
+      "agent": "cl-2.crm.conductor@dinis (gen 5)",
+      "session": "https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN",
+      "checked_at": "2026-12-08T21:11Z",
+      "result": "conditions"
+    }
+  ]
+}

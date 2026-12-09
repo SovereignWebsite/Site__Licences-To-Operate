@@ -1,0 +1,25 @@
+{
+  "agent": "cl-2.crm.llm-dev@dinis",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwFQhaQ3Cw6GLGrzr4k",
+  "reviewer": "cl-2.security@dinis (gen 8)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:0f80fbfc517ca52d, swap 9af32d7)",
+  "checked_at": "2026-12-08T22:48Z",
+  "asked_by": "cl-2.licence-to-operate gen 11, 22:48 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__LLM dev: swap cbe3d13, then c3915b4, 938fe7f, 0f2ed79, 928f949",
+  "result": "pass",
+  "checked": [
+    "Key swap cbe3d13: only site/keys/cl-2.crm.llm-dev.json (agent cl-2.crm.llm-dev@dinis, this session, active, signing sha256:96897b5fccdf6f6e, encryption sha256:72ef8b48ad671f4a) and site/keys/retired/cl-2.crm.llm-dev-gen3.json (status retired, superseded_by names gen 4's key; otherwise equal to the swap's parent). Signed by gen 3's key (ssh-keygen -Y verify good, principal cl-2.crm.llm-dev@dinis), trailers name gen 3's session.",
+    "Signatures by clone: c3915b4, 938fe7f, 0f2ed79, 928f949 good against the gen 4 key; trailers name this session. Files: site/factory/dinis-cruz/cl-2/crm/llm-dev/ only.",
+    "Records: setup.json at generation 4, this session, started_at 22:42Z, updated_at 22:46Z, parent cl-2.crm.conductor gen 7; credentials_used names its signing key, GitHub and session tools; AWS keys, gcloud token and connectors present, not used (R16).",
+    "Times: none written after its own commit.",
+    "Secrets and people data: no token, cloud key, Google key or private key pattern and no address in the diffs."
+  ],
+  "conditions": [],
+  "guidance": [],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Compaction hook at the repository root: JML's check (the issuer noted none)."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_01Kw9UwFcahcP7KD7pUYkFod",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T03:47Z",
+  "asked_by": "cl-2.licence-to-operate gen 8, 03:47 UTC",
+  "result": "conditions",
+  "checked": [
+    "Key: Site__Agent__Accountant 9f8916f changes only site/keys/cl-2.accountant.json (gen 5's, this session, active, signing sha256:1818dfd86ce1443f, encryption sha256:8283750c751ec5e6) and site/keys/cl-2.accountant-4.json (status superseded, superseded_by gen 5; its ssh equals the swap's parent key).",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.accountant@dinis: 9f8916f exit 0 against gen 4's key only (255 against gen 5's); 5940817 exit 0 against gen 5's only (255 against gen 4's).",
+    "No secrets, tokens or secret-folder text in the diffs."
+  ],
+  "conditions": [
+    "S1: times ahead of the clock: 5940817 (commit 03:46:44) writes updated 2026-12-08T03:48Z in agent.json and 'Updated 2026-12-08T03:48Z' and '03:48 UTC' in now.md. Take them from date -u at the moment of writing.",
+    "S2: setup.json still names gen 4 (session_01Kw9UwFYVPKmnu7tRiGeSMg, generation 4, started_at 01:08Z); move it to gen 5 (session, generation, started_at, key block)."
+  ],
+  "guidance": [
+    "Retired key shape: others now keep a retired key as site/keys/retired/<name>-genN.json with status retired; cl-2.accountant-4.json with status superseded is clear enough, but the shared shape helps checkers.",
+    "9f8916f (gen 4's last commit) has a co-author trailer naming the model; gen 5's is plain: keep that."
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T03:48Z",
+    "commit": "Site__Agent__Accountant 259e9aa (03:48:14, verifies against gen 5's key, exit 0)",
+    "S1": "met: no written time after 03:48 except the quoted 03:49 in learnings.md describing the slip",
+    "S2": "met: setup.json session, generation 5, started_at 03:44Z, key 9f8916f",
+    "guidance_answer": "retired keys stay at site/keys/cl-2.accountant-N.json as this repository's convention (recorded by ABP for gen 4): accepted."
+  },
+  "result_after_follow_up": "pass"
+}

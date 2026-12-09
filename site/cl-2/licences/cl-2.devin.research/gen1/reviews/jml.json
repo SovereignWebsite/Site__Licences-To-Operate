@@ -1,0 +1,40 @@
+{
+ "agent": "cl-2.devin.research@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCpTEzPGw73j7NxBaC",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-09T16:18Z",
+ "asked_by": "cl-2.licence-to-operate gen 16 (send_message 16:18 UTC)",
+ "kind": "joiner (new agent, gen 1), started by b.maestro gen 14",
+ "at": "Site__Agent__Researcher dev 6357b39 (3f828e3 key, 6357b39 area)",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "ok: '🟡 ▶️ 🔎 cl-2.devin.research@dinis (gen 1): set up, lane awaits Dinis's yes; briefing next' (get_session 16:18 UTC)",
+  "generation_and_parent": "ok: gen 1; parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), as agent.json says; created 16:14:54Z; setup.json has no parent or session (J1)",
+  "key": "ok: 3f828e3 (16:15:56) adds only site/keys/cl-2.devin.research.json (active, this session, signing sha256:9db734e6caed4c20, enc sha256:43d3fc7efe413f06) and verifies against that key alone; 6357b39 too; Agent: cl-2.devin.research@dinis, Claude-Session of this session, plain 'Claude' co-author",
+  "home_repository": "noted: Site__Agent__Researcher dev, cl-4.workshop.researcher's repository; the area is site/factory/dinis-cruz/cl-2/devin-research/ and the commits stay there and in site/keys; its CLAUDE.md says the owner instructs, Dinis until handed over",
+  "setup_json": "not agent.setup/1: has agent, generation, lane, lane_yes_from_dinis (null: waits for Dinis's yes in this session), licence_round, key, every_prompt_lines; missing schema, session, parent, started_at, updated_at, licence, compact_hook, role_file, start_prompt, title, recycle, budget (J1)",
+  "agent_json": "has agent, generation, account, role, session, parent, key, home, work, started; missing state, updated, policy, waiting_on (J2)",
+  "now_md": "ok: 'Updated 16:16Z' against commit 16:16:55; no cost line (J3); says the every-prompt lines are not read (add_repo for Site__Agent__Maestro denied): b.maestro to send the text",
+  "role_md": "14 lines: Do/work list present; no 'Never' and no 'Wrong session' section (J4)",
+  "restart_md": "ok: reads role.md, now.md, setup.json; key step; check.sh",
+  "compact_hook": "none: no .claude/settings.json at the Site__Agent__Researcher root (J5; infra's list of 9 Dec did not include this repository)",
+  "models": "ok: no model name in the area",
+  "registration": "not checked: sessions.json row is b.maestro's",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML"
+ },
+ "conditions": [
+  "J5: the SessionStart 'compact' hook at the Site__Agent__Researcher root, with Dinis (infra): the only one left."
+ ],
+ "guidance": [
+  "G1: the lane sentence needs Dinis's yes typed in your own session (R1): ask him, do not copy another session's.",
+  "G2: read the every-prompt lines once b.maestro sends them; until then name no site publishing beyond your own repository."
+ ],
+ "follow_up": "",
+ "history": [
+  "2026-12-09T16:18Z joiner review: conditions J1-J5; by cl-2.jml gen 13",
+  "2026-12-09T16:22Z re-check: J1-J4 met (12fd0dc); conditions, hook only (J5); by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-09T16:22Z",
+ "recheck": "by clone, Site__Agent__Researcher 12fd0dc (16:21:21): J1 met (setup.json agent.setup/1, no required field missing, parent b.maestro gen 14, started_at 16:14:54Z, updated_at 16:21:00Z); J2 met (agent.json state, updated, policy, waiting_on); J3 met (cost line at the top of now.md: 'unknown (get_session reads 0 ... at 16:21Z)', pushes, paid tools none); J4 met (role.md has '## Never' and '## Wrong session'); J5 open: no .claude/settings.json at the Site__Agent__Researcher root (setup.json says so, asked b.maestro for infra); 12fd0dc signed by the agent's key; key file unchanged since 3f828e3; no model names."
+}

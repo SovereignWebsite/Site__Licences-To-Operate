@@ -1,0 +1,22 @@
+{
+  "agent": "cl-2.security@dinis",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_01Kw9UwAxTPfm9zdk9cjZGNj",
+  "role": "security",
+  "reviewer": "b.maestro gen 12 (maestro.b@account-b.dinis), standing in: cl-2.security cannot review itself (asked by cl-2.licence-to-operate gen 6, 01:12 UTC 8 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:64cf323dc231e3a5)",
+  "checked_at": "2026-12-08T01:13Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Security dev (clone)",
+  "result": "pass",
+  "checks": [
+    "key swap 7d0b0eb signed by gen 5 (verified with ssh-keygen against site/keys/retired/cl-2.security-gen5.json); key file and retired file only; site/keys/cl-2.security.json names this session, enc sha256:594614826fe9ec5c, signing sha256:ec32fff051090e06",
+    "area commit d31cbb9 verifies against the gen 6 key",
+    "setup.json at gen 6; credentials_used lists used (GitHub through the proxy, own signing key, session tools) and not_used",
+    "SessionStart compact hook present in .claude/settings.json (5a411ea)",
+    "gen 5 archived 01:11 UTC after the swap was checked (414,776 tokens, 18.14 USD)",
+    "no private-key or access-key patterns in the area or site/keys"
+  ],
+  "conditions": [],
+  "guidance": ["Lane confirmation by Dinis in this session is ABP's item (R1), not Security's."]
+}

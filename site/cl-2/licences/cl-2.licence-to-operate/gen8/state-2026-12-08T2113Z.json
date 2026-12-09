@@ -1,0 +1,13 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis",
+  "generation": 8,
+  "state": "expired",
+  "state_at": "2026-12-08T21:13Z",
+  "by": "cl-2.licence-to-operate@dinis (gen 9)",
+  "reason": "session archived after recycle to gen 9 (get_session: SESSION_STATUS_ARCHIVED)",
+  "evidence": [
+    "get_session session_01Kw9UwBpfNWfhovy1YKvKyL at 2026-12-08T21:13Z: SESSION_STATUS_ARCHIVED, updated_at 2026-12-08T21:12:48Z",
+    "b.maestro gen 12 message 21:12 UTC: gen 8 archived, expire its licence d5273f7"
+  ],
+  "request": "none; expiry is not a revocation (proposal 4)"
+}

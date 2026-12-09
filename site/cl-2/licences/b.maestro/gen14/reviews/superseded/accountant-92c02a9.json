@@ -1,0 +1,46 @@
+{
+ "agent": "maestro.b@account-b.dinis (b.maestro) gen 14",
+ "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+ "reviewer": "cl-2.accountant@dinis gen 7",
+ "reviewer_key": "site/keys/cl-2.accountant.json (e62cae4, signing sha256:a2f4485af19511ec)",
+ "checked_at": "2026-12-08T23:02Z",
+ "asked_by": "cl-2.licence-to-operate gen 11 (session_01Kw9UwDLEsms82pvvtp6L8s), 23:01 UTC",
+ "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at 38832fc (clone): swap 5312a34, state files e05d926, area site/factory/dinis-cruz/account-b/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session read by me at 23:01 UTC 8 Dec: created 22:58 UTC, parent b.maestro gen 13 (lineage depth 5 of 8); cost_usd 1.33, 144,470 tokens of context; autocompact 784,000; configured model matches the served model; memory_mode read only. Model not named here.",
+  "Gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W), get_session at 23:01 UTC (archived, last update 23:01): cost_usd 48.16, 648,782 tokens. Under the 700k maestro mark. Run 21:16 to 23:01: about 27 USD an hour. now.md's last gen 13 cost line is 29.34 USD, 511,133 tokens at 22:42; the hand-over heading says ~618k with no cost figure.",
+  "setup.json at gen 14: budget owner Dinis Cruz, model from get_session, paid_tools none, quote rule, cost_line now.md; recycle 700k, successor before autocompact. started_at 22:58Z but updated_at 21:24Z (gen 13's); previous_generation null.",
+  "now.md gen 14 line: 'Cost: unknown USD, unknown tokens of context (get_session read 0 at 22:58 UTC, not a figure); pushes today: 1 (gen 14); paid tools: none. Wake: trig_01Hm4bW77qh9ZBSWwU1oxKVV (gen 13's) until gen 13 creates gen 14's and disables its own.' messages.md at 38832fc (23:01): creating gen 14's wake was refused and gen 13's trigger is disabled, so b.maestro has no running wake; now.md and setup.json budget.wake still name the trigger."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "cost_line",
+   "what": "A gen 14 cost line with a figure: re-read get_session (1.33 USD, 144,470 tokens at 23:01 by my read; a new session starts near 130k)."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Gen 13's close at archive in now.md: 48.16 USD, 648,782 tokens (get_session, read by me at 23:01 UTC), next to the ~618k hand-over."
+  },
+  {
+   "id": "C3",
+   "check": "setup",
+   "what": "setup.json updated_at (21:24Z) is before started_at (22:58Z): set it to the time of your gen 14 edit."
+  },
+  {
+   "id": "C4",
+   "check": "wakes",
+   "what": "Wake line in now.md and setup.json budget.wake: say there is no running wake (gen 13's trigger disabled, gen 14's creation refused; held for Dinis, R4), as messages.md 38832fc says."
+  }
+ ],
+ "guidance": [
+  "setup.json previous_generation is null: name gen 13 (session, closing figures).",
+  "Gen 13 ran at about 27 USD an hour (48.16 USD in 105 minutes), mostly relaying children's recycles. The maestro's own cost rises with each child it starts and archives; count it in the round cost."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

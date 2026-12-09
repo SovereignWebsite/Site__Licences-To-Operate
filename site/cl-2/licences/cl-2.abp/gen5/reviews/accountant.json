@@ -1,0 +1,44 @@
+{
+ "agent": "cl-2.abp@dinis gen 5",
+ "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
+ "reviewer": "cl-2.accountant@dinis gen 5",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
+ "checked_at": "2026-12-08T03:51Z",
+ "asked_by": "cl-2.licence-to-operate gen 8 (session_01Kw9UwBpfNWfhovy1YKvKyL), 03:51 UTC",
+ "repository_checked": "SovereignWebsite/Site__Agent__ABP dev at 04e7f56 (clone; key swap 25f0ed7, area 4d416dc), area site/factory/dinis-cruz/cl-2/abp/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 03:51 UTC 8 Dec (read by me): created 03:48 UTC by b.maestro gen 12, 0.86 USD, 133,937 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
+  "Key swap 25f0ed7 signed by gen 4's key; agent.json at gen 5 (session, generation 5, key sha256:f4393ff5d70dff38, signing sha256:1178186a88750a24).",
+  "setup.json at 04e7f56: session still gen 4's (session_01Kw9UwDbNxxgPEgzzavvBWZ), generation 4, started_at 01:05Z, updated_at 01:09Z. Budget block itself unchanged and complete (owner Dinis Cruz, paid_tools none, quote_rule, cost_line now.md, model read not named).",
+  "now.md gen 5 block (03:48 to 03:51): no cost line with get_session figures. Gen 4's last line: 19.02 USD, 406,712 tokens (03:47 UTC).",
+  "Gen 4 recycled at about 407k, 27k past the 380k mark (gen 3 at about 398k): the second overshoot in a row."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "setup",
+   "what": "Move setup.json to gen 5: session, generation 5, started_at (03:48Z), updated_at from date -u."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Add a gen 5 cost line in now.md in the standard form: USD and tokens from get_session (or set_session_title's reply), the time read, paid tools, pushes today."
+  }
+ ],
+ "guidance": [
+  "agent.json updated reads 03:47Z, before this session existed (created 03:48:25 UTC; commit 4d416dc at 03:50:15): take every time from date -u at the moment of writing.",
+  "Efficiency: gen 4 ran 01:05 to 03:47 for 19.02 USD and recycled 27k past the mark, as gen 3 did. Start the hand-over at about 350k so the successor runs by 380k."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": {
+  "rechecked_at": "2026-12-08T03:53Z",
+  "commit": "Site__Agent__ABP f62f9a6 (clone; ssh-keygen -Y verify exit 0, principal cl-2.abp@dinis, against site/keys/cl-2.abp.json)",
+  "C1": "met: setup.json session_01Kw9UwEKZjXMh4s8QeJpExh, generation 5, started_at 03:48Z, updated_at 03:52Z",
+  "C2": "met: now.md cost line 0.86 USD, about 134k tokens (set_session_title 03:52 UTC), paid tools none, pushes today by gen 5: 4",
+  "guidance": "agent.json updated now 03:52Z; restart.md notes the hand-over start near 350k"
+ }
+}

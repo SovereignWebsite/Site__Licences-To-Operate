@@ -1,0 +1,195 @@
+{
+  "agent": "cl-2.services.padel-2@dinis (gen 2 of cl-2.services.padel@dinis)",
+  "session": "https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj",
+  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
+  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
+  "checked_at": "2026-12-08T01:58Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L), 01:57 UTC 8 Dec",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWeb-Site/Site__Factory dev (clone, 01:58 UTC, head bd2a3dd): key 7f02252 (keys/cl-2.services.padel-2.json alone, signing sha256:76b7bacca2b4b088, session session_01Kw9UwELxZkoei5WedN4kjj) and take-over a43fd64 verify against that key, principal matched, trailers on each.",
+    "Chain: bd2a3dd, signed by gen 1's key (keys/cl-2.services.padel.json, signing sha256:a60d53b28be4d0d3), vouches for gen 2's key (team/padel/vouch-gen2.md) and seals the vault write keys to it. A new key file under a new name, not a swap in place; gen 1's key still active.",
+    "role.md (team/padel/) unchanged in substance since gen 1's pass: Dinis-only instruction in its own session, quote before paid work, no contact or publishing without his yes, Wrong session routing, never memory. No em dashes.",
+    "role.md 'What I never do without Dinis's yes' lists 'create a repository' (via b.maestro): R14 (approved about 00:27 UTC 8 Dec, after gen 1's pass) says never, even with his yes: infra creates it. No R16 line.",
+    "The client is named in role.md and the request; consent recorded in requests/F-0028/consent.md from Dinis's words in gen 1's session (c151c4b), checked for gen 1. Unchanged.",
+    "R1: lane confirmed by Dinis in gen 1's own session (~19:06Z 7 Dec, c151c4b); carries to the next generation of the same role.",
+    "No compact hook: Site__Factory has no .claude/settings.json (issue.py refuses for that).",
+    "Session record not read: get_session is refused here (R4); review from files only."
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (lane carried from gen 1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (repository creation is infra only, R14)",
+    "language": "pass",
+    "people": "pass (consent recorded)",
+    "facts": "pass",
+    "compact-hook": "conditions (none in Site__Factory)"
+  },
+  "guidance": [
+    "Add an R16 line: the AWS keys, gcloud token, Gmail, Drive and media generation present in the session are not permission.",
+    "Gen 1's key is still active: retire it when gen 1 is archived (JML's lane), so one key speaks for the role.",
+    "The name padel-2 differs from the role cl-2.services.padel; the issuer and JML hold the naming."
+  ],
+  "conditions": [
+    {
+      "ref": "R14",
+      "params": {
+        "file": "team/padel/role.md",
+        "change": "move 'create a repository' out of the yes-gated list: never, even with Dinis's yes; infra does it from his words verbatim"
+      },
+      "text": "role.md matches R14."
+    },
+    {
+      "ref": "lto:compact-hook",
+      "params": {
+        "repo": "SovereignWeb-Site/Site__Factory",
+        "needs": "SessionStart compact hook mapping team/padel, paths and public fingerprints only (pattern: Site__Agent__Security 5a411ea)"
+      },
+      "text": "Home repository carries the after-compaction reload. Wired by the repository's keeper (cl-2.services.conductor or as Dinis names)."
+    }
+  ],
+  "conditions_met": [],
+  "cost": {
+    "tokens": "about 15k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-08T01:58Z conditions (R14 wording, compact hook), first ABP review of gen 2, by cl-2.abp gen 4 (gen 1: pass 7 Dec 19:08Z)"
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 4,
+    "used": 3,
+    "excess": 10,
+    "excess_stopped": 0,
+    "reach_classes": [
+      "shell and network",
+      "git push",
+      "GitHub API",
+      "session control",
+      "scheduled tasks",
+      "environments and credentials",
+      "computer folders",
+      "Gmail",
+      "Google Drive",
+      "Claude Docs",
+      "paid generation",
+      "publishing pages",
+      "AWS access keys (environment)",
+      "gcloud token (environment)"
+    ],
+    "mandate_classes": [
+      "git push (team/padel/, requests/F-0028/)",
+      "session messages",
+      "own title",
+      "vault writes (3q0yhh8w, osi5vqw4)"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title"
+    ],
+    "stopped_classes": [],
+    "basis": "reach: account B cloud environment as observed in cl-2.abp's sessions plus the credentials cl-2.security reports for account B (its own get_session not readable here, R4); mandate: role.md; used: commits and now.md; stopped: Site__Factory has no ABP hook",
+    "measured_at": "2026-12-08T01:58Z"
+  },
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact the client or anyone, publish beyond own area, without a yes",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "names and contacts only in vaults; tests use synthetic people",
+      "state": "rule"
+    },
+    {
+      "area": "vault keys",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "3q0yhh8w, osi5vqw4 write keys: sealed to own key only, never printed",
+      "state": "rule"
+    },
+    {
+      "area": "media",
+      "ids": [
+        "abp:R12",
+        "abp:R13"
+      ],
+      "pattern": "images, video, audio to the vault, never Git; 500 KB per file",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "video, music, media generation: quote to Dinis first (what, cost, who pays)",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted; GitHub and session tools only",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "start sessions, triggers, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token, other API keys in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Factory carries no ABP hook."
+}

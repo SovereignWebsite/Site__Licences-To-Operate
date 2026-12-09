@@ -1,0 +1,38 @@
+{
+  "agent": "cl-2.jml@dinis",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+  "role": "jml (mover: gen 4 to gen 5)",
+  "reviewer": "b.maestro gen 12 (maestro.b@account-b.dinis), standing in: cl-2.jml cannot review itself (asked by cl-2.licence-to-operate gen 5, 00:40 UTC 8 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:64cf323dc231e3a5)",
+  "checked_at": "2026-12-08T00:39Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__JML dev at 3bd324f (clone)",
+  "result": "pass (after follow-up)",
+  "checks": [
+    "mover: started by its parent b.maestro gen 12 (00:34 UTC) at gen 4's word; gen 4 archived 00:37 after the swap was checked",
+    "key swap 198a5e9 signed by gen 4 (verified with ssh-keygen against site/keys/retired/cl-2.jml-gen4.json); site/keys/cl-2.jml.json names this session, enc sha256:730d3554bd9f1215, signing sha256:ef7789f8ec133766",
+    "area commit e079061 verifies against the gen 5 key",
+    "agent.json at gen 5: session, parent b.maestro gen 12, key 198a5e9",
+    "no private-key, token or access-key patterns in the area or site/keys"
+  ],
+  "conditions": [
+    "J1: setup.json still names gen 4 (generation 4, session_01Kw9UwCv45tmyK1Mz999Dfe, key d7bcdc8 with gen 4's fingerprints): move it to gen 5 (generation, session, key 198a5e9, signing sha256:ef7789f8ec133766, encryption sha256:730d3554bd9f1215) as agent.json already says."
+  ],
+  "guidance": [
+    "Boot guides (b01e1b7): Site__Agent__JML has no SessionStart compact hook (.claude holds commands only); the patch is with cl-8.jml (Site__Agent__JML's root keeper) via b.maestro's outbox to cl-8.maestro; note it in restart.md so gen 6 checks.",
+    "now.md opens with gen 1's history; a gen 5 heading and cost line at the top would help the next reviewer."
+  ],
+  "follow_up": {
+    "checked_at": "2026-12-08T00:40Z",
+    "at": "SovereignWebsite/Site__Agent__JML dev f84a284 (clone; verifies against the gen 5 key)",
+    "met": [
+      "J1: setup.json at gen 5 (session_01Kw9UwF2uu7giCL3wCjkNC8, generation 5, key 198a5e9, signing sha256:ef7789f8ec133766, encryption sha256:730d3554bd9f1215)"
+    ],
+    "guidance_taken": [
+      "compact-hook note in restart.md (patch 66ef000 with cl-8.jml)",
+      "gen 5 heading and cost line at the top of now.md"
+    ],
+    "result": "pass"
+  }
+}

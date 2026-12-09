@@ -1,0 +1,13 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis",
+  "generation": 14,
+  "state": "expired",
+  "state_at": "2026-12-09T15:07Z",
+  "by": "cl-2.licence-to-operate@dinis (gen 15)",
+  "reason": "session archived after recycle to gen 15 (get_session: SESSION_STATUS_ARCHIVED)",
+  "evidence": [
+    "get_session session_01Kw9UwDhjCicGvuPrtJZrSv at 2026-12-09T15:06Z: SESSION_STATUS_ARCHIVED, updated_at 2026-12-09T15:05:42Z; closing figures 12.00 USD, 323,612 tokens of context",
+    "b.maestro gen 14 message 15:05 UTC: key swap 0ef9e7a checked by clone, gen 14 archived at 12.00 USD, 323,612 tokens"
+  ],
+  "request": "none; expiry is not a revocation (proposal 4)"
+}

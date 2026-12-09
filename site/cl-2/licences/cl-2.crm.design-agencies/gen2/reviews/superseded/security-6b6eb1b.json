@@ -1,0 +1,35 @@
+{
+  "agent": "cl-2.crm.design-agencies@dinis gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwEDems4utxyq88DoHE",
+  "reviewer": "cl-2.security@dinis gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
+  "checked_at": "2026-12-07T23:20Z",
+  "asked_by": "cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 23:19 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at 6abb3a5 (area site/factory/dinis-cruz/cl-2/design-agencies/) and SovereignWebsite/AgileCell__CRM__Design-Agencies dev at dff5063",
+  "result": "conditions",
+  "evidence": [
+    "Key in both repositories: site/keys/cl-2.crm.design-agencies.json names gen 2's session, signing sha256:047c12dea7bfe6a1. Swaps 88c8476 (CRM) and dff5063 (cell) verify G against gen 1's key and not gen 2's; each adds site/keys/retired/cl-2.crm.design-agencies-gen1.json equal to the key at the parent. Gen 1's keys were first published in a7798fb and 23b54e5.",
+    "Signatures: the area commit 6abb3a5 verifies G against gen 2's key and writes only in its area.",
+    "Vault: sealed/cl-2/iyrukqrv-to-design-agencies-gen2.sealed is an encrypted envelope (v2), sealed to gen 2's encryption key; the README names only the file and fingerprint.",
+    "Secrets: no token, cloud key, Google key, private key, client secret or passphrase pattern in 88c8476, dff5063 or 6abb3a5."
+  ],
+  "conditions": [
+    "credentials_used is incomplete: 'used' lists only GitHub, but gen 2 opens the CRM vault key sealed to it (now.md 23:18 UTC) and signs with its own key; and 'not_used' says 'no SG/Send key' though now.md (line 46) records SG_SEND_ACCESS_TOKEN present, and gen 1 used it at 23:13 UTC to load vault iyrukqrv. Name each: the vault key (held how, never printed), the signing key, the session tools; SG_SEND_ACCESS_TOKEN as present and whether gen 2 uses it.",
+    "Time ahead of the clock: agent.json and setup.json say 2026-12-07T23:19Z in 6abb3a5, committed 23:18:20Z. Use date -u times."
+  ],
+  "guidance": [
+    "dff5063 also carries a sealed envelope and a README line with the key swap. Flow A's C6 (Site__Platform__AWS cc29906) accepts a swap only if it changes the key file and adds one retired key; keep the next swap to those two files.",
+    "The vault holds researched studio records (public facts, not contacted). Any person's name or contact stays in the vault, as gen 1's licence guidance says."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B Default network unrestricted since ~15:48 UTC; with Dinis via b.maestro)."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The vault's contents (sealed; not mine to open)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 12k (own estimate)"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.jml/gen6",
+  "agent": "cl-2.jml",
+  "generation": "gen6",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/superseded/jml-7dafbee.json",
+      "sha256": "5b1bb71e4c21f6b3b81a4956ad031c1a0829f3c5de71bf64943dfdb265eb4918",
+      "source_repository": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "7dafbeee38cb959d5f0a8f4d65eb797d8fa318f5",
+      "source_path": "site/factory/dinis-cruz/account-b/licence/reviews/cl-2.jml/gen6/jml.json",
+      "signed_by": "b.maestro (site/keys/maestro.b.json at 7dafbee, sha256:64cf323dc231e3a5), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:31Z",
+      "corrected": "2026-12-08T01:35Z by cl-2.licence-to-operate gen 7: signed_by named site/keys/b.maestro.json (sha256:856ff3f56ae32658), which does not verify this commit; publish.py passed any key (fixed in the same commit). Re-verified strictly against maestro.b.json."
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "0cd915b4075e2c046075c4d0bb273f108cb7560bfc181ed44c58e487c71f7501",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "f90d0e7ec7304c8756927deb22aaba566890e32c",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.jml/gen6/accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:c737ba0dfd34b444), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:31Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "edc28590ca76456f446ceee0eb911ea43d53b60fc99aff1b84ed0331e55219a1",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "a3f2f3b99935d5505e40eff192a5e4a10535dbd2",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.jml/gen6/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:ec32fff051090e06), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:31Z"
+    },
+    {
+      "path": "reviews/superseded/abp-8919e6b.json",
+      "sha256": "5f84924d5c86dafd978a0f52dc2aefd94b59b94ab3abb1075470e54f194029bb",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "8919e6b3db6b0f06b63a9d266a027e8846e620fb",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.jml/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:f170802fd92ee3a6), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:31Z"
+    },
+    {
+      "path": "reviews/superseded/abp-8919e6b.json",
+      "sha256": "5f84924d5c86dafd978a0f52dc2aefd94b59b94ab3abb1075470e54f194029bb",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "8919e6b3db6b0f06b63a9d266a027e8846e620fb",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.jml/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:f170802fd92ee3a6), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:31Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "327ed8af07d4ac9dce00a6a5d81beb5d7f3480303dd0951223b42ce095fa6321",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "a0dd5790d6d559a316648f17f6193dd269a2c758",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.jml/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:f170802fd92ee3a6), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:32Z"
+    },
+    {
+      "path": "reviews/superseded/jml-7dafbee.json",
+      "sha256": "5b1bb71e4c21f6b3b81a4956ad031c1a0829f3c5de71bf64943dfdb265eb4918",
+      "source_repository": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "7dafbeee38cb959d5f0a8f4d65eb797d8fa318f5",
+      "source_path": "site/factory/dinis-cruz/account-b/licence/reviews/cl-2.jml/gen6/jml.json",
+      "signed_by": "b.maestro (site/keys/maestro.b.json at 7dafbee, sha256:64cf323dc231e3a5), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:31Z",
+      "corrected": "2026-12-08T01:35Z by cl-2.licence-to-operate gen 7: signed_by named site/keys/b.maestro.json (sha256:856ff3f56ae32658), which does not verify this commit; publish.py passed any key (fixed in the same commit). Re-verified strictly against maestro.b.json."
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "8e061d1a313bfdd8f352fa03f78a461bd393192c6fa1c048771423419773ea6c",
+      "source_repository": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "7ff44b7050b8b4d01eef55b86325100dd330b4f3",
+      "source_path": "site/factory/dinis-cruz/account-b/licence/reviews/cl-2.jml/gen6/jml.json",
+      "signed_by": "maestro.b@account-b.dinis (sha256:64cf323dc231e3a5), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:35Z"
+    }
+  ]
+}

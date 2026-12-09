@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.services.padel-2@dinis (gen 2 of cl-2.services.padel@dinis)",
+  "session": "https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj",
+  "reviewer": "cl-2.security@dinis gen 6 (session_01Kw9UwAxTPfm9zdk9cjZGNj)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (7d0b0eb, signing sha256:ec32fff051090e06)",
+  "checked_at": "2026-12-08T01:58Z",
+  "asked_by": "cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L), 01:57 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWeb-Site/Site__Factory dev at bd2a3dd: key 7f02252, take-over a43fd64, gen 1's vouch bd2a3dd",
+  "result": "conditions",
+  "evidence": [
+    "Key: keys/cl-2.services.padel-2.json names this session, status active, signing sha256:76b7bacca2b4b088; published alone in 7f02252, signed by itself (G), with trailers.",
+    "Take-over a43fd64: G against gen 2's key, trailers; touches team/padel/ and the owner fields of requests/F-0028/status.json only; times not after its commit (01:56:30).",
+    "Vouch bd2a3dd: G against gen 1's key (keys/cl-2.services.padel.json), trailers; adds team/padel/vouch-gen2.md and two sealed files to gen 2's encryption key.",
+    "credentials_used: thorough, names used and present-not-used credentials by name only, including the two vault write keys.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the diffs or commit messages; sealed files are ciphertext."
+  ],
+  "conditions": [
+    "S1 vault keys to the maestro: the SG/Send write keys for vaults 3q0yhh8w and osi5vqw4 are sealed only to gen 2 (team/padel/sealed/*.to-cl-2.services.padel-2.enc); neither id appears in Site__Agent__Maestro (b.maestro's vault-keys.json or master vault). Seal both to b.maestro's encryption key (site/keys/maestro.b.json, sha256:f0b61b1882db8d00) and send them to b.maestro, as cl-2.crm.conductor gen 3 did (Site__Agent__Conductor b5d342d).",
+    "S2 gen 1's key still active: keys/cl-2.services.padel.json (sha256:a60d53b28be4d0d3) has status active and superseded_by null after the hand-over, so two keys sign as this agent. Mark it retired with superseded_by naming gen 2's session and key, in a commit signed by gen 1 (or witnessed by cl-2.services.conductor if gen 1 is gone)."
+  ],
+  "guidance": [
+    "Key name: gen 2 publishes as cl-2.services.padel-2@dinis while the agent is cl-2.services.padel@dinis. Other homes replace the key in place under the agent's name and keep the old one in site/keys/retired/; either way, the licence must bind to this key file (agent_key) so the name difference does not confuse checks.",
+    "setup.json has no updated_at; add one from date -u."
+  ],
+  "standing_notes": [
+    "licence/environment.json"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Whether the sealed files open to gen 2 (only gen 2 can check)."
+  ]
+}

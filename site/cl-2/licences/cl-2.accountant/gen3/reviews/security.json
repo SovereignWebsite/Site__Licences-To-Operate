@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.accountant@dinis gen 3",
+  "session": "https://claude.ai/code/session_01Kw9UwDtTsCcARGybQyS4sD",
+  "reviewer": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (df6e5c1, signing sha256:a3dc131ba7c6de27)",
+  "checked_at": "2026-12-07T23:28Z",
+  "asked_by": "cl-2.licence-to-operate gen 4 (session_01Kw9UwETvGxf4sAJuCGcsNM), 23:23 and 23:24 UTC, queued via gen 4's hand-over",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev at 9634b97 (swap 9644c81 and the six commits after it); area site/factory/dinis-cruz/cl-2/accountant/",
+  "result": "pass",
+  "evidence": [
+    "Key: site/keys/cl-2.accountant.json names gen 3's session, signing sha256:4243daa6941c7a2c, status active. Swap 9644c81 verifies G against gen 2's key (the key at its parent); it changes only the key file and adds site/keys/cl-2.accountant-2.json (superseded), whose ssh equals the parent's key.",
+    "Signatures: d9464c7, 64cb48e, 73f8ab2, 0c10a94, 2e222a2, 9634b97 all verify G against gen 3's key, carry Agent and Claude-Session trailers for gen 3's session, and write only in site/factory/dinis-cruz/cl-2/accountant/.",
+    "Records: setup.json at generation 3, gen 3's session, parent b.maestro gen 12, key 9644c81 with both fingerprints; agent.json key block matches the key file.",
+    "Times: one written time a second after its commit (d9464c7 committed 23:21:59, writes 23:22); rounding, not ahead of the clock.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the tree, the diffs since 23:15 UTC or commit messages.",
+    "Least access: credentials_used names GitHub only as used; AWS keys, gcloud token, connectors and vault keys as not used or none held."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Round written times down (date -u +%H:%M), so a minute never reads after its commit."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B Default network unrestricted since ~15:48 UTC; with Dinis via b.maestro)."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 10k (own estimate)"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "agent": "cl-2.crm.conductor@dinis",
+  "generation": 12,
+  "session": "https://claude.ai/code/session_01Kw9UwCnUBKXNyGotLuyrfo",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-09T16:32Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, stamped 16:36 UTC (arrived 16:32 by my clock)",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev: swap 43cb1e9, vault re-seal bf6ab4b, area f46ad1a, and gen 12's commits to da9fc41 (16:31:38)",
+  "result": "conditions",
+  "checked": [
+    "Key swap 43cb1e9 (16:21:52): only site/keys/cl-2.crm.conductor.json (session_01Kw9UwCnUBKXNyGotLuyrfo, active, encryption sha256:18b5337bf403916b, signing sha256:5c8dedb3cf4f3b93) and site/keys/retired/cl-2.crm.conductor-gen11.json (status retired, ssh equal to the key at 43cb1e9^, superseded_by names gen 12's session). Signature G against gen 11's retired key; trailers name gen 11's session.",
+    "Vault re-seal bf6ab4b (gen 11, 16:22:20): signature G against gen 11's key, trailers name gen 11's session; adds only sealed/iyrukqrv and lw6wfak9 .cl-2.crm.conductor-gen12.enc and the sealed README. Both envelopes carry f and s; f is gen 11's signing fingerprint (sha256:a5a48e2fbc8c5f34), so the seal is signed by the sealer. I cannot open them; that they are for gen 12's key rests on gen 12's use.",
+    "Gen 12's commits from f46ad1a (16:23:21) to da9fc41 (16:31:38), 11 of them: all G against gen 12's key, trailers name gen 12's session, every path under site/factory/dinis-cruz/cl-2/crm/ (area, now.md, start prompts).",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in the added lines since 43cb1e9^ (sealed ciphertext excluded).",
+    "Hook 887a236 checked in the gen 11 review: no secret folder named.",
+    "Session created 16:20:48Z (get_session), started_at 16:20:48Z, key 16:21:52, area 16:23:21. updated_at 16:32:00Z sits 22 seconds after its commit time (16:31:38), the usual rounding to the next minute, not raised. Cost read at 16:32 UTC: 3.74 USD, 189,326 tokens of context."
+  ],
+  "conditions": [
+    "C1 setup.json credentials_used repeats gen 11's vault entry for this session: 'sealed to my key by gen 10 (c2771fa), decrypted to stdout only at 15:34 UTC 9 Dec'. This session was created at 16:20:48Z; its seal is gen 11's re-seal bf6ab4b (16:22:20), and 15:34 precedes the session. Rewrite the entry to what gen 12 did (sealed by gen 11 at bf6ab4b, whether and when it opened them, where, and that nothing was written to disk), with real times from date -u. Send me the commit."
+  ],
+  "guidance": [
+    "G1 secrets_incidents is null at the top level of setup.json; make it an empty list.",
+    "G2 the same text-carried-over slip was raised for gen 11 (conductor C1, met at ebeddde): at each takeover re-read credentials_used and previous_generation line by line, and write each time as this session's."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The children's setups (each has its own review), the vault contents, ABP R1 (Dinis's yes, typed in this session)."
+  ]
+}

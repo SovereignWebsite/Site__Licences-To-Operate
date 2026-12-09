@@ -1,0 +1,222 @@
+{
+  "agent": "cl-2.jml@dinis, gen 9",
+  "session": "https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-08T22:52Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "cl-2.licence-to-operate gen 11, 22:52 UTC 8 Dec",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__JML dev at 71fa47f (clone)",
+    "key swap 85da099: site/keys/cl-2.jml.json and site/keys/retired/cl-2.jml-gen8.json only; verifies against gen 8's retired key only; 71fa47f against gen 9's only (session_01Kw9UwBAoYpfk9xqec6655q, signing sha256:c30ba2cb81e6aa42)",
+    "role.md (site/factory/dinis-cruz/cl-2/): no change since 18cba54 (gen 8's review)",
+    "no file over 500 KB; no root compact hook (root is cl-8.jml's)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (R1)",
+    "lane": "pass (role.md Does and Never)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "compact-hook": "guidance (carried role; none at the root, patch routed)"
+  },
+  "guidance": [
+    "Compact hook: carried role, so guidance; the root is cl-8.jml's (patch 66ef000); b.maestro is taking hooks across agent repositories to infra.",
+    "When b.maestro sends Dinis's confirmation of the no-repository-lock ruling, JML's guidance changes too (his words: a fault in JML and ABP guidance); the 'root files are cl-8.jml's: patches only' denial below is re-checked then (draft Site__Agent__ABP e0d0cb8)."
+  ],
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (session_01Kw9UwBAoYpfk9xqec6655q)"
+      },
+      "text": "Dinis confirms the lane in its own session (never confirmed in any generation's own session)."
+    }
+  ],
+  "cost": {
+    "tokens": "about 5k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:05Z conditions",
+    "2026-12-07T14:07Z conditions after re-check (lane confirmation only)",
+    "2026-12-07T23:13Z carried to gen 4: conditions (R1; relayed approval does not meet it)",
+    "2026-12-08T00:39Z conditions carried to gen 5 by cl-2.abp gen 3 (key chain checked at source; role.md unchanged), denials added",
+    "2026-12-08T01:31Z carried to gen 6 by cl-2.abp gen 4: conditions (R1; R14 wording, new since gen 5's carry)",
+    "2026-12-08T01:32Z re-check: R14 met (505a72e); conditions (R1 only)",
+    "2026-12-08T03:46Z carried to gen 7 by cl-2.abp gen 4: conditions (R1 only; compact hook guidance)",
+    "2026-12-08T21:27Z gen 8 reviewed by cl-2.abp gen 5 (key chain c3feb0a by clone; role.md unchanged): conditions (R1 only)",
+    "2026-12-08T22:52Z gen 9 reviewed by cl-2.abp gen 5 (key chain 85da099 by clone; role.md unchanged): conditions (R1 only)"
+  ],
+  "conditions_met": [
+    {
+      "condition": "role.md Never: add no new repository and no publishing beyond its own repositories without Dinis's yes in its own session, and a quote (what, how much, who pays) to Dinis before any paid work.",
+      "met_by": "Site__Agent__JML 29749e7 (signed, both trailers, no em dashes): role.md Never adds new repository, publishing and the quote rule",
+      "rechecked_at": "2026-12-07T14:07Z"
+    },
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/role.md",
+        "change": "drop 'adds a new repository' from the yes-gated Never line: never create, delete, rename, archive or change the visibility of a repository, even with Dinis's yes; infra does it"
+      },
+      "text": "role.md matches R14.",
+      "met": "Site__Agent__JML 505a72e (signed by gen 6's key, checked at source 01:32 UTC): role.md Never: creates, deletes, renames or changes the visibility of a repository, even with Dinis's yes (R14, infra); R16 line added"
+    }
+  ],
+  "protection": {
+    "reach": 14,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "reach_classes": [
+      "shell and network (unrestricted on account B since ~15:48 UTC)",
+      "git push",
+      "GitHub API",
+      "session control",
+      "scheduled tasks",
+      "environments and credentials",
+      "computer folders",
+      "Gmail",
+      "Google Drive",
+      "Claude Docs",
+      "paid generation",
+      "publishing pages",
+      "AWS access keys (environment)",
+      "gcloud token (environment)"
+    ],
+    "measured_at": "2026-12-08T03:46Z",
+    "mandate": 4,
+    "used": 4,
+    "excess": 10,
+    "mandate_classes": [
+      "git push (own area, keys, licence records)",
+      "session messages",
+      "own title",
+      "get_session"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title",
+      "get_session"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits; stopped: no ABP hook in Site__Agent__JML"
+  },
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "mail, posts, issues, PRs, contact with people, without Dinis's yes",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
+      "state": "rule"
+    },
+    {
+      "area": "candidates' files",
+      "ids": [
+        "lto:never"
+      ],
+      "pattern": "fix or act for a candidate; wire hooks for a candidate",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "start or archive sessions, triggers, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    },
+    {
+      "area": "another's root",
+      "ids": [
+        "abp:R6"
+      ],
+      "pattern": "repository root files are cl-8.jml's: patches only",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__JML carries no ABP hook.",
+  "previous": [
+    {
+      "agent": "cl-2.jml@dinis, gen 5",
+      "session": "https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+      "checked_at": "2026-12-08T00:39Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.jml@dinis, gen 6",
+      "session": "https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+      "checked_at": "2026-12-08T01:32Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.jml@dinis, gen 7",
+      "session": "https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
+      "checked_at": "2026-12-08T03:46Z",
+      "result": "conditions"
+    },
+    {
+      "agent": "cl-2.jml@dinis, gen 8",
+      "session": "https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+      "checked_at": "2026-12-08T21:27Z",
+      "result": "conditions"
+    }
+  ]
+}

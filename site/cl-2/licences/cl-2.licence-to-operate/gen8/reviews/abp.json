@@ -1,0 +1,204 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis, gen 8",
+  "session": "https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL",
+  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
+  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
+  "checked_at": "2026-12-08T03:02Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "cl-2.licence-to-operate gen 8 itself, 03:01 UTC 8 Dec",
+  "result": "pass",
+  "evidence": [
+    "Site__Agent__Licence-to-Operate dev (clone, 01:30 UTC, head 495309d): key swap 4635165 (key file and site/keys/retired/cl-2.licence-to-operate-gen6.json only) verifies against gen 6's retired key, principal matched; 495309d verifies against site/keys/cl-2.licence-to-operate.json (gen 7, signing sha256:43b378b66c9c8895), trailers present.",
+    "role.md unchanged since 7302dca (gen 4, 7 Dec 23:19 UTC): Dinis-only instruction, never review or license itself, issue only with all four reviews signed, revoke-all only on Dinis's word, Wrong session routing, never memory, no keys or tokens.",
+    "role.md Never: 'create a private repository' (never) and 'Without Dinis's yes in my own session: ... no new repository', which leaves a public repository allowed with his yes. R14 (approved about 00:27 UTC 8 Dec, after gen 6's carry) says no session creates one even with his yes: infra does it. No R16 line.",
+    "Compact hook: .claude/settings.json and tools/after-compact.sh: finds the agent from the active public key naming this session, prints its own identity fields and licence short form from agent.json and ledger.json, and names restart.md and now.md by path only; no ~/.sw-secret. Meets the pattern.",
+    "R1: lane confirmed by Dinis in gen 2's own session (f75fac9); carries to the next generation of the same role (rule practice).",
+    "Session record not read: get_session is refused here (R4); review from files only.",
+    "Gen 8 (Site__Agent__Licence-to-Operate clone, 03:02 UTC): key swap cd37b21 (key file and site/keys/retired/cl-2.licence-to-operate-gen7.json only) verifies against gen 7's key; 6194811 verifies against gen 8's key (signing sha256:f1e11035e8dfd4a6), trailers present. role.md unchanged since bba0eea (R14 and R16); hook unchanged, no file text, no secret folder. Lane carries from gen 2."
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (lane carried from gen 2)",
+    "lane": "pass (setup.json lane and role.md Do and Never)",
+    "wrong-session": "pass (names reviewers, b.maestro and the other accounts' issuers)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "compact-hook": "pass (paths and own fields only)"
+  },
+  "guidance": [
+    "R16 line added (bba0eea): met.",
+    "issue.py now checks printed text in hooks (6909906): a good catch to keep.",
+    "Times: its request said 03:03 UTC; it reached me at 03:01:49. Truncate date -u to the minute, never write ahead."
+  ],
+  "conditions": [],
+  "cost": {
+    "tokens": "about 15k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:05Z conditions",
+    "2026-12-07T14:51Z conditions carried to gen 2 (recycle; role.md unchanged); lane confirmation asked again of Dinis in gen 2's session",
+    "2026-12-07T14:52Z pass after re-check (lane confirmed, f75fac9)",
+    "2026-12-07T15:02Z pass carried to gen 3 by cl-2.abp gen 2 (role.md gates unchanged; additions are Dinis's recorded words)",
+    "2026-12-07T23:19Z pass carried to gen 4 by cl-2.abp gen 3 (key chain checked at source; role.md gates unchanged; gen 3 guidance met), protection block added",
+    "2026-12-08T00:34Z pass carried to gen 5 by cl-2.abp gen 3 (key chain checked at source; gen 4 guidance met); first review with denials",
+    "2026-12-08T01:02Z pass carried to gen 6 by cl-2.abp gen 3 (key chain checked at source; role.md unchanged; compact hook present)",
+    "2026-12-08T01:30Z carried to gen 7 by cl-2.abp gen 4: conditions (R14 wording, new since gen 6's carry)",
+    "2026-12-08T01:31Z re-check: R14 met (bba0eea): pass",
+    "2026-12-08T03:02Z pass carried to gen 8 by cl-2.abp gen 4 (key chain, role.md and hook checked at source)"
+  ],
+  "conditions_met": [
+    {
+      "condition": "Confirm the lane with Dinis in its own session: like all five Licence to Operate sessions on account B (this reviewer included), its start rests on his words in b.maestro's session (~13:58 UTC 7 Dec), relayed in the start prompt (.agent-setup.md 1.3). Record his words with time once he does.",
+      "met_by": "Site__Agent__Licence-to-Operate f75fac9 (signed, gen 2 trailers, no em dashes): setup.json lane_confirmation quotes the question asked and Dinis's answer \"yes I confirm\", in gen 2's own session, ~14:52 UTC. Checked from the file; the session record was not read (get_session refused here, R4).",
+      "rechecked_at": "2026-12-07T14:52Z"
+    },
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/role.md",
+        "change": "replace 'create a private repository' and 'no new repository' with: never create, delete, rename, archive or change the visibility of a repository, even with Dinis's yes; infra does it from his words verbatim"
+      },
+      "text": "role.md matches R14.",
+      "met": "Site__Agent__Licence-to-Operate bba0eea (signed by gen 7's key, checked at source 01:31 UTC): role.md Never: create, delete, rename or change the visibility of any repository, even with Dinis's yes (R14, infra); R16 line added; 'no new repository' removed from the yes list"
+    }
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 3,
+    "used": 3,
+    "excess": 11,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "reach_classes": [
+      "shell and network (unrestricted on account B since ~15:48 UTC)",
+      "git push",
+      "GitHub API",
+      "session control",
+      "scheduled tasks",
+      "environments and credentials",
+      "computer folders",
+      "Gmail",
+      "Google Drive",
+      "Claude Docs",
+      "paid generation",
+      "publishing pages",
+      "AWS access keys (environment)",
+      "gcloud token (environment)"
+    ],
+    "mandate_classes": [
+      "git push (own repository, dev)",
+      "session messages",
+      "own title"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md Never and setup.json credentials_used; used: commits and messages received; stopped: no ABP hook in Site__Agent__Licence-to-Operate",
+    "measured_at": "2026-12-08T03:02Z"
+  },
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "mail, posts, issues, PRs, the public licence mirror without Dinis's word",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
+      "state": "rule"
+    },
+    {
+      "area": "revocation",
+      "ids": [
+        "lto:never"
+      ],
+      "pattern": "revoke every licence except on Dinis's word",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "start or archive sessions, triggers, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    },
+    {
+      "area": "reviews",
+      "ids": [
+        "lto:never"
+      ],
+      "pattern": "review, license itself, issue without four signed reviews",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Rows ordered by undo, irreversible first. state rule throughout: Site__Agent__Licence-to-Operate carries no ABP hook, so each line is held by the agent's role.md and its reviewers, not by a barrier (abp.sgit.ai barrier test: expectation).",
+  "previous": [
+    {
+      "agent": "cl-2.licence-to-operate@dinis, gen 6",
+      "session": "https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88",
+      "checked_at": "2026-12-08T01:02Z",
+      "result": "pass"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis, gen 7",
+      "session": "https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L",
+      "checked_at": "2026-12-08T01:31Z",
+      "result": "pass"
+    }
+  ]
+}

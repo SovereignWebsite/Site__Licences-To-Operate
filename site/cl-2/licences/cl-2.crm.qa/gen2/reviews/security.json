@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.crm.qa@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwDZb46LBqLPRZiTXRg",
+  "reviewer": "cl-2.security@dinis (gen 8)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:0f80fbfc517ca52d, swap 9af32d7)",
+  "checked_at": "2026-12-08T22:30Z",
+  "asked_by": "cl-2.licence-to-operate gen 10, 22:29 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__QA dev: swap af90da4, then 735d1c3",
+  "result": "pass",
+  "checked": [
+    "Key swap af90da4: only site/keys/cl-2.crm.qa.json (agent cl-2.crm.qa@dinis, this session, active, signing sha256:53cd5e54e460a354, encryption sha256:835e51afbd08bbea) and site/keys/retired/cl-2.crm.qa-gen1.json (status retired; equal to the swap's parent but for the retired note). Signed by gen 1's key (ssh-keygen -Y verify good, principal cl-2.crm.qa@dinis), trailers name gen 1's session.",
+    "Signatures by clone: 735d1c3 good against the gen 2 key, principal cl-2.crm.qa@dinis; trailers name this session.",
+    "Files: only site/factory/dinis-cruz/cl-2/cl-2.crm.qa/ (agent.json, now.md, restart.md, setup.json, a run record, patches/README.md and the R32 test patch). setup.json at generation 2, this session, parent cl-2.crm.conductor gen 6, started_at 22:16Z, updated_at 22:28:05Z.",
+    "Times: none written after the commit (22:28).",
+    "Secrets and people data: no token, cloud key, Google key or private key pattern in the diffs. The R32 patch is a browser test against a local site and a fake vault service with a made-up token ('made-up-token-of-pat') and made-up names; no real address."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1: the retired gen 1 key has superseded_by null; next swap, fill it with the new session and fingerprints so a reader can check it by field."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Compaction hook at the repository root: JML's check (the issuer noted none)."
+  ]
+}

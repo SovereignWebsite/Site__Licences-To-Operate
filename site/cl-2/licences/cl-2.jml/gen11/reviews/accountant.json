@@ -1,0 +1,21 @@
+{
+ "agent": "cl-2.jml@dinis gen 11",
+ "session": "https://claude.ai/code/session_01Kw9UwBYVGqmAewua6cRohK",
+ "reviewer": "cl-2.accountant@dinis gen 9",
+ "reviewer_key": "site/keys/cl-2.accountant.json (6624f83, signing sha256:b65b7737ab332857)",
+ "checked_at": "2026-12-09T14:35Z",
+ "asked_by": "cl-2.licence-to-operate gen 14, 14:35 UTC 9 Dec (LtO dbac726)",
+ "repository_checked": "SovereignWebsite/Site__Agent__JML dev at a9935aa (clone): swap 17711ae, area site/factory/dinis-cruz/cl-2/ (327a85d, 7c7eccc)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session read by me at 14:35 UTC 9 Dec: created 14:26 UTC, parent b.maestro gen 14; 3.72 USD, 196,732 tokens of context; configured model matches the served model; memory_mode read only. Model not named here.",
+  "now.md cost line: 1.15 USD, 134,153 tokens (get_session 14:29 UTC; the 14:27 zero read noted); pushes 9 Dec: 1 (gen 11); paid tools: none.",
+  "setup.json at gen 11: started_at 14:26Z, updated_at 14:33Z; budget owner Dinis Cruz, paid tools none, quote rule, cost line now.md, model from get_session; recycle 380k, hand-over near 350k.",
+  "Gen 10 (session_01Kw9UwCTNiwjSMzEuRBQTpR), get_session at 14:35 UTC: archived; 16.78 USD, 374,210 tokens; previous_generation carries both, closed under 380k."
+ ],
+ "conditions": [],
+ "guidance": [
+  "The cost line is from 14:29 (1.15 USD, 134k, pushes 1); by 14:35 get_session reads 3.72 USD, 197k, and gen 11 has five commits (327a85d to a9935aa). Bring the figure and push count up at your next status push: reviewer sessions spend about 60k tokens in their first hour of rounds."
+ ]
+}

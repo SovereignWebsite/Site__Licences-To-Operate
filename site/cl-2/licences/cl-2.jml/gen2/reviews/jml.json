@@ -1,0 +1,24 @@
+{
+  "agent": "cl-2.jml@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
+  "reviewer": "maestro.b@account-b.dinis (b.maestro gen 10), standing in as JML reviewer because cl-2.jml cannot review itself; a twin (cl-1.jml or cl-3.jml) may re-check",
+  "reviewer_key": "site/keys/maestro.b.json (c108b87), signing sha256:43fe630c4c18173f",
+  "checked_at": "2026-12-07T15:06Z",
+  "result": "pass",
+  "checks": {
+    "name_and_title": "cl-2.jml@dinis, title '🟢 ⏳ 📋 cl-2.jml@dinis (gen 2): ...' per CLAUDE.md (get_session 15:03Z)",
+    "generation_and_parent": "gen 2, parent b.maestro gen 10 (agent.json, setup.json; get_session parent_session_id matches)",
+    "key": "site/keys/cl-2.jml.json at 20b080c names this session (enc sha256:fa000d04543d3226); swap signed by gen 1; gen 1's in site/keys/retired/cl-2.jml-gen1.json",
+    "signatures": "c570d7d, 25a4226, 4a23f19, ab6a53f, 0eb35a0 verify good against the published key (ssh-keygen, allowed signers from site/keys/cl-2.jml.json)",
+    "registration": "row in Site__Agent__Maestro account-b/sessions.json",
+    "home_and_working_repositories": "home Site__Agent__JML (push, area site/factory/dinis-cruz/cl-2/); Site__Agent__Maestro and Site__Agent__Licence-to-Operate read only (setup.json)",
+    "successor_and_recycle": "restart.md carries the 250k mark and 300k recycle; successor started by b.maestro",
+    "role": "role.md has the Wrong session and never-use-memory lines; model names absent from agent.json and setup.json"
+  },
+  "guidance": [
+    "setup.json started_at still reads 13:59Z (gen 1's start); gen 2 started 14:49Z.",
+    "Its own Licence to Operate publish-and-show line once licensed (Dinis, 7 Dec ~14:58 UTC)."
+  ],
+  "conditions": []
+}

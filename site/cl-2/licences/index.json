@@ -14,7 +14,90 @@
         "reviews/accountant.json",
         "reviews/jml.json",
         "reviews/security.json",
-        "reviews/superseded/security-31db7ea.json"
+        "reviews/superseded/security-31db7ea.json",
+        "state-2026-12-07T1515Z.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "b.maestro",
+      "generation": "gen11",
+      "folder": "/cl-2/licences/b.maestro/gen11/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-d1af003.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "b.maestro",
+      "generation": "gen12",
+      "folder": "/cl-2/licences/b.maestro/gen12/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-b15c9d2.json",
+        "state-2026-12-08T2129Z.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "b.maestro",
+      "generation": "gen13",
+      "folder": "/cl-2/licences/b.maestro/gen13/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-c942cec.json",
+        "reviews/superseded/accountant-460136c.json",
+        "reviews/superseded/jml-0460dab.json",
+        "state-2026-12-08T2303Z.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "b.maestro",
+      "generation": "gen14",
+      "folder": "/cl-2/licences/b.maestro/gen14/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-92c02a9.json",
+        "reviews/superseded/jml-37d2bd6.json",
+        "reviews/superseded/security-3b3e08c.json"
       ],
       "decided": true,
       "licensed": true
@@ -49,8 +132,90 @@
       "folder": "/cl-2/licences/cl-2.abp/gen1/",
       "files": [
         "manifest.json",
+        "reviews/jml.json",
         "reviews/security.json",
         "reviews/superseded/security-74a0705.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.abp",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.abp/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.abp",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.abp/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-d9464c7.json",
+        "reviews/superseded/jml-4912b8d.json",
+        "reviews/superseded/jml-7ebfc40.json",
+        "reviews/superseded/security-5e5a302.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.abp",
+      "generation": "gen4",
+      "folder": "/cl-2/licences/cl-2.abp/gen4/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/jml-7462489.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.abp",
+      "generation": "gen5",
+      "folder": "/cl-2/licences/cl-2.abp/gen5/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-452b44a.json",
+        "reviews/superseded/jml-21b237b.json",
+        "reviews/superseded/jml-66b4e14.json",
+        "reviews/superseded/jml-d13d30e.json",
+        "reviews/superseded/security-6900e02.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.abp",
+      "generation": "gen6",
+      "folder": "/cl-2/licences/cl-2.abp/gen6/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
       ],
       "decided": false,
       "licensed": false
@@ -62,9 +227,145 @@
       "files": [
         "manifest.json",
         "reviews/abp.json",
+        "reviews/jml.json",
         "reviews/security.json",
         "reviews/superseded/abp-5faf163.json",
         "reviews/superseded/security-74a0705.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.accountant",
+      "generation": "gen10",
+      "folder": "/cl-2/licences/cl-2.accountant/gen10/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.accountant",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.accountant/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/jml.json",
+        "reviews/superseded/jml-42f01ea.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.accountant",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.accountant/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.accountant",
+      "generation": "gen4",
+      "folder": "/cl-2/licences/cl-2.accountant/gen4/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-c809d16.json",
+        "reviews/superseded/jml-1ffa9eb.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.accountant",
+      "generation": "gen5",
+      "folder": "/cl-2/licences/cl-2.accountant/gen5/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-44f1dc7.json",
+        "reviews/superseded/jml-0463871.json",
+        "reviews/superseded/security-8cbc210.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.accountant",
+      "generation": "gen6",
+      "folder": "/cl-2/licences/cl-2.accountant/gen6/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-7f7ccce.json",
+        "reviews/superseded/jml-28fc284.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.accountant",
+      "generation": "gen7",
+      "folder": "/cl-2/licences/cl-2.accountant/gen7/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/jml-41ed0fa.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.accountant",
+      "generation": "gen8",
+      "folder": "/cl-2/licences/cl-2.accountant/gen8/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-9c1538b.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.accountant",
+      "generation": "gen9",
+      "folder": "/cl-2/licences/cl-2.accountant/gen9/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/jml-917ae5a.json"
       ],
       "decided": false,
       "licensed": false
@@ -86,7 +387,73 @@
         "reviews/superseded/accountant-c8c9ae1.json",
         "reviews/superseded/jml-6ca6bb1.json",
         "reviews/superseded/security-929f8a2.json",
-        "reviews/superseded/security-bb88286.json"
+        "reviews/superseded/security-bb88286.json",
+        "state-2026-12-07T1505Z.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.aws.conductor",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.aws.conductor/gen2/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-f3a0103.json",
+        "reviews/superseded/jml-683ebd6.json",
+        "reviews/superseded/jml-d0220fc.json",
+        "reviews/superseded/security-088874d.json",
+        "reviews/superseded/security-3b0ce75.json",
+        "state-2026-12-07T2307Z.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.aws.conductor",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.aws.conductor/gen3/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-b9e4aee.json",
+        "reviews/superseded/jml-61320c7.json",
+        "reviews/superseded/security-1ddcef2.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.aws.dev",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.aws.dev/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-b43153f.json",
+        "reviews/superseded/accountant-fe8e603.json",
+        "reviews/superseded/security-63cbe0e.json",
+        "superseded/decision-c07444e.json",
+        "superseded/licence-c07444e.json"
       ],
       "decided": true,
       "licensed": true
@@ -108,7 +475,128 @@
         "reviews/superseded/accountant-c8c9ae1.json",
         "reviews/superseded/jml-e4be732.json",
         "reviews/superseded/security-b9c1993.json",
-        "reviews/superseded/security-db799a2.json"
+        "reviews/superseded/security-db799a2.json",
+        "state-2026-12-07T1526Z.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.aws.iam",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.aws.iam/gen2/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-84edc66.json",
+        "reviews/superseded/jml-bf1fb57.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.aws.sign",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.aws.sign/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-287d389.json",
+        "reviews/superseded/abp-4b2fc08.json",
+        "reviews/superseded/abp-90a669c.json",
+        "reviews/superseded/accountant-3377170.json",
+        "reviews/superseded/jml-c40257d.json",
+        "reviews/superseded/security-148eb0f.json",
+        "reviews/superseded/security-1dd9751.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.blackhat-eu.day2",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.crm.blackhat-eu.day2/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-d85fc49.json",
+        "reviews/superseded/jml-4958f25.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.blackhat-eu.day2",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.blackhat-eu.day2/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-067bdc4.json",
+        "reviews/superseded/accountant-d21794f.json",
+        "reviews/superseded/jml-004605b.json",
+        "reviews/superseded/jml-7561fa8.json",
+        "reviews/superseded/jml-fdea382.json",
+        "reviews/superseded/security-9ac6117.json",
+        "reviews/superseded/security-f7dba55.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.blackhat-eu",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.blackhat-eu/gen2/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-a728856.json",
+        "reviews/superseded/accountant-0c10a94.json",
+        "reviews/superseded/jml-0dd93c6.json",
+        "reviews/superseded/security-2c4c8eb.json",
+        "reviews/superseded/security-7897933.json",
+        "state-2026-12-08T0050Z.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.crm.blackhat-eu",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.crm.blackhat-eu/gen3/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-bcd7501.json",
+        "reviews/superseded/jml-0f8cc70.json",
+        "reviews/superseded/security-702a240.json"
       ],
       "decided": true,
       "licensed": true
@@ -133,6 +621,186 @@
       "licensed": false
     },
     {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen10",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen10/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-5888796.json",
+        "reviews/superseded/accountant-5fe93b1.json",
+        "reviews/superseded/jml-778e22d.json",
+        "reviews/superseded/security-3d28776.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen11",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen11/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-057bcd6.json",
+        "reviews/superseded/jml-7561fa8.json",
+        "reviews/superseded/jml-fdea382.json",
+        "reviews/superseded/security-9b6b318.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen12",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen12/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/security-852231c.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-3e7bbec.json",
+        "reviews/superseded/jml-78593f7.json",
+        "reviews/superseded/security-446d284.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen4",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen4/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-aff4f67.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen5",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen5/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-1246820.json",
+        "reviews/superseded/jml-558ee4b.json",
+        "reviews/superseded/security-a1d2413.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen6",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen6/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/jml-e3325e9.json",
+        "reviews/superseded/security-fc317a1.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen7",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen7/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-048c993.json",
+        "reviews/superseded/jml-d551b25.json",
+        "reviews/superseded/security-45ce37e.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen8",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen8/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-3d4454b.json",
+        "reviews/superseded/accountant-df0aae2.json",
+        "reviews/superseded/jml-3c04cb1.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.conductor",
+      "generation": "gen9",
+      "folder": "/cl-2/licences/cl-2.crm.conductor/gen9/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-31debf8.json",
+        "reviews/superseded/jml-4567926.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
       "agent": "cl-2.crm.design-agencies",
       "generation": "gen1",
       "folder": "/cl-2/licences/cl-2.crm.design-agencies/gen1/",
@@ -146,6 +814,587 @@
       "licensed": false
     },
     {
+      "agent": "cl-2.crm.design-agencies",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.design-agencies/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/security-6b6eb1b.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.designer",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.crm.designer/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-741087c.json",
+        "reviews/superseded/accountant-1605f41.json",
+        "reviews/superseded/accountant-fdc271b.json",
+        "reviews/superseded/jml-4be5f67.json",
+        "reviews/superseded/jml-f403068.json",
+        "reviews/superseded/security-2d77d50.json",
+        "reviews/superseded/security-d31cbb9.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.designer",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.designer/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-900a0c8.json",
+        "reviews/superseded/accountant-8ff28b1.json",
+        "reviews/superseded/jml-e90b066.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.gmail",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.crm.gmail/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-44cf3b3.json",
+        "reviews/superseded/accountant-2b5a9f8.json",
+        "reviews/superseded/jml-931bb84.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.gmail",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.gmail/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-1089ac6.json",
+        "reviews/superseded/accountant-ef83ee9.json",
+        "reviews/superseded/security-30078c0.json",
+        "reviews/superseded/security-c7872e3.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.ios",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.crm.ios/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-e2bed54.json",
+        "reviews/superseded/jml-d770f78.json",
+        "reviews/superseded/security-2f518dc.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.llm-dev",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.crm.llm-dev/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-d262766.json",
+        "reviews/superseded/accountant-6f703d9.json",
+        "reviews/superseded/jml-56e7333.json",
+        "reviews/superseded/jml-808206e.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.llm-dev",
+      "generation": "gen10",
+      "folder": "/cl-2/licences/cl-2.crm.llm-dev/gen10/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-207cb10.json",
+        "reviews/superseded/accountant-a41b7bd.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.llm-dev",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.llm-dev/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/jml-17cc0db.json",
+        "reviews/superseded/security-abe43fd.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.llm-dev",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.crm.llm-dev/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-925d093.json",
+        "reviews/superseded/accountant-528f10f.json",
+        "reviews/superseded/jml-eb4abe7.json",
+        "reviews/superseded/security-4298b95.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.llm-dev",
+      "generation": "gen4",
+      "folder": "/cl-2/licences/cl-2.crm.llm-dev/gen4/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-434adcf.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.llm-dev",
+      "generation": "gen5",
+      "folder": "/cl-2/licences/cl-2.crm.llm-dev/gen5/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-0a6670c.json",
+        "reviews/superseded/jml-1eeb9b4.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.llm-dev",
+      "generation": "gen6",
+      "folder": "/cl-2/licences/cl-2.crm.llm-dev/gen6/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-d9fb0a4.json",
+        "reviews/superseded/jml-94dceeb.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.llm-dev",
+      "generation": "gen7",
+      "folder": "/cl-2/licences/cl-2.crm.llm-dev/gen7/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-06e6c90.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.llm-dev",
+      "generation": "gen8",
+      "folder": "/cl-2/licences/cl-2.crm.llm-dev/gen8/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-076c7d0.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.llm-dev",
+      "generation": "gen9",
+      "folder": "/cl-2/licences/cl-2.crm.llm-dev/gen9/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-400cf9a.json",
+        "reviews/superseded/jml-562fc8c.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.outreach",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.crm.outreach/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-eeb3194.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.outreach",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.outreach/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-e305db8.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.qa",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.crm.qa/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-eeb3194.json",
+        "reviews/superseded/accountant-a46a93e.json",
+        "reviews/superseded/jml-29e65d3.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.qa",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.qa/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-799feff.json",
+        "reviews/superseded/jml-4d50d42.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.qa",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.crm.qa/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-9c71174.json",
+        "reviews/superseded/jml-014ef7c.json",
+        "reviews/superseded/security-1469ddb.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.security",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.crm.security/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-8a65ada.json",
+        "reviews/superseded/jml-09f284a.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.security",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.security/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-5e31888.json",
+        "reviews/superseded/jml-770a939.json",
+        "reviews/superseded/jml-78ba25b.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.security",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.crm.security/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-d832f92.json",
+        "reviews/superseded/jml-adfe44c.json",
+        "reviews/superseded/security-f218835.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.security",
+      "generation": "gen4",
+      "folder": "/cl-2/licences/cl-2.crm.security/gen4/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.security",
+      "generation": "gen5",
+      "folder": "/cl-2/licences/cl-2.crm.security/gen5/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-9188df7.json",
+        "reviews/superseded/security-0157ec4.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.sherpa",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.crm.sherpa/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-e7797c3.json",
+        "reviews/superseded/accountant-330803c.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.ux",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.crm.ux/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-99184d1.json",
+        "reviews/superseded/abp-d262766.json",
+        "reviews/superseded/jml-02ea8fe.json",
+        "reviews/superseded/jml-250c83c.json",
+        "reviews/superseded/jml-85cd324.json",
+        "reviews/superseded/security-150db03.json",
+        "reviews/superseded/security-4a1888c.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.ux",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.crm.ux/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-b35419f.json",
+        "reviews/superseded/jml-6c6849c.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.ux",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.crm.ux/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-3a94bf4.json",
+        "reviews/superseded/jml-4a9ce51.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.ux",
+      "generation": "gen4",
+      "folder": "/cl-2/licences/cl-2.crm.ux/gen4/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-4726a18.json",
+        "reviews/superseded/jml-8486b00.json",
+        "reviews/superseded/security-6b3fe02.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.ux",
+      "generation": "gen5",
+      "folder": "/cl-2/licences/cl-2.crm.ux/gen5/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-9f8a835.json",
+        "reviews/superseded/jml-b5f1305.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.crm.ux",
+      "generation": "gen6",
+      "folder": "/cl-2/licences/cl-2.crm.ux/gen6/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/jml-a5992d0.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.devin.research",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.devin.research/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-b084c00.json",
+        "reviews/superseded/accountant-741fe7a.json",
+        "reviews/superseded/jml-bfd2555.json",
+        "reviews/superseded/security-c49ddce.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.gcp",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.gcp/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-5143aae.json",
+        "reviews/superseded/accountant-36507d2.json",
+        "reviews/superseded/security-f7d409e.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
       "agent": "cl-2.jml",
       "generation": "gen1",
       "folder": "/cl-2/licences/cl-2.jml/gen1/",
@@ -154,6 +1403,148 @@
         "reviews/abp.json",
         "reviews/security.json",
         "reviews/superseded/abp-5faf163.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.jml",
+      "generation": "gen10",
+      "folder": "/cl-2/licences/cl-2.jml/gen10/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.jml",
+      "generation": "gen11",
+      "folder": "/cl-2/licences/cl-2.jml/gen11/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.jml",
+      "generation": "gen12",
+      "folder": "/cl-2/licences/cl-2.jml/gen12/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.jml",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.jml/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/jml.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.jml",
+      "generation": "gen4",
+      "folder": "/cl-2/licences/cl-2.jml/gen4/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.jml",
+      "generation": "gen5",
+      "folder": "/cl-2/licences/cl-2.jml/gen5/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-4833cff.json",
+        "reviews/superseded/jml-5b618eb.json",
+        "reviews/superseded/security-7e9a800.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.jml",
+      "generation": "gen6",
+      "folder": "/cl-2/licences/cl-2.jml/gen6/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-8919e6b.json",
+        "reviews/superseded/jml-7dafbee.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.jml",
+      "generation": "gen7",
+      "folder": "/cl-2/licences/cl-2.jml/gen7/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-dfcadea.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.jml",
+      "generation": "gen8",
+      "folder": "/cl-2/licences/cl-2.jml/gen8/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/jml-fe72475.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.jml",
+      "generation": "gen9",
+      "folder": "/cl-2/licences/cl-2.jml/gen9/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-1334b0f.json"
       ],
       "decided": false,
       "licensed": false
@@ -171,6 +1562,282 @@
       "licensed": false
     },
     {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen10",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen10/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-5e31888.json",
+        "state-2026-12-08T2244Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen11",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen11/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-7076ef8.json",
+        "state-2026-12-09T0008Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen12",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen12/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-22ef689.json",
+        "reviews/superseded/jml-ca40d47.json",
+        "reviews/superseded/security-11fc4c6.json",
+        "state-2026-12-09T0919Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen13",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen13/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "state-2026-12-09T1431Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen14",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen14/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "state-2026-12-09T1507Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen15",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen15/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen16",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen16/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-eff9a69.json",
+        "reviews/superseded/jml-d3f1283.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-d8f02d1.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen4",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen4/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/jml-33bf50a.json",
+        "reviews/superseded/security-5e5a302.json",
+        "state-2026-12-08T0035Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen5",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen5/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-8ce3460.json",
+        "reviews/superseded/jml-e079061.json",
+        "reviews/superseded/security-c6054ef.json",
+        "state-2026-12-08T0105Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen6",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen6/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "state-2026-12-08T0130Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen7",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen7/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-5abeb8e.json",
+        "reviews/superseded/security-b0a5532.json",
+        "state-2026-12-08T0302Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen8",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen8/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-dfe5219.json",
+        "reviews/superseded/jml-b27cd83.json",
+        "state-2026-12-08T2113Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.licence-to-operate",
+      "generation": "gen9",
+      "folder": "/cl-2/licences/cl-2.licence-to-operate/gen9/",
+      "files": [
+        "licence.json",
+        "licence.png",
+        "licence.svg",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-07a7f27.json",
+        "reviews/superseded/accountant-404a044.json",
+        "reviews/superseded/jml-b30e65c.json",
+        "state-2026-12-08T2154Z.json"
+      ],
+      "decided": false,
+      "licensed": true
+    },
+    {
       "agent": "cl-2.security",
       "generation": "gen1",
       "folder": "/cl-2/licences/cl-2.security/gen1/",
@@ -178,6 +1845,170 @@
         "manifest.json",
         "reviews/abp.json",
         "reviews/superseded/abp-5faf163.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen10",
+      "folder": "/cl-2/licences/cl-2.security/gen10/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-72f19a3.json",
+        "reviews/superseded/jml-2673624.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen11",
+      "folder": "/cl-2/licences/cl-2.security/gen11/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-26e1c95.json",
+        "reviews/superseded/jml-b9dbadb.json",
+        "reviews/superseded/security-3c170b1.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen12",
+      "folder": "/cl-2/licences/cl-2.security/gen12/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.security/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/jml.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.security/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/superseded/jml-f9c4214.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen4",
+      "folder": "/cl-2/licences/cl-2.security/gen4/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-f310a24.json",
+        "reviews/superseded/jml-a549a82.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen5",
+      "folder": "/cl-2/licences/cl-2.security/gen5/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen6",
+      "folder": "/cl-2/licences/cl-2.security/gen6/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-a44da47.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen7",
+      "folder": "/cl-2/licences/cl-2.security/gen7/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-ca37190.json",
+        "reviews/superseded/jml-6324c16.json",
+        "reviews/superseded/security-bbee994.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen8",
+      "folder": "/cl-2/licences/cl-2.security/gen8/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/jml-34ccefa.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.security",
+      "generation": "gen9",
+      "folder": "/cl-2/licences/cl-2.security/gen9/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-78843e4.json"
       ],
       "decided": false,
       "licensed": false
@@ -200,11 +2031,102 @@
       ],
       "decided": false,
       "licensed": false
+    },
+    {
+      "agent": "cl-2.services.conductor",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.services.conductor/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.services.conductor",
+      "generation": "gen3",
+      "folder": "/cl-2/licences/cl-2.services.conductor/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-36dc479.json",
+        "reviews/superseded/abp-9c8c1ca.json",
+        "reviews/superseded/accountant-2acf2b8.json",
+        "reviews/superseded/accountant-5a3c599.json",
+        "reviews/superseded/accountant-9badfa6.json",
+        "reviews/superseded/jml-768ec30.json",
+        "reviews/superseded/jml-a138b54.json",
+        "reviews/superseded/jml-f3699d2.json",
+        "reviews/superseded/security-080dae2.json",
+        "reviews/superseded/security-8b41b7c.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.services.conductor",
+      "generation": "gen4",
+      "folder": "/cl-2/licences/cl-2.services.conductor/gen4/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-3fefbb1.json",
+        "reviews/superseded/jml-f355e8f.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-2.services.padel",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.services.padel/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/abp-c7a277a.json",
+        "reviews/superseded/accountant-2f62a0a.json",
+        "reviews/superseded/jml-385f7a8.json",
+        "reviews/superseded/security-73a5fc6.json",
+        "reviews/superseded/security-f0fe58a.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.services.padel",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.services.padel/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json",
+        "reviews/superseded/accountant-e712784.json",
+        "reviews/superseded/accountant-f700c8c.json",
+        "reviews/superseded/jml-9bb5718.json",
+        "reviews/superseded/jml-f3699d2.json"
+      ],
+      "decided": false,
+      "licensed": false
     }
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "26801c2",
+    "commit": "e7aff3a",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json"
   }
 }

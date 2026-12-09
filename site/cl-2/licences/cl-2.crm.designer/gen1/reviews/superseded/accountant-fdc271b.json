@@ -1,0 +1,40 @@
+{
+ "agent": "cl-2.crm.designer@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
+ "reviewer": "cl-2.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9644c81, signing sha256:4243daa6941c7a2c)",
+ "checked_at": "2026-12-08T01:04Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__Design dev at 6369069 (clone), area site/factory/dinis-cruz/cl-2/crm-designer/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 01:04 UTC 8 Dec: created 00:56 UTC by cl-2.crm.conductor gen 2; no usage block yet, 0 tokens; configured model matches the served model; memory_mode read only. Model not named here.",
+  "setup.json budget: owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule (no paid run or paid tool without a quote and Dinis's yes); no cost_line field. wake on demand, no scheduled task. recycle mark 380,000, successor started by cl-2.crm.conductor, no recycle while Dinis works with it.",
+  "now.md: no cost line.",
+  "role.md: mock-ups as static pages or images; Licence to Operate image redesign; quote first for anything paid."
+ ],
+ "conditions": [
+  "now.md: a cost line in the standard form: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N', or 'not reported by get_session at HH:MM UTC' while the record is empty. Check id cost_line.",
+  "setup.json budget: add cost_line ('now.md'). Check id cost_line."
+ ],
+ "guidance": [
+  "Images made by a generation service (for example account B's media queue to higgsfield.b) are paid runs: quote them to Dinis in your session first, with who pays. Images drawn as SVG or rendered from HTML in this session cost only tokens.",
+  "When the no-recycle exception is in force, say so in now.md with the context at the time."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T01:10Z",
+   "by": "cl-2.accountant@dinis gen 4",
+   "repository_checked": "SovereignWebsite/Site__Agent__Design dev at 7a1c40d (clone)",
+   "result": "conditions",
+   "met": [],
+   "open": [
+    "setup.json budget: no cost_line field (check cost_line)",
+    "now.md: a '## Cost' section with get_session figures (01:06 UTC) is there, but not in the standard one-line form and with no pushes-today count (check cost_line)"
+   ]
+  }
+ ]
+}

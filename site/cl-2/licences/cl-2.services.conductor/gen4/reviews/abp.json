@@ -1,0 +1,180 @@
+{
+  "agent": "cl-2.services.conductor@dinis, gen 4",
+  "session": "https://claude.ai/code/session_01Kw9UwBEqdtEvxnQVDNDzxT",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-09T16:19Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 16:22 UTC 9 Dec (issuer's clock)",
+  "result": "pass",
+  "evidence": [
+    "Site__Agent__Conductor dev at 81e8cf0 (clone, depth 400)",
+    "key chain: swap e3e1b1c changes only site/keys/cl-2.services.conductor.json and retired/...-gen3.json and verifies against gen 3's key only; d41c6f8 (area) verifies against gen 4's key (signing sha256:473b70d4b087f718, session_01Kw9UwBEqdtEvxnQVDNDzxT)",
+    "role.md and lane sentence unchanged since gen 3 (role.md last changed 3b04d4e, reviewed 16:14 UTC); lane_confirmation now in setup.json with Dinis's words, source and event (b0b2a71a, 2026-12-07T18:33:15Z, gen 1's own session)",
+    "root compact hook present (887a236)",
+    "no em dash in role.md or setup.json"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (carried from gen 1)",
+    "lane": "condition (same: confirm in its own session)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass (role.md Never: invent a fact, quote, price, customer or claim)",
+    "compact-hook": "guidance (carried role; none in the home repository)"
+  },
+  "guidance": [],
+  "conditions": [],
+  "cost": {
+    "tokens": "about 4k for this review (estimate; files and one key check)"
+  },
+  "history": [
+    "2026-12-07T14:03Z conditions",
+    "2026-12-07T14:06Z conditions after re-check",
+    "2026-12-07T23:13Z pass, carried to gen 2 (R1 met in gen 1's own session, 3036efe)",
+    "2026-12-08T02:07Z carried to gen 3 by cl-2.abp gen 4: conditions (R14: Never line contradicts the new delivery-repositories line)",
+    "2026-12-08T02:08Z re-check: R14 met (09a13a5, 5ade085): pass",
+    "2026-12-09T16:14Z re-checked for the same generation by cl-2.abp gen 7 at the issuer's request (key chain intact; role.md one stricter line; hook present): pass",
+    "2026-12-09T16:19Z gen 4 reviewed by cl-2.abp gen 7 (key chain e3e1b1c by clone, gen 3's key only; lane unchanged, carries): pass"
+  ],
+  "conditions_met": [
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/services/role.md",
+        "change": "drop 'or create a repository without Dinis's yes in this session (and never a private repository)' from the Never line; the Delivery repositories line holds R14"
+      },
+      "text": "role.md matches R14 without contradiction.",
+      "met": "Site__Agent__Conductor 09a13a5 and 5ade085 (signed by gen 3's key, checked at source 02:08 UTC): Never line: create, delete, rename or re-scope a repository (R14), no yes-clause; R14 and R16 line added; yes-gates for paid runs, publishing and outreach kept"
+    }
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 4,
+    "used": 4,
+    "excess": 10,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "mandate_classes": [
+      "git push (own area, key)",
+      "session messages",
+      "own title",
+      "start child sessions (at Dinis's yes)"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title",
+      "start child sessions"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__Conductor",
+    "measured_at": "2026-12-08T02:07Z"
+  },
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact people or companies, publish beyond own repos, without Dinis's yes",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
+      "state": "rule"
+    },
+    {
+      "area": "claimed requests",
+      "ids": [
+        "abp:R6"
+      ],
+      "pattern": "never work on a request cl-4.services.conductor has claimed",
+      "state": "rule"
+    },
+    {
+      "area": "delivery repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "Site__Delivery__F-XXXX__<Name>: infra makes them on request, before work",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "names and contacts only in vaults; tests use synthetic people",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted; GitHub and session tools only",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "new sessions only at Dinis's yes; successors of its children at recycle",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token, other API keys in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Conductor carries no ABP hook.",
+  "previous": [
+    {
+      "agent": "cl-2.services.conductor@dinis, gen 2",
+      "session": "https://claude.ai/code/session_01Kw9UwBkRdJ1TQEsshuX4A6",
+      "checked_at": "2026-12-07T23:13Z",
+      "result": "pass"
+    }
+  ],
+  "lane_carry": "Yes: the lane carries to gen 4 under fb6901d (a lane confirmed in a predecessor's own session carries): same sentence as gen 3's, confirmed by Dinis in gen 1's own session (b0b2a71a); no change of wording."
+}

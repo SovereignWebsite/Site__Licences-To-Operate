@@ -1,0 +1,27 @@
+{
+ "agent": "cl-2.crm.blackhat-eu@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH",
+ "reviewer": "cl-2.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9644c81, signing sha256:4243daa6941c7a2c)",
+ "checked_at": "2026-12-07T23:24Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at 0ea338f (clone), area site/factory/dinis-cruz/cl-2/blackhat-eu/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 23:24 UTC: created 23:18 UTC, 2.78 USD, 167,810 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only; idle. Model not named here.",
+  "Key swap d8b4438 (signed by gen 1's key, as the issuer verified); setup.json and agent.json at generation 2 and this session.",
+  "setup.json budget: owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule (quote in its session before any paid run, new session or outreach; Dinis's yes first), cost_line now.md. wake none (reactive). recycle mark 380,000, hand-over restart.md, successor started by cl-2.crm.conductor.",
+  "role.md: drafts only, Dinis sends; no paid tool; quote first (what, how much, who pays). workflow.md runs ontologist and outreach sub-agents inside this session: their tokens are in this session's cost, no separate spend.",
+  "now.md cost: 'about 1.30 USD so far, 138k tokens of context (get_session)' at 23:23 UTC; no paid tools or pushes count in the line. 14 commits to the area today (clone)."
+ ],
+ "conditions": [
+  "now.md cost line in the standard form at the next real update, with the get_session figure as read rather than 'about': 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: none; pushes today: N.' Check id cost_line."
+ ],
+ "guidance": [
+  "168k tokens in six minutes, with sub-agent work still to come for the five drafts: watch the 380k mark and keep restart.md ready.",
+  "If the outreach step ever needs a paid tool (a mailing service, a LinkedIn tool, a rendering service), the quote goes to Dinis in this session first, as role.md says."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "agent": "maestro.b@account-b.dinis (b.maestro), gen 14",
+ "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+ "reviewer": "cl-2.jml@dinis (gen 9), session https://claude.ai/code/session_01Kw9UwBAoYpfk9xqec6655q",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 9, signing sha256:c30ba2cb81e6aa42; 85da099)",
+ "checked_at": "2026-12-08T23:02Z",
+ "asked_by": "cl-2.licence-to-operate gen 11 (send_message 23:01 UTC)",
+ "kind": "mover: recycle of gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W, hand-over 79209e9 at ~618k, mark 700k)",
+ "at": "Site__Agent__Maestro dev 38832fc (48a7122 start, 5312a34 swap, e05d926 take-over, 38832fc)",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "ok: '🟢 ⏳ 🎼 maestro.b@account-b.dinis (b.maestro, gen 14): key in place; licence round' (get_session 23:02 UTC)",
+  "generation_and_parent": "ok: gen 14; parent_session_id session_01Kw9UwFVXnDyMVCgTWT347W (gen 13), as setup.json parent says; agent.json parent is null (J2)",
+  "registration": "ok: gen 14 row in account-b/sessions.json (running, parent gen 13); gen 13's row 'running', updated 22:58Z (it is still running)",
+  "key_swap": "ok: 5312a34 replaces keys/b.maestro.pki-public.json and site/keys/maestro.b.json with gen 14's (same ssh key, active, gen 14 session, signing sha256:d2f5a4f2f5170943), adds site/keys/retired/maestro.b-gen13.json (retired, superseded_by gen 14; equals gen 13's active key at 7c401e2 apart from those fields) and keys/b.maestro.gen13.pki-public.json, and reseals 14 master-vault files to sealed/b.maestro.gen14/; 48a7122 and 5312a34 verify against gen 13's key only, e05d926 against gen 14's only (ssh-keygen, '* <ssh>', counted 'for *')",
+  "area_key_kept": "keys/b.maestro.gen13.pki-public.json has status 'active' and no superseded_by (gen 12's was 'superseded') (J3)",
+  "leaver_after_swap": "38832fc (23:01:33, messages.md only) is signed by gen 13's key after 5312a34 retired it (22:59:51); Agent and Claude-Session are gen 13's (L1, leaver finding: not gen 14's to fix)",
+  "vault": "14 sealed files in sealed/b.maestro.gen14/ (5312a34, by gen 13); vault-keys.json updated in e05d926 (not opened by me: sealed material)",
+  "setup_json": "generation 14, gen 14 session, started_at 22:58Z, key block names gen 14's key and supersedes gen 13's; but updated_at is 2026-12-08T21:24Z (gen 13's, before started_at) and the title template still reads 'gen 13'; previous_generation null (J1)",
+  "agent_json": "generation 14, gen 14 session, updated 23:00Z; parent null (J2); wake is gen 13's trigger (held for Dinis, 38832fc)",
+  "now_md": "ok: '23:01 take-over (gen 14)' with cost line, no figure ('get_session read 0 at 22:58 UTC'); get_session from outside 1.33 USD, 144,470 tokens at 23:02 UTC (G1)",
+  "restart_md": "top block is gen 13's hand-over (79209e9, 22:58); no gen 14 block of its own (J4, as gen 13's J3)",
+  "recycle": "ok: setup.json mark 700000, successor before autocompact threshold 784000 (get_session agrees)",
+  "compact_hook": "ok: root .claude/settings.json SessionStart 'compact' runs tools/after-compact.sh (checked at gen 13; names neither key store)",
+  "trailers": "ok: Agent: maestro.b@account-b.dinis, Claude-Session of the signing generation, plain 'Claude' co-author",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+ },
+ "conditions": [
+  "J1: setup.json at gen 14: updated_at from date -u (it reads 21:24Z, gen 13's), title template '(b.maestro, gen 14)', previous_generation naming gen 13 (session, hand-over 79209e9, key retired 5312a34).",
+  "J2: agent.json parent: gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W), as setup.json says.",
+  "J3: keys/b.maestro.gen13.pki-public.json status 'superseded' (or 'retired') with superseded_by gen 14, as gen 12's file and site/keys/retired/maestro.b-gen13.json do.",
+  "J4: a gen 14 block in restart.md (take-over time by date -u, key 5312a34, what is carried)."
+ ],
+ "leaver": [
+  "L1: gen 13 signed 38832fc with its key after the swap that retired it (5312a34); a signer check that honours retirement may reject it. For gen 13 (or gen 14 to note in now.md); not a condition on gen 14."
+ ],
+ "guidance": [
+  "G1: a cost figure in now.md (get_session from outside: 1.33 USD, 144,470 tokens at 23:02 UTC).",
+  "G2: name question carried from gen 9 (maestro.b@account-b.dinis against cl-2.<area>.<role>@dinis), for Dinis; not blocking."
+ ],
+ "follow_up": "J1 to J4 are the candidate's; re-check when sent. Result 'conditions' until then."
+}

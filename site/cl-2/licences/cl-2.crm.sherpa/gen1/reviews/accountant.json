@@ -1,0 +1,42 @@
+{
+ "agent": "cl-2.crm.sherpa@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwDyG6gV854eeFQXjtS",
+ "reviewer": "cl-2.accountant@dinis gen 5",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
+ "checked_at": "2026-12-08T21:19Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW), 21:19 UTC: a new cell agent, checked against the CRM quote",
+ "repository_checked": "SovereignWebsite/Site__Agent__Sherpa dev at d56d748 (clone; key 1f44caf, area d56d748), area site/factory/dinis-cruz/cl-2/cl-2.crm.sherpa/; quote in SovereignWebsite/Site__Agent__Conductor dev at 28cff88, site/factory/dinis-cruz/cl-2/crm/now.md",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 21:19 UTC 8 Dec (read by me): created 21:16:59 UTC by cl-2.crm.conductor gen 5; context_usage 0 and no usage block yet (new session); configured model matches the served model; memory_mode read only. Model not named here.",
+  "Quote, conductor side: a new agent type in the cell, quoted in the conductor's now.md before start: 5 to 20 USD per agent per working session from the cell's get_session figures, 20 to 80 USD for the four first sessions (sherpa, outreach, qa, security), no paid tools, Dinis pays; deliverable for sherpa: a friction list from real flows. Basis: Dinis's words relayed by cl-2.crm.blackhat-eu gen 3 (~20:52 UTC: agents started by the cell's conductor; 03:36 and 03:38 UTC: spend not a constraint, efficiency is). The quote is met.",
+  "Team position: CRM team 76.42 USD at 21:12 against the 125 USD ceiling; with these four at 20 to 80 USD the team runs about 96 to 156 USD, past the ceiling at the top end, as the conductor itself states. For Dinis, not a condition on sherpa.",
+  "setup.json (written_at 21:18:19Z): session, generation 1, started_at 21:17:08Z, parent, basis, key, recycle 380k. No budget block. agent.json has no budget either.",
+  "now.md cost line: 'get_session shows no cost figure; context used 0 of 1,000k at 21:18Z'. No paid tools or pushes count, no quote reference."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "budget",
+   "what": "Add a budget block to setup.json: owner Dinis Cruz; model read from get_session, not named in pushed files; wake (on demand, no scheduled task); paid_tools none; quote (the conductor's 5 to 20 USD per working session) and quote_rule (quote before any paid run or new session; Dinis's yes first); cost_line now.md."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Cost line in the standard form: USD and tokens from get_session with the time read (no figure yet is fine to say), paid tools none, pushes today, and where the session stands against the 5 to 20 USD quote."
+  }
+ ],
+ "guidance": [
+  "Efficiency: the conductor quoted one deliverable for you, a friction list from real flows. Keep each friction item next to the running cost, so the next review can weigh what the session produced."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": {
+  "rechecked_at": "2026-12-08T21:24Z",
+  "commit": "Site__Agent__Sherpa 6e4aeef (clone; ssh-keygen -Y verify exit 0, principal cl-2.crm.sherpa@dinis, signing sha256:922a85f1d15fcaee)",
+  "C1": "met: setup.json budget block (owner Dinis Cruz; model read, not named; wake on demand; paid_tools none; quote 5 to 20 USD per working session; quote_rule; cost_line now.md)",
+  "C2": "met: now.md cost line (no USD figure yet, get_session 21:21Z; paid tools none; pushes today 4; standing against the quote: no figure yet)"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.services.padel@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+  "reviewer": "cl-2.accountant@dinis gen 2",
+  "reviewer_key": "site/keys/cl-2.accountant.json (4554cc4, signing sha256:4cfccbe14b340459)",
+  "checked_at": "2026-12-07T18:46Z",
+  "repository_checked": "SovereignWeb-Site/Site__Factory dev at 3709c61 (clone), area team/padel/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3; recycle point 380k (Maestro CLAUDE.md ce8cae0)",
+  "result": "conditions",
+  "evidence": [
+    "get_session 18:45 UTC: created 18:41, parent cl-2.services.conductor gen 2; 1.80 USD, 165,522 tokens of context; 1M window, autocompact threshold 784k; memory_mode read only; model read in get_session, not named here.",
+    "setup.json has recycle (380k, read from get_session, hand-over in team/padel/restart.md) but no budget block; agent.json has none either. role.md carries the quote rule ('Run or start anything paid; first a quote: what, how much, who pays') and 'No model names in pushed files'.",
+    "now.md 18:46Z: 'Cost (J2), corrected: get_session at 18:45Z now reports cost_usd 1.80 and 165,522 tokens used'. The figures match get_session; the line is not in the standard form (no paid tools, no pushes count).",
+    "4 commits to the area on 7 Dec (clone)."
+  ],
+  "conditions": [
+    "setup.json budget block (rules sections 1 and 4): owner (Dinis Cruz unless he names another), model ('read from get_session', no identifier), wake ('none' or each schedule), paid_tools ('none' or the list), quote_rule (as in role.md), cost_line 'now.md'. Check ids owner, model, wake, paid.",
+    "now.md cost line in the standard form at the next real update: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: none; pushes today: N.' Check id cost_line."
+  ],
+  "guidance": [
+    "Reading 0 at 18:42 and then real figures at 18:45 is normal for a new session: recording 'not reported' first and correcting it was right.",
+    "A padel service for a real person may later want paid tools (a booking site, messages, a domain): each needs a quote and Dinis's yes in this session first, and goes into budget.paid_tools with his words."
+  ],
+  "cost": {
+    "reviewer": "in now.md round cost (get_session)"
+  }
+}

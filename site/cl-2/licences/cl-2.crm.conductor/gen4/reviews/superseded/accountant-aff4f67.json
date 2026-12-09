@@ -1,0 +1,27 @@
+{
+ "agent": "cl-2.crm.conductor@dinis gen 4",
+ "session": "https://claude.ai/code/session_01Kw9UwEWiCxgXBaamgAzNNV",
+ "reviewer": "cl-2.accountant@dinis gen 4",
+ "reviewer_key": "site/keys/cl-2.accountant.json (000744d, signing sha256:c737ba0dfd34b444)",
+ "checked_at": "2026-12-08T03:00Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 02f5f8c (clone), area site/factory/dinis-cruz/cl-2/crm/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 03:00 UTC 8 Dec: created 02:55 UTC by b.maestro gen 12, 2.33 USD, 163,250 tokens of context; configured model matches the served model; autocompact threshold 784k; memory_mode read only. Model not named here.",
+  "Key 844f9fe signed by gen 3's key; setup.json and agent.json at gen 4 (this session, started_at 02:55:51Z, updated_at 02:59:27Z).",
+  "setup.json budget: owner Dinis Cruz, model read from get_session, wake on demand (no scheduled task), paid_tools none, quote_rule (before starting any further cell agent, a quote in now.md from this account's get_session figures; no paid run without a quote and Dinis's yes), cost_line now.md. Recycle 380,000, successor by b.maestro.",
+  "now.md top line: gen 3 20.87 USD at 427k (recycled); gen 4 1.18 USD, 134k (get_session 02:58 UTC); ux gen 1 16.77 USD and llm-dev gen 1 16.75 USD (archived); 'the CRM team is past its 15 to 60 USD quote'. Paid tools none.",
+  "Recycles: gen 1 past 380k (23:14 UTC 7 Dec), gen 2 at 340k (01:01 UTC), gen 3 at 427k (02:56 UTC), 47k past the mark."
+ ],
+ "conditions": [
+  "The CRM team's spend is past the 15 to 60 USD quote, as now.md itself says. Put a new quote to Dinis in this session and in now.md (team spend so far by agent from get_session, what remains, expected cost to finish, who pays) and hold any new or successor cell agent until his yes. Check id quote."
+ ],
+ "guidance": [
+  "Two of three generations recycled past 380k (gen 3 at 427k). Ask b.maestro for the successor near 350k.",
+  "Write the gen 4 cost line in the standard form with 'pushes today: N'."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

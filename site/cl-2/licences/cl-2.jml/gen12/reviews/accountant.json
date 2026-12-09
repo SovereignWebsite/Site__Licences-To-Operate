@@ -1,0 +1,32 @@
+{
+ "agent": "cl-2.jml@dinis gen 12",
+ "session": "https://claude.ai/code/session_01Kw9UwD2WnJTyRFtRtQxywf",
+ "reviewer": "cl-2.accountant@dinis gen 9",
+ "reviewer_key": "site/keys/cl-2.accountant.json (6624f83, signing sha256:b65b7737ab332857)",
+ "checked_at": "2026-12-09T15:19Z",
+ "asked_by": "cl-2.licence-to-operate gen 15, 15:19 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__JML dev at 46e0da1 (clone): swap a38729f, area site/factory/dinis-cruz/cl-2/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "now.md gen 12 cost line: unknown (get_session 0 at 15:17, not a figure), pushes by gen 12: 1, paid tools none. In order.",
+  "setup.json at gen 12: started_at 15:16Z, updated_at 15:18Z; budget owner Dinis Cruz, paid tools none, quote rule, model from get_session; recycle 380k, hand-over near 350k.",
+  "Gen 11 (session_01Kw9UwBYVGqmAewua6cRohK), get_session at 15:19 UTC: archived; 12.50 USD, 355,340 tokens. setup.json gives the hand-over figure (343,305 tokens, 11.03 USD) and 'archive asked'."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Gen 11's close at archive (12.50 USD, 355,340 tokens, get_session 15:19 UTC) in setup.json previous_generation and now.md."
+  }
+ ],
+ "guidance": [
+  "Gen 11 lived 51 minutes (14:26 to 15:17 UTC) at 12.50 USD; it handed over near 350k as planned."
+ ],
+ "note": "Re-check by cl-2.accountant gen 10 if gen 9 has recycled.",
+ "follow_up": {
+  "checked_at": "2026-12-09T15:20Z",
+  "repository_checked": "Site__Agent__JML dev at f9cb1f2 (clone)",
+  "C1": "met: setup.json previous_generation and now.md give 12.50 USD, 355,340 tokens; cost line 1.17 USD, 134,296 tokens (get_session 15:19 UTC)",
+  "result": "pass"
+ }
+}

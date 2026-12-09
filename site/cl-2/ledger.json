@@ -41,28 +41,31 @@
     "cl-2.security",
     "cl-2.accountant",
     "cl-2.licence-to-operate (gen 1)",
-    "conductors' children as they start (cl-2.crm.design-agencies next)"
+    "conductors' children as they start (cl-2.crm.design-agencies next)",
+    "cl-2.aws.dev (gen 1), asked 14:48 UTC (child of cl-2.aws.conductor)"
   ],
   "licences": [
     {
       "agent": "cl-2.aws.conductor@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_01Kw9UwDvYsf1PP8JsS9Rx9Q",
-      "state": "issued",
-      "state_at": "2026-12-07T14:09Z",
+      "state": "expired",
+      "state_at": "2026-12-07T15:05Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.aws.conductor/gen1/",
-      "licence": "licences/cl-2.aws.conductor/gen1/licence.json"
+      "licence": "licences/cl-2.aws.conductor/gen1/licence.json",
+      "state_file": "licences/cl-2.aws.conductor/gen1/state-2026-12-07T1505Z.json"
     },
     {
       "agent": "cl-2.aws.iam@dinis",
       "generation": 1,
       "session": "https://claude.ai/code/session_01Kw9UwDZnU7jQp73fWupvaW",
-      "state": "issued",
-      "state_at": "2026-12-07T14:09Z",
+      "state": "expired",
+      "state_at": "2026-12-07T15:26Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.aws.iam/gen1/",
-      "licence": "licences/cl-2.aws.iam/gen1/licence.json"
+      "licence": "licences/cl-2.aws.iam/gen1/licence.json",
+      "state_file": "licences/cl-2.aws.iam/gen1/state-2026-12-07T1526Z.json"
     },
     {
       "agent": "maestro.b@account-b.dinis (b.maestro)",
@@ -79,11 +82,303 @@
       "agent": "maestro.b@account-b.dinis (b.maestro)",
       "generation": 10,
       "session": "https://claude.ai/code/session_01Kw9UwCDZmnbveBZZbDH8vn",
-      "state": "issued",
-      "state_at": "2026-12-07T14:16Z",
+      "state": "expired",
+      "state_at": "2026-12-07T15:15Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/b.maestro/gen10/",
-      "licence": "licences/b.maestro/gen10/licence.json"
+      "licence": "licences/b.maestro/gen10/licence.json",
+      "state_file": "licences/b.maestro/gen10/state-2026-12-07T1515Z.json"
+    },
+    {
+      "agent": "cl-2.aws.dev@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwDJ1SJUY2SXqbXrBUG",
+      "state": "issued",
+      "state_at": "2026-12-07T23:15Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.aws.dev/gen1/",
+      "licence": "licences/cl-2.aws.dev/gen1/licence.json",
+      "reissued_at": "2026-12-07T23:15Z",
+      "note": "re-issued with agent_key (same generation and reviews); previous licence superseded/licence-c07444e.json"
+    },
+    {
+      "agent": "cl-2.aws.conductor@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwBsdDeXEA9j8XrNntv",
+      "state": "expired",
+      "state_at": "2026-12-07T23:07Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.aws.conductor/gen2/",
+      "licence": "licences/cl-2.aws.conductor/gen2/licence.json",
+      "state_file": "licences/cl-2.aws.conductor/gen2/state-2026-12-07T2307Z.json"
+    },
+    {
+      "agent": "maestro.b@account-b.dinis (b.maestro)",
+      "generation": 11,
+      "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
+      "state": "issued",
+      "state_at": "2026-12-07T15:13Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/b.maestro/gen11/",
+      "licence": "licences/b.maestro/gen11/licence.json"
+    },
+    {
+      "agent": "cl-2.aws.iam@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwDzQokPAU3zCer7Eun",
+      "state": "issued",
+      "state_at": "2026-12-07T15:26Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.aws.iam/gen2/",
+      "licence": "licences/cl-2.aws.iam/gen2/licence.json"
+    },
+    {
+      "agent": "cl-2.services.padel@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+      "state": "issued",
+      "state_at": "2026-12-07T19:09Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.services.padel/gen1/",
+      "licence": "licences/cl-2.services.padel/gen1/licence.json"
+    },
+    {
+      "agent": "maestro.b@account-b.dinis (b.maestro)",
+      "generation": 12,
+      "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+      "state": "expired",
+      "state_at": "2026-12-08T21:29Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/b.maestro/gen12/",
+      "licence": "licences/b.maestro/gen12/licence.json",
+      "state_file": "licences/b.maestro/gen12/state-2026-12-08T2129Z.json"
+    },
+    {
+      "agent": "cl-2.aws.conductor@dinis",
+      "generation": 3,
+      "session": "https://claude.ai/code/session_01Kw9UwFPi3RGJ1XdweZ34Uw",
+      "state": "issued",
+      "state_at": "2026-12-07T23:09Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.aws.conductor/gen3/",
+      "licence": "licences/cl-2.aws.conductor/gen3/licence.json"
+    },
+    {
+      "agent": "cl-2.gcp@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwCLUk3L7UeHnsoMbY8",
+      "state": "issued",
+      "state_at": "2026-12-07T23:17Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.gcp/gen1/",
+      "licence": "licences/cl-2.gcp/gen1/licence.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 4,
+      "session": "https://claude.ai/code/session_01Kw9UwETvGxf4sAJuCGcsNM",
+      "state": "expired",
+      "state_at": "2026-12-08T00:35Z",
+      "by": "b.maestro gen 12 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen4/",
+      "licence": "licences/cl-2.licence-to-operate/gen4/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro 81b1dea",
+      "state_file": "licences/cl-2.licence-to-operate/gen4/state-2026-12-08T0035Z.json"
+    },
+    {
+      "agent": "cl-2.crm.blackhat-eu@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwFGTUTxzkJUAq525jH",
+      "state": "expired",
+      "state_at": "2026-12-08T00:50Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.crm.blackhat-eu/gen2/",
+      "licence": "licences/cl-2.crm.blackhat-eu/gen2/licence.json",
+      "state_file": "licences/cl-2.crm.blackhat-eu/gen2/state-2026-12-08T0050Z.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 5,
+      "session": "https://claude.ai/code/session_01Kw9UwEbkortWivfA2EBAE8",
+      "state": "expired",
+      "state_at": "2026-12-08T01:05Z",
+      "by": "b.maestro gen 12 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen5/",
+      "licence": "licences/cl-2.licence-to-operate/gen5/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro a9ebbe3",
+      "state_file": "licences/cl-2.licence-to-operate/gen5/state-2026-12-08T0105Z.json"
+    },
+    {
+      "agent": "cl-2.crm.blackhat-eu@dinis",
+      "generation": 3,
+      "session": "https://claude.ai/code/session_01Kw9UwEwafgAzUKewwkfFuv",
+      "state": "issued",
+      "state_at": "2026-12-08T00:53Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.crm.blackhat-eu/gen3/",
+      "licence": "licences/cl-2.crm.blackhat-eu/gen3/licence.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 6,
+      "session": "https://claude.ai/code/session_01Kw9UwBmuRh4HCUPBYeSx88",
+      "state": "expired",
+      "state_at": "2026-12-08T01:30Z",
+      "by": "b.maestro gen 12 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen6/",
+      "licence": "licences/cl-2.licence-to-operate/gen6/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro b3d0aae",
+      "state_file": "licences/cl-2.licence-to-operate/gen6/state-2026-12-08T0130Z.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 7,
+      "session": "https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L",
+      "state": "expired",
+      "state_at": "2026-12-08T03:02Z",
+      "by": "b.maestro gen 12 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen7/",
+      "licence": "licences/cl-2.licence-to-operate/gen7/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro 2d6c556",
+      "state_file": "licences/cl-2.licence-to-operate/gen7/state-2026-12-08T0302Z.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 8,
+      "session": "https://claude.ai/code/session_01Kw9UwBpfNWfhovy1YKvKyL",
+      "state": "expired",
+      "state_at": "2026-12-08T21:13Z",
+      "by": "b.maestro gen 12 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen8/",
+      "licence": "licences/cl-2.licence-to-operate/gen8/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro d5273f7",
+      "state_file": "licences/cl-2.licence-to-operate/gen8/state-2026-12-08T2113Z.json"
+    },
+    {
+      "agent": "cl-2.abp@dinis",
+      "generation": 5,
+      "session": "https://claude.ai/code/session_01Kw9UwEKZjXMh4s8QeJpExh",
+      "state": "issued",
+      "state_at": "2026-12-08T04:20Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.abp/gen5/",
+      "licence": "licences/cl-2.abp/gen5/licence.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 9,
+      "session": "https://claude.ai/code/session_01Kw9UwE9WVi6au8wqbGK4XW",
+      "state": "expired",
+      "state_at": "2026-12-08T21:54Z",
+      "by": "b.maestro gen 12 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen9/",
+      "licence": "licences/cl-2.licence-to-operate/gen9/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro d06ed28",
+      "state_file": "licences/cl-2.licence-to-operate/gen9/state-2026-12-08T2154Z.json"
+    },
+    {
+      "agent": "maestro.b@account-b.dinis",
+      "generation": 13,
+      "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+      "state": "expired",
+      "state_at": "2026-12-08T23:03Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/b.maestro/gen13/",
+      "licence": "licences/b.maestro/gen13/licence.json",
+      "state_file": "licences/b.maestro/gen13/state-2026-12-08T2303Z.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 10,
+      "session": "https://claude.ai/code/session_01Kw9UwFiNx7cDbSAJuEHJZ2",
+      "state": "expired",
+      "state_at": "2026-12-08T22:44Z",
+      "by": "b.maestro gen 13 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen10/",
+      "licence": "licences/cl-2.licence-to-operate/gen10/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro fece014",
+      "state_file": "licences/cl-2.licence-to-operate/gen10/state-2026-12-08T2244Z.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 11,
+      "session": "https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s",
+      "state": "expired",
+      "state_at": "2026-12-09T00:08Z",
+      "by": "b.maestro gen 13 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen11/",
+      "licence": "licences/cl-2.licence-to-operate/gen11/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro 7a86ca3",
+      "state_file": "licences/cl-2.licence-to-operate/gen11/state-2026-12-09T0008Z.json"
+    },
+    {
+      "agent": "maestro.b@account-b.dinis",
+      "generation": 14,
+      "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+      "state": "issued",
+      "state_at": "2026-12-08T23:05Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/b.maestro/gen14/",
+      "licence": "licences/b.maestro/gen14/licence.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 12,
+      "session": "https://claude.ai/code/session_01Kw9UwCPHun3eUTBTwSV5bD",
+      "state": "expired",
+      "state_at": "2026-12-09T09:19Z",
+      "by": "b.maestro gen 14 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen12/",
+      "licence": "licences/cl-2.licence-to-operate/gen12/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro 9a741aa",
+      "state_file": "licences/cl-2.licence-to-operate/gen12/state-2026-12-09T0919Z.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 13,
+      "session": "https://claude.ai/code/session_01Kw9UwEcxzQMFsi5gvHNToc",
+      "state": "expired",
+      "state_at": "2026-12-09T14:31Z",
+      "by": "b.maestro gen 14 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen13/",
+      "licence": "licences/cl-2.licence-to-operate/gen13/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro 34c7205",
+      "state_file": "licences/cl-2.licence-to-operate/gen13/state-2026-12-09T1431Z.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 14,
+      "session": "https://claude.ai/code/session_01Kw9UwDhjCicGvuPrtJZrSv",
+      "state": "expired",
+      "state_at": "2026-12-09T15:07Z",
+      "by": "b.maestro gen 14 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen14/",
+      "licence": "licences/cl-2.licence-to-operate/gen14/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro 28a06f2",
+      "state_file": "licences/cl-2.licence-to-operate/gen14/state-2026-12-09T1507Z.json"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 15,
+      "session": "https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao",
+      "state": "issued",
+      "state_at": "2026-12-09T15:09Z",
+      "by": "b.maestro gen 14 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen15/",
+      "licence": "licences/cl-2.licence-to-operate/gen15/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro deec963"
+    },
+    {
+      "agent": "cl-2.licence-to-operate@dinis",
+      "generation": 16,
+      "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
+      "state": "issued",
+      "state_at": "2026-12-09T15:41Z",
+      "by": "b.maestro gen 14 (bootstrap rule: the issuer does not license itself)",
+      "folder": "licences/cl-2.licence-to-operate/gen16/",
+      "licence": "licences/cl-2.licence-to-operate/gen16/licence.json",
+      "source": "SovereignWebsite/Site__Agent__Maestro fae0ad6",
+      "standing_condition": "R1 (Dinis's lane yes in this session) open: no other licence issued while R1 is open"
     }
   ],
   "standing_notes": [
@@ -97,7 +392,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "26801c2",
+    "commit": "e7aff3a",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json"
   }
 }

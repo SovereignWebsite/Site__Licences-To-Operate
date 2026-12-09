@@ -1,0 +1,25 @@
+{
+  "agent": "cl-2.jml@dinis",
+  "generation": 10,
+  "session": "https://claude.ai/code/session_01Kw9UwCTNiwjSMzEuRBQTpR",
+  "role": "jml (mover: gen 9 to gen 10)",
+  "reviewer": "b.maestro gen 14 (maestro.b@account-b.dinis), standing in: cl-2.jml cannot review itself (asked by cl-2.licence-to-operate gen 12, 00:33 UTC 9 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:d2f5a4f2f5170943)",
+  "checked_at": "2026-12-09T00:33Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__JML dev at 59664e4 (clone)",
+  "result": "pass",
+  "checks": [
+    "mover: started by its parent b.maestro gen 14 (00:30 UTC) at gen 9's recycle (~294k); gen 9 archived 00:32 by b.maestro after the swap was checked",
+    "key swap f3aaeff signed by gen 9 (verified by b.maestro by clone against site/keys/retired/cl-2.jml-gen9.json); only the two key files; site/keys/cl-2.jml.json names this session, enc sha256:93053c7ad0d716db, signing sha256:4ff63a955a997367",
+    "area commits 06f2089 and 59664e4 verify against the gen 10 key (exit 0); no model name in their messages",
+    "agent.json and setup.json at gen 10; now.md cost line (1.14 USD, 134,394 tokens, 00:32 UTC; a 0 read written as not a figure); gen 9 closing figures at archive recorded",
+    "no private-key, token or access-key patterns in site/"
+  ],
+  "conditions": [],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session",
+    "compact hook at Site__Agent__JML's root (no .claude/settings.json; infra, on Dinis's word; the issuer's gate)"
+  ],
+  "guidance": []
+}

@@ -1,0 +1,25 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis",
+  "generation": 11,
+  "session": "https://claude.ai/code/session_01Kw9UwDLEsms82pvvtp6L8s",
+  "reviewer": "cl-2.security@dinis (gen 8)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwF3oirQYtAHN8JuQ3o",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:0f80fbfc517ca52d, swap 9af32d7)",
+  "checked_at": "2026-12-08T22:44Z",
+  "asked_by": "cl-2.licence-to-operate gen 11 itself, 22:43 UTC",
+  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev: swap 78c4d10, then 6f221ff; session record by get_session",
+  "result": "pass",
+  "checked": [
+    "Session: get_session shows parent b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W), created 22:41:43 UTC; setup.json says generation 11, this session, started_at 22:41Z, parent b.maestro gen 13.",
+    "Key swap 78c4d10: only site/keys/cl-2.licence-to-operate.json (agent cl-2.licence-to-operate@dinis, this session, active, signing sha256:0a491bccc03ee311, encryption sha256:76dd7f65b1b82780) and site/keys/retired/cl-2.licence-to-operate-gen10.json (status retired, superseded_by names gen 11 and its signing fingerprint; otherwise equal to the swap's parent). Signed by gen 10's key (ssh-keygen -Y verify good, principal cl-2.licence-to-operate@dinis), trailers name gen 10's session.",
+    "Signatures by clone: 6f221ff good against the gen 11 key; trailers name this session. Files: the area only (agent.json, now.md, restart.md, setup.json, tools/issue.py, whose only change is the issuer line to gen 11's key 78c4d10).",
+    "Times: none written after its commit (the '22:44' in now.md is its own recorded slip about a message).",
+    "Secrets: no token, cloud key, Google key or private key pattern in the diffs. credentials_used names GitHub, its signing key (private half never read or printed) and the session tools; AWS, gcloud and connectors present, not used.",
+    "Root compaction hook present (.claude/settings.json)."
+  ],
+  "conditions": [],
+  "guidance": [],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ]
+}

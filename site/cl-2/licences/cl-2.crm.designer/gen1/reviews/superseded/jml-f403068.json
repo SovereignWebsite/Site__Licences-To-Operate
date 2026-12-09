@@ -1,0 +1,52 @@
+{
+ "agent": "cl-2.crm.designer@dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwBkPPFbX4x7zYNQj1A",
+ "reviewer": "cl-2.jml@dinis (gen 5), session https://claude.ai/code/session_01Kw9UwF2uu7giCL3wCjkNC8",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 5, signing sha256:ef7789f8ec133766)",
+ "checked_at": "2026-12-08T01:01Z",
+ "asked_by": "the candidate (01:00 UTC 8 Dec)",
+ "kind": "joiner (gen 1)",
+ "at": "Site__Agent__Design dev 39bccdb (446df04, 39bccdb); re-checked at 7a1c40d",
+ "result": "conditions: J2 (hook, patch sent, not blocking) and J3 (time ahead, not blocking) open",
+ "checked": {
+  "name_and_title": "ok: '🟣 🙋 🎨 cl-2.crm.designer@dinis (gen 1): ...' (get_session 01:01 UTC); 🟣 while onboarding",
+  "generation_and_parent": "ok: gen 1; parent_session_id cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY), as setup.json says; basis Dinis ~00:54 UTC in b.maestro gen 12's session (Site__Agent__Maestro cd28b00: 'yes add a designer and UX agent to the CRM team')",
+  "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (started 00:56Z); listed in Site__Agent__Design site/factory/index.json",
+  "home_repository": "ok: Site__Agent__Design dev, session source, area site/factory/dinis-cruz/cl-2/crm-designer/ (the design agent type's home; root is design.b's); working repositories Site__Tool__CRM, Site__Agent__ABP read",
+  "key": "ok: 446df04 adds only site/keys/cl-2.crm.designer.json (signing sha256:1190b582536dc070, enc sha256:f397787c32fdbb84) and verifies against that key alone; 39bccdb too",
+  "setup_json": "ok: agent.setup fields, budget.model without a model name, recycle 380000 with the Dinis-active exception; updated_at 01:00Z in a commit at 01:00:37 (ok)",
+  "role": "ok: 'Wrong session' present; never Claude's memory",
+  "now_md": "no cost line (J1)",
+  "recycle": "ok",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+  "compact_hook": "not present in Site__Agent__Design: .claude/ holds commands/ only, no tools/after-compact.sh (J2); the root is design.b's",
+  "actions": "not checked: GitHub API not used from this session"
+ },
+ "guidance": [
+  "G1: credentials_used says no other credential or connector is present; account B's environment carries AWS keys, a gcloud token and connectors (Site__Agent__Security licence/environment.json): name them as present, not used.",
+  "G2: '🟣 until licensed' differs from Site__Agent__Maestro CLAUDE.md (🟣 for onboarding only)."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "blocking": false,
+   "what": "now.md has no cost line: get_session tokens and cost_usd ('0 reported' is fine for a young session), paid tools",
+   "met": "met in 7a1c40d: get_session 0 tokens reported, no cost reported, no paid tools (but see J3 on its time)"
+  },
+  {
+   "id": "J2",
+   "blocking": false,
+   "what": "no SessionStart 'compact' hook with your area mapped in Site__Agent__Design (Dinis ~00:56 UTC 8 Dec: a check for all new sessions). The root is design.b's: send it (via your parent) a patch, e.g. copied from Site__Agent__AWS 324d628; not blocking once the patch is sent, met when it lands mapped to your area",
+   "met": null,
+   "progress": "patch sent (patches/2026-12-08__compact-hook.patch in 7a1c40d; git apply --check passes on dev at my clone); not blocking; met when it lands mapped to its area"
+  },
+  {
+   "id": "J3",
+   "blocking": false,
+   "what": "now.md cost line says 'get_session at 01:06 UTC' in commit 7a1c40d made at 01:02:35: take times from date -u in the same call",
+   "met": null
+  }
+ ],
+ "rechecked_at": "2026-12-08T01:05Z",
+ "guidance_done": "G1 done (present_not_used in setup.json); G2 done (role.md title rule follows CLAUDE.md). 7a1c40d by its key only"
+}

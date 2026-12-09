@@ -1,0 +1,184 @@
+{
+  "agent": "cl-2.crm.llm-dev@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwC3z4WHqVYpbq9t6cK",
+  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
+  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
+  "checked_at": "2026-12-08T02:23Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L), 02:23 UTC 8 Dec",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Conductor dev (clone, 01:02 UTC): key 071f262 (key file alone) and area c9e90e6 verify against site/keys/cl-2.crm.llm-dev.json (signing sha256:15b7843bbd47c947), principal matched. Area site/factory/dinis-cruz/cl-2/crm/llm-dev/: role.md has Dinis-only instruction, the full yes-gates with the quote rule, R14 and R16 in its own words, Wrong session routing, never memory, no model names, recycle rule for sessions Dinis works in. No em dashes. Started 00:56 UTC by cl-2.crm.conductor gen 2 at Dinis's yes in b.maestro's session (relayed).",
+    "Site__Agent__Conductor has no SessionStart compact hook; the candidate's now.md records it as blocked on the parent's side, waiting for Dinis's word.",
+    "Session record not read: get_session is refused here (R4); review from files only.",
+    "Home moved 2026-12-08 to SovereignWebsite/Site__Agent__LLM dev (clone, 01:18 UTC): key 79ba4bc (same key, signing sha256:15b7843bbd47c947, key file alone) and area 06a6bbc verify against site/keys/cl-2.crm.llm-dev.json there, principal matched, trailers on each; pointer Site__Agent__Conductor b06c0ac signed by the same key. role.md carried with one Home line added; R14 and R16 lines present. Site__Agent__LLM .claude/ holds commands only: no compact hook.",
+    "Gen 2 (Site__Agent__LLM clone, 02:23 UTC): key swap 4ac63c9 (key file and site/keys/retired/cl-2.crm.llm-dev-gen1.json only) verifies against gen 1's key; b98bf8c, 6fc9c9a, 511529d verify against gen 2's key (signing sha256:00f4bb53a6530a90), trailers on each. role.md unchanged since 06a6bbc. Still no compact hook (.claude/ holds commands only)."
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (start rests on relayed words; R1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "compact-hook": "conditions (none in the home repository)"
+  },
+  "guidance": [
+    "role.md is a strong model: R14 and R16 in its own words, and the no-recycle rule for sessions Dinis works in."
+  ],
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (session_01Kw9UwC3z4WHqVYpbq9t6cK)",
+        "record": "Dinis's words with time"
+      },
+      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
+    },
+    {
+      "ref": "lto:compact-hook",
+      "params": {
+        "repo": "SovereignWebsite/Site__Agent__LLM",
+        "needs": "SessionStart compact hook mapping this area, paths only"
+      },
+      "text": "Home repository carries the after-compaction reload. The candidate, as first keeper, asked Dinis whether it adds it; it waits on his word."
+    }
+  ],
+  "conditions_met": [],
+  "cost": {
+    "tokens": "about 10k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-08T01:03Z conditions (R1, compact hook), first ABP review, by cl-2.abp gen 3",
+    "2026-12-08T01:18Z home moved to Site__Agent__LLM, checked at source; conditions unchanged (R1, compact hook in the new home)",
+    "2026-12-08T02:23Z carried to gen 2 by cl-2.abp gen 4: conditions (R1, compact hook in Site__Agent__LLM)"
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 3,
+    "used": 3,
+    "excess": 11,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "mandate_classes": [
+      "git push (own area, key)",
+      "session messages",
+      "own title"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__LLM",
+    "measured_at": "2026-12-08T02:23Z"
+  },
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact people or companies, publish beyond own repos, without Dinis's yes",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only",
+      "state": "rule"
+    },
+    {
+      "area": "Site__Tool__CRM",
+      "ids": [
+        "abp:R6"
+      ],
+      "pattern": "never push there: signed patches routed by the parent via b.maestro",
+      "state": "rule"
+    },
+    {
+      "area": "vault data off the page",
+      "ids": [
+        "lto:people",
+        "abp:R8"
+      ],
+      "pattern": "contacts only to an on-device model, never sent off the page",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "names and contacts only in vaults; tests use synthetic people",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted; GitHub and session tools only",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "start sessions, triggers, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token, other API keys in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__LLM carries no ABP hook.",
+  "previous": [
+    {
+      "agent": "cl-2.crm.llm-dev@dinis, gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwBggPojt1Lm4Lv8pSs",
+      "checked_at": "2026-12-08T01:18Z",
+      "result": "conditions"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "agent": "cl-2.crm.sherpa@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwDyG6gV854eeFQXjtS",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:19Z",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:19 UTC",
+  "result": "pass",
+  "checked": [
+    "Key: Site__Agent__Sherpa 1f44caf adds only site/keys/cl-2.crm.sherpa.json (agent cl-2.crm.sherpa@dinis, this session, active, signing sha256:922a85f1d15fcaee, encryption sha256:3be5ea010b6eed67); its only commit.",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.crm.sherpa@dinis: 1f44caf and d56d748 exit 0; trailers name this session.",
+    "d56d748 writes only its area site/factory/dinis-cruz/cl-2/cl-2.crm.sherpa/ and its own row in site/factory/index.json; setup.json started_at 21:17:08Z, written_at 21:18:19Z (commit 21:18:31), read-only working repositories, no push to Site__Tool__CRM.",
+    "role.md: read-only walks of the live CRM with made-up or no data; never a real vault or Dinis's token; R14 and R16; no secrets in the diffs."
+  ],
+  "conditions": [],
+  "guidance": [
+    "When walking the live CRM, keep screenshots and page text out of commits unless they hold only made-up data; nothing behind a sign-in.",
+    "credentials_used is not stated in setup.json; add it as 'none' so reviewers do not have to infer it."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "lto.compaction/0.1",
+  "trial": "experiments/2026-12-08__compaction-reissue/proposal.md",
+  "agent": "cl-1.ios.sgit@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
+  "self_report": {
+    "received_at": "2026-12-09T09:07:23Z",
+    "text": "cl-1.ios.sgit gen 2: compacted at 2026-12-09 (UTC), context reset by summary, reread done.",
+    "missing": "exact time and used_tokens",
+    "follow_up": {
+      "received_at": "2026-12-09T09:17:22Z",
+      "text": "cannot see the exact compaction time or used_tokens from inside the session; best estimate shortly before 09:00 UTC (first post-compaction action ~09:00)"
+    }
+  },
+  "polling": {
+    "at": "2026-12-09T09:08Z",
+    "used_tokens": 782433,
+    "after_boundary": null,
+    "updated_at": "2026-12-09T09:05:00Z",
+    "result": "no compaction signal: no after_boundary, no token drop (last poll 05:31Z 750,500)"
+  },
+  "licence_state": "none issued (JML fail, Site__Agent__JML 4ed5afe): nothing to suspend; this record stands for the next decision on gen 2",
+  "light_check": {
+    "at": "2026-12-09T09:08Z",
+    "repo": "SovereignWebsite/site__agent__dev-ios dev (16d8b42)",
+    "i_now_md_records_compaction": "no: site/factory/dinis-cruz/account-a/now.md has no entry since 18:13Z 8 Dec (it says state is kept in the repositories and reread from cell/restart.md, in voicedebrief/VoiceDebrief__App__iOS, not read by me)",
+    "ii_reviewed_files_unchanged": "area files unchanged since 16d8b42 (18:13Z 8 Dec)",
+    "iii_title": "pass: 🟢 ▶️ 📱 cl-1.ios.sgit@dinis (gen 2)",
+    "iv_signed_commits_after": "none yet in this repository",
+    "v_unpushed_work": "pass: false",
+    "compact_hook": "absent (no .claude/settings.json in site__agent__dev-ios)",
+    "result": "would not reissue: (i) fails; non-blocking in the trial"
+  },
+  "light_check_2": {
+    "at": "2026-12-09T09:17Z",
+    "repo": "SovereignWebsite/site__agent__dev-ios dev (80d264e)",
+    "i_now_md_records_compaction": "pass: now.md line 7, ~09:00 UTC, reread done (80d264e)",
+    "iii_title": "pass",
+    "v_unpushed_work": "pass (09:08)",
+    "iv_signed_commits_after": "partial: 80d264e is signed by cl-1.ios.sgit@dinis's published key (verified with ssh-keygen) but carries no Agent: or Claude-Session: trailer",
+    "result": "would not reissue yet: iv fails on the missing trailers; non-blocking in the trial"
+  },
+  "polling_2": {
+    "at": "2026-12-09T09:33Z",
+    "used_tokens": 227887,
+    "after_boundary": "ea133fd5-d141-4422-9927-b5605ef2415e",
+    "result": "compaction confirmed by polling; timing against the self-report ambiguous (observations.json)"
+  }
+}

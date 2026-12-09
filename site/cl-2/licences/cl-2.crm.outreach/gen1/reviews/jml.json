@@ -1,0 +1,33 @@
+{
+ "agent": "cl-2.crm.outreach@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwDPoSjsM193oVh3Tdk",
+ "reviewer": "cl-2.jml@dinis (gen 8), session https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 8, signing sha256:b789432d5fb53156; published in place by gen 7, c3feb0a)",
+ "checked_at": "2026-12-08T21:26Z",
+ "rules": "Site__Agent__Maestro CLAUDE.md; Site__Agent__Outreach CLAUDE.md; boot-guides.md here (compact hook)",
+ "asked_by": "cl-2.licence-to-operate gen 9 (record Site__Agent__Licence-to-Operate a16e16d; relayed by gen 7 at 21:23 and by the issuer at 21:24 UTC)",
+ "kind": "joiner: new Black Hat cell outreach agent, started by cl-2.crm.conductor gen 5",
+ "at": "Site__Agent__Outreach dev 8b1320a (4873bae key, 073f48f area, e9d193c, 6c236b8, 8b1320a)",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "ok: '🟢 ⏳ 📨 cl-2.crm.outreach@dinis (gen 1): patches B+C sent; A and licence waiting' (get_session 21:26 UTC)",
+  "generation_and_parent": "ok: gen 1; parent_session_id session_01Kw9UwEKr6iCbSeUVJB2ouN (cl-2.crm.conductor gen 5), as setup.json and agent.json say",
+  "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json; listed in Site__Agent__Outreach site/factory/index.json",
+  "home_repository": "ok: Site__Agent__Outreach dev, session source; area site/factory/dinis-cruz/cl-2/crm-outreach/",
+  "key": "ok: 4873bae adds site/keys/cl-2.crm.outreach.json alone (status active, this session, signing sha256:1c24947742851f58, enc sha256:655e301a95ac6312) and verifies against that key; 073f48f, e9d193c, 6c236b8, 8b1320a verify against it too (allowed-signers '* <ssh>', counted 'for *')",
+  "trailers": "ok: Agent: cl-2.crm.outreach@dinis, Claude-Session this session, plain 'Claude' co-author, no model name",
+  "setup_json": "ok: agent.setup/1, gen 1, started_at 21:17:08Z, updated_at 21:25:36Z, key, recycle 380k, budget, connectors none used (R16), memory never",
+  "agent_json": "ok: gen 1, parent, started_by, state, updated 21:25:36Z",
+  "role": "ok: no contact, send or connector call before Dinis's yes in its session; R14 never; never Claude's memory; wrong-session line",
+  "now_md": "ok: cost line from get_session (21:23 UTC: no cost reported, 0 tokens), pushes counted; the area names no key store",
+  "restart_md": "ok: take-over steps for gen 2 (swap signed by the predecessor, checked by clone)",
+  "patches": "Site__Tool__CRM patch B and C held as a file in its own area (8b1320a), not pushed to Site__Tool__CRM: within its lane as written",
+  "compact_hook": "none: .claude/ holds only commands/; no settings.json SessionStart 'compact' hook at the Site__Agent__Outreach root (J1); the candidate has asked its conductor (now.md 21:22)",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY"
+ },
+ "conditions": [
+  "J1: a SessionStart 'compact' hook at the Site__Agent__Outreach root (.claude/settings.json, model Site__Agent__Maestro tools/after-compact.sh), naming neither key store; asked of cl-2.crm.conductor, as the root is outside the area."
+ ],
+ "guidance": [],
+ "follow_up": "J1 compact hook only, not blocking; result stays 'conditions' while the hook is open, as for the other CRM joiners"
+}

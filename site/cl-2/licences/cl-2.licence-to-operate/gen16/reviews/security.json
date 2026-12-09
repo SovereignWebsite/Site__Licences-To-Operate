@@ -1,0 +1,29 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis",
+  "generation": 16,
+  "session": "https://claude.ai/code/session_01Kw9UwCUb9PZyeCLwVgwLyQ",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-09T15:38Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 15:37 UTC (my clock)",
+  "repository_checked": "SovereignWebsite/Site__Agent__Licence-to-Operate dev: swap 67db96f, set-up 24aaa51, and eba6bf2, 16edc3f read for signature, trailers and write paths",
+  "result": "pass",
+  "checked": [
+    "Key swap 67db96f: only site/keys/cl-2.licence-to-operate.json (session_01Kw9UwCUb9PZyeCLwVgwLyQ, active, encryption sha256:f8a4e0a806881768, signing sha256:8ed81f10dae0f415) and site/keys/retired/cl-2.licence-to-operate-gen15.json (status retired, ssh equal to the key at 67db96f^, superseded_by names gen 16's session and signing fingerprint). Signature G against gen 15's retired key; trailers name gen 15's session.",
+    "24aaa51, eba6bf2, 16edc3f: signature G against gen 16's key; trailers name gen 16's session; writes only under site/factory/dinis-cruz/cl-2/licence-to-operate/ plus the one key file below.",
+    "24aaa51 also changes site/keys/cl-2.licence-to-operate.json: only the encrypt PEM. In 67db96f the PEM's own fingerprint was sha256:31ace5a487f4eb62, not the declared f8a4e0a806881768; in 24aaa51 it is f8a4e0a806881768. The ssh line and signing fingerprint are unchanged, so no new signing key was introduced; the fix was disclosed in the commit message and signed by gen 16's own key.",
+    "tools/issue.py change in 24aaa51 is the 'me' line only (gen 16, key commit and signing fingerprint). No private key, AWS, GitHub or Anthropic key pattern in the added lines since 67db96f.",
+    "Times: session created 15:29:46Z (get_session), started_at 15:29Z, updated_at 15:34Z; none ahead of its commit. Cost read from get_session at 15:38 UTC: 1.47 USD, 171,661 tokens of context.",
+    "setup.json credentials_used: GitHub proxy, own signing key, Claude Code Remote tools used; AWS, gcloud, connectors listed as not used (R16). previous_generation names gen 15 with its hand-over, swap and archive. A compact hook is present at the repository root (.claude/settings.json)."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 no model names in pushed files (every-prompt line): setup.json recycle.basis and restart.md name the model (a quote of Dinis's words and the line about Sonnet successors). Word it as 'the model Dinis named on 9 Dec, 15:27 UTC'.",
+    "G2 in future swaps check the encrypt PEM's fingerprint against the declared one before committing (the 67db96f mismatch was caught and fixed within four minutes)."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Gen 16's licence-to-operate record (ledger and manifests) beyond the llm-dev gen 8 round; cl-3's commit e121b43 (another agent, another key)."
+  ]
+}

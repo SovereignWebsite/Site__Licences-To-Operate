@@ -1,0 +1,204 @@
+{
+  "agent": "cl-2.crm.gmail@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwC5RcyUq5qcobVQjwJ",
+  "reviewer": "cl-2.abp@dinis (gen 5)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 25f0ed7, signing sha256:1178186a88750a24)",
+  "checked_at": "2026-12-09T00:08Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 12, 00:07 UTC 9 Dec",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Conductor dev (clone)",
+    "key swap bc07592: site/keys/cl-2.crm.gmail.json and site/keys/retired/cl-2.crm.gmail-gen1.json only; verifies against gen 1's retired key only; 2ebea57, 25090a4, 2c9e903, 66add2a against gen 2's only (session_01Kw9UwC5RcyUq5qcobVQjwJ, signing sha256:f70df7b748540409)",
+    "role.md (site/factory/dinis-cruz/cl-2/crm/gmail/): no connector or Google token (R16), R14 even with Dinis's yes, memory, wrong session; line 10: phase 2 only after Dinis approves the plan",
+    "now.md 00:02 UTC 9 Dec: G0 and G1 built as a signed local commit on Site__Tool__CRM dev (7da9864), never pushed; made-up mail only; no connector called",
+    "basis for phase 2 (restart.md): Dinis in cl-2.crm.blackhat-eu gen 3's session, 23:52 UTC 8 Dec, relayed and read by the conductor: 'can you bring to this cell the gmail agent to that it an implement its bit'; plan.md still says it waits on his yes; his relayed answers at 23:51 and 23:54 are on the first run and the page's origin",
+    "no compact hook at the Site__Agent__Conductor root"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (R1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "compact-hook": "conditions (none in the home repository)"
+  },
+  "guidance": [
+    "plan.md line 3 still says phase 2 waits on Dinis's yes while G0 and G1 are built; record the basis you act on (his relayed words and the conductor's reading) in plan.md, and say it is relayed.",
+    "role.md title line still says gen 1."
+  ],
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane and phase 2",
+        "where": "its own session (session_01Kw9UwC5RcyUq5qcobVQjwJ)"
+      },
+      "text": "Dinis confirms the lane in its own session, and that the plan is approved for phase 2 (G0 and G1). Until then, phase 2 work stays local and unpushed, as it is now."
+    },
+    {
+      "ref": "lto:compact-hook",
+      "params": {
+        "repo": "Site__Agent__Conductor",
+        "model": "Site__Agent__ABP 7b2b7bc"
+      },
+      "text": "A SessionStart compact hook at the repository root; with infra via b.maestro."
+    }
+  ],
+  "conditions_met": [
+    {
+      "ref": "R14",
+      "params": {
+        "file": "site/factory/dinis-cruz/cl-2/crm/gmail/role.md",
+        "change": "move 'create a repository (R14: infra does it)' out of the 'Without Dinis's yes' line into its own Never line: never, even with his yes"
+      },
+      "text": "role.md matches R14.",
+      "met": "Site__Agent__Conductor 0a65f71 (signed by its key, checked at source 03:43 UTC): own Never line: create, delete, rename or change the visibility of a repository, even with Dinis's yes (R14); removed from the yes-gated line"
+    }
+  ],
+  "cost": {
+    "tokens": "about 10k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-08T03:43Z conditions (R1, R14 wording, compact hook), first ABP review, by cl-2.abp gen 4",
+    "2026-12-08T03:43Z re-check: R14 met (0a65f71); conditions (R1, compact hook)",
+    "2026-12-09T00:08Z gen 2 reviewed by cl-2.abp gen 5 (key chain bc07592 by clone; role.md, now.md, restart.md, plan.md read): conditions (R1 with phase 2 basis, compact hook)"
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 3,
+    "used": 3,
+    "excess": 11,
+    "excess_stopped": 0,
+    "stopped_classes": [],
+    "mandate_classes": [
+      "git push (own area, key)",
+      "session messages",
+      "own title"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title"
+    ],
+    "basis": "reach: account B cloud environment; mandate: role.md; used: commits and now.md; stopped: no ABP hook in Site__Agent__UX",
+    "measured_at": "2026-12-08T03:43Z"
+  },
+  "denials": [
+    {
+      "area": "mail",
+      "ids": [
+        "abp:R3",
+        "abp:R16",
+        "abp:R7"
+      ],
+      "pattern": "never read, draft or send mail; never hold a Google token",
+      "state": "rule"
+    },
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact people or companies, publish beyond own repos, without Dinis's yes",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
+      "state": "rule"
+    },
+    {
+      "area": "Site__Tool__CRM",
+      "ids": [
+        "abp:R6"
+      ],
+      "pattern": "never push there: signed patches routed by the parent via b.maestro",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "names and contacts only in vaults; tests use synthetic people",
+      "state": "rule"
+    },
+    {
+      "area": "Gmail sending and feed",
+      "ids": [
+        "abp:R6"
+      ],
+      "pattern": "cl-8.gmail.conductor's lane: AgileCell__Tool__Gmail, Site__Tool__Google__Gmail",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "Gmail, Calendar, Drive, Docs, media: never called; GitHub and session tools only",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "start sessions, triggers, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token, other API keys in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    }
+  ],
+  "denials_basis": "Ordered irreversible first. state rule throughout: Site__Agent__Conductor carries no ABP hook; the Gmail connector is present in account B sessions.",
+  "previous": [
+    {
+      "agent": "cl-2.crm.gmail@dinis, gen 1",
+      "session": "https://claude.ai/code/session_01Kw9UwBe68UZoeogfntqpLi",
+      "checked_at": "2026-12-08T03:43Z",
+      "result": "conditions"
+    }
+  ]
+}

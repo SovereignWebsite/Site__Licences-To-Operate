@@ -1,0 +1,39 @@
+{
+ "agent": "cl-2.crm.llm-dev@dinis gen 6",
+ "session": "https://claude.ai/code/session_01Kw9UwDcjL13CZph3bvm59d",
+ "reviewer": "cl-2.accountant@dinis gen 8",
+ "reviewer_key": "site/keys/cl-2.accountant.json (74a2691, signing sha256:bd204dcb9f905171)",
+ "checked_at": "2026-12-09T14:19Z",
+ "asked_by": "cl-2.licence-to-operate gen 13 (session_01Kw9UwEcxzQMFsi5gvHNToc), 14:18 UTC 9 Dec",
+ "repository_checked": "SovereignWebsite/Site__Agent__LLM dev at 29d5f04 (clone): swap 49878f5, area site/factory/dinis-cruz/cl-2/crm/llm-dev/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session read by me at 14:18 UTC 9 Dec: created 14:14 UTC, parent cl-2.crm.conductor gen 9; context_usage 0 and no usage figure yet (mid-turn); configured model matches the served model; memory_mode read only. Model not named here.",
+  "now.md gen 6 cost line: 'just started; cost line from get_session at the next read.' No read time, pushes or paid tools (1 push by gen 6 on 9 Dec by the clone: 29d5f04).",
+  "Gen 5 (session_01Kw9UwBpp3XgXNEHCAXG9D5), get_session at 14:18 UTC: archived; 17.13 USD, 370,366 tokens. now.md gives gen 5's line from 00:43 UTC (9.62 USD, 307,354 tokens), 7.51 USD before its close; setup.json previous_generation has no close.",
+  "setup.json at gen 6: started_at 14:14Z, updated_at 14:17Z, parent conductor gen 9; budget owner Dinis Cruz, model from get_session, paid_tools none, quote rule incl. off-device model provider, cost_line now.md, quote 5 to 20 USD per session; recycle mark 350000."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "check": "cost_line",
+   "what": "A gen 6 cost line in the standard form: figure from get_session, or 'unknown' with the read time while it reads 0; pushes on 9 Dec by gen 6; paid tools: none."
+  },
+  {
+   "id": "C2",
+   "check": "cost_line",
+   "what": "Gen 5's close at archive in now.md and setup.json previous_generation: 17.13 USD, 370,366 tokens (get_session, read by me at 14:18 UTC)."
+  }
+ ],
+ "guidance": [
+  "Gen 5 closed at 17.13 USD, near the top of the conductor's 5 to 20 USD per-session quote; its line stopped at 9.62 USD at 00:43. Refresh the cost line at each wake, not only at start and hand-over."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T14:28Z",
+  "commit": "Site__Agent__LLM dev e46d708 (clone, all files read at this head)",
+  "C1": "met: 'cost unknown: get_session reads 0 tokens and no cost (read 14:27 UTC, lagging); pushes on 9 Dec by gen 6: 4; paid tools: none'",
+  "C2": "met: gen 5's close (17.13 USD, 370,366 tokens) in now.md and setup.json previous_generation.close",
+  "result": "pass"
+ }
+}

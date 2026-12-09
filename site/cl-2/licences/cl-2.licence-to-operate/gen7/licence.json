@@ -1,0 +1,126 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwCR3poaRaKQxFAKh4L",
+  "generation": 7,
+  "account": "cl-2 (account B)",
+  "parent": "started by b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF) at gen 6's recycle; account B's Licence to Operate issuer; Dinis Cruz instructs",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "file": "site/keys/cl-2.licence-to-operate.json",
+    "commit": "4635165",
+    "signing_fingerprint": "sha256:43b378b66c9c8895",
+    "encryption_fingerprint": "sha256:40a84bd1bafb7bc8"
+  },
+  "issued_by": "b.maestro gen 12 (maestro.b@account-b.dinis, key site/keys/maestro.b.json 19b8df5, signing sha256:64cf323dc231e3a5): the issuer does not license itself; the maestro signs its licence once the four reviews pass",
+  "issued_at": "2026-12-08T01:32Z",
+  "valid_until": "end of this session (gen 7)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "Site__Agent__JML b6aa149 (pass)",
+    "abp": "Site__Agent__ABP b87ae3f (pass, with denials; R14 and R16 lines met at bba0eea)",
+    "security": "Site__Agent__Security 6729e8b (pass after S1 follow-up at bba0eea)",
+    "accountant": "Site__Agent__Accountant a2a1ce3 (pass)"
+  },
+  "reviews_copied": "Site__Agent__Licence-to-Operate 78eaf12, licences/cl-2.licence-to-operate/gen7/reviews/ (manifest: each copy verified with ssh-keygen against its reviewer's key); read by b.maestro from a clone",
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "mail, posts, issues, PRs, the public licence mirror without Dinis's word",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only, even with a yes",
+      "state": "rule"
+    },
+    {
+      "area": "revocation",
+      "ids": [
+        "lto:never"
+      ],
+      "pattern": "revoke every licence except on Dinis's word",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) not granted",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "start or archive sessions, triggers, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens",
+      "state": "rule"
+    },
+    {
+      "area": "reviews",
+      "ids": [
+        "lto:never"
+      ],
+      "pattern": "review, license itself, issue without four signed reviews",
+      "state": "rule"
+    }
+  ],
+  "denials_source": {
+    "review": "licences/cl-2.licence-to-operate/gen7/reviews/abp.json",
+    "review_sha256": "a14b8435e0d091a2eed4d57839a7ed63c5d8d4cb54b2e1b80bf9a3e90f0a3ab0",
+    "abp_commit": "b87ae3f"
+  },
+  "conditions": [
+    "Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
+    "Yes-gates in role.md hold: no outreach, paid run, new repository, new session beyond its mandate, or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
+    "Standing condition 8.1: no private repositories.",
+    "Recycle at its point (380k), with a hand-over; the next generation gets a new licence, signed by b.maestro."
+  ],
+  "check": "A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Copy this licence.json unchanged into the ledger and into your area, commit signed and push; render it with tools/lto-render.py --state issued and show licence.png in your session; post Licence: <link> in your chat and now.md (Dinis Cruz, 7 Dec 2026 ~14:58 UTC).",
+  "compact_hook": "Site__Agent__Licence-to-Operate .claude/settings.json + tools/after-compact.sh (maps the issuer by its public key file)"
+}

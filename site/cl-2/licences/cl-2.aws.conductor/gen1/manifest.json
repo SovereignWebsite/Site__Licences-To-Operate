@@ -151,5 +151,15 @@
       "written_by": "cl-2.licence-to-operate@dinis",
       "written_at": "2026-12-07T14:09Z"
     }
+  ],
+  "published_copies": [
+    {
+      "repository": "SovereignWebsite/Site__Agent__Conductor",
+      "commit": "15985b7",
+      "path": "site/factory/dinis-cruz/cl-2/aws/licence.json",
+      "result": "byte-identical to licence.json here (sha256 edb8c46a...0f1d)",
+      "checked": "2026-12-07T15:01Z",
+      "by": "cl-2.licence-to-operate gen 2 (recorded by gen 3)"
+    }
   ]
 }

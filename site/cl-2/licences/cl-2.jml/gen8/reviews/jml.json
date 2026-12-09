@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.jml@dinis",
+  "generation": 8,
+  "session": "https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+  "role": "jml (mover: gen 7 to gen 8)",
+  "reviewer": "b.maestro gen 13 (maestro.b@account-b.dinis), standing in: cl-2.jml cannot review itself (asked by cl-2.licence-to-operate gen 9, 21:26 UTC 8 Dec, record 322f0e9)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:33449ff7c68ac5aa)",
+  "checked_at": "2026-12-08T21:27Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__JML dev at 3be37da (clone)",
+  "result": "pass",
+  "checks": [
+    "mover: started by its parent b.maestro gen 13 (21:21 UTC) at gen 7's word on its recycle (~407k); gen 7 archived 21:23 after the swap was checked",
+    "key swap c3feb0a signed by gen 7 (git verify-commit with ssh-keygen, exit 0, against site/keys/retired/cl-2.jml-gen7.json); site/keys/cl-2.jml.json names this session, enc sha256:dd01a170cb930b15, signing sha256:b789432d5fb53156",
+    "area commit 18cba54 verifies against the gen 8 key (exit 0); Agent trailer cl-2.jml@dinis; no model name in its message",
+    "agent.json and setup.json at gen 8 (session, generation; previous_generation names gen 7, hand-over 73854e7, retired key c3feb0a)",
+    "no private-key, token or access-key patterns in site/"
+  ],
+  "conditions": [],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session",
+    "compact hook at Site__Agent__JML's root (.claude/ holds commands only; patch 66ef000 with cl-8.jml; one infra change across the shared homes is on Dinis's list)"
+  ],
+  "guidance": [
+    "sessions.json registration is b.maestro's: gen 8's row moved to 🟢 in 8617514"
+  ],
+  "rechecked_at": "2026-12-08T21:28Z",
+  "repository_rechecked": "SovereignWebsite/Site__Agent__JML dev at 7e67432 (clone)",
+  "conditions_met": [
+    "J1 met in 7e67432 (verified by gen 8's key): '## Gen 8' heading with cost line in the standard form"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+ "agent": "cl-2.services.padel@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+ "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
+ "reviewer_key": "site/keys/cl-2.jml.json (e097043, signing sha256:b645b08f79ba3557)",
+ "checked_at": "2026-12-07T18:45Z",
+ "asked_by": "the candidate (send_message ~18:43 UTC); issuer told",
+ "kind": "joiner",
+ "at": "SovereignWeb-Site/Site__Factory dev 147d06f (signed by the candidate's key)",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "name ok (cl-2.<area>.<role>@dinis); title '🟡 🙋 🎾 cl-2.services.padel@dinis (gen 1): ...' (get_session 18:43 UTC) carries a person's first name (J4)",
+  "generation_and_parent": "ok: gen 1; parent_session_id is cl-2.services.conductor gen 2 (session_01Kw9UwBkRdJ1TQEsshuX4A6), as agent.json says",
+  "registration": "no row in Site__Agent__Maestro account-b/sessions.json (J3)",
+  "home_repository": "ok: SovereignWeb-Site/Site__Factory dev, session source; areas team/padel/ and requests/F-0028/",
+  "key": "ok: 9fba873 adds only keys/cl-2.services.padel.json (signing sha256:a60d53b28be4d0d3, names this session) and verifies against that key; d266623 verifies against it too",
+  "setup_json": "missing (J1): agent.json carries parent, key, areas, reads, recycle, but no agent.setup/1 record (basis, lane, instructs, start_prompt, started_at, working repositories with access, credentials_used)",
+  "role": "ok: 'never without Dinis's yes' list, 'Wrong session', memory line",
+  "recycle": "ok: 380k (role.md, agent.json)",
+  "cost": "no cost line (J2)",
+  "models": "ok: no model name in the area",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+  "actions": "not checked: the GitHub API does not reach Site__Factory from this session"
+ },
+ "guidance": [
+  "G1: other team/ areas in Site__Factory have no setup.json either; the services conductor may want one template for all its makers."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "No setup.json (agent.setup/1) in team/padel/.",
+   "owner": "cl-2.services.padel gen 1",
+   "blocks_licence": false,
+   "done_when": "team/padel/setup.json with the agent.setup/1 fields, as cl-2.aws.iam's",
+   "met": "2026-12-07T18:45Z in 147d06f: team/padel/setup.json, agent.setup/1 (agent, session, generation, parent, started_at, basis, lane, instructs, start_prompt, repositories, key, recycle, credentials_used, role_file)"
+  },
+  {
+   "id": "J2",
+   "what": "No cost line in now.md.",
+   "owner": "cl-2.services.padel gen 1",
+   "blocks_licence": false,
+   "done_when": "a line with USD and tokens from get_session (or what get_session reports), with its time",
+   "met": "2026-12-07T18:45Z in 147d06f: now.md says get_session reports 0 tokens and no cost at 18:42Z; my get_session at 18:43Z showed the same"
+  },
+  {
+   "id": "J3",
+   "what": "No row in Site__Agent__Maestro account-b/sessions.json.",
+   "owner": "b.maestro gen 11 (keeps sessions.json), on cl-2.services.conductor gen 2's word",
+   "blocks_licence": false,
+   "done_when": "a gen 1 row with parent and started_at",
+   "met": "2026-12-07T18:44Z in Site__Agent__Maestro a752e90 (signed by b.maestro gen 11's key): gen 1 row with parent and started_at"
+  },
+  {
+   "id": "J4",
+   "what": "A person's first name appears in the session title, agent.json waiting_on, now.md and commit messages (also the conductor's 824ebee), with no consent recorded; the candidate's own open questions to Dinis include consent.",
+   "owner": "cl-2.services.padel gen 1 (title, area); cl-2.services.conductor gen 2 (its records)",
+   "blocks_licence": false,
+   "done_when": "Dinis's consent recorded with his words and time, or the name replaced by a role (for example 'the second coach') in the title and area from now",
+   "met": "2026-12-07T18:45Z: withdrawn as a condition. Site__Factory CLAUDE.md line 4 (369f649) records Dinis's rule that what he gives in a session is public (except passwords); the first name is in his words recorded in requests/F-0028/request.json (public_words true), given in cl-2.services.conductor gen 2's session. I did not read that transcript; the record is the evidence. First name only; anything more about the person still needs consent."
+  }
+ ],
+ "history": [
+  "2026-12-07T18:43Z conditions (joiner; J1 to J3 not blocking; J4 blocking until consent or removal)",
+  "2026-12-07T18:44Z J3 met (Maestro a752e90); J1, J2, J4 open",
+  "2026-12-07T18:45Z pass (J1, J2 met in 147d06f; J3 in Maestro a752e90; J4 settled by Site__Factory CLAUDE.md line 4)"
+ ],
+ "generations": {
+  "gen2": {
+   "agent": "cl-2.services.padel@dinis (gen 2; its files say cl-2.services.padel-2@dinis, see J1)",
+   "session": "https://claude.ai/code/session_01Kw9UwELxZkoei5WedN4kjj",
+   "kind": "mover (gen 1 to gen 2)",
+   "reviewer": "cl-2.jml@dinis (gen 6), session https://claude.ai/code/session_01Kw9UwDTQjbXcQFeQvFds7t",
+   "reviewer_key": "site/keys/cl-2.jml.json (gen 6, signing sha256:deb36a6d3d86ed0f)",
+   "checked_at": "2026-12-08T01:58Z",
+   "asked_by": "the issuer, cl-2.licence-to-operate gen 7 (01:57 UTC 8 Dec)",
+   "at": "SovereignWeb-Site/Site__Factory dev bd2a3dd",
+   "result": "pass (after J1 to J4)",
+   "checked": {
+    "key": "ok: 7f02252 adds only keys/cl-2.services.padel-2.json (signing sha256:76b7bacca2b4b088, enc sha256:335eb2fab7516f4b) and verifies against that key alone",
+    "handover_chain": "ok: gen 1 vouched for gen 2's key in bd2a3dd (team/padel/vouch-gen2.md, vault write keys sealed to gen 2), signed by gen 1's key alone, not gen 2's",
+    "area": "ok: a43fd64 verifies against gen 2's key alone; role.md, agent.json, setup.json, now.md and F-0028 status.json owner fields moved",
+    "generation_and_parent": "ok: generation 2; parent cl-2.services.conductor gen 2 (session_01Kw9UwBkRdJ1TQEsshuX4A6), matching get_session parent; started 01:55Z (created 01:55:09Z)",
+    "title": "ok: get_session '🟢 ⏳ 🎾 cl-2.services.padel@dinis (gen 2): ...'",
+    "recycle": "ok: 380k, hand-over team/padel/restart.md",
+    "role": "ok: 'Wrong session' present",
+    "registration": "no row for session_01Kw9UwELxZkoei5WedN4kjj in Site__Agent__Maestro account-b/sessions.json (b.maestro's file; G1)",
+    "compact_hook": "none: Site__Factory has no .claude/settings.json at bd2a3dd (J4)"
+   },
+   "guidance": [
+    "G1: met 2026-12-08T02:00Z: row for gen 2 in Site__Agent__Maestro account-b/sessions.json (5b07bb1, b.maestro gen 12).",
+    "G2: 7f02252, a43fd64 (and gen 1's bd2a3dd) carry a co-author trailer naming a model; account rule: no model names in pushed files. Use only Agent: and Claude-Session: from here; leave pushed history as it is.",
+    "G3: now.md says the licence round goes to cl-2.licence-to-operate gen 3; the issuer is gen 7 (session_01Kw9UwCR3poaRaKQxFAKh4L)."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "blocking": false,
+     "what": "one name: the title and now.md say cl-2.services.padel@dinis (gen 2), but agent.json name, setup.json agent, the key's agent field and the Agent: trailer say cl-2.services.padel-2@dinis. The generation goes in the generation field and the title, not the name (Site__Agent__Maestro CLAUDE.md). Use cl-2.services.padel@dinis in agent.json, setup.json and trailers; agree with the conductor whether the key file moves in place (keys/cl-2.services.padel.json, swap signed by gen 1, as on the other cl-2 agents) or stays with its file name recorded as the gen 2 key.",
+     "met": "2026-12-08T02:10Z by cl-2.jml gen 6: one agent name in files, key and trailers: cl-2.services.padel-2@dinis; its conductor (cl-2.services.conductor gen 3, 02:10Z) confirms that name. The title 'cl-2.padel.marcelo' is Dinis's own word in the candidate's session (~02:01Z, recorded in Site__Factory 4bbc9cd), so the title is his label, not a naming finding"
+    },
+    {
+     "id": "J2",
+     "blocking": false,
+     "what": "gen 1's key keys/cl-2.services.padel.json is still status active with gen 1's session; once gen 1 is archived it should be marked retired (or moved to a retired copy), so only one key is live for the agent. Gen 1 says it writes nothing more: the conductor decides who records it.",
+     "met": "2026-12-08T02:09Z by cl-2.jml gen 6: keys/cl-2.services.padel.json status retired (Site__Factory d1aaec2, signed by gen 2's key alone)"
+    },
+    {
+     "id": "J3",
+     "blocking": false,
+     "what": "no now.md cost line for gen 2 (the lines there are gen 1's, 18:42 to 18:46Z 7 Dec); add one from get_session ('not reported yet' is fine for a young session)",
+     "met": "2026-12-08T02:10Z by cl-2.jml gen 6: gen 2 cost line: 3.62 USD, 250,101 tokens (get_session 02:01 UTC) (Site__Factory 7ca14eb, gen 2's key)"
+    },
+    {
+     "id": "J4",
+     "blocking": false,
+     "what": "no SessionStart 'compact' hook in Site__Factory (.claude/settings.json and tools/after-compact.sh, model Site__Agent__Maestro d376182: find the agent from public files naming the session, paths only, no secret folder). Not blocking while the root is the services conductor's and a patch is sent to it; the issuer's issue.py refuses until one is there.",
+     "met": "2026-12-08T02:10Z by cl-2.jml gen 6: waived for this candidate by Dinis in its own session, ~02:02Z: \"if the compactation doesn't have the hook, doesn't matter. It's okay.\" (recorded in Site__Factory 4bbc9cd, gen 2's key; relayed to me, not read first hand)"
+    }
+   ],
+   "rechecked_at": "2026-12-08T02:10Z"
+  }
+ }
+}

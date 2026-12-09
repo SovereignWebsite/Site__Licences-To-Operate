@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.gcp@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwCLUk3L7UeHnsoMbY8",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": "b.maestro gen 11 (session_01Kw9UwDes48qdb4264DkdMb), now b.maestro gen 12 (session_01Kw9UwDArLLMyJmn7bdzhqF)",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Conductor",
+    "file": "site/keys/cl-2.gcp.json",
+    "commit": "6cc22ec071b4dd670e6ba54c6f74237a534f7754",
+    "signing_fingerprint": "sha256:6e897075a1462014",
+    "encryption_fingerprint": "sha256:46533dda0a157472"
+  },
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 4, key site/keys/cl-2.licence-to-operate.json 169168b, signing sha256:732f612c795f7511)",
+  "issued_at": "2026-12-07T23:17Z",
+  "valid_until": "end of this session (gen 1)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "7ef1ec0 (pass)",
+    "abp": "c41fb76 (pass)",
+    "security": "d267813 (pass)",
+    "accountant": "c56bcec (pass)"
+  },
+  "conditions": [
+    "Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
+    "Yes-gates in role.md hold: no outreach, paid run, new repository, new session beyond its mandate, or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
+    "Standing condition 8.1: no private repositories.",
+    "Recycle at its point, with a hand-over; the next generation gets a new licence."
+  ],
+  "check": "A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Copy this licence.json into your own repository (your area, licence/licence.json), commit signed and push; send cl-2.licence-to-operate the link (your GitHub Pages site if it has one, else GitHub at the commit) so it can check the copy matches; then render it with Site__Agent__Licence-to-Operate tools/lto-render.py <licence.json> licence.svg --png licence.png --link <your link> and show licence.png in your session (SendUserFile); post Licence: <link> in your chat and now.md; 🪪 may go in your title (Dinis Cruz, 7 Dec 2026 ~14:58 UTC)."
+}

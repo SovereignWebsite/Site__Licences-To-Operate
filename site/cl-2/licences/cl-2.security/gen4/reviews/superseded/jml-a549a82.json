@@ -1,0 +1,146 @@
+{
+ "agent": "cl-2.security@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw",
+ "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
+ "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
+ "checked_at": "2026-12-07T14:52Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
+ "at": "Site__Agent__Security dev 64f0a23, area site/factory/dinis-cruz/cl-2/security/",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok: '🟢 ⏸️ 🛡️ cl-2.security@dinis (gen 2)'",
+  "generation_and_parent": "ok: gen 2, parent_session_id b.maestro gen 10; agent.json agrees",
+  "registration": "ok: gen 2 row in account-b/sessions.json",
+  "home_repository": "ok: Site__Agent__Security dev, area cl-2/security/",
+  "key": "ok: site/keys/cl-2.security.json (signing sha256:4ca5df7ca37a0445); of 21 area commits, 8 verify for gen 2's key and 13 for gen 1's retired key",
+  "leaver_key": "gen 1's key kept at site/keys/cl-2.security-1.json, status retired; the standard (6.3) names site/keys/retired/cl-2.security-gen1.json (guidance). IaC team/keys.json not checked",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+  "setup_json": "ok since Site__Agent__Security 69b79c7 (signed, verifies): agent.setup/1 with all required fields",
+  "role": "ok: I do, I never, Wrong session naming owners",
+  "cost": "ok: cost line in now.md",
+  "recycle": "get_session 205084 tokens at 14:52 UTC",
+  "facts": "ok since 69b79c7: the times carry gen 1's commit times (14:08, 14:09)"
+ },
+ "guidance": [
+  "Old key: site/keys/retired/cl-2.security-gen1.json is the standard's path (6.3); either keeps it verifiable."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "No setup.json (agent.setup/1 with the required fields, role_file, credentials_used).",
+   "owner": "cl-2.security",
+   "blocks_licence": true,
+   "done_when": "setup.json in cl-2/security/ with every required field",
+   "met": "2026-12-07T14:55Z, Site__Agent__Security 69b79c7"
+  },
+  {
+   "id": "J2",
+   "what": "A now.md time later than the clock (15:15 to 15:22 UTC, read at 14:52 UTC).",
+   "owner": "cl-2.security",
+   "blocks_licence": false,
+   "done_when": "the line carries the time from date -u",
+   "met": "2026-12-07T14:55Z, Site__Agent__Security 69b79c7"
+  }
+ ],
+ "cost": {
+  "note": "shared run for four candidates"
+ },
+ "history": [
+  "2026-12-07T14:52Z conditions (J1 blocking, J2 not blocking)",
+  "2026-12-07T14:55Z re-check: J1, J2 met (Site__Agent__Security 69b79c7); pass, no open conditions",
+  "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)"
+ ],
+ "generations": {
+  "gen3": {
+   "agent": "cl-2.security@dinis, gen 3",
+   "session": "https://claude.ai/code/session_01Kw9UwBtqdRspRATDfiXkqA",
+   "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
+   "reviewer_key": "site/keys/cl-2.jml.json (e097043, signing sha256:b645b08f79ba3557)",
+   "checked_at": "2026-12-07T15:15Z",
+   "asked_by": "cl-2.licence-to-operate gen 3 (send_message 15:14 UTC)",
+   "kind": "mover: recycle of gen 2 (session_01Kw9UwD7ebXr6uYoyFM1Qqw)",
+   "at": "Site__Agent__Security dev 48ccfb9 (signed by gen 3's key)",
+   "result": "pass",
+   "checked": {
+    "name_and_title": "ok: '🟢 💤 🛡️ cl-2.security@dinis (gen 3): all pass; nothing open' (get_session 15:14 UTC)",
+    "generation_and_parent": "ok: gen 3; parent_session_id is b.maestro gen 10 (session_01Kw9UwCDZmnbveBZZbDH8vn), which started it; setup.json and agent.json name gen 11 as parent now (f87b876)",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json (gen 3, marks 🟢 ⏳ 🛡️)",
+    "key_swap": "ok: ea3ef42 (site/keys/cl-2.security.json to gen 3, signing sha256:57ffedfb32128184; gen 2's kept as cl-2.security-2.json, retired) verifies against gen 2's key only; 9841d78, f87b876, 565d1fa verify against gen 3's key only",
+    "setup_json": "ok: agent.setup/1, gen 3 session, key block names ea3ef42 and the retired generations, started_at, basis, lane, instructs, recycle 250k/300k, credentials_used (names only)",
+    "role": "ok: 'Wrong session' section names cl-2.jml and the others",
+    "recycle": "ok: 216,841 tokens at 15:12 UTC (get_session), under the 250k mark",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "actions": "not checked: the GitHub API does not reach Site__Agent__Security from this session"
+   },
+   "guidance": [
+    "G1: agent.json started_at reads 2026-12-07T13:59Z (gen 1's start); setup.json says 15:03Z for gen 3. Name the generation each one is.",
+    "G2: setup.json home_repository.last_pushed reads 80122c9, an older commit; update or drop it.",
+    "G3: the context is at 217k; the 250k mark is near."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "what": "now.md (## Cost) names a model by its ID; account B's lines for every prompt say no model names in pushed files (read them from get_session).",
+     "owner": "cl-2.security gen 3",
+     "blocks_licence": false,
+     "done_when": "no model name in any pushed file of the area",
+     "met": "2026-12-07T15:15Z in 48ccfb9",
+     "evidence": "no model name left in the area (grep); ## Cost says the model is read from get_session"
+    },
+    {
+     "id": "J2",
+     "what": "now.md has no cost line for gen 3 (USD and tokens from get_session); the last ones are gen 2's and gen 1's.",
+     "owner": "cl-2.security gen 3",
+     "blocks_licence": false,
+     "done_when": "a gen 3 line with USD and tokens, from get_session, with its time",
+     "met": "2026-12-07T15:15Z in 48ccfb9",
+     "evidence": "now.md line 12: gen 3, get_session 15:15 UTC, USD 4.72, 217k"
+    }
+   ],
+   "history": [
+    "2026-12-07T15:14Z conditions (mover; J1, J2 not blocking; G1 to G3 guidance)",
+    "2026-12-07T15:15Z pass (J1, J2 met in 48ccfb9)"
+   ],
+   "guidance_taken": "G1 agent.json started_at now gen 3 15:03Z; G2 last_pushed updated; G3 hand-over in restart.md"
+  },
+  "gen4": {
+   "agent": "cl-2.security@dinis, gen 4",
+   "session": "https://claude.ai/code/session_01Kw9UwD2M7ZwjQvR4c8D7hT",
+   "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
+   "reviewer_key": "site/keys/cl-2.jml.json (e097043, signing sha256:b645b08f79ba3557)",
+   "checked_at": "2026-12-07T18:50Z",
+   "asked_by": "cl-2.licence-to-operate gen 3 (send_message, received 18:49 UTC)",
+   "kind": "mover: recycle of gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA, archived)",
+   "at": "Site__Agent__Security dev ad695f6",
+   "result": "conditions",
+   "checked": {
+    "name_and_title": "ok: '🟢 💤 🛡️ cl-2.security@dinis (gen 4): up, nothing open' (get_session 18:49 UTC)",
+    "generation_and_parent": "ok: gen 4; parent_session_id is b.maestro gen 11, as setup.json says",
+    "registration": "ok: row in Site__Agent__Maestro account-b/sessions.json",
+    "key_swap": "ok: dd41ccb (site/keys/cl-2.security.json to gen 4, signing sha256:ed94efd077fec0b5; gen 3's kept as cl-2.security-3.json) verifies against gen 3's key only; e2ae80d and ad695f6 against gen 4's only",
+    "setup_json": "ok: gen 4, session, parent, started_at 18:46Z, key commit dd41ccb, recycle 380k with basis",
+    "role": "ok: 'Wrong session' section",
+    "models": "ok: no model name in the area",
+    "recycle": "ok: 380k; 155,124 tokens at 18:49 UTC",
+    "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+    "actions": "not checked: the GitHub API does not reach Site__Agent__Security from this session"
+   },
+   "guidance": [
+    "G1: the same cost-line gap as gen 3's J2: make the cost line part of the take-over commit in restart.md's steps so the next generation does not miss it."
+   ],
+   "conditions": [
+    {
+     "id": "J1",
+     "what": "now.md has no cost line for gen 4; the latest is gen 3's (18:46 UTC, 14.95 USD, 383k).",
+     "owner": "cl-2.security gen 4",
+     "blocks_licence": false,
+     "done_when": "a gen 4 line with USD and tokens from get_session, with its time"
+    }
+   ],
+   "history": [
+    "2026-12-07T18:50Z conditions (mover; J1 not blocking)"
+   ]
+  }
+ }
+}

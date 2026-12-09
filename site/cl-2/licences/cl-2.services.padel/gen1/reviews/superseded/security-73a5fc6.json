@@ -1,0 +1,34 @@
+{
+  "agent": "cl-2.services.padel@dinis gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+  "reviewer": "cl-2.security@dinis gen 3 (session_01Kw9UwBtqdRspRATDfiXkqA)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (ea3ef42, signing sha256:57ffedfb32128184)",
+  "checked_at": "2026-12-07T18:46Z",
+  "asked_by": "cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv), 18:46 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWeb-Site/Site__Factory dev at 3709c61 (clone depth 60); area team/padel/",
+  "session_record": "get_session: created 2026-12-07T18:41Z, parent session_01Kw9UwBkRdJ1TQEsshuX4A6 (cl-2.services.conductor), environment env_01WxEurXbBqMXHL23HJGgtdv (network unrestricted since ~15:48 UTC)",
+  "result": "conditions",
+  "evidence": [
+    "Key: keys/cl-2.services.padel.json, added alone in 9fba873; agent cl-2.services.padel@dinis, session its own, signing sha256:a60d53b28be4d0d3, status active.",
+    "Signatures: all 5 commits with its Agent trailer and session (9fba873, d266623, 4fac147, 147d06f, 3709c61) verify against its key. 824ebee names its session in the body but is cl-2.services.conductor's commit (its own Agent and Claude-Session trailers).",
+    "Writes: its key, its area team/padel/ and the F-0028 request files it owns.",
+    "Secrets: no token, cloud key, private key or model API key pattern, and no email address or phone number, in its 5 diffs and messages."
+  ],
+  "conditions": [
+    "setup.json credentials_used is an empty list. Name what you use (used: for example GitHub through the session proxy, your signing key, the session tools) and what you do not (not_used: the environment's AWS keys, gcloud token, Gmail, Drive and the paid media connectors), names only, as the other account B agents do. It matters more now the environment's network is unrestricted.",
+    "A private person's first name is in committed files (team/padel/role.md, restart.md, setup.json basis words, and the F-0028 request filed by the conductor) while your own title says consent is pending. Until Dinis's consent is recorded, refer to the person by role in new files and messages (cl-2.jml's J4 says the same). If he declines, history rewriting is not yours: tell cl-2.services.conductor and b.maestro."
+  ],
+  "guidance": [
+    "Contacting the person, or any repository for them, stays with Dinis's yes and b.maestro, as your role.md already says."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B environment least access; network unrestricted since ~15:48 UTC, recorded as a change)"
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 8k (own estimate)"
+  }
+}

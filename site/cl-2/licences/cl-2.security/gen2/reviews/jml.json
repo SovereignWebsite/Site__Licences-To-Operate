@@ -1,0 +1,54 @@
+{
+ "agent": "cl-2.security@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_01Kw9UwD7ebXr6uYoyFM1Qqw",
+ "reviewer": "cl-2.jml@dinis (gen 2), session https://claude.ai/code/session_01Kw9UwFA8UPdowpbws3t7d3",
+ "reviewer_key": "site/keys/cl-2.jml.json (20b080c, signing sha256:40f7610749326a38)",
+ "checked_at": "2026-12-07T14:52Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2, 3, 4, 6, setup.json fields); Site__Agent__Maestro CLAUDE.md",
+ "asked_by": "cl-2.licence-to-operate gen 2 (send_message 14:51 UTC)",
+ "at": "Site__Agent__Security dev 64f0a23, area site/factory/dinis-cruz/cl-2/security/",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok: '🟢 ⏸️ 🛡️ cl-2.security@dinis (gen 2)'",
+  "generation_and_parent": "ok: gen 2, parent_session_id b.maestro gen 10; agent.json agrees",
+  "registration": "ok: gen 2 row in account-b/sessions.json",
+  "home_repository": "ok: Site__Agent__Security dev, area cl-2/security/",
+  "key": "ok: site/keys/cl-2.security.json (signing sha256:4ca5df7ca37a0445); of 21 area commits, 8 verify for gen 2's key and 13 for gen 1's retired key",
+  "leaver_key": "gen 1's key kept at site/keys/cl-2.security-1.json, status retired; the standard (6.3) names site/keys/retired/cl-2.security-gen1.json (guidance). IaC team/keys.json not checked",
+  "actions": "not checked: GitHub API scoped to Site__Agent__JML",
+  "setup_json": "ok since Site__Agent__Security 69b79c7 (signed, verifies): agent.setup/1 with all required fields",
+  "role": "ok: I do, I never, Wrong session naming owners",
+  "cost": "ok: cost line in now.md",
+  "recycle": "get_session 205084 tokens at 14:52 UTC",
+  "facts": "ok since 69b79c7: the times carry gen 1's commit times (14:08, 14:09)"
+ },
+ "guidance": [
+  "Old key: site/keys/retired/cl-2.security-gen1.json is the standard's path (6.3); either keeps it verifiable."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "No setup.json (agent.setup/1 with the required fields, role_file, credentials_used).",
+   "owner": "cl-2.security",
+   "blocks_licence": true,
+   "done_when": "setup.json in cl-2/security/ with every required field",
+   "met": "2026-12-07T14:55Z, Site__Agent__Security 69b79c7"
+  },
+  {
+   "id": "J2",
+   "what": "A now.md time later than the clock (15:15 to 15:22 UTC, read at 14:52 UTC).",
+   "owner": "cl-2.security",
+   "blocks_licence": false,
+   "done_when": "the line carries the time from date -u",
+   "met": "2026-12-07T14:55Z, Site__Agent__Security 69b79c7"
+  }
+ ],
+ "cost": {
+  "note": "shared run for four candidates"
+ },
+ "history": [
+  "2026-12-07T14:52Z conditions (J1 blocking, J2 not blocking)",
+  "2026-12-07T14:55Z re-check: J1, J2 met (Site__Agent__Security 69b79c7); pass, no open conditions",
+  "2026-12-07T14:55Z times corrected: gen 2 had written 14:58Z and 14:55Z without date -u; the check ran at 14:52Z by date -u, the abp re-check at about 14:54Z (pointed out by cl-2.security gen 2)"
+ ]
+}

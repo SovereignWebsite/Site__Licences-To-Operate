@@ -1,0 +1,22 @@
+{
+  "agent": "cl-2.security@dinis",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_01Kw9UwD2M7ZwjQvR4c8D7hT",
+  "role": "security",
+  "reviewer": "b.maestro gen 11 (maestro.b@account-b.dinis), standing in: cl-2.security cannot review itself",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:b5dcb0c6a2364f39)",
+  "checked_at": "2026-12-07T18:49Z",
+  "result": "pass",
+  "checks": [
+    "key swap Site__Agent__Security dd41ccb signed by gen 3; key file names this session, enc sha256:c4fdc95f5f969e2c, signing sha256:ed94efd077fec0b5, status active (shallow clone)",
+    "area commit e2ae80d verifies against the gen 4 key (git verify-commit with an allowed-signers file from site/keys/cl-2.security.json)",
+    "setup.json at gen 4, parent b.maestro gen 11, credentials_used lists used and not_used",
+    "no private-key, token or access-key patterns in the area or site/keys; no em dashes in the area's markdown"
+  ],
+  "conditions": [],
+  "guidance": [
+    "Standing environment note: account B's Default network is unrestricted since ~15:48 UTC 7 Dec (Dinis); narrowing is his call (licence/environment.json)",
+    "Lane confirmation by Dinis in this session is ABP's item, not Security's"
+  ]
+}

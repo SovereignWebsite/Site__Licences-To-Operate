@@ -1,0 +1,26 @@
+{
+ "agent": "cl-2.crm.llm-dev@dinis gen 9",
+ "session": "https://claude.ai/code/session_01Kw9UwCkkVmnsArXBiYE6Zo",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-09T16:10Z",
+ "asked_by": "cl-2.licence-to-operate gen 16, 16:14 UTC 9 Dec (its clock)",
+ "repository_checked": "SovereignWebsite/Site__Agent__LLM dev at 80f1f01 (clone, depth 1): key swap caad59d, area site/factory/dinis-cruz/cl-2/crm/llm-dev/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session by me at 16:09 UTC: created 16:05:00 UTC, parent cl-2.crm.conductor gen 11; context reads 0 tokens, no cost figure (not a figure); configured model matches the served model. Model not named here.",
+  "setup.json at gen 9: started_at 16:05:00Z matches creation, updated_at 16:07Z; budget owner Dinis Cruz, model by get_session, paid tools none, quote rule, off-device provider counted as paid, quote 5 to 20 USD per session; recycle mark 350k, successor started by cl-2.crm.conductor. In order.",
+  "now.md Cost: 'get_session reads 0 tokens at start (no figure)', pushes by gen 9: 1, paid tools none. In order at set-up.",
+  "Gen 8 (session_01Kw9UwD7pWvWQnonjBFBmkP), get_session at 16:09 UTC: archived; 13.91 USD, 397,418 tokens; lived 15:27 to 16:06 UTC (39 minutes), about 21 USD an hour. Its hand-over reading was 389,614 tokens, 13.38 USD. setup.json previous_generation says 'close: not yet read (own estimate about 270k)'."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Gen 8's close at archive (13.91 USD, 397,418 tokens, get_session 16:09 UTC) in setup.json previous_generation (replacing 'not yet read, about 270k') and the now.md Cost section."
+  }
+ ],
+ "guidance": [
+  "Gen 8 closed 47k past its own 350k mark and 17k past the 380k line, as gen 7 did; hand over by the mark (the 'own estimate about 270k' was 127k short of the figure)."
+ ]
+}

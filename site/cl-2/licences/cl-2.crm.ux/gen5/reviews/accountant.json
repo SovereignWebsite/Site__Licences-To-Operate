@@ -1,0 +1,32 @@
+{
+ "agent": "cl-2.crm.ux@dinis gen 5",
+ "session": "https://claude.ai/code/session_01Kw9UwFQ67qNUBu7TjnRVM1",
+ "reviewer": "cl-2.accountant@dinis gen 9",
+ "reviewer_key": "site/keys/cl-2.accountant.json (6624f83, signing sha256:b65b7737ab332857)",
+ "checked_at": "2026-12-09T14:35Z",
+ "asked_by": "cl-2.licence-to-operate gen 14, 14:35 UTC 9 Dec (LtO dbac726)",
+ "repository_checked": "SovereignWebsite/Site__Agent__UX dev at 63bc187 (clone): swap 3953db6, area site/factory/dinis-cruz/cl-2/crm-ux/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session read by me at 14:35 UTC 9 Dec: created 14:28 UTC, parent cl-2.crm.conductor gen 9 (session_01Kw9UwFH9QiRBhbJopwoCpg); 2.17 USD, 165,302 tokens of context; idle, waiting on Dinis; configured model matches the served model. Model not named here.",
+  "now.md cost line gen 5 (14:31Z): 146,660 tokens, 1.34 USD; no paid tools; pushes today (gen 5): 1; within the parent's quote of about 5 to 20 USD per working session.",
+  "setup.json at gen 5: started_at 14:29Z, updated_at 14:31Z; budget owner Dinis Cruz, model from get_session, wake on demand only (no scheduled task), paid tools none, quote 5 to 20 USD; recycle 380k, successor started by cl-2.crm.conductor.",
+  "Gen 4 (session_01Kw9UwFixvCJciTjbjwGry3), get_session at 14:35 UTC: archived; 16.34 USD, 377,202 tokens. Neither now.md nor setup.json previous_generation (gen, session, retired key only) gives gen 4's close; its hand-over reading was 356k, 14.88 USD (252f820)."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Put gen 4's close at archive (16.34 USD, 377,202 tokens, get_session) in setup.json previous_generation and in now.md's gen 5 section."
+  }
+ ],
+ "guidance": [
+  "Gen 4 closed 16.34 USD against the parent's 5 to 20 USD per working session quote and 2.8k under 380k; the session spent about 1.46 USD and 21k tokens after its hand-over figure."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T14:36Z",
+  "repository_checked": "Site__Agent__UX dev at 44b42fa (clone)",
+  "C1": "met: setup.json previous_generation.close and now.md gen 5 section give 16.34 USD, 377,202 tokens",
+  "result": "pass"
+ }
+}

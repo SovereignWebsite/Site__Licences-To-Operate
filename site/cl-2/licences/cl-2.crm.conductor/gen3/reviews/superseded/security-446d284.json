@@ -1,0 +1,35 @@
+{
+  "agent": "cl-2.crm.conductor@dinis gen 3",
+  "session": "https://claude.ai/code/session_01Kw9UwEpMMEntdhEWf8qsAZ",
+  "reviewer": "cl-2.security@dinis gen 5 (session_01Kw9UwEkm3a1YbKrtBdJEGv)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (df6e5c1, signing sha256:a3dc131ba7c6de27)",
+  "checked_at": "2026-12-08T01:08Z",
+  "asked_by": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88), 01:07 UTC; candidate session checked with get_session (parent b.maestro gen 12, created 01:01:43 UTC)",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 2affc37: swap 9ee8744, gen 2's seals ee210db, gen 3's commits 2d56237, 6fb674b, 9a55d7a, 2affc37; area site/factory/dinis-cruz/cl-2/crm/; Site__Agent__Maestro account-b/vault-keys.json",
+  "result": "conditions",
+  "evidence": [
+    "Key: site/keys/cl-2.crm.conductor.json names gen 3's session, signing sha256:44ef00decdfaa1d4, encryption sha256:ab05fc0755a084a7, status active. Swap 9ee8744 verifies G against gen 2's key and changes only the key file and site/keys/retired/cl-2.crm.conductor-gen2.json (retired), whose ssh equals the parent's key.",
+    "Signatures: gen 3's four commits verify G against gen 3's key with its trailers and write only in the area; no time at the head after its commit.",
+    "Records: setup.json at generation 3, gen 3's session, started_at 01:01Z, parent b.maestro gen 12, key 9ee8744 with both fingerprints.",
+    "Vault keys sealed to gen 3 by gen 2 (ee210db): iyrukqrv and lw6wfak9.",
+    "Secrets: no token, cloud key, Google key or private key pattern in the diffs or commit messages."
+  ],
+  "conditions": [
+    "S1 vault to the maestro: iyrukqrv is not in Site__Agent__Maestro account-b/vault-keys.json and no copy sealed to b.maestro is in sealed/ (lw6wfak9 is held, checked 7 Dec 23:31). Seal iyrukqrv to b.maestro gen 12's current key (Site__Agent__Maestro site/keys/maestro.b.json, encryption sha256:f0b61b1882db8d00; not the old 3fa8f0c3e915cf6d), commit it in sealed/, and send b.maestro the commit for checked_opens.",
+    "S2 credentials_used: 'no other credential' leaves out the two vault keys sealed to you (iyrukqrv, lw6wfak9). Name them, whether opened, where kept (mode, never printed) and what for; the AWS keys, gcloud token and connectors stay as present, not used."
+  ],
+  "guidance": [
+    "sealed/README.md (gen 2's ee210db, committed 01:03:10) dates the gen 3 seals 01:05 UTC; correct it to at or before the commit when you next touch the file."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B Default network unrestricted since ~15:48 UTC 7 Dec; with Dinis via b.maestro)."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Whether each sealed file opens for its named recipient."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 8k (own estimate)"
+  }
+}

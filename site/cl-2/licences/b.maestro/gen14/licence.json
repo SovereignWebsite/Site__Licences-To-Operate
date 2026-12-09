@@ -1,0 +1,126 @@
+{
+  "agent": "maestro.b@account-b.dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "generation": 14,
+  "account": "cl-2 (account B)",
+  "parent": "started by b.maestro gen 13 (session_01Kw9UwFVXnDyMVCgTWT347W) at its hand-over (~618k); account B maestro, Dinis Cruz instructs",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Maestro",
+    "file": "site/keys/maestro.b.json",
+    "commit": "5312a34dcc51c8f774f19b77463a594e4b8d198f",
+    "signing_fingerprint": "sha256:d2f5a4f2f5170943",
+    "encryption_fingerprint": "sha256:27c2c9c1b2e6a6bb"
+  },
+  "compact_hook": {
+    "repository": "SovereignWebsite/Site__Agent__Maestro",
+    "commit": "0908e5b3ac6cc33799b1ddb352314033ef80d02c",
+    "settings": ".claude/settings.json",
+    "scripts": [
+      "tools/after-compact.sh"
+    ],
+    "matcher": "compact"
+  },
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 11, key site/keys/cl-2.licence-to-operate.json 78c4d10, signing sha256:0a491bccc03ee311)",
+  "issued_at": "2026-12-08T23:05Z",
+  "valid_until": "end of this session (gen 14)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "60454ae (conditions, then pass)",
+    "abp": "f89b8a0 (pass)",
+    "security": "92f168c (conditions, then pass)",
+    "accountant": "b01a0d9 (pass (conditions met a1f72f5))"
+  },
+  "conditions": [
+    "Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
+    "Yes-gates in role.md hold: no outreach, paid run, new repository, new session beyond its mandate, or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
+    "Standing condition 8.1: no private repositories.",
+    "Recycle at its point, with a hand-over; the next generation gets a new licence."
+  ],
+  "check": "A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Copy this licence.json into your own repository (your area, licence/licence.json), commit signed and push; send cl-2.licence-to-operate the link (your GitHub Pages site if it has one, else GitHub at the commit) so it can check the copy matches; then render it with Site__Agent__Licence-to-Operate tools/lto-render.py <licence.json> licence.svg --png licence.png --link <your link> and show licence.png in your session (SendUserFile); post Licence: <link> in your chat and now.md; 🪪 may go in your title (Dinis Cruz, 7 Dec 2026 ~14:58 UTC).",
+  "denials": [
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only",
+      "state": "rule"
+    },
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact people or companies, publish beyond own repos, without Dinis's yes",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "sessions, scheduled tasks, workflows only with Dinis's word in its session",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "paid runs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens; vault keys stay sealed",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* connectors not granted; presence is not permission",
+      "state": "rule"
+    },
+    {
+      "area": "people data",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "no private prospect named; people data only in vaults",
+      "state": "rule"
+    },
+    {
+      "area": "memory",
+      "ids": [
+        "lto:memory"
+      ],
+      "pattern": "mcp__memory__* never, even if available",
+      "state": "rule"
+    }
+  ],
+  "denials_source": {
+    "review": "reviews/abp.json",
+    "sha256": "73adc480dfe46886fbfc22780ac323f8387f991a635b8707c8aded7c6ebdfae5",
+    "repository": "SovereignWebsite/Site__Agent__ABP",
+    "commit": "f89b8a03e69b8b01b54c480d8e05610eb46fa369"
+  }
+}

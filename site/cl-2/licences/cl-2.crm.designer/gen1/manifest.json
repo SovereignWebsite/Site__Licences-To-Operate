@@ -1,0 +1,170 @@
+{
+  "folder": "site/factory/dinis-cruz/cl-2/licence-to-operate/licences/cl-2.crm.designer/gen1",
+  "agent": "cl-2.crm.designer",
+  "generation": "gen1",
+  "published_by": "cl-2.licence-to-operate@dinis",
+  "files": [
+    {
+      "path": "reviews/superseded/jml-4be5f67.json",
+      "sha256": "54e727dea23d730c264390ad82de17e289a61f0488774f039494b9d8b0a4bdc0",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "4be5f6774375560f4f38b8372591abadd293e4aa",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.crm.designer/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:ef7789f8ec133766), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:03Z"
+    },
+    {
+      "path": "reviews/superseded/accountant-1605f41.json",
+      "sha256": "ada4b40346f6134cb5511a34e408954db8cad13f0ef6efc05f4c99e67a2a6a19",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "1605f411bca6b502d067e1080925ed15e3a9c254",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.crm.designer/accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:4243daa6941c7a2c), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:05Z"
+    },
+    {
+      "path": "reviews/superseded/security-2d77d50.json",
+      "sha256": "2dae5932db9bda0f1dffe883c54d78910ceee86d03bda232c245cd04ea8b46bf",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "2d77d509303e9abc88e1e52570101b8c7e193c4c",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.crm.designer/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:a3dc131ba7c6de27), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:05Z"
+    },
+    {
+      "path": "reviews/superseded/jml-4be5f67.json",
+      "sha256": "54e727dea23d730c264390ad82de17e289a61f0488774f039494b9d8b0a4bdc0",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "4be5f6774375560f4f38b8372591abadd293e4aa",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.crm.designer/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:ef7789f8ec133766), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:03Z"
+    },
+    {
+      "path": "reviews/superseded/jml-f403068.json",
+      "sha256": "5065dc3da49eae367503f7d509eb869b30a2a1a2e9f7dafbd1bed089e459a6b0",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "f4030685c8d4130d310f5ba6754ddbedeec61dea",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.crm.designer/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:ef7789f8ec133766), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:07Z"
+    },
+    {
+      "path": "reviews/superseded/abp-741087c.json",
+      "sha256": "68add6ed0e85017b18418d90b2b916d3bdb7878e243aacba4790bd61348a98ec",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "741087cc54d02e807d6a71252bf26bb1572d19b2",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.designer/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:f170802fd92ee3a6), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:09Z"
+    },
+    {
+      "path": "reviews/superseded/accountant-1605f41.json",
+      "sha256": "ada4b40346f6134cb5511a34e408954db8cad13f0ef6efc05f4c99e67a2a6a19",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "1605f411bca6b502d067e1080925ed15e3a9c254",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.crm.designer/accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:4243daa6941c7a2c), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:05Z"
+    },
+    {
+      "path": "reviews/superseded/accountant-fdc271b.json",
+      "sha256": "f9943e01d986930ba51b6a1c34c44b8b84475af453e07c41ec97f53ce161d56e",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "fdc271ba97d76c6d611d6ff7b05c5ce71e433e77",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.crm.designer/accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:c737ba0dfd34b444), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:11Z"
+    },
+    {
+      "path": "reviews/superseded/security-2d77d50.json",
+      "sha256": "2dae5932db9bda0f1dffe883c54d78910ceee86d03bda232c245cd04ea8b46bf",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "2d77d509303e9abc88e1e52570101b8c7e193c4c",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.crm.designer/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:a3dc131ba7c6de27), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:05Z"
+    },
+    {
+      "path": "reviews/superseded/security-d31cbb9.json",
+      "sha256": "3bbc0a322b2c7a3af91ea70a664861b9f350f0d848e9cea91115ac4632ef295b",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "d31cbb924d492a66c5989ee1dba2534e679e176c",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.crm.designer/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:ec32fff051090e06), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:12Z"
+    },
+    {
+      "path": "reviews/superseded/jml-f403068.json",
+      "sha256": "5065dc3da49eae367503f7d509eb869b30a2a1a2e9f7dafbd1bed089e459a6b0",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "f4030685c8d4130d310f5ba6754ddbedeec61dea",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.crm.designer/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:ef7789f8ec133766), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:07Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "c6b47cdd8795c96e1c26bafb9d15652e1344e3295c54efcbf5484c7d1cd34b87",
+      "source_repository": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "0dbf94b14f150f94178010fa2d7c9171e237b330",
+      "source_path": "site/factory/dinis-cruz/cl-2/licence/cl-2.crm.designer/jml.json",
+      "signed_by": "cl-2.jml@dinis (sha256:ef7789f8ec133766), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:16Z"
+    },
+    {
+      "path": "reviews/superseded/accountant-fdc271b.json",
+      "sha256": "f9943e01d986930ba51b6a1c34c44b8b84475af453e07c41ec97f53ce161d56e",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "fdc271ba97d76c6d611d6ff7b05c5ce71e433e77",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.crm.designer/accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:c737ba0dfd34b444), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:11Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "d7c93db1fd75bff79f17cf9f7ca70a7c7b6f6cac08f8b6817fa42af677366db5",
+      "source_repository": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "6a76e26e8d1f752d72d187286f1308ef49b0627f",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-2.crm.designer/accountant.json",
+      "signed_by": "cl-2.accountant@dinis (sha256:c737ba0dfd34b444), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:16Z"
+    },
+    {
+      "path": "reviews/superseded/abp-741087c.json",
+      "sha256": "68add6ed0e85017b18418d90b2b916d3bdb7878e243aacba4790bd61348a98ec",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "741087cc54d02e807d6a71252bf26bb1572d19b2",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.designer/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:f170802fd92ee3a6), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:09Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "c0f590cb0db6303bd66f6632ec3c7787b7d4b68596ad15e8ec560d375a61f0f2",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "70139d68e44b1215182ba52109ae301587ef0b90",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.crm.designer/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:f170802fd92ee3a6), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:17Z"
+    },
+    {
+      "path": "reviews/superseded/security-d31cbb9.json",
+      "sha256": "3bbc0a322b2c7a3af91ea70a664861b9f350f0d848e9cea91115ac4632ef295b",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "d31cbb924d492a66c5989ee1dba2534e679e176c",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.crm.designer/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:ec32fff051090e06), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:12Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "57f95ef78eda754f988c218c657a76170e1a68b7579bf1cc8a925c2b19502179",
+      "source_repository": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "b343a198306a7a7a3e86a5c0229ffe70b139cd3a",
+      "source_path": "site/factory/dinis-cruz/cl-2/security/licence/cl-2.crm.designer/security.json",
+      "signed_by": "cl-2.security@dinis (sha256:ec32fff051090e06), verified with ssh-keygen",
+      "copied_at": "2026-12-08T01:17Z"
+    }
+  ]
+}

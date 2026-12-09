@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.event-aide.blackhat-eu",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "665d42fd7667f91fe4d02e4e79cfc30b6d27f16bff0412153ca72ac4e5326e49",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "273d02b568ce7f6a21f26ccb822de22343c6c8cc",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.event-aide.blackhat-eu/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json, signing sha256:f7d2c5510ac9ba49)",
+      "copied_at": "2026-12-08T18:44Z",
+      "supersedes": "pass at 447dd3a (here 72b404f), conditions at 45fdf38 and 8735140; second re-check at Site__Agent__Event-Aide 3166f23: E4 met, E7 partly; pass stands"
+    }
+  ],
+  "updated_at": "2026-12-08T18:44Z"
+}

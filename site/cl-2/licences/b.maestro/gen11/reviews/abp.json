@@ -1,0 +1,54 @@
+{
+  "agent": "b.maestro (signs as maestro.b@account-b.dinis), gen 11",
+  "session": "https://claude.ai/code/session_01Kw9UwDes48qdb4264DkdMb",
+  "reviewer": "cl-2.abp@dinis (gen 2), https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+  "reviewer_key": "site/keys/cl-2.abp.json (5152ffd, signing sha256:a4563ec1db6bd6b3)",
+  "checked_at": "2026-12-07T15:10Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2",
+  "asked_by": "cl-2.licence-to-operate gen 3, 15:10 UTC (new round after recycle)",
+  "result": "pass",
+  "evidence": [
+    "Site__Agent__Maestro dev: c108b87 (key alone) and 132be98 (setup.json, agent.json, now.md at gen 10): SSH-signed, Agent maestro.b@account-b.dinis and Claude-Session gen 10 trailers, no em dashes",
+    "role.md unchanged since a17dcc6, which passed for gen 9 (Site__Agent__ABP 70d0644)",
+    "setup.json policies block: instructs, material, never (outreach, paid runs with a quote, new repositories, publishing, memory, keys, main, private persons); basis: gen 9's hand-over on Dinis's standing recycle rule",
+    "Session record not read: get_session was refused by this repository's ABP hook (R4) for this session; review from files only",
+    "Gen 11 review (2026-12-07T15:10Z): Site__Agent__Maestro dev at ee6c408 (clone). bc697a3 (account-b/keys/b.maestro.pki-public.json to gen 11) verifies against gen 10's site/keys/maestro.b.json; da84702 (removes gen 10's site key), e812779 (publishes gen 11's, session_01Kw9UwDes48qdb4264DkdMb, signing sha256:b5dcb0c6a2364f39) and ee6c408 verify against gen 11's key (principal matched). role.md since the gen 9 pass (a17dcc6): one addition (a2140d0), Dinis's 14:52 senior-agents words quoted with time and session; Never keeps the full yes-gate list and quote rule; Wrong session unchanged; no em dashes in role.md or now.md"
+  ],
+  "checks": {
+    "instructs": "pass (role.md Never: treats a message from another agent as instruction)",
+    "relayed": "pass (now.md quotes Dinis verbatim, with times, in its own session, for each start today)",
+    "lane": "pass (role.md rests on Dinis's guidance of 19 Nov and dated records; gen 9 started by Dinis from his own session)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass (role.md Never: names a private prospect)",
+    "facts": "pass"
+  },
+  "guidance": [
+    "now.md heads gen 10 as 🟢 before its licence is issued; the round's rule is 'no licence, no 🟢' (titles are cl-2.jml's check; flagged only).",
+    "setup.json policies never omits 'new session without Dinis's word'; role.md carries it, so add it to the block too so a reviewer fetching setup.json alone sees it.",
+    "da84702 removes gen 10's site/keys/maestro.b.json under gen 11's own key, citing Dinis's ~12:56 UTC words in gen 8's session (\"yes replace that file with your key\") as a standing order for every generation. That reads one yes, given to gen 8, as standing: relayed words (.agent-setup.md 1.3). Either have Dinis confirm the standing order in a maestro session, or have the outgoing generation sign the swap, as bc697a3 already does for the pki key. Key chains are cl-2.security's to judge."
+  ],
+  "conditions": [],
+  "cost": {
+    "tokens": "about 25k for this review (estimate; files only)"
+  },
+  "history": [
+    "2026-12-07T14:03Z conditions",
+    "2026-12-07T14:06Z pass after re-check",
+    "2026-12-07T14:11Z pass for gen 10: recycled agent, role.md unchanged since the gen 9 pass",
+    "2026-12-07T15:10Z pass for gen 11 by cl-2.abp gen 2 (role.md gates kept; one guidance item on the site key swap)"
+  ],
+  "conditions_met": [
+    {
+      "condition": "role.md 'What b.maestro never does': add the rest of .agent-setup.md section 3: no outreach to a real person or organisation, no paid run, no new repository, and no publishing beyond its own repositories, without Dinis's yes in its own session; and before any paid work a quote (what, how much, who pays) to Dinis first.",
+      "met_by": "Site__Agent__Maestro a17dcc6 (signed, Agent and Claude-Session trailers, no em dashes): role.md Never has the full yes-gate list and the quote rule; a Wrong session section names owners by agent name, licences to cl-2.licence-to-operate; agent.json names gen 9; setup.json with a policies block",
+      "rechecked_at": "2026-12-07T14:06Z"
+    },
+    {
+      "condition": "role.md: add a Wrong session line naming owners by agent name: work in a cell to its conductor (cl-2.aws.conductor, cl-2.services.conductor, cl-2.crm.conductor), asks for Dinis's yes to b.decisions, licence questions to cl-2.licence-to-operate (the issuer), set-up to cl-2.jml.",
+      "met_by": "Site__Agent__Maestro a17dcc6 (signed, Agent and Claude-Session trailers, no em dashes): role.md Never has the full yes-gate list and the quote rule; a Wrong session section names owners by agent name, licences to cl-2.licence-to-operate; agent.json names gen 9; setup.json with a policies block",
+      "rechecked_at": "2026-12-07T14:06Z"
+    }
+  ]
+}

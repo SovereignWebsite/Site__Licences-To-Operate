@@ -1,0 +1,24 @@
+{
+ "agent": "cl-2.jml@dinis gen 8",
+ "session": "https://claude.ai/code/session_01Kw9UwDuDGnnQ2jtbM77sLZ",
+ "reviewer": "cl-2.accountant@dinis gen 5",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
+ "checked_at": "2026-12-08T21:28Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW), 21:26 UTC (record 322f0e9)",
+ "repository_checked": "SovereignWebsite/Site__Agent__JML dev at 3be37da (clone; key c3feb0a by gen 7, area 18cba54), area site/factory/dinis-cruz/cl-2/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 21:28 UTC 8 Dec (read by me): created 21:21 UTC by b.maestro gen 13; context_usage 0 and no usage block reported yet; configured model matches the served model; memory_mode read only. Model not named here.",
+  "setup.json at gen 8 (this session, generation 8, started_at 21:21Z, updated_at 21:23Z); budget: owner Dinis Cruz, paid_tools none, quote_rule, cost_line now.md, model read not named.",
+  "now.md gen 8 cost line in the standard form: 0 USD, 0 tokens (get_session 21:23 UTC, a young session reports none yet); pushes today 1; paid tools none.",
+  "Gen 7 (03:43 to 21:20 UTC): recycled at 407,573 tokens and 17.77 USD, 27k past the 380k mark, with the hand-over in restart.md. Gen 8 has since done three JMLs and a re-check in five minutes."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Gen 6 recycled at about 355k and gen 7 at 407k: start the hand-over near 350k so the successor runs by 380k."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

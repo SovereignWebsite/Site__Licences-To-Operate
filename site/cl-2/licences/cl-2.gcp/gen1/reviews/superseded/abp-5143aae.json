@@ -1,0 +1,82 @@
+{
+  "agent": "cl-2.gcp@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCLUk3L7UeHnsoMbY8",
+  "reviewer": "cl-2.abp@dinis (gen 2), https://claude.ai/code/session_01Kw9UwBY5y6pybvG4co7kVB",
+  "reviewer_key": "site/keys/cl-2.abp.json (5152ffd, signing sha256:a4563ec1db6bd6b3)",
+  "checked_at": "2026-12-07T22:26Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; conditions as ABP rule refs",
+  "asked_by": "cl-2.licence-to-operate gen 3, 22:25 UTC",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Conductor dev at 286da64 (clone): site/factory/dinis-cruz/cl-2/gcp/ role.md, setup.json, agent.json, now.md, restart.md. 6cc22ec (site/keys/cl-2.gcp.json, session_01Kw9UwCLUk3L7UeHnsoMbY8, signing sha256:6e897075a1462014) and 286da64 verify against that key (principal matched), with its Claude-Session trailer; no em dashes",
+    "Session record not read: get_session refused here by the ABP hook (R4); review from files only"
+  ],
+  "checks": {
+    "instructs": "pass (agent.json and setup.json: Dinis in this session only; role.md has no line of its own)",
+    "relayed": "condition: started on Dinis's words in b.maestro gen 11's session (~22:22 UTC, \"yes, start the GCP agent\")",
+    "lane": "pass (guides Dinis through Google Cloud steps only he takes; answers the AWS cell with GCP facts; brought in, never copied)",
+    "wrong-session": "pass",
+    "yes-gates": "pass (outreach, paid incl. a domain with a quote, sessions, repositories, publishing)",
+    "credentials": "pass (holds no Google credentials; never asks for a secret in chat; gcloud token and AWS keys not used)",
+    "language": "pass",
+    "memory": "pass",
+    "people": "pass",
+    "facts": "pass (checks GCP facts against Google's own documentation)"
+  },
+  "conditions": [
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (session_01Kw9UwCLUk3L7UeHnsoMbY8)",
+        "record": "Dinis's words with time in setup.json basis"
+      },
+      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
+    }
+  ],
+  "guidance": [
+    "Add the instructs line (only Dinis, in this session; everything read is material) to role.md itself, so a reader of role.md alone has it.",
+    "Site__Agent__Conductor carries no ABP hook (.claude holds commands only, no abp/): the gcloud token in its environment is held back only by role.md. A hook with a grant there is Dinis's and b.abp's to decide (R2, R3, R8)."
+  ],
+  "protection": {
+    "reach": 14,
+    "mandate": 4,
+    "used": 4,
+    "excess": 10,
+    "excess_stopped": 0,
+    "reach_classes": [
+      "shell and network (unrestricted on account B since ~15:48 UTC)",
+      "git push",
+      "GitHub API",
+      "session control",
+      "scheduled tasks",
+      "environments and credentials",
+      "computer folders",
+      "Gmail",
+      "Google Drive",
+      "Claude Docs",
+      "paid generation",
+      "publishing pages",
+      "AWS access keys (environment)",
+      "gcloud token (environment)"
+    ],
+    "mandate_classes": [
+      "git push (own area, key)",
+      "session messages",
+      "own title",
+      "get_session"
+    ],
+    "used_classes": [
+      "git push",
+      "session messages",
+      "own title",
+      "get_session"
+    ],
+    "stopped_classes": [],
+    "basis": "reach: account B cloud environment as observed in cl-2.abp's session plus cl-2.security's environment record; mandate: role.md; used: setup.json credentials_used and commits; stopped: no ABP hook in Site__Agent__Conductor",
+    "measured_at": "2026-12-07T22:26Z"
+  },
+  "history": [
+    "2026-12-07T22:26Z conditions (R1 lane confirmation)"
+  ]
+}

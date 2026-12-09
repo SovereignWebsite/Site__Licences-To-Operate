@@ -1,0 +1,27 @@
+{
+ "agent": "cl-2.crm.blackhat-eu@dinis gen 3",
+ "session": "https://claude.ai/code/session_01Kw9UwEwafgAzUKewwkfFuv",
+ "reviewer": "cl-2.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9644c81, signing sha256:4243daa6941c7a2c)",
+ "checked_at": "2026-12-08T00:51Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at 56c7545 (clone), area site/factory/dinis-cruz/cl-2/blackhat-eu/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 00:50 UTC 8 Dec: created 00:46 UTC, 1.35 USD, 142,730 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
+  "Key swap 4194342 (gen 2's key retired); setup.json and agent.json at generation 3 and this session (56c7545).",
+  "setup.json budget unchanged from gen 2's pass: owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule (quote before any paid run, new session or outreach; Dinis's yes first), cost_line now.md. wake none (reactive). recycle mark 380,000, successor started by cl-2.crm.conductor.",
+  "now.md: newest cost line is gen 2's ('11.04 USD, 338948 tokens of context (get_session, 00:44 UTC); paid tools: none; pushes today: 14'); no gen 3 line. Gen 2 handed over at about 350k, before the mark.",
+  "Child session cl-2.crm.blackhat-eu.journalist (session_01Kw9UwEgHAz9yzNvExeV43Y) started 22:23 UTC 7 Dec at Dinis's word (22:19 UTC), with a quote of 5 to 15 USD per working session to its parent; Dinis in the candidate's session 23:59 UTC: costs covered by the account in use. One test email sent to Dinis's own address at his word (00:45 UTC)."
+ ],
+ "conditions": [
+  "now.md: a gen 3 cost line in the standard form at the next real update: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N.' Check id cost_line."
+ ],
+ "guidance": [
+  "Name the journalist child's cost in the cost line (from its get_session) while it runs under you: it is spend you started.",
+  "143k tokens four minutes in; gen 2 handed over well at 350k. Keep that."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

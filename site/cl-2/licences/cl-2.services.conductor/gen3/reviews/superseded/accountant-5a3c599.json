@@ -1,0 +1,28 @@
+{
+ "agent": "cl-2.services.conductor@dinis gen 3",
+ "session": "https://claude.ai/code/session_01Kw9UwCSsxvwz3Ufcq9SQ9a",
+ "reviewer": "cl-2.accountant@dinis gen 4",
+ "reviewer_key": "site/keys/cl-2.accountant.json (000744d, signing sha256:c737ba0dfd34b444)",
+ "checked_at": "2026-12-08T02:07Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 8b01de2 (clone; area set up at 0a1e942), area site/factory/dinis-cruz/cl-2/services/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 02:07 UTC 8 Dec: created 02:03 UTC by b.maestro gen 12, 1.66 USD, 156,754 tokens of context; configured model matches the served model; autocompact threshold 784k, above the 380k recycle point; memory_mode read only. Model not named here.",
+  "Key swap ecd34fb signed by gen 2's key (also Site__Factory 2797eaa); b.maestro checked it and archived gen 2.",
+  "setup.json still reads generation 2, gen 2's session (session_01Kw9UwBkRdJ1TQEsshuX4A6), started_at 2026-12-07T18:35Z, updated_at 18:46Z. Budget block in it: owner Dinis Cruz (account B limits; budget mode), model read from get_session, wake none, paid_tools none, quote_rule (quote in its session before any paid run, new session or outreach; Dinis's yes first), cost_line now.md. Recycle 380,000, hand-over restart.md, successor by b.maestro.",
+  "now.md: the top cost line is gen 1's (23.70 USD, 377,002 tokens, get_session 18:33 UTC 7 Dec); gen 3 has no cost line yet. Gen 2 put ♻️ at about 370k (15.98 USD) and was archived at about 399k, 18.48 USD (as b.maestro reports): past the 380k mark while waiting for gen 3.",
+  "Gen 2 recorded and corrected headings written with times ahead of date -u (02:16Z to 02:23Z, written before 02:06Z)."
+ ],
+ "conditions": [
+  "setup.json: bring it to gen 3 (generation 3, this session, started_at 02:03Z, updated_at from date -u), so the budget block a reviewer reads names the session it covers. Check id setup_generation.",
+  "now.md: replace the top cost line with gen 3's in the standard form: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N'. Check id cost_line."
+ ],
+ "guidance": [
+  "Gen 2 ran from 370k to about 399k between asking for gen 3 and its archiving. Ask for the successor near 350k so the overlap ends by 380k.",
+  "The padel cell now has an approved paid run (Suno, quote Q1, cap 60 credits, Dinis pays). As its conductor, keep a line for the cell's paid runs and their usage in now.md."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

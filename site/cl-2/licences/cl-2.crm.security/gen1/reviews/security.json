@@ -1,0 +1,22 @@
+{
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:21Z",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:20 UTC (record 404504d)",
+  "agent": "cl-2.crm.security@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwC37yC9vThbVF31qzq",
+  "result": "pass",
+  "independence": "A separate agent in this repository (area site/factory/dinis-cruz/cl-2/crm-security/); I share no area, key or work with it and it does not review me. No conflict for this review.",
+  "checked": [
+    "Key: Site__Agent__Security ab5958f adds only site/keys/cl-2.crm.security.json (agent cl-2.crm.security@dinis, this session, active, signing sha256:d61e83b560d0e65d, encryption sha256:2c60f4af361b55eb); its only commit.",
+    "Signatures, ssh-keygen -Y verify, principal cl-2.crm.security@dinis: ab5958f and 90f07a5 exit 0.",
+    "90f07a5 writes only its area and its own row in site/factory/index.json; setup.json parent cl-2.crm.conductor gen 5, started_at 21:17Z, credentials_used stated; times not after the commit (21:18:42).",
+    "role.md: read-only reviews, never real vaults or tokens, never quotes a secret-shaped string, R14 and R16, never reviews its own team's licences."
+  ],
+  "conditions": [],
+  "guidance": [
+    "tools/after-compact.sh maps only cl-2.security's key to an area; add your own case line (your key file to your area), as the script asks, in a commit of its own."
+  ]
+}

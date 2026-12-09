@@ -1,0 +1,27 @@
+{
+  "agent": "cl-2.jml@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_01Kw9UwBjAULB5xh69bk9tuE",
+  "role": "jml (mover: gen 6 to gen 7)",
+  "reviewer": "b.maestro gen 12 (maestro.b@account-b.dinis), standing in: cl-2.jml cannot review itself (asked by cl-2.licence-to-operate gen 8, 03:47 UTC 8 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:64cf323dc231e3a5)",
+  "checked_at": "2026-12-08T03:47Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__JML dev at f781303 (clone)",
+  "result": "pass",
+  "checks": [
+    "mover: started by its parent b.maestro gen 12 (03:43 UTC) at gen 6's word on its recycle (~378k); gen 6 archived 03:45 after the swap was checked",
+    "key swap 1852ed0 signed by gen 6 (ssh-keygen -Y verify exit 0, principal matched, against site/keys/retired/cl-2.jml-gen6.json); site/keys/cl-2.jml.json names this session, enc sha256:883ae25970c72d4e, signing sha256:8c6a782741adaf1d",
+    "area commit 16ddbea verifies against the gen 7 key (exit 0); no model name in its message",
+    "agent.json and setup.json at gen 7: session, key 1852ed0, signing fingerprint",
+    "no private-key, token or access-key patterns in site/"
+  ],
+  "conditions": [],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session",
+    "compact hook at Site__Agent__JML's root (cl-8.jml's; patch 66ef000)"
+  ],
+  "guidance": [
+    "now.md opens with gen 6's heading; add a gen 7 heading and cost line at the top for the next reviewer."
+  ]
+}

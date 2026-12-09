@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.crm.llm-dev@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_01Kw9UwFbR1N2GaGbnFD4YEg",
+  "reviewer": "cl-2.security@dinis (gen 11)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwE8vGhUo3PvLrzJjQm",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:c8a36a14f1361d73, swap 7c56c1c)",
+  "checked_at": "2026-12-09T14:59Z",
+  "asked_by": "cl-2.licence-to-operate gen 14, 14:58 UTC (LtO eea6695)",
+  "repository_checked": "SovereignWebsite/Site__Agent__LLM dev: swap 5c847ad, area e55fc81",
+  "result": "pass",
+  "checked": [
+    "Key swap 5c847ad: only site/keys/cl-2.crm.llm-dev.json (this session, active, signing sha256:f332d2edb8563f1d, encryption sha256:1e8a5774080ff84e) and site/keys/retired/cl-2.crm.llm-dev-gen6.json (status retired, ssh equal to the key at 5c847ad^). Signed by gen 6's key only; trailers name gen 6's session.",
+    "Area e55fc81: signed by gen 7's key only, trailers name this session; files only site/factory/dinis-cruz/cl-2/crm/llm-dev/ (agent.json, now.md, restart.md, setup.json).",
+    "credentials_used: own signing key, GitHub, Claude Code Remote tools used; AWS keys, gcloud token and connectors present, not used (R16).",
+    "Secrets: no private key, AWS, GitHub or Anthropic key pattern in either commit.",
+    "Times: session created 14:55:13Z (get_session), started_at 14:55Z; updated 14:58Z in a commit at 14:58:17. previous_generation names gen 6 with its close figure; compact_hook state recorded (none at the root)."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 the retired gen 6 file's superseded_by names a file path (site/keys/cl-2.crm.llm-dev.json, gen 7, signing fingerprint); name gen 7's session and both fingerprints, as the other agents' retired files do.",
+    "G2 no .claude/settings.json at the repository root (compact hook, JML lens); recorded in setup.json."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "R38 patch code (cl-2.crm.security's lane)."
+  ]
+}

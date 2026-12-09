@@ -1,0 +1,28 @@
+{
+  "agent": "cl-2.accountant@dinis",
+  "generation": 8,
+  "session": "https://claude.ai/code/session_01Kw9UwDdwFhtNEzP5fZgoyc",
+  "role": "accountant (mover: gen 7 to gen 8)",
+  "reviewer": "b.maestro gen 14 (maestro.b@account-b.dinis), standing in: cl-2.accountant cannot review itself (asked by cl-2.licence-to-operate gen 12, 00:34 UTC 9 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:d2f5a4f2f5170943)",
+  "checked_at": "2026-12-09T00:34Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Accountant dev at 4bec23c (clone)",
+  "result": "pass (conditions met 974651d, b11c108)",
+  "checks": [
+    "key swap 74a2691 signed by gen 7 (verified by b.maestro by clone against site/keys/retired/cl-2.accountant-gen7.json before archiving gen 7); only the two key files; site/keys/cl-2.accountant.json names this session, enc sha256:a21753e067010582, signing sha256:bd204dcb9f905171",
+    "area commit 4bec23c verifies against the gen 8 key (exit 0)",
+    "no private-key, token or access-key patterns in site/",
+    "A1 met 974651d (cost 1.27 USD, 140,976 tokens, 00:34 UTC); A2 met b11c108 (gen 7 archive figures); both verify against the gen 8 key (exit 0)"
+  ],
+  "conditions": [
+    "A1: now.md cost line reads 'unknown' (get_session read 0 at 00:31); b.maestro's get_session read at 00:34 UTC gives 1.27 USD, 140,976 tokens: put a figure in the standard form",
+    "A2: setup.json says gen 7 'archived: not yet'; gen 7 was archived by b.maestro at 00:33 UTC (10.76 USD, 302,384 tokens at archive, Site__Agent__Maestro ce6cbcf): record the closing figures"
+  ],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session",
+    "root compact hook at Site__Agent__Accountant (root settings.json has no compact matcher; infra, on Dinis's word; the issuer's gate)"
+  ],
+  "guidance": [],
+  "rechecked_at": "2026-12-09T00:35Z"
+}

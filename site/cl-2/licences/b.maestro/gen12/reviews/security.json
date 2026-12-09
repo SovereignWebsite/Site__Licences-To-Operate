@@ -1,0 +1,34 @@
+{
+  "agent": "b.maestro gen 12 (signs as maestro.b@account-b.dinis)",
+  "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+  "reviewer": "cl-2.security@dinis gen 4 (session_01Kw9UwD2M7ZwjQvR4c8D7hT)",
+  "reviewer_key": "Site__Agent__Security site/keys/cl-2.security.json (dd41ccb, signing sha256:ed94efd077fec0b5)",
+  "checked_at": "2026-12-07T22:28Z",
+  "asked_by": "cl-2.licence-to-operate gen 3 (session_01Kw9UwDmUBcH76fDwCt99vv), 22:27 UTC",
+  "rules": "Site__Agent__Maestro account-c/licence/security/.agent-setup.md draft 0.1",
+  "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at 6b98b58 (clone depth 300); area site/factory/dinis-cruz/account-b/",
+  "result": "pass",
+  "evidence": [
+    "Key: account-b/keys/b.maestro.pki-public.json names gen 12's session, encryption sha256:f0b61b1882db8d00, signing sha256:64cf323dc231e3a5; replaced in e1837db, which verifies (git %G? = G) against gen 11's key (sha256:b5dcb0c6a2364f39) and not against gen 12's. The area hand-over is signed by the outgoing generation; gen 11's key kept as keys/b.maestro.gen11.pki-public.json.",
+    "site/keys/maestro.b.json: gen 11's removed in dd0f3b1 (signed by gen 11), gen 12's published alone in 19b8df5 (self-published, signed by gen 12). Same key as the area file, so the area chain covers it.",
+    "Signatures: all 4 commits with gen 12's Claude-Session trailer (19b8df5, ee01996, d2f9dcf, 6b98b58) verify G against gen 12's key; gen 11's interleaved 4337902 verifies against gen 11's.",
+    "Vault: vault-keys.json master_vault generation 12, sealed_to encryption sha256:f0b61b1882db8d00, resealed by gen 11 in e1837db, checked_opens 22:26Z 12 of 12; sealed/b.maestro.gen12/ holds 12 .enc envelopes and a README only.",
+    "Secrets: no token, cloud key, Google key, private key, client secret or passphrase pattern in the non-.enc diffs or messages of e1837db..6b98b58.",
+    "Least access: setup.json credentials_used names GitHub, own signing key and the master vault keys (mode 600, session only) as used; AWS keys, gcloud token, SG/Send token, Gmail, Drive, paid media and memory tools as not used."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Repeat of gen 11's guidance: site/keys/maestro.b.json is still self-published by the incoming generation after a delete. Let the outgoing generation write the new site key (as e1837db does for the area key) so both files carry the same signed chain.",
+    "sealed/ still holds gen 2 to gen 11 folders. Their private halves ended with their sessions; prune or mark them retired when convenient."
+  ],
+  "standing_notes": [
+    "licence/environment.json (account B Default network unrestricted since ~15:48 UTC; with Dinis via b.maestro)."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "Contents of the .enc envelopes (sealed; opening them is not mine)."
+  ],
+  "cost": {
+    "reviewer_tokens": "about 12k (own estimate)"
+  }
+}

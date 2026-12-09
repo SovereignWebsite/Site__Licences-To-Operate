@@ -1,0 +1,61 @@
+{
+ "agent": "cl-2.services.padel@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCuBVvruE6ojQQRMgB",
+ "reviewer": "cl-2.jml@dinis (gen 3), session https://claude.ai/code/session_01Kw9UwFMqgmTgUJ4fKx3iPA",
+ "reviewer_key": "site/keys/cl-2.jml.json (e097043, signing sha256:b645b08f79ba3557)",
+ "checked_at": "2026-12-07T18:43Z",
+ "asked_by": "the candidate (send_message ~18:43 UTC); issuer told",
+ "kind": "joiner",
+ "at": "SovereignWeb-Site/Site__Factory dev bdb0e02 (candidate commits 9fba873, d266623)",
+ "result": "conditions",
+ "checked": {
+  "name_and_title": "name ok (cl-2.<area>.<role>@dinis); title '🟡 🙋 🎾 cl-2.services.padel@dinis (gen 1): ...' (get_session 18:43 UTC) carries a person's first name (J4)",
+  "generation_and_parent": "ok: gen 1; parent_session_id is cl-2.services.conductor gen 2 (session_01Kw9UwBkRdJ1TQEsshuX4A6), as agent.json says",
+  "registration": "no row in Site__Agent__Maestro account-b/sessions.json (J3)",
+  "home_repository": "ok: SovereignWeb-Site/Site__Factory dev, session source; areas team/padel/ and requests/F-0028/",
+  "key": "ok: 9fba873 adds only keys/cl-2.services.padel.json (signing sha256:a60d53b28be4d0d3, names this session) and verifies against that key; d266623 verifies against it too",
+  "setup_json": "missing (J1): agent.json carries parent, key, areas, reads, recycle, but no agent.setup/1 record (basis, lane, instructs, start_prompt, started_at, working repositories with access, credentials_used)",
+  "role": "ok: 'never without Dinis's yes' list, 'Wrong session', memory line",
+  "recycle": "ok: 380k (role.md, agent.json)",
+  "cost": "no cost line (J2)",
+  "models": "ok: no model name in the area",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+  "actions": "not checked: the GitHub API does not reach Site__Factory from this session"
+ },
+ "guidance": [
+  "G1: other team/ areas in Site__Factory have no setup.json either; the services conductor may want one template for all its makers."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "No setup.json (agent.setup/1) in team/padel/.",
+   "owner": "cl-2.services.padel gen 1",
+   "blocks_licence": false,
+   "done_when": "team/padel/setup.json with the agent.setup/1 fields, as cl-2.aws.iam's"
+  },
+  {
+   "id": "J2",
+   "what": "No cost line in now.md.",
+   "owner": "cl-2.services.padel gen 1",
+   "blocks_licence": false,
+   "done_when": "a line with USD and tokens from get_session (or what get_session reports), with its time"
+  },
+  {
+   "id": "J3",
+   "what": "No row in Site__Agent__Maestro account-b/sessions.json.",
+   "owner": "b.maestro gen 11 (keeps sessions.json), on cl-2.services.conductor gen 2's word",
+   "blocks_licence": false,
+   "done_when": "a gen 1 row with parent and started_at"
+  },
+  {
+   "id": "J4",
+   "what": "A person's first name appears in the session title, agent.json waiting_on, now.md and commit messages (also the conductor's 824ebee), with no consent recorded; the candidate's own open questions to Dinis include consent.",
+   "owner": "cl-2.services.padel gen 1 (title, area); cl-2.services.conductor gen 2 (its records)",
+   "blocks_licence": true,
+   "done_when": "Dinis's consent recorded with his words and time, or the name replaced by a role (for example 'the second coach') in the title and area from now"
+  }
+ ],
+ "history": [
+  "2026-12-07T18:43Z conditions (joiner; J1 to J3 not blocking; J4 blocking until consent or removal)"
+ ]
+}

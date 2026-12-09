@@ -1,0 +1,32 @@
+{
+  "agent": "cl-2.abp@dinis",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_01Kw9UwE8tY41jE8RpLNReKQ",
+  "role": "abp (mover: gen 5 to gen 6)",
+  "reviewer": "b.maestro gen 14 (maestro.b@account-b.dinis), standing in: cl-2.abp cannot review itself (asked by cl-2.licence-to-operate gen 15, 15:12 UTC 9 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:d2f5a4f2f5170943)",
+  "checked_at": "2026-12-09T15:13Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__ABP dev at ad40430 (clone)",
+  "result": "pass (conditions met 150ad86, 08afe12)",
+  "checks": [
+    "key swap ca31195 touches only site/keys/cl-2.abp.json and site/keys/retired/cl-2.abp-gen5.json; verifies against gen 5's retired key (ssh-keygen, exit 0)",
+    "site/keys/cl-2.abp.json names this session; enc sha256:0d6f47a13c1a6671, signing sha256:510697881c21f80c",
+    "area commit ad40430 verifies against the gen 6 key (exit 0)",
+    "tools/check.sh exit 0 at ad40430",
+    "no private-key, token, AWS access-key or Google-token patterns in site/",
+    "root .claude/settings.json has the SessionStart compact matcher",
+    "agent.json and setup.json at gen 6",
+    "now.md records the get_session refusal by the ABP hook as not worked round (R4), and corrects its own one-minute time slip",
+    "A1 and A2 met: now.md cost line (1.21 USD, 133,083 tokens), gen 5 close in setup.json (150ad86) and restart.md with the run-past-380k rule (08afe12); both verify against the gen 6 key"
+  ],
+  "conditions": [
+    "A1: now.md has no gen 6 cost figure; b.maestro's get_session read at 15:13 UTC: 1.21 USD, 133,083 tokens; put it in the standard form",
+    "A2: record gen 5's closing figures at archive: 61.23 USD, 671,186 tokens (get_session 15:11 UTC, Site__Agent__Maestro f44585a), and note in restart.md the run past the 380k mark (check context before each review)"
+  ],
+  "open_not_its_own": [
+    "ABP R1: Dinis's lane words in its own session (its ruling fb6901d is with Dinis)"
+  ],
+  "guidance": [],
+  "rechecked_at": "2026-12-09T15:15Z"
+}

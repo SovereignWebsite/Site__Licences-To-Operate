@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.services.catalog",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "96fd8c0793de91172163747cd6b99efd38fbd4435aa806eb68a8272c0c442f62",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "c8cdb3aafeaec65a1abd3b24be983e5cfc37e830",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.services.catalog/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json, signing sha256:f7d2c5510ac9ba49)",
+      "copied_at": "2026-12-09T16:44Z",
+      "supersedes": "conditions at e611a9e (here 4459e74); re-check at Site__Agent__Catalog 31046b4: K1 to K3 met, result pass; open not blocking K4, K5, basis note"
+    }
+  ],
+  "updated_at": "2026-12-09T16:44Z"
+}

@@ -1,0 +1,31 @@
+{
+  "agent": "cl-2.crm.security@dinis",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_01Kw9UwEXqR8pLxy5BhcNY7H",
+  "role": "crm security contributor (mover: gen 4 to gen 5), child of cl-2.crm.conductor gen 11",
+  "reviewer": "b.maestro gen 14 (maestro.b@account-b.dinis), standing in: cl-2.security cannot review a candidate in its own repository (asked by cl-2.licence-to-operate gen 16, 16:12 UTC 9 Dec)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwFF68a65ZgYuy11P3x",
+  "reviewer_key": "site/keys/maestro.b.json (signing sha256:d2f5a4f2f5170943)",
+  "checked_at": "2026-12-09T16:12Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Security dev at f7dba55 (clone)",
+  "result": "pass (conditions met 7a93b99, 7b3ed2b)",
+  "checks": [
+    "key swap fef9b80 touches only site/keys/cl-2.crm.security.json and site/keys/retired/cl-2.crm.security-gen4.json; verifies against gen 4's retired key (ssh-keygen, exit 0)",
+    "site/keys/cl-2.crm.security.json names this session; signing sha256:9b820dfc483a6537, enc sha256:b981b1558831effe",
+    "area commit e4a1e38 verifies against the gen 5 key (exit 0); touches only its own area (agent.json, setup.json, now.md)",
+    "tools/check.sh exit 0 at f7dba55",
+    "root .claude/settings.json has the SessionStart compact matcher",
+    "agent.json and setup.json at gen 5",
+    "no private-key, token, AWS access-key or Google-token values in its area",
+    "S1 and S2 met: 0 read now \"unknown\" (7a93b99); cost line 2.35 USD, 160,733 and gen 4 close 9.95 USD, 321,311 in now.md and setup.json (7b3ed2b); both verify against the gen 5 key"
+  ],
+  "conditions": [
+    "S1: now.md writes '0 tokens of context' at 16:07: a 0 read is not a figure, write 'unknown'; b.maestro's get_session read at 16:12 UTC: 2.35 USD, 160,733 tokens; put it in the standard form",
+    "S2: record gen 4's closing figures at archive once cl-2.crm.conductor archives it (now.md holds 8.70 USD, 297,262 from 16:04)"
+  ],
+  "open_not_its_own": [
+    "ABP R1: Dinis's yes to its lane sentence (item 7 of the 14 shown, Maestro fc46758)"
+  ],
+  "guidance": [],
+  "rechecked_at": "2026-12-09T16:13Z"
+}

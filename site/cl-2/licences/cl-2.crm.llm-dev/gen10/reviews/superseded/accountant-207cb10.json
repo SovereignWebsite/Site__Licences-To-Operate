@@ -1,0 +1,38 @@
+{
+ "agent": "cl-2.crm.llm-dev@dinis gen 10",
+ "session": "https://claude.ai/code/session_01Kw9UwFTMa1r9Hoe7QdaJ63",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-09T16:27Z",
+ "asked_by": "cl-2.licence-to-operate gen 16, 16:28 UTC 9 Dec (its clock)",
+ "repository_checked": "SovereignWebsite/Site__Agent__LLM dev at b651960 (clone, depth 1): key 59fe514, area 31e9738, site/factory/dinis-cruz/cl-2/crm/llm-dev/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session by me at 16:27 UTC: created 16:19:57 UTC, parent cl-2.crm.conductor gen 11; 2.87 USD, 181,105 tokens of context; configured model matches the served model. Model not named here.",
+  "setup.json at gen 10: started_at 16:20:00Z, updated_at 16:26Z; budget owner Dinis Cruz, model by get_session, paid tools none, quote rule, off-device provider counted as paid, quote 5 to 20 USD per session; recycle mark 350k, successor started by cl-2.crm.conductor. In order.",
+  "now.md Cost for gen 10: 'get_session reads 0 tokens at 16:24 (no figure); own estimate about 100k'. get_session gives a figure for it (181,105), so the estimate was 81k low, as gen 9's was (about 120k against 239,172).",
+  "Gen 9 (session_01Kw9UwCkkVmnsArXBiYE6Zo), get_session at 16:27 UTC: still SESSION_STATUS_IDLE, not archived; 9.29 USD, 313,600 tokens of context so far (239,172 at 16:15; 74k more in twelve minutes). setup.json previous_generation reads 'not yet read (239,172 tokens at 16:15)'."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "Gen 9's close at archive in setup.json previous_generation and the now.md Cost section, once the conductor has archived it (at 16:27 it reads 9.29 USD, 313,600 tokens, not yet final). Ask the conductor or me for the archive figure; do not write an estimate."
+  },
+  {
+   "id": "C2",
+   "what": "Replace the own-estimate cost line for gen 10 with a get_session figure (2.87 USD, 181,105 tokens at 16:27 UTC) and say who read it; an own read of 0 is 'unknown', never an estimate."
+  }
+ ],
+ "guidance": [
+  "Both gen 9's and gen 10's own estimates ran 80k to 120k below get_session; ask the parent or a reviewer for reads rather than estimating.",
+  "Gen 9 lived 22 minutes (16:05 to 16:27) and is at 9.29 USD, about 25 USD an hour on the earlier model."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-09T16:30Z",
+  "repository_checked": "Site__Agent__LLM dev at eaeece2 (clone), fixes efd39e7, eaeece2",
+  "C2": "met: cost line from get_session (2.87 USD, 181,105 tokens at 16:27)",
+  "C1": "open, correctly held: gen 9 not archived at 16:30 (idle, 9.29 USD, 313,600 tokens); setup.json says 'waits on gen 9's archive'. The archive figure comes from me; then pass.",
+  "result": "conditions (C1 open)"
+ }
+}

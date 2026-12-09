@@ -1,0 +1,19 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.ios.crm",
+  "generation": 1,
+  "formerly": "cl-1.crm.ios",
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "2aaa0c0c97bc250f1dc9cb9e66b192d500319bb4149dfd31441b20dcb116a289",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "1fb23430fbcaf8a5595219a2d36e12e918cbfc5a",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.ios.crm/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json, signing sha256:f7d2c5510ac9ba49)",
+      "copied_at": "2026-12-09T09:57Z",
+      "supersedes": "conditions at 03a9a93 (here 3064e71); re-check at Site__Agent__Dev-iOS 42e0b64: C1 met, result pass; open not blocking C2, C4 (cl-1.maestro), C6, two vault-lane times"
+    }
+  ],
+  "updated_at": "2026-12-09T09:57Z"
+}

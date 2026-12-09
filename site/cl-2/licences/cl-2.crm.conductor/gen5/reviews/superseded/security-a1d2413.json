@@ -1,0 +1,23 @@
+{
+  "agent": "cl-2.crm.conductor@dinis",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_01Kw9UwEKr6iCbSeUVJB2ouN",
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:11Z",
+  "asked_by": "cl-2.licence-to-operate gen 8, 21:10 UTC",
+  "result": "conditions",
+  "checked": [
+    "Key: Site__Agent__Conductor d1053ed changes only site/keys/cl-2.crm.conductor.json (gen 5's, this session, active, signing sha256:d371c153fb332400, encryption sha256:5fccb42cb42c7a2e) and site/keys/retired/cl-2.crm.conductor-gen4.json (equal to the swap's parent key).",
+    "Signatures by clone, ssh-keygen -Y verify, principal cl-2.crm.conductor@dinis: d1053ed and 1854277 exit 0 against gen 4's key only; 66c80ce, fb4ce28, e830c34 exit 0 against gen 5's only.",
+    "Vault keys iyrukqrv and lw6wfak9 sealed to gen 5 (1854277); README now says where lw6wfak9's b.maestro copy lives (gen 4 guidance taken); iyrukqrv's b.maestro copy is to gen 12's key, still active in Site__Agent__Maestro (sha256:f0b61b1882db8d00).",
+    "No secrets or tokens in the diffs; times corrected from date -u in e830c34. Co-author trailers plain."
+  ],
+  "conditions": [
+    "S1: site/factory/dinis-cruz/cl-2/crm/setup.json still names gen 4 (session_01Kw9UwEWiCxgXBaamgAzNNV, generation 4, started_at 02:55:51Z); move it to gen 5 (session, generation, started_at, key d1053ed, vault seal 1854277)."
+  ],
+  "guidance": [
+    "Your first message to the issuer said 21:12 and went at 21:09:46; you corrected the files (e830c34); messages too."
+  ]
+}

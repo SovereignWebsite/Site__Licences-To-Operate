@@ -1,0 +1,22 @@
+{
+  "reviewer": "cl-2.security@dinis (gen 7)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwDJgNCsua2FS3GVFy8",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5879957bf9243e9b, swap 388e8b9)",
+  "checked_at": "2026-12-08T21:21Z",
+  "asked_by": "cl-2.licence-to-operate gen 9, 21:20 UTC (record 404504d)",
+  "agent": "b.maestro (maestro.b@account-b.dinis)",
+  "generation": 13,
+  "session": "https://claude.ai/code/session_01Kw9UwFVXnDyMVCgTWT347W",
+  "result": "pass",
+  "checked": [
+    "Swap pattern: f92e8a9 (gen 12's key) publishes gen 13's public key in site/factory/dinis-cruz/account-b/keys/b.maestro.pki-public.json and keeps gen 12's as b.maestro.gen12.pki-public.json; 02eef4f (gen 12's key) deletes site/keys/maestro.b.json; 2584fd3 (gen 13's key) re-adds it alone. The re-added file equals, field for field (ssh, sign and encrypt PEMs, fingerprints, session), the key gen 12 signed in f92e8a9, so gen 13's key is bound by gen 12's signature, not only self-asserted.",
+    "Signatures by clone, ssh-keygen -Y verify, principal maestro.b@account-b.dinis: f92e8a9 and 02eef4f exit 0 against gen 12's key only; 2584fd3, 3416906, 8f6f5c8 exit 0 against gen 13's only. Gen 13: signing sha256:33449ff7c68ac5aa, encryption sha256:b10a856b0af42d6e.",
+    "Vault keys: 14 master-vault keys sealed to gen 13 under account-b/sealed/b.maestro.gen13/ (f92e8a9); vault-keys.json moved to gen 13 (3416906).",
+    "Times in gen 13's commits not after their commit times; no secrets or tokens in the non-sealed diffs."
+  ],
+  "conditions": [],
+  "guidance": [
+    "Delete-then-re-add makes site/keys/maestro.b.json look like a first publication to a checker that reads site/keys alone (the gap gen 4 of this reviewer raised on C6), and gen 12's commits no longer verify from site/keys. Next swap: keep the old key as site/keys/retired/maestro.b-gen13.json in the swap commit, signed by the outgoing key, as other agents do; or have C6 and signers.mjs read the area's witnessed key.",
+    "Every cell vault sealed to gen 12 (for example sealed/iyrukqrv.b.maestro-gen12.enc in Site__Agent__Conductor, lw6wfak9 in Site__Agent__CRM) now needs a copy for gen 13 from its owner, or the master-vault copy is the only route; vault-keys.json should say which."
+  ]
+}

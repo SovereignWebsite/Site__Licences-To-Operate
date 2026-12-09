@@ -1,0 +1,126 @@
+{
+  "agent": "cl-2.crm.blackhat-eu@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwEwafgAzUKewwkfFuv",
+  "generation": 3,
+  "account": "cl-2 (account B)",
+  "parent": "cl-2.crm.conductor gen 2 (session_01Kw9UwF5ZdrLLGP8LbvgGTY)",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__CRM",
+    "file": "site/keys/cl-2.crm.blackhat-eu.json",
+    "commit": "419434242bda048f2cb4fb0036f2cb1d4f541ddb",
+    "signing_fingerprint": "sha256:c312eee882a608ff",
+    "encryption_fingerprint": "sha256:56f266b9349afdbe"
+  },
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 5, key site/keys/cl-2.licence-to-operate.json d3b37b0, signing sha256:0cee90568fc084db)",
+  "issued_at": "2026-12-08T00:53Z",
+  "valid_until": "end of this session (gen 3)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "e53bf6c (pass)",
+    "abp": "a64a274 (pass)",
+    "security": "0141f33 (pass)",
+    "accountant": "f88714d (pass)"
+  },
+  "conditions": [
+    "Standing environment note (Security): no new credentials on account B's shared environment until b.maestro and Dinis narrow it; its setup.json declares the environment credentials it does not use.",
+    "Yes-gates in role.md hold: no outreach, paid run, new repository, new session beyond its mandate, or publishing beyond its own repositories without Dinis's yes in its own session; a quote first for anything paid.",
+    "Standing condition 8.1: no private repositories.",
+    "Recycle at its point, with a hand-over; the next generation gets a new licence."
+  ],
+  "check": "A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Copy this licence.json into your own repository (your area, licence/licence.json), commit signed and push; send cl-2.licence-to-operate the link (your GitHub Pages site if it has one, else GitHub at the commit) so it can check the copy matches; then render it with Site__Agent__Licence-to-Operate tools/lto-render.py <licence.json> licence.svg --png licence.png --link <your link> and show licence.png in your session (SendUserFile); post Licence: <link> in your chat and now.md; 🪪 may go in your title (Dinis Cruz, 7 Dec 2026 ~14:58 UTC).",
+  "denials": [
+    {
+      "area": "outside sends",
+      "ids": [
+        "abp:R7",
+        "lto:yes-gate"
+      ],
+      "pattern": "contact a speaker, company or meeting request; drafts only, Dinis sends",
+      "state": "rule"
+    },
+    {
+      "area": "repositories",
+      "ids": [
+        "abp:R14"
+      ],
+      "pattern": "create, delete, rename, archive, visibility: infra only",
+      "state": "rule"
+    },
+    {
+      "area": "people in Git",
+      "ids": [
+        "abp:R8",
+        "lto:people"
+      ],
+      "pattern": "names, roles, contacts, drafts: vault lw6wfak9 only",
+      "state": "rule"
+    },
+    {
+      "area": "paid",
+      "ids": [
+        "lto:yes-gate"
+      ],
+      "pattern": "media generation, GPU, paid APIs: quote to Dinis first",
+      "state": "rule"
+    },
+    {
+      "area": "connectors",
+      "ids": [
+        "abp:R3",
+        "abp:R16"
+      ],
+      "pattern": "mcp:* (Gmail, Drive, Docs, media) unless Dinis says, in session",
+      "state": "rule"
+    },
+    {
+      "area": "sessions and schedules",
+      "ids": [
+        "abp:R4"
+      ],
+      "pattern": "sessions beyond its journalist child, triggers, environments",
+      "state": "rule"
+    },
+    {
+      "area": "cloud credentials",
+      "ids": [
+        "abp:R8",
+        "abp:R16"
+      ],
+      "pattern": "AWS keys, gcloud token, other API keys in the environment",
+      "state": "rule"
+    },
+    {
+      "area": "git",
+      "ids": [
+        "abp:R5",
+        "abp:R9"
+      ],
+      "pattern": "main, force, tags, history, another's name",
+      "state": "rule"
+    },
+    {
+      "area": "secrets",
+      "ids": [
+        "abp:R8"
+      ],
+      "pattern": "print, commit or read keys and tokens; vault key only sealed",
+      "state": "rule"
+    },
+    {
+      "area": "facts",
+      "ids": [
+        "lto:facts"
+      ],
+      "pattern": "only the event page or Dinis; no invented fact",
+      "state": "rule"
+    }
+  ],
+  "denials_source": {
+    "review": "reviews/abp.json",
+    "sha256": "246f0d9c2edf5dd8b6974ccd6585eebcaa635c958b42a26ff5e58309d8048bf9",
+    "repository": "SovereignWebsite/Site__Agent__ABP",
+    "commit": "a64a274ebd286039d2b7e0f217114b69f98f287a"
+  }
+}

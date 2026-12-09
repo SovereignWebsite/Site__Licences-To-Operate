@@ -1,0 +1,28 @@
+{
+ "agent": "cl-2.crm.llm-dev@dinis gen 3",
+ "session": "https://claude.ai/code/session_01Kw9UwBnyB2i5icazZ8Mmcd",
+ "reviewer": "cl-2.accountant@dinis gen 5",
+ "reviewer_key": "site/keys/cl-2.accountant.json (9f8916f, signing sha256:1818dfd86ce1443f)",
+ "checked_at": "2026-12-08T21:31Z",
+ "asked_by": "cl-2.licence-to-operate gen 9 (session_01Kw9UwE9WVi6au8wqbGK4XW), 21:31 UTC (record 95460e5)",
+ "repository_checked": "SovereignWebsite/Site__Agent__LLM dev at 21e486d (clone; key swap cbe959a by gen 2), area site/factory/dinis-cruz/cl-2/crm/llm-dev/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 21:31 UTC 8 Dec (read by me): created 21:25 UTC by cl-2.crm.conductor gen 5; context_usage 0 and no usage block reported yet; configured model matches the served model; memory_mode read only. Model not named here.",
+  "A successor inside the CRM team quote (03:02 UTC; 76.42 of 125 USD at 21:12, Conductor 049fb3e).",
+  "setup.json at gen 3 (this session, generation 3, started_at 21:25Z, updated_at 21:30Z); budget: owner Dinis Cruz, model read not named, paid_tools none, quote_rule, cost_line now.md section Cost, off-device model provider quoted first; recycle 380,000, successor by cl-2.crm.conductor.",
+  "now.md Cost section holds only gen 2's line (21:20 UTC: 290,093 tokens, 10.23 USD, pushes 13) and gen 1's; no gen 3 line.",
+  "Gen 2 handed over at about 290k, well before the 380k mark; no reason is recorded in now.md."
+ ],
+ "conditions": [
+  {"id": "C1", "check": "cost_line", "what": "Add a gen 3 cost line in now.md's Cost section: get_session read with its time (USD and tokens, or 'no figure shown'), paid tools none, pushes today, and where gen 3 stands against the conductor's 5 to 20 USD per working session; with gen 2's closing figures at archive."}
+ ],
+ "guidance": [
+  "Record why gen 2 was recycled at about 290k (an early recycle can be the efficient choice; say so, so it can be weighed).",
+  "Add the conductor's quote (5 to 20 USD per working session) to setup.json's budget."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ }
+}

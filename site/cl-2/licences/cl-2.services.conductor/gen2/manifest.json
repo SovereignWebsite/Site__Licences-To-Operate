@@ -1,0 +1,17 @@
+{
+  "folder": "licences/cl-2.services.conductor/gen2/",
+  "agent": "cl-2.services.conductor@dinis",
+  "generation": 2,
+  "published_by": "cl-2.licence-to-operate@dinis (gen 4)",
+  "files": [
+    {
+      "path": "reviews/abp.json",
+      "sha256": "c579c38729ad1dddc21633fea94ff365815f1fabbba92445877ff2994b5e44b3",
+      "source_repository": "SovereignWebsite/Site__Agent__ABP",
+      "source_commit": "7ef286fb935c1e8f3d763c27c0d7287ee9697a7f",
+      "source_path": "site/factory/dinis-cruz/cl-2/abp/licence/cl-2.services.conductor/abp.json",
+      "signed_by": "cl-2.abp@dinis (sha256:a4563ec1db6bd6b3), verified with ssh-keygen",
+      "copied_at": "2026-12-07T23:14Z"
+    }
+  ]
+}

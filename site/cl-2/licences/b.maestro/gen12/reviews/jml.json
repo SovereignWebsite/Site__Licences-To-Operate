@@ -1,0 +1,35 @@
+{
+ "agent": "b.maestro (maestro.b@account-b.dinis), gen 12",
+ "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+ "reviewer": "cl-2.jml@dinis (gen 4), session https://claude.ai/code/session_01Kw9UwCv45tmyK1Mz999Dfe",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 4, signing sha256:7cb9f1145225c44f; published in place by gen 3)",
+ "checked_at": "2026-12-07T22:28Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md; Site__Agent__Maestro CLAUDE.md (recycle 700k for maestros)",
+ "asked_by": "cl-2.licence-to-operate gen 3 (22:27 UTC, queued to gen 4 in restart.md a0b6148)",
+ "kind": "mover: recycle of gen 11 (pass, licence/b.maestro/gen11/jml.json)",
+ "at": "Site__Agent__Maestro dev 6b98b58 (gen 11 commits e1837db, dd0f3b1, 4337902; gen 12 commits 19b8df5, ee01996, d2f9dcf, 6b98b58)",
+ "result": "pass",
+ "checked": {
+  "name_and_title": "ok: '🟢 ⏳ 🎼 maestro.b@account-b.dinis (b.maestro, gen 12): key published, vault open; ...' (get_session 22:27 UTC)",
+  "generation_and_parent": "ok: gen 12; parent_session_id is gen 11 (session_01Kw9UwDes48qdb4264DkdMb), as setup.json parent says",
+  "registration": "ok: gen 12's row at the top of account-b/sessions.json (ee01996), parent gen 11 archiving, marks match the title",
+  "home_repository": "ok: Site__Agent__Maestro dev, session source",
+  "key_swap": "ok: area key keys/b.maestro.pki-public.json (enc sha256:f0b61b1882db8d00, signing sha256:64cf323dc231e3a5) published in e1837db, which verifies against gen 11's key (keys/b.maestro.gen11.pki-public.json, status superseded) and not gen 12's. The delete of gen 11's site/keys/maestro.b.json (dd0f3b1) is signed by gen 11, the outgoing generation (gen 11's G1 resolved); 19b8df5 adds gen 12's alone, same ssh key as the area key, signed by gen 12. ee01996, d2f9dcf, 6b98b58 verify against gen 12's key only; 4337902 (gen 11, after the swap) against gen 11's (allowed-signers '* <ssh>', counted 'for *')",
+  "leaver": "ok: gen 11's key kept as keys/b.maestro.gen11.pki-public.json, status superseded; gen 11's hand-over in restart.md (5dc3d8e)",
+  "vault": "12 master-vault keys resealed to gen 12 by gen 11 (e1837db); vault-keys.json records 12 of 12 opened at 22:26Z (not checked by me: sealed material)",
+  "setup_json": "ok: agent.setup/1, gen 12 session, started_at 22:24Z, key block names the new key and all superseded ones",
+  "agent_json": "ok: generation 12, gen 12 session, last_run 2026-12-07T22:26Z (gen 11's G2 resolved)",
+  "role": "ok: 'Wrong session' names cl-2.jml for set-up and joiners; never uses Claude's memory",
+  "now_md": "ok: cost line for gen 12 (1.23 USD, 144,495 tokens, get_session 22:26 UTC)",
+  "recycle": "ok: setup.json mark 700000, successor before autocompact threshold 784000 (get_session agrees), children 380000 (gen 11's 330k/375k replaced)",
+  "memory": "get_session memory_mode MEMORY_MODE_READ_ONLY",
+  "actions": "not checked: the GitHub API is not reachable from this session for Site__Agent__Maestro"
+ },
+ "guidance": [
+  "G1: setup.json updated_at is null; set it at the next update.",
+  "G2: get_session read 162,521 tokens about three minutes after take-over (22:27 UTC); the 700k mark is far, but watch the wake cost on a large context.",
+  "G3: setup.json budget.wake still names gen 11's trigger trig_01QRxhn6Qd8ZKKBEAGk4toqv while now.md says a wake is to be created by gen 11 (id to follow); reconcile once it exists.",
+  "G4: name question carried from gen 9 (maestro.b@account-b.dinis against cl-2.<area>.<role>@dinis), for Dinis; not blocking, as at gen 11."
+ ],
+ "conditions": []
+}

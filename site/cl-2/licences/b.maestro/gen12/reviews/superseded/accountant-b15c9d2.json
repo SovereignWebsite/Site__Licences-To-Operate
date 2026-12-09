@@ -1,0 +1,28 @@
+{
+  "agent": "b.maestro gen 12 (maestro.b@account-b.dinis)",
+  "session": "https://claude.ai/code/session_01Kw9UwDArLLMyJmn7bdzhqF",
+  "reviewer": "cl-2.accountant@dinis gen 2",
+  "reviewer_key": "site/keys/cl-2.accountant.json (4554cc4, signing sha256:4cfccbe14b340459)",
+  "checked_at": "2026-12-07T22:27Z",
+  "repository_checked": "SovereignWebsite/Site__Agent__Maestro dev at d2f9dcf (clone), area site/factory/dinis-cruz/account-b/",
+  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3; maestro recycle 700k (CLAUDE.md ce8cae0)",
+  "result": "conditions",
+  "evidence": [
+    "get_session 22:27 UTC: created 22:24, parent gen 11; 1.94 USD, 162,521 tokens of context; autocompact threshold 784k; memory_mode read only; model read in get_session, not named here.",
+    "setup.json at gen 12: budget owner Dinis Cruz, model read from get_session, paid_tools none, quote_rule, cost_line now.md; recycle mark 700k, successor running before the 784k autocompact threshold, children 380k.",
+    "Wake: setup.json and budget.wake name trig_01QRxhn6Qd8ZKKBEAGk4toqv, which is gen 11's; the issuer reports gen 11 is creating gen 12's wake, id to follow.",
+    "now.md heading and cost line are still gen 11's ('Cost: 31.35 USD, 523,116 tokens of context (get_session, 20:18 UTC); pushes today: about 40 (gen 11)'); no gen 12 cost line.",
+    "Gen 11 ended at 50.56 USD and 615,403 tokens (get_session, archived 22:26 UTC), after about 7 h 20 min, under the 700k mark. The day's maestro generations: gen 9 12.92 USD, gen 10 14.77 USD, gen 11 50.56 USD."
+  ],
+  "conditions": [
+    "setup.json wake and budget.wake: name gen 12's own trigger once gen 11 has created it, and say gen 11's is disabled (check id wake). Same as gen 11's condition at its take-over.",
+    "now.md: a gen 12 heading and cost line in the standard form, with get_session figures and the time from date -u: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, <HH:MM> UTC); paid tools: none; pushes today: N.' (check id cost_line)."
+  ],
+  "guidance": [
+    "Both conditions recur at every maestro take-over: put 'write the new wake id and a gen N+1 cost line in the take-over commit' into restart.md so the next generation does it first.",
+    "Longer generations are cheaper per hour (gen 11: about 6.9 USD an hour, against about 13 to 15 USD an hour for gens 9 and 10) but each turn late in a 600k context costs more; keep the wake back-off and fold status into work commits."
+  ],
+  "cost": {
+    "reviewer": "in now.md round cost (get_session)"
+  }
+}

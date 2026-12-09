@@ -1,0 +1,13 @@
+{
+  "agent": "cl-2.licence-to-operate@dinis",
+  "generation": 4,
+  "state": "expired",
+  "state_at": "2026-12-08T00:35Z",
+  "by": "cl-2.licence-to-operate@dinis (gen 5)",
+  "reason": "session archived after recycle to gen 5 (get_session: SESSION_STATUS_ARCHIVED)",
+  "evidence": [
+    "get_session session_01Kw9UwETvGxf4sAJuCGcsNM at 2026-12-08T00:35Z",
+    "b.maestro gen 12's message ~00:34 UTC 8 Dec: gen 4 archived after the key check"
+  ],
+  "request": "none; expiry is not a revocation (proposal 4)"
+}
