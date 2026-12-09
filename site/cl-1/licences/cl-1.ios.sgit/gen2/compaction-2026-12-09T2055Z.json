@@ -5,10 +5,21 @@
   "generation": 2,
   "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
   "detected_by": "polling (my scheduled check, get_session 2026-12-09T20:55Z)",
-  "after_boundary": {"before": "ea133fd5-d141-4422-9927-b5605ef2415e", "after": "0eacce48-ceed-4506-9b42-1459ffe44282"},
-  "used_tokens": {"last_reading_before": 333618, "at": "2026-12-09T13:35Z", "now": 107545},
+  "after_boundary": {
+    "before": "ea133fd5-d141-4422-9927-b5605ef2415e",
+    "after": "0eacce48-ceed-4506-9b42-1459ffe44282"
+  },
+  "used_tokens": {
+    "last_reading_before": 333618,
+    "at": "2026-12-09T13:35Z",
+    "now": 107545
+  },
   "compacted_between": "2026-12-09T13:35Z and 2026-12-09T20:32Z (session updated_at); not narrowed further: list_events showed only prompt suggestions on the first page, and paging costs the observer context",
-  "self_report": "none received by 20:55Z",
+  "self_report": {
+    "received_at": "2026-12-09T20:56:32Z",
+    "text": "now.md line added, signed with both trailers (Site__Agent__Dev-iOS 5e742de): compacted between 13:35 and 20:32 UTC, used_tokens 107,545, after_boundary 0eacce48, reread done. The root compact hook (4901d9b) did not fire visibly: primary directory is VoiceDebrief__App__iOS, so a hook in the agent-home repo's root is probably not loaded.",
+    "note": "sent within a minute of my ask, not on its own"
+  },
   "cost_usd_at_detection": 96.63,
   "licence_state": "none issued (JML pass 4046951, ABP and security-accountant wait on account C): nothing to suspend; this record stands for the next decision on gen 2",
   "light_check": {
@@ -21,5 +32,15 @@
     "v_unpushed_work": "pass: false",
     "compact_hook": "present now: root SessionStart compact hook added in 4901d9b (16:08Z 9 Dec); whether it fired for this compaction is unknown (no now.md line, no message)",
     "result": "would not reissue yet: (i) fails; asked the agent to record the compaction and tell me; non-blocking in the trial"
+  },
+  "light_check_2": {
+    "at": "2026-12-09T20:58Z",
+    "repo": "SovereignWebsite/site__agent__dev-ios dev (5e742de)",
+    "i_now_md_records_compaction": "pass: now.md line in 5e742de (window, used_tokens, after_boundary)",
+    "ii_reviewed_files_unchanged": "pass: restart.md, setup.json, role.md changed once since the JML re-check at 7ff3f28 (8c842e0: times from date -u, basis dates split, the IS5 follow-up; not a reviewed fact)",
+    "iii_title": "pass",
+    "iv_signed_commits_after": "pass: 5e742de verified with ssh-keygen against site/keys/cl-1.ios.sgit.json at its parent; both trailers",
+    "v_unpushed_work": "pass: false (20:55)",
+    "result": "all five pass: would reissue if a licence were held (none is: ABP and security-accountant wait); time from detection to pass about 3 minutes, all of it after my ask"
   }
 }
