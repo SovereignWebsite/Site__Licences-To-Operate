@@ -76,7 +76,7 @@
    "what": "Start prompt and registration: carry the full 2.7 template (2.2 title model in full, 3.3 remote check, memory line in its words, decisions-first in full, licence questions to cl-1.maestro, 5b.1 and 5b.3, one push per turn, R14, R16, the 6.4a 'sgit vault info' rule for an agent that holds vaults, the required files named), the basis time and event id, and keep the prompt in a file linked from setup.json start_prompt. The running-list entry (84a10a7) to add the area path and Dinis's words with time. Same pattern as G4 in the cl-1.design review.",
    "blocking": false,
    "owner": "cl-1.maestro",
-   "note": "2026-12-10T20:27Z: cl-1.maestro closes these for its next start prompts; for this agent the gaps listed here are the list."
+   "note": "2026-12-10T20:27Z: cl-1.maestro closes these for its next start prompts; for this agent the gaps listed here are the list. 2026-12-10T20:29Z: the agent's own side done in Site__Agent__CRM 7dec613 (role.md working rules, start-prompt.md linked from setup.json, remote checks recorded); verified signed by its key."
   },
   {
    "id": "N5",
@@ -97,11 +97,16 @@
   {
    "at": "2026-12-10T20:28Z",
    "what": "re-check at 9bf21c4: N1 to N3 met; result pass"
+  },
+  {
+   "at": "2026-12-10T20:29Z",
+   "what": "7dec613: N4 items in its own files; pass stands"
   }
  ],
  "follow_up": {
   "checked_at": "2026-12-10T20:28Z",
   "commit": "Site__Agent__CRM 9bf21c4 (verifies against site/keys/cl-1.newsroom.crm.json, Agent: trailer); times corrected in 6471657",
   "result": "pass; N1 met (role.md memory line, decisions-first via cl-1.decisions with request site/decisions/requests/2026-12-10__newsroom-newsletter-workflow.json, 8.1, no unfiltered sgit vault info); N2 met (setup.json basis 'yes start newsroom.crm', event 611259dd, 2026-12-10T20:16:46Z; recycle 380000/380000; licence; start_prompt; 8.1; times now within the commit minute); N3 met (restart.md key step). Open, not blocking: N5 title trailing text (it says it will drop it); N4 cl-1.maestro next start prompts; N6 settled by cl-1.maestro. Security review of the licence round is separate."
- }
+ },
+ "observation_for_security_review": "2026-12-10T20:29Z: Site__Agent__CRM 6471657 commits site/factory/dinis-cruz/cl-1/newsroom-crm/sealed/newsroom-picks.read.cl-1.newsroom.writer-15.enc (1344 bytes): a vault read key sealed to writer-15, in a public repository. Not opened by cl-1.jml. For the licence round's security review: is the recipient key verified and published, and is the sharing on Dinis's request (the usual vault-key rule)? Not a JML condition."
 }
