@@ -8,7 +8,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.28 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times); standing condition 8.1",
  "previous_review": "none (joiner)",
  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 0287833 (clone without credentials; the agent's commits 8a1a170, b217c4e, 0287833; the conductor's 3df1c50, ea4f2b2, f3c61ad, 6d3b032); SovereignWebsite/Site__Agent__Decisions dev at 8935bef (11e8bc4 and 8935bef); SovereignWebsite/Site__Agent__Maestro__Claude__1 dev 0b34e70 (shallow); IaC team/keys.json dev (raw, 111 entries)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name": "ok: cl-1.services.refund-desk@dinis is consistent across the title, the key file agent field, the Agent: trailers of 8a1a170, b217c4e and 0287833, agent.json, setup.json, role.md and restart.md headings, the index entry, the conductor's team list and cl-1.maestro's children. Fits 2.1 (<account>.<area>.<role>); no 'twin'",
   "basis": "ok: cl-1.decisions decision a) (Site__Agent__Decisions 11e8bc4, 20:19:40Z, Agent: cl-1.decisions@dinis) reads 'Start cl-1.services.refund-desk@dinis gen 1 as the conductor's child, and ask cl-1.infra for the public delivery repository Site__Delivery__F-0032__Refund-Desk, under the quote', with no outreach, made-up data only and paid voice or video runs quoted per piece, on cl-1.services.conductor's request 3df1c50. I read its source first hand with get_event: writer-15's session session_01Cgtti2EfE4ZFMxiERZYXXV, event b10eb229-940e-4e04-930c-96fe0cd17daa, 2026-12-10T17:54:04Z, client ios, Dinis's own message (not a paste; no text_not_typed flag): '... please name them and send them traffic and do a good description of what they do, right? And and ask the factory to start the project for that. So the delivery for us to work on that, correct.' His words ask the Factory to start the project and its delivery; they do not name a maker agent or a home. Reading them as covering the maker session and its delivery repository is cl-1.decisions's note in the record (the standing delivery shape). Decision a) does not name the interim home. Noted for cl-1.decisions, not this agent: 11e8bc4's record says its basis was 'read at source ... at about 20:20Z' at commit time 20:19:40Z, while the same commit's now.md says its own read at source was pending; 8935bef (20:20:07Z) corrected now.md",
@@ -93,6 +93,15 @@
   }
  ],
  "history": [
-  "2026-12-10T20:26Z conditions (draft): R1 blocking; R2 to R7 not blocking, cl-1.jml gen 2"
- ]
+  "2026-12-10T20:26Z conditions (draft): R1 blocking; R2 to R7 not blocking, cl-1.jml gen 2",
+  {
+   "at": "2026-12-10T20:29Z",
+   "what": "re-check at 46fcd2a: R1 to R4 met; result pass"
+  }
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-10T20:29Z",
+  "commit": "Site__Agent__Conductor 46fcd2a (verifies against site/keys/cl-1.services.refund-desk.json, Agent: trailer)",
+  "result": "pass; R1 met (role.md decisions-first in full: decision request to cl-1.decisions, path to cl-1.maestro, to Dinis only if it cannot solve it, with why and the full session link); R2 met (setup.json memory line, home_repository.interim_record ea4f2b2, basis note that Dinis's words name neither agent nor home); R3 met (cost line 142,191 tokens, 1.99 USD; title 🟢); R4 met (restart.md key-swap order). Open, not blocking: R6 delivery repository (cl-1.infra); R5 own home repository (cl-1.maestro to Dinis); times: its message to me said '20:29Z', queued 20:28:27Z, and its earlier one '20:24Z' at 20:23:35Z (rounding up; take times from date -u)."
+ }
 }
