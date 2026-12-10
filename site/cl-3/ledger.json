@@ -87,7 +87,10 @@
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license.json",
       "state": "expired",
       "state_at": "2026-12-07T00:20Z",
-      "reason": "session archived (gen 2 runs)"
+      "reason": "session archived (gen 2 runs)",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     },
     {
       "agent": "cl-3.services.conductor@dinis",
@@ -98,7 +101,10 @@
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license.json",
       "state": "expired",
       "state_at": "2026-12-07T00:20Z",
-      "reason": "session archived, handed over to gen 2 (session_01Kw9UwAvgydjj1FU6YBMESS)"
+      "reason": "session archived, handed over to gen 2 (session_01Kw9UwAvgydjj1FU6YBMESS)",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     },
     {
       "agent": "cl-3.social@dinis",
@@ -107,7 +113,10 @@
       "issued_at": "2026-12-06T18:39Z",
       "issued_by": "cl-3.maestro@dinis gen 5",
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.social/license.json",
-      "state": "issued"
+      "state": "issued",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     },
     {
       "agent": "cl-3.conductor@dinis",
@@ -118,7 +127,10 @@
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.conductor/license.json",
       "state": "expired",
       "state_at": "2026-12-07T15:12Z",
-      "reason": "ended with gen 6 (gen 7 licensed, cl-3.maestro gen 12)"
+      "reason": "ended with gen 6 (gen 7 licensed, cl-3.maestro gen 12)",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     },
     {
       "agent": "cl-3.promptugal.conductor@dinis",
@@ -127,7 +139,10 @@
       "issued_at": "2026-12-06T19:53Z",
       "issued_by": "cl-3.maestro@dinis gen 6",
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.promptugal.conductor/license_gen2.json",
-      "state": "issued"
+      "state": "issued",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     },
     {
       "agent": "cl-3.services.video@dinis",
@@ -136,7 +151,10 @@
       "issued_at": "2026-12-06T22:07Z",
       "issued_by": "cl-3.maestro@dinis gen 7",
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.services.video/license.json",
-      "state": "issued"
+      "state": "issued",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     },
     {
       "agent": "cl-3.suno@dinis",
@@ -147,7 +165,10 @@
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.suno/license.json",
       "state": "expired",
       "state_at": "2026-12-07T00:39Z",
-      "reason": "session recycled to gen 2 (session_01Kw9UwBCp6hw8hs21UL9cxA)"
+      "reason": "session recycled to gen 2 (session_01Kw9UwBCp6hw8hs21UL9cxA)",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     },
     {
       "agent": "cl-3.services.conductor@dinis",
@@ -158,7 +179,10 @@
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.services.conductor/license_gen2.json (6826931)",
       "state": "expired",
       "state_at": "2026-12-07T15:14Z",
-      "reason": "ended with gen 2 (gen 3 licensed, cl-3.maestro gen 12)"
+      "reason": "ended with gen 2 (gen 3 licensed, cl-3.maestro gen 12)",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     },
     {
       "agent": "cl-3.suno@dinis",
@@ -167,7 +191,10 @@
       "issued_at": "2026-12-07T00:39Z",
       "issued_by": "cl-3.maestro@dinis gen 10",
       "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.suno/license_gen2.json (61d97c8)",
-      "state": "issued"
+      "state": "issued",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     },
     {
       "agent": "cl-3.conductor@dinis",
@@ -180,7 +207,10 @@
       "record_sha256": "71916d86c0eb8a7010145ece8b898219d8517d93526b70aa1c0e8622a0b64ba0",
       "result": "licensed with conditions (carry-forward)",
       "reviews": "JML 9312c42, ABP c7f0ea9, security and accountant 1cad856",
-      "state": "issued"
+      "state": "issued",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     },
     {
       "agent": "cl-3.services.conductor@dinis",
@@ -193,12 +223,21 @@
       "record_sha256": "a234e67ec0afe3ba4f013f0e91cf0148e37f0e5831e7b28a3e461be9478e9dd9",
       "result": "licensed with conditions (carry-forward)",
       "reviews": "JML Site__Agent__JML 0a2f25c, ABP ee7ab61, security and accountant 00dccaa",
-      "state": "issued"
+      "state": "issued",
+      "account": "cl-3",
+      "scope": null,
+      "valid_until": null
     }
   ],
+  "licence_trailer": {
+    "basis": "Dinis Cruz, 10 Dec 2026 15:31:20 UTC, in cl-8.maestro gen 14's session: \"yes, go with the Licence trailer and CI check\" (Site__Agent__Decisions 3865ad0); draft check Site__Agent__JML 22da8b2 site/factory/dinis-cruz/cl-8/licence-ci/licence-check.mjs",
+    "trailer": "Licence: cl-3/<agent short>/gen<N>@<commit of this ledger>",
+    "fields": "account (cl-3 on every entry), state (the check reads 'state', issued only), issued_at, valid_until (an ISO time, or null for a licence that ends with its session), scope {repositories, cells, environment}",
+    "scope_note": "scope is null on every entry so far: the signed records in Site__Agent__Maestro account-c/licence/ name no repositories, cells or environment, and the ledger does not add licence terms the issuer did not sign. A null scope fails the check (fails closed) until the issuer names scope in a new record."
+  },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "326c74f",
+    "commit": "9b8d079",
     "path": "site/factory/dinis-cruz/cl-3/licence-to-operate/ledger.json"
   }
 }

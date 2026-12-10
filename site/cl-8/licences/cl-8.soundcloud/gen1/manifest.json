@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.soundcloud",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "0d24002673d7c7d47a93980b285e221fd38b5b0a2895b4e0f291edc42ea9891c",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "fa282cc (second check at Site__Platform__SoundCloud 22021c8)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against site/keys/cl-8.accountant-3.json at the parent)",
+      "result": "pass; Dinis's budget words cover SoundCloud fees only; Claude cost 25 to 34 USD a week and Suno credits still count",
+      "copied_at": "2026-12-10T18:43Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "c7658bb7fa8ef8cdb73b916e254e0e722334d9b1a6a3d32e847a7bd11260c4d7",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "a8cca48 (supersedes ac1ee74; re-checked at Site__Platform__SoundCloud 22021c8)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.soundcloud-gen1-recheck2.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
+      "result": "pass (guidance: client id and secret not on the shared environment; sealed to the maestro if they must outlive the session)",
+      "copied_at": "2026-12-10T18:44Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "b6e25beefdddf41b114bcfe9b7a2b9b7e9b1ac531e7f40cb096ed165fcfcf70c",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "94df92b (pass kept after root hook removed at Site__Platform__SoundCloud 22021c8)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against site/keys/cl-8.jml-4.json at the parent)",
+      "result": "pass (J3b hook files owner Dinis, J5 open, not blocking)",
+      "copied_at": "2026-12-10T18:42Z"
+    }
+  ],
+  "updated_at": "2026-12-10T18:44Z"
+}

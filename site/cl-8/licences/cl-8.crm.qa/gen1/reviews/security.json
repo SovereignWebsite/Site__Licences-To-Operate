@@ -1,0 +1,25 @@
+{
+  "agent": "cl-8.crm.qa@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdc2J1nZnbk9zBLXrzi",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:11Z",
+  "checked_commit": "SovereignWebsite/Site__Agent__QA dev e7b1aed (area site/factory/dinis-cruz/cl-8/crm-qa/)",
+  "result": "pass",
+  "checked": [
+    "Key site/keys/cl-8.crm.qa.json: first-generation key added alone in its own commit, or swapped by the outgoing key (da60f40); trailer name matches the file name.",
+    "All 13 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key or vault key pattern in its area.",
+    "setup.json is generation 1's, with secrets_incidents and a budget block."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables."
+  ],
+  "guidance": [
+    "Least access: push to its own repository only; the shared default environment carries other credentials, so no key it ever holds should be placed there (key-policy rule 5)."
+  ],
+  "conditions": []
+}

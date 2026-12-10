@@ -1,0 +1,24 @@
+{
+  "agent": "cl-8.decisions@dinis",
+  "generation": 12,
+  "session": "https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:17Z",
+  "checked_commit": "Site__Agent__Decisions dev bcca498",
+  "supersedes": "reviews/cl-8.decisions-gen12.json (f2e8d8f)",
+  "result": "pass",
+  "checked": [
+    "807813a and bcca498 verified against site/keys/cl-8.decisions.json: valid; no key pattern in their added lines.",
+    "Condition 1 met: site/keys/cl-8.decisions-11.json reads retired, kept.",
+    "Condition 2 met: the environment was re-checked at 19:16Z with env | cut -d= -f1: ten credential names reachable (AWS, gcloud, GitHub, OpenRouter, SG/Send, SoundCloud, harness tokens), names only, and it uses none.",
+    "Condition 3 met: setup.json recycle says 380k applies because Dinis is not working in this session, and that it compacts instead if he starts."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables beyond its own list."
+  ],
+  "guidance": [],
+  "conditions": []
+}

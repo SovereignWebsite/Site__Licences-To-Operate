@@ -1,0 +1,30 @@
+{
+ "agent": "cl-8.crm.designer",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdegq4rmUfQKWBBAd1j",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Design dev 338a088 (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "get_session": {
+  "read_at": "2026-12-10T19:08Z",
+  "cost_usd": 3.91,
+  "context_tokens": 203746,
+  "served": "the heavier model",
+  "earlier_generations_usd": 0
+ },
+ "quote_on_record": "templates 3 to 8 USD; per-person materials quoted later, not firm",
+ "evidence": [
+  "3.91 USD against 3 to 8 USD: inside the quote.",
+  "Budget block: owner, model rule, paid_tools none, quote_rule (image or video generation is briefed through cl-8.maestro's media queue, never run by this agent), cost_line.",
+  "Template set waits on Dinis."
+ ],
+ "guidance": [
+  "Cheap and within quote; media briefs through the queue keep generation spend on a quote."
+ ],
+ "conditions": [
+  "Gate: per-person materials get a quote and Dinis's yes before any media request goes to the queue."
+ ]
+}

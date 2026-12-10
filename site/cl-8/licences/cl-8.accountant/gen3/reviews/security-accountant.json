@@ -1,0 +1,48 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, for cl-8's own reviewers (a reviewer cannot review itself)",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-10T16:20Z",
+  "asked_by": "cl-8.maestro gen 14 (Site__Agent__Maestro 46e4708, site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, on Dinis's words in its session ~14:44 UTC), passed on by cl-3.maestro gen 13 as T-011",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md: licence agents on the lighter model Dinis named, compacting instead of recycling"
+  ],
+  "method": "Full dev history clones of Site__Agent__Accountant and Site__Agent__Security, read only. Every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation whose session made it (allowed-signers built from every version of each key file). Secret patterns over its diffs, messages and the tree. setup.json, agent.json, now.md, restart.md and role.md read.",
+  "not_checked": [
+    "session cost, tokens, model and compactions: get_session refuses cl-8 sessions from account C",
+    "transcripts (no scanner yet)",
+    "environment variables"
+  ],
+  "decision_by": "Licence records are published only by cl-8.licence-to-operate; this file is the reviewer's evidence and decision for it.",
+  "agent": "cl-8.accountant@dinis (gen 3)",
+  "session": "session_015gaHdeEZWfjN6rkoyfY4m4",
+  "home": "Site__Agent__Accountant, area cl-8/ (6cf8567)",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 3509f53, site/keys/cl-8.accountant-3.json, signing sha256:ef04f1c2498794de (as given), matches setup.json; copied in place to cl-8.accountant.json (718e552). Earlier keys kept as -1.json and -2.json, status superseded with superseded_by.",
+      "Key file has no id, generation or supersedes; its agent field and trailers read cl-8.accountant-3@dinis while the area says cl-8.accountant@dinis.",
+      "7 of 7 gen 3 commits verify (3509f53 to 5b02f0a); full trailer history 50 of 50; no failures; no commit under its session signed by another key.",
+      "Secret scan: no hits in diffs, messages or tree. No workflow changed (last .github change f9153f9, 25 Nov, IaC refresh).",
+      "Reviews only others (licence-to-operate, jml, maestro); its own review routed to account C."
+    ],
+    "conditions": [
+      "S1: add credentials_used and secrets_incidents ([] if none) to setup.json.",
+      "S2: add id, generation and supersedes to the key file, and use one name (cl-8.accountant@dinis) in trailers, key file and area."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget complete: owner Dinis, model field (the lighter model Dinis named), wake none, paid tools none, full quote rule, cost line now.md. setup.json has no compaction field; restart.md and role.md say compact and reload, do not recycle.",
+      "now.md (15:17 UTC): cost line 'not reported (0 tokens)', pushes today 1 against 7 commits today; no compactions noted; lists reviews 1 to 3 done and also 'Reviews: none yet'.",
+      "restart.md top block stale ('reviews of cl-8 candidates not started'). No status-only commits."
+    ],
+    "conditions": [
+      "A1: cost line from get_session with time, true pushes today and each compaction.",
+      "A2: bring restart.md's top block and now.md's open list up to date (one state, no contradiction).",
+      "A3: add the compaction setting to setup.json."
+    ]
+  }
+}

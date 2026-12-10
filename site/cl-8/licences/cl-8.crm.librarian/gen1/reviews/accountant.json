@@ -1,0 +1,32 @@
+{
+ "agent": "cl-8.crm.librarian",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdbAfWvh92VdSqCMxgd",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Librarian dev 256d3b3 (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "get_session": {
+  "read_at": "2026-12-10T19:08Z",
+  "cost_usd": 7.51,
+  "context_tokens": 248432,
+  "served": "the heavier model",
+  "earlier_generations_usd": 0
+ },
+ "quote_on_record": "first catalogue 3 to 6 USD (start prompt), not firm",
+ "evidence": [
+  "7.51 USD against 3 to 6 USD: over by about 1.5 USD (its own note: three rebuilds as the ontology moved; told cl-8.crm.conductor).",
+  "Budget block has model rule, quote, spent, recycle_at 380k; no owner or paid_tools field seen.",
+  "Its cost depends on the ontologist's changes: each ontology move triggers a rebuild."
+ ],
+ "guidance": [
+  "Agree with the ontologist when the ontology is stable before another rebuild; each rebuild costs a turn at about 250k."
+ ],
+ "conditions": [
+  "1. Add owner and paid_tools to the budget block.",
+  "2. A revised quote for the extra work, from cl-8.crm.conductor to Dinis, with his yes, written into setup.json budget.quote and now.md.",
+  "3. State in now.md the rule that stops a rebuild on every ontology change."
+ ]
+}

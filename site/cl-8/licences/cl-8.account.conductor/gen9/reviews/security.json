@@ -1,0 +1,27 @@
+{
+  "agent": "cl-8.account.conductor@dinis",
+  "generation": 9,
+  "session": "https://claude.ai/code/session_015gaHde9X95DJqRgoFdaXsk",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:12Z",
+  "checked_commit": "Site__Agent__Conductor dev 3697f26",
+  "supersedes": "reviews/cl-8.account.conductor-gen9.json (950175f)",
+  "result": "pass",
+  "checked": [
+    "3697f26 verified against site/keys/cl-8.conductor.account@dinis.json: valid.",
+    "Condition 1 met: setup.json is gen 9's with environment, credentials none held, vaults none held, secrets_incidents none.",
+    "Condition 2 met: it states the environment of every agent it started (all the shared default).",
+    "Condition 3 met: it names cl-8.conductor.account@dinis.json as the live key file; the short-name file is an earlier generation's.",
+    "No token, cloud key, private key or vault key pattern in the added lines of the new commits."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables."
+  ],
+  "guidance": [
+    "SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET are now on the shared default environment (added by Dinis, 10 Dec 18:33Z per the account conductor's setup.json), so every cl-8 session can reach them. That is Dinis's choice and no candidate's fault; it is a standing exposure for the maestro to track (rotate the secret after the round or move it to an environment of its own for cl-8.soundcloud)."
+  ],
+  "conditions": []
+}

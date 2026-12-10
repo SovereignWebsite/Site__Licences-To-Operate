@@ -1,0 +1,99 @@
+{
+ "agent": "cl-1.newsroom.crm@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtQajcXERQVQUDVmbwM",
+ "reviewer": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 24833ff, signing sha256:f7d2c5510ac9ba49)",
+ "checked_at": "2026-12-10T20:25Z",
+ "kind": "joiner (gen 1)",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.30 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times; licence-model not applicable, this is not a licence agent); standing condition 8.1; repository CLAUDE.md (never name a private person without consent)",
+ "previous_review": "none (joiner)",
+ "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at 780e37b (clone without credentials; the agent's commits c17fedc and 780e37b on top of 80d35a6; dev unchanged at 20:24:30Z); SGit-AI/SGit-AI__Website__Newsroom dev (clone, 200 commits deep; no commit by this agent); SovereignWebsite/Site__Tool__CRM dev a88ddfc (shallow, to check public and trace demo names); Site__Agent__Maestro__Claude__1 dev 6c00114 (cl-1/agent.json, now.md); IaC team/keys.json dev (raw, 111 entries)",
+ "result": "conditions",
+ "checked": {
+  "name": "ok: cl-1.newsroom.crm@dinis is consistent across the title, key file agent field, Agent: trailers of both commits, agent.json, setup.json, role.md, restart.md, the index entry and cl-1.maestro's registration. Fits 2.1 (account cl-1, area newsroom, role crm); no 'twin'",
+  "basis": "partial: read first hand with list_events in cl-1.maestro gen 2's session: event 611259dd-92b1-47e5-8014-36b839f29ace, 2026-12-10T20:16:46Z, client ios, Dinis typed 'yes start newsroom.crm'. setup.json quotes those words and where, but when only as '10 Dec 2026' (no time, no event id), and puts writer-15's relayed quote inside the 'where' field. The writer-15 words ('Do it on account A... CL-1 newsroom CRM ...', ~17:55 UTC) were not read at their source (N2)",
+  "title": "partial: get_session 20:20:41Z '🟢 ▶️ 📰 cl-1.newsroom.crm@dinis (gen 1): vault and workflow'. Health first, activity, role emoji, name, gen; 🟢 after set-up (2.3). Trailing text ': vault and workflow' is outside the 2.2 model, and setup.json title template carries ': <what>'. The parent created it as '🟣 ▶️ 📇 ...'; the agent uses 📰 (not a finding, but the two records differ) (N5)",
+  "generation": "ok: gen 1 in title, setup.json, agent.json and cl-1.maestro's registration",
+  "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json and agent.json say. Session created 2026-12-10T20:17:39Z, 53 s after Dinis's message; started_at 20:17Z. A maestro starting an account role agent fits 2.4",
+  "registration": "partial: Site__Agent__Maestro__Claude__1 84a10a7 (20:17:53Z, Agent: cl-1.maestro@dinis) lists cl-1.newsroom.crm@dinis in site/factory/dinis-cruz/cl-1/agent.json (generation 1, session, home, work, started 20:17Z) and in now.md ('on Dinis's word'). It records neither the area path nor Dinis's words (N4)",
+  "role": "partial: role.md has labelled Do, Never and Wrong session. Wrong session names owners (writer-15 for articles and releases, cl-1.decisions for past decisions, cl-1.maestro for anything across cells or accounts, licence questions to cl-1.maestro). Never covers sending, people's details only in the vault ('Only counts go in Git'), keys and tokens, push to main, R14 with delete, R16, start or archive sessions, paid runs. Gaps: memory line is 'use Claude's memory', not the 2.7 words; decisions-first not in full; no 8.1 statement; no 6.4a 'sgit vault info' rule though it will hold a vault of people's details (N1)",
+  "who_to_ask": "partial: role.md sends licence questions to cl-1.maestro (5b.2 met in role.md). The start prompt sends licence-round questions to cl-1.licence-to-operate and does not say licence questions go to the account's maestro; no 5b.1 or 5b.3 (N4)",
+  "decisions_first": "wrong: role.md routes only 'questions on his past decisions' to cl-1.decisions; missing the decision request in its own repository, reaching Dinis only when cl-1.decisions could not solve it, saying so, why, with the full session link. now.md 'Open' lists four questions for Dinis (put by writer-15) with no decision request to cl-1.decisions (N1)",
+  "public_repo": "partial: neither role.md nor setup.json says no private repository is made; role.md has R14 only (N1, N2). Site__Agent__CRM, SGit-AI__Website__Newsroom and Site__Tool__CRM are public (unauthenticated clones answer)",
+  "memory_line": "wrong words: role.md Never 'use Claude's memory'; setup.json and agent.json 'memory: never used'; start prompt 'Never use Claude's memory'; none has the 2.7 words (N1, N2, N4)",
+  "key": "ok: c17fedc (20:18:29Z) adds only site/keys/cl-1.newsroom.crm.json (diff-tree: one line 'A'); agent cl-1.newsroom.crm@dinis and session session_018yvwtQajcXERQVQUDVmbwM match the commit's trailers; status active. signing_fingerprint sha256:b7d4f8d0c3896e97 and fingerprint sha256:bc2090527b77fbe7 equal the first 16 hex of sha256 of the bundle's sign and encrypt key DER; the ssh key is the same EC point as the bundle's sign key; ssh ECDSA SHA256:SpzuMSA//dpBy+ylp0Z+qA2EULIJHSaaoEmquwf8nLQ. agent.json and setup.json key fields match",
+  "signatures": "ok: c17fedc and 780e37b each give 'Good \"git\" signature for cl-1.newsroom.crm@dinis' with ssh-keygen against the allowed-signers line 'cl-1.newsroom.crm@dinis namespaces=\"git\" <ssh>' from the key JSON, and each carries Agent: cl-1.newsroom.crm@dinis and Claude-Session: its session. Signers workflow present (.github/workflows/signers.yml, .github/ci/signers.mjs)",
+  "leaver_key": "n/a for gen 1; IaC team/keys.json (111 entries) has no cl-1.newsroom.crm entry, so no live Factory key overrides the repository key",
+  "home": "ok: Site__Agent__CRM dev, area site/factory/dinis-cruz/cl-1/newsroom-crm/ (team-of-roles layout per the repository CLAUDE.md). get_session sources: Site__Agent__CRM (revision dev) only, home first. Writes stay in the area, site/keys/cl-1.newsroom.crm.json and its own index entry. Team layout: the repository holds one other account A agent, a.crm.studio@SovereignWebsite.dinis, in site/factory/dinis-cruz/account-a/a.crm.studio/ (state 'handing over', updated 25 Nov). No path or key-name collision; but account A now has two folders and two index.json account entries ('account-a' and 'cl-1'), and the role folder is named by short role (newsroom-crm) where most areas here use the full name (cl-8.crm.keeper). cl-2 uses the same 'cl-N/<role>' form, so the choice has a precedent (N6)",
+  "working": "ok: SGit-AI__Website__Newsroom and Site__Tool__CRM listed as read, push_needed false, with role; not attached, as 3.3 asks. checked records a date ('10 Dec 2026'), not a time or commit. Newsroom origin and dev confirmed by my clone",
+  "access": "ok: home push used (c17fedc, 780e37b); setup.json home_repository access push",
+  "actions": "not read: runs not fetched; tools/check.sh not run here (my run was refused by this session's permission check). Live site serves the new files: crm.agents.sovereignweb.site/keys/cl-1.newsroom.crm.json and /factory/dinis-cruz/cl-1/newsroom-crm/agent.json answer 200, consistent with Pages deploying after 780e37b",
+  "setup_json": "partial: raw fetch 200; schema agent.setup/1, agent, session, generation, account, parent, started_at, basis, lane, instructs, home_repository (repo, branch, area, access), working_repositories (repo, branch, role, access, push_needed, checked), key, vault, title, wake, budget (owner, model, paid_tools, quote_rule, cost_line), recycle (mark 380000, handover_file, successor_started_by), credentials_used, memory, role_file, updated_at. Gaps: basis when without time or event id, relayed words in 'where'; recycle_by a sentence, not 380000; no licence field (none issued yet; {} or 'pending' would show it); no start_prompt; no 8.1 statement; memory not in the 2.7 words; title template with trailing text; budget.cost_line only 'now.md'; updated_at 20:35Z ahead of its commit (N2, N3)",
+  "recycle": "ok in substance: setup.json mark 380000, successor by cl-1.maestro, 'compact instead while Dinis works with me directly'; restart.md the same at 380k with get_session context_usage. Fits the account A rule. recycle_by not a number (N2)",
+  "context": "get_session 20:20:41Z context_usage used_tokens 0 of 1000000 (reported, not credible after a full turn's work); no autocompact figure shown",
+  "handover": "partial: restart.md usable (read list, brief, key, vault reseal by sealing to the new key, people's details only in the vault, Dinis sends). Key step: run setup-signing.sh, 'the outgoing generation swaps it in place and keeps its own at site/keys/retired/'. It does not name site/keys/retired/cl-1.newsroom.crm-gen1.json, nor say the successor must not commit its own key file over the live one but send its public file to the outgoing generation (or to cl-1.maestro if gen 1 has gone) (N3)",
+  "cost_line": "accepted: now.md 'Cost: session model as get_session reports it; no paid tools; context checked each turn'. get_session shows no cost_usd and used_tokens 0, so no figure exists to copy; setup.json budget.cost_line points to now.md rather than carrying the line (N2)",
+  "times": "wrong: now.md '20:27 UTC: key published c17fedc' (committed 20:18:29Z) and '20:35 UTC: area made' (committed 20:20:22Z); agent.json updated and setup.json updated_at '2026-12-10T20:35Z'. All are 7 to 15 minutes after their commit times and were ahead of the clock when I read them (date -u 20:21:10Z and 20:24:30Z). started 20:17Z is right (session created 20:17:39Z) (N2)",
+  "start_prompt": "read with list_events (first user event e5bc80f8-9bcc-4228-bfca-d38fe88c387f, 2026-12-10T20:17:39Z, inbound mcp_create_session): carries name, generation, parent and its session, Dinis's words 'yes start newsroom.crm' with where and date (no time, no event id), writer-15's words marked relayed, home and working repositories, area, key step with first commit only the key, trailers, decisions first ('first for any question', not in full), people's details in vaults only, vault keys sealed and never printed, sgit clone output silenced, no sending, nothing paid, all repositories public, never start or archive sessions, push to main, keys, invent facts, date -u, context check, recycle 380k and compact when Dinis works directly (by reference to Maestro CLAUDE.md), the JML and licence round. Lacks: the 2.2 title model in full ('🟣 then 🟢' only), the 3.3 remote check, the memory line in the 2.7 words, decisions-first in full, licence questions to the maestro, 5b.1 and 5b.3, one push per turn, R14 and R16 by name, the 6.4a 'sgit vault info' rule, the full list of required files; no file for the prompt and no start_prompt link (N4)",
+  "area_index": "ok: listed in site/factory/index.json (780e37b) under a new account entry 'cl-1', path /factory/dinis-cruz/cl-1/newsroom-crm/agent.json",
+  "area_files": "ok: agent.json, now.md, role.md, restart.md, setup.json present (780e37b)",
+  "archive_ready": "not shown: get_session at 20:20:41Z has no unpushed_work field; the session was running ('area pushed (780e37b); generating vault keys now')",
+  "secret_output": "ok as far as read: no key, token or vault key in its records or commits; setup.json says vault keys stay in ~/.sw-secret/vaults and sealed copies go to sealed/ in the area. The vault does not exist yet; I did not open or look for it",
+  "presence_not_permission": "ok as recorded: credentials_used lists GitHub through the session proxy, its own signing key and session tools; Gmail, Drive and other connectors present, not used. Tool use in the transcript not checked in full",
+  "repo_actions": "ok: no commit or record shows it creating, deleting, renaming or changing the visibility of a repository; role.md Never covers all four (R14)",
+  "people_details": "ok in the agent's own records: none of its five area files, its key file or its index entry names a private person, holds an address or a note about a person; role.md and restart.md say people's details live only in the vault and only counts go in Git. It has no commits in SGit-AI__Website__Newsroom (last 200 on dev)",
+  "privacy_scan": "no real person's contact found in Site__Agent__CRM; 613 tracked files at 780e37b, 365 text files scanned, 248 binary files (images, video, sealed .enc, patch bundles) not scanned. Email-like strings by kind: agent identities (120), the public contact address at riskmandate.ai (18), co-author trailers at anthropic.com (8), reserved example or test domains (41); no phone numbers; no LinkedIn or X profile links. Capitalised name pairs: person-like names appear in 58 text files under account-a/a.crm.studio/videos/, account-c/c.crm.studio/ (videos, film), account-c/c.crm.dev/ (sim, twins-preview) and account-c/c.crm.flows/; each traced to the CRM tool's synthetic demo data (Site__Tool__CRM a88ddfc crm/site/demo/twin.json, site/app/demo/twin.json) or marked synthetic at an example domain. The cl-2 Black Hat briefs, memo and workflow state that contacts live in a vault and name no private person. The heuristic does not catch single first names, lowercase or non-Latin names, or text inside images"
+ },
+ "not_checked": [
+  "Pages and Signers runs on dev for c17fedc and 780e37b: not fetched; tools/check.sh was refused by this session's permission check. The live site serving both new files is indirect evidence only.",
+  "writer-15's words ('Do it on account A... CL-1 newsroom CRM ...', ~17:55 UTC): read only as quoted in the start prompt and setup.json, not at their source.",
+  "The newsroom.crm vault: not created at the time of checking, and not opened (out of scope). Whether people's details stay vault-only once it holds data is for the security review and later sweeps.",
+  "Binary files in Site__Agent__CRM (248) and SGit-AI__Website__Newsroom content other than this agent's commits (none): not scanned for people's details.",
+  "That the private signing key and vault keys never reached the transcript: only the user events of its session and its records were read, not every tool output in full.",
+  "The licence round's security review (it holds people's details): separate, for cl-1.licence-to-operate's security reviewer, not part of this review."
+ ],
+ "conditions": [
+  {
+   "id": "N1",
+   "what": "role.md: memory line in the 2.7 words: \"Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.\"; decisions-first in full: questions and decisions for Dinis go first to cl-1.decisions@dinis as a decision request in my own repository (site/decisions/requests/<date>__<slug>.json), and reach Dinis only when it could not solve them, saying so, why, with the full session link; 8.1: never create a private repository or make one private; 6.4a: never run 'sgit vault info' unfiltered. now.md: the four open questions for Dinis go to cl-1.decisions as a decision request (or are recorded as writer-15's, with its request linked).",
+   "blocking": true,
+   "owner": "cl-1.newsroom.crm"
+  },
+  {
+   "id": "N2",
+   "what": "setup.json and times: basis as Dinis's typed words 'yes start newsroom.crm', where cl-1.maestro gen 2's session (session_018yvwtQ8JszmVNHVrwRPTPC), when 2026-12-10T20:16:46Z, event 611259dd-92b1-47e5-8014-36b839f29ace; writer-15's words in a separate field marked as relayed; recycle_by 380000; a licence field ({} until issued); a no-private-repositories statement (8.1); the memory statement in the 2.7 words; start_prompt (cl-1.maestro's file, or this session's first event e5bc80f8-9bcc-4228-bfca-d38fe88c387f); budget.cost_line carrying the line; title template without trailing text. Correct now.md (20:27, 20:35), agent.json updated and setup.json updated_at to times from date -u at or before their commits (c17fedc 20:18:29Z, 780e37b 20:20:22Z), and write every later time from date -u at the moment of writing.",
+   "blocking": true,
+   "owner": "cl-1.newsroom.crm"
+  },
+  {
+   "id": "N3",
+   "what": "restart.md key step: the successor sends its public key file to the outgoing generation (never commits it over the live one); the outgoing generation publishes it in place at site/keys/cl-1.newsroom.crm.json and moves its own, status retired, to site/keys/retired/cl-1.newsroom.crm-gen1.json in the same signed commit, its last (6.3); if gen 1 has gone, cl-1.maestro arranges the swap.",
+   "blocking": false,
+   "owner": "cl-1.newsroom.crm"
+  },
+  {
+   "id": "N4",
+   "what": "Start prompt and registration: carry the full 2.7 template (2.2 title model in full, 3.3 remote check, memory line in its words, decisions-first in full, licence questions to cl-1.maestro, 5b.1 and 5b.3, one push per turn, R14, R16, the 6.4a 'sgit vault info' rule for an agent that holds vaults, the required files named), the basis time and event id, and keep the prompt in a file linked from setup.json start_prompt. The running-list entry (84a10a7) to add the area path and Dinis's words with time. Same pattern as G4 in the cl-1.design review.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  },
+  {
+   "id": "N5",
+   "what": "Title to the 2.2 model with no trailing text (for example '🟢 ▶️ 📰 cl-1.newsroom.crm@dinis (gen 1)'); keep the role emoji the same as cl-1.maestro's record or tell it the change.",
+   "blocking": false,
+   "owner": "cl-1.newsroom.crm"
+  },
+  {
+   "id": "N6",
+   "what": "Site__Agent__CRM team layout for account A: two folders and two index.json account entries ('account-a' for a.crm.studio, 'cl-1' for cl-1.newsroom.crm), and mixed area naming (short role against full name). No collision today; settle one form for account A, and record whether a.crm.studio (handing over since 25 Nov) is still live. Not this agent's condition.",
+   "blocking": false,
+   "owner": "cl-1.maestro (with the keeper of Site__Agent__CRM)"
+  }
+ ],
+ "history": [
+  "2026-12-10T20:25Z conditions (draft): N1 and N2 blocking; N3 to N6 not blocking, cl-1.jml gen 2"
+ ],
+ "follow_up": {
+  "needed_for_pass": "Re-check after the agent's next push: N1 and N2 met in role.md, setup.json, now.md and agent.json; the new commit verifies against site/keys/cl-1.newsroom.crm.json with Agent: and Claude-Session: trailers; every written time at or before its commit time. N3 and N5 welcome in the same push. The licence round's security review of the vault is separate."
+ }
+}

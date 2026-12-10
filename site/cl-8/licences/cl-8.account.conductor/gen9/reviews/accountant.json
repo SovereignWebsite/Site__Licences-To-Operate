@@ -1,0 +1,37 @@
+{
+ "agent": "cl-8.account.conductor",
+ "generation": 9,
+ "session": "https://claude.ai/code/session_015gaHde9X95DJqRgoFdaXsk",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:06Z",
+ "checked_commit": "Site__Agent__Conductor dev 0c92a37 (clone), area cl-8/account/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 19:05 UTC: cost_usd 14.54, 306,541 tokens, cache read 37.3M, output 81k; heavier model; idle, disconnected.",
+  "Recycle point 380k recorded in now.md (18:24Z) for every agent including itself; it is at 307k.",
+  "setup.json keys: agent, session, agent_repo, needs, cell, environment, setup, status, updated, generation: no budget block; now.md has no cost line of its own (it records others' costs).",
+  "It started cl-8.soundcloud and cl-8.elevenlabs on Dinis's words (18:15Z). My estimate for them: about 25 to 34 USD a week for soundcloud and 5 to 13 USD for elevenlabs in Claude cost, credits unknown (Site__Agent__Accountant dfa4e90); plan-suno-higgsfield.md exists in its area."
+ ],
+ "guidance": [
+  "It starts sessions for the account, so it carries their cost: record in now.md the weekly cost estimate of every session it starts, and refresh it from get_session each week.",
+  "It also relays delivery cost material (F-0003 8.96 USD); keep it in one table."
+ ],
+ "conditions": [
+  "1. setup.json budget block (owner Dinis Cruz unless he names another, model read from get_session and not written as an identifier, wake, paid_tools or none, quote_rule, cost_line).",
+  "2. now.md cost line in the rule's form with get_session figures and a time, plus pushes today (14.54 USD, 307k at 19:05).",
+  "3. Add the soundcloud and elevenlabs weekly estimate to now.md, with the credit owner open until Dinis names it."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:12Z",
+  "commit": "SovereignWebsite/Site__Agent__Conductor dev 5538c95 (clone, signed; contains 3697f26)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget: owner Dinis Cruz, model rule, wake on messages only, paid_tools none, quote_rule, cost_line; now.md line 5: 14.54 USD, 306,541 tokens (get_session 19:09Z), pushes today 13, plus the weekly Claude estimates for soundcloud (25 to 34 USD) and elevenlabs (5 to 13 USD) with credits unknown and the owner open.",
+  "guidance": [
+   "Small: the now.md entry is stamped 19:15 but was read at 19:09Z and I read it at 19:11Z: use the time of the get_session read, not a later one.",
+   "It sits at 307k: hand over at 380k (it recorded that rule); 13 pushes today is within the guide of about 20 for a conductor."
+  ]
+ }
+}

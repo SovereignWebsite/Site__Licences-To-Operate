@@ -1,0 +1,80 @@
+{
+  "schema": "licence-ledger/0.1",
+  "about": "Ledger of agent licences on account cl-8, kept by cl-8.licence-to-operate@dinis. No licence issued yet (10 Dec 2026).",
+  "issuer_now": "cl-8.licence-to-operate@dinis",
+  "switch_over": null,
+  "halt": null,
+  "states": [
+    "issued",
+    "suspended",
+    "revoked",
+    "expired"
+  ],
+  "standing_conditions": [
+    {
+      "id": "8.1",
+      "name": "no-private-repositories",
+      "rule": "as cl-3's ledger, by reference",
+      "local_check": "bash checks/no-private-repos.sh"
+    }
+  ],
+  "round_order": [
+    "cl-8.licence-to-operate (gen 1)",
+    "cl-8.jml (gen 4)",
+    "cl-8.maestro (gen 14)",
+    "cl-8.soundcloud (gen 1)",
+    "cl-8.elevenlabs (gen 1)",
+    "cl-8.accountant (gen 3)",
+    "cl-8.security (gen 6)",
+    "cl-8.crm.conductor (gen 8; gen 7 handed over)",
+    "cl-8.services.conductor (gen 5)",
+    "cl-8.decisions (gen 12)",
+    "cl-8.infra (gen 7)",
+    "cl-8.send.conductor (gen 5)",
+    "cl-8.padel.conductor (gen 11)",
+    "cl-8.account.conductor (gen 9)",
+    "cl-8.observability.conductor (gen 7)",
+    "cl-8.crm.blackhat-eu (gen 1)",
+    "cl-8.crm.llm-dev (gen 3)",
+    "cl-8.crm.ontologist (gen 1)",
+    "cl-8.crm.researcher (gen 1)",
+    "cl-8.crm.librarian (gen 1)",
+    "cl-8.crm.outreach (gen 1)",
+    "cl-8.crm.designer (gen 1)",
+    "cl-8.crm.ux (gen 2)",
+    "cl-8.crm.ios (gen 1)",
+    "cl-8.crm.security (gen 1)",
+    "cl-8.crm.qa (gen 1)",
+    "cl-8.crm.cell (gen 1)"
+  ],
+  "reviewers": {
+    "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",
+    "abp": "cl-8.abp gen 3 (session_015gaHdegAdq9ovmRr1zZcLc), or cl-3.abp as fallback while cl-8.abp is blocked (cl-8.maestro 15:21 UTC 10 Dec; cl-3.abp was the ABP reviewer in my start prompt); either source is valid",
+    "security": "cl-8.security gen 6 (session_015gaHdcmssPiGHn7Ky1YQHM)",
+    "accountant": "cl-8.accountant gen 3 (session_015gaHdeEZWfjN6rkoyfY4m4; key Site__Agent__Accountant 3509f53)",
+    "own_reviews": "each reviewer's own review by its cl-3 twin, asked by cl-8.maestro through cl-3.maestro",
+    "basis": "cl-8.maestro gen 14, 15:15 UTC 10 Dec, relaying Dinis (crm.conductor gen 7's session ~15:09 UTC) that cl-8's own ABP, accountant, security and JML agents sign off; keys checked by shallow clone"
+  },
+  "licences": [],
+  "entry_shape": {
+    "base": "licence-ledger/0.1 as the twins (cl-2 entries): agent, generation, session, state, state_at, by, folder, licence, issued_at, reason",
+    "cl-8_additions": "account (\"cl-8\"), valid_until (optional), scope {repositories: [\"owner/name\"], cells: [...], environment: \"env_...\"}",
+    "states_for_ci": "issued = active; suspended and revoked = refuse; expired = superseded; halt set = nothing active",
+    "ci": "Licence: trailer and check approved by Dinis in cl-8.maestro's session (15:31:20 UTC 10 Dec, relayed by cl-8.jml); draft Site__Agent__JML 22da8b2 licence-ci/licence-check.mjs; trailer Licence: cl-8/<agent short>/gen<N>@<ledger commit>; aligned to licence-ledger/0.1 at Site__Agent__JML e5689d6 (halt first; match agent short + generation (+ account); only issued passes; issued_at and valid_until checked)",
+    "basis": "Dinis Cruz, cl-8.maestro's session, event d0ddd94b, 15:31:20 UTC 10 Dec: \"yes, go with the Licence trailer and CI check\" (record Site__Agent__Decisions 3865ad0), relayed by cl-8.maestro and cl-8.jml",
+    "required_for_ci": "every cl-8 entry MUST carry scope {repositories, cells, environment}: the check refuses an entry with no scope for any repository it cannot show"
+  },
+  "key_events": {
+    "rule": "A licence names the key of the agent it licenses (key file and commit). When that key is retired or replaced, or a new generation starts, the licence moves to expired (new generation, nothing else changed) or suspended (key exposed or replaced mid-generation) in one signed commit at once, before any review (proposal.md section 4.3, fast path); it returns to issued only by a new licence that names the new key, with the reviews the change touches done again (section 4.7). Revoking a licence never retires a key; where the ground is a key, I ask the key's owner path (cl-8.maestro, key policy) to retire it (section 4.8).",
+    "basis": "proposal.md sections 4.3, 4.7, 4.8; cl-8.security condition 3 (Site__Agent__Security a4cd7ea)"
+  },
+  "round_next": "other cells as their conductors report ready; cl-8.crm.keeper gen 4, vault-share gen 4, email gen 3 listed by crm.conductor but not ready (idle since 5 Dec)",
+  "sources": {
+    "crm_cells": "Site__Agent__Conductor e27ac9e site/factory/dinis-cruz/cl-8/crm/licence-round.md (signed by cl-8.conductor.crm-7, verified)"
+  },
+  "mirrored_from": {
+    "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "9b8d079",
+    "path": "site/factory/dinis-cruz/cl-8/licence-to-operate/ledger.json"
+  }
+}

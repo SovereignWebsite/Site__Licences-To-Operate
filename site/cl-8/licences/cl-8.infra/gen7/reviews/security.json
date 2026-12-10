@@ -1,0 +1,21 @@
+{
+  "agent": "cl-8.infra@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:14Z",
+  "checked_commit": "Site__Agent__Factory dev 7fd15b8",
+  "supersedes": "reviews/cl-8.infra-gen7.json (d8face9)",
+  "result": "pass",
+  "checked": [
+    "7fd15b8 verified against site/keys/cl-8.factory.json: valid; it changes setup.json only; no key pattern in its added lines.",
+    "Condition 1 met: environment block names the shared default, its four variable names (names only) and that it never reads or uses them.",
+    "Condition 2 met: identity says cl-8.infra and cl-8.factory@dinis are one agent, with the key file and trailer name stated.",
+    "Condition 3 met: root_files records Dinis's words (10 Dec 18:52:57Z, event 2df39931 in cl-8.maestro's session, 'yes, infra keeps the root files'), the Decisions record a916162 and the four commits in the two platform repositories."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables.", "Dinis's quoted words at source (event 2df39931): taken from the agent's record and the Decisions record."],
+  "guidance": ["The platform client secret on the shared default environment is a standing exposure for the maestro, not this agent's."],
+  "conditions": []
+}

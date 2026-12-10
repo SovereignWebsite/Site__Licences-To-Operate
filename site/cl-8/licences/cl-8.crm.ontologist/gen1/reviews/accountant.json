@@ -1,0 +1,32 @@
+{
+ "agent": "cl-8.crm.ontologist",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHddhCNBy6vdyMcxjDsg",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Ontologist dev 51e9ab1 (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "get_session": {
+  "read_at": "2026-12-10T19:08Z",
+  "cost_usd": 9.25,
+  "context_tokens": 286503,
+  "served": "the heavier model",
+  "earlier_generations_usd": 0
+ },
+ "quote_on_record": "first version 3 to 8 USD, not firm (start prompt)",
+ "evidence": [
+  "Spent 9.25 USD (get_session) against 3 to 8 USD: over by about 1.3 USD; its own budget records 8.78 at 19:06 and says it is just over.",
+  "Budget block has quote, spent, paid_tools, rule; no owner, wake or model field (cell_map and repositories present).",
+  "286k tokens: about 94k from the 380k mark."
+ ],
+ "guidance": [
+  "It reports its overrun itself: good."
+ ],
+ "conditions": [
+  "1. Add owner (Dinis Cruz), model rule and wake to the budget block.",
+  "2. A revised quote for the extra work, from cl-8.crm.conductor to Dinis, with his yes, written into setup.json budget.quote and now.md.",
+  "3. Plan the hand-over by 380k."
+ ]
+}

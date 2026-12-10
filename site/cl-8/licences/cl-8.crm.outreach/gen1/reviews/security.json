@@ -1,0 +1,27 @@
+{
+  "agent": "cl-8.crm.outreach@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddvaGg6DX8nB7d4dQS",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:14Z",
+  "checked_commit": "Site__Agent__Outreach dev edfe412",
+  "supersedes": "reviews/cl-8.crm.outreach-gen1.json (2cac435)",
+  "result": "pass",
+  "checked": [
+    "edfe412 verified against site/keys/cl-8.crm.outreach.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: credentials_used lists its signing key and the lw6wfak9 read key used only for a read-only clone.",
+    "Condition 2 met: vaults_held names lw6wfak9, read form only, sealed in Conductor bc35ec4, with the writer named (cl-8.crm.blackhat-eu); its now.md says the decrypted file was deleted at 19:11 UTC.",
+    "Condition 3 met: role.md Never has no message to a real person on any channel without Dinis's yes in its own session, and drafts only."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "That a read-only key cannot write (the conductor's open test, waiting on Dinis)."
+  ],
+  "guidance": [
+    "Rule 8 of the key policy (delete .sg_vault/local, clone logs and the decrypted key file at the end of each task, and say so in now.md) applies to vault holders."
+  ],
+  "conditions": []
+}

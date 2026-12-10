@@ -1,0 +1,23 @@
+{
+  "agent": "cl-8.soundcloud@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T18:31Z",
+  "checked_commit": "Site__Platform__SoundCloud dev 22021c8",
+  "supersedes": "reviews/cl-8.soundcloud-gen1-recheck.json (ac1ee74)",
+  "result": "pass",
+  "checked": [
+    "22021c8 and 5572e3b verified against site/keys/cl-8.soundcloud.json: valid.",
+    "The root .claude/settings.json and tools/after-compact.sh are gone from the repository; the condition is met by removal, and they come back only on Dinis's yes naming the writer.",
+    "No token, client secret or key pattern in the added lines of either commit."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables."],
+  "guidance": [
+    "Client id and secret: Dinis has said to set them up in its session. Keep them off the shared default environment (env_01SXbi2s3vpJYxREyCxBU5em, reachable by every cl-8 session); ask Dinis to confirm where. A secret that must outlive the session is sealed to the maestro and entered in key-register.json by id only.",
+    "Dinis names the account (same as soundcloud.b): the account's own tokens stay out of git, chat and logs."
+  ],
+  "conditions": []
+}

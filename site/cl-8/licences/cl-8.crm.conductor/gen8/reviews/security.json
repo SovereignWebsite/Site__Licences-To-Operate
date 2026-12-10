@@ -1,0 +1,20 @@
+{
+  "agent": "cl-8.crm.conductor@dinis",
+  "generation": 8,
+  "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:18Z",
+  "checked_commit": "Site__Agent__Conductor dev 2a845ae",
+  "supersedes": "reviews/cl-8.crm.conductor-gen8.json (a9a17f9)",
+  "result": "conditions",
+  "checked": [
+    "2a845ae verified against site/keys/cl-8.conductor.crm-8.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: site/keys/cl-8.conductor.crm-7.json reads retired (status field only).",
+    "Condition 3 met: it states no reseal is needed, since each copy is sealed to its holder's own encryption key, and that a reseal is due only when a holder's generation changes; recorded in sealed/README.md. This matches the sealed envelopes I read (sealed by the conductor, one per recipient)."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables.", "Which recipient each envelope is sealed to."],
+  "guidance": ["Result stays conditions only for the one item that waits on Dinis; the issuer may weigh it as a standing item rather than a block, since no holder has been shown able to write."],
+  "conditions": ["2. The live test that a read-only key cannot write is still open: it needs a vault maker or Dinis's yes. Record the result in setup.json when done."]
+}

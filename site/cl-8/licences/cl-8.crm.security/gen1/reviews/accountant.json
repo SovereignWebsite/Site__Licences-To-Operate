@@ -1,0 +1,31 @@
+{
+ "agent": "cl-8.crm.security",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdeC6RnLKSKJmd7a61L",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Security dev a37f2e2 (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "get_session": {
+  "read_at": "2026-12-10T19:08Z",
+  "cost_usd": 20.01,
+  "context_tokens": 410841,
+  "served": "the heavier model",
+  "earlier_generations_usd": 0
+ },
+ "quote_on_record": "reviews 5 to 10 USD (account B's figures, not firm)",
+ "evidence": [
+  "20.01 USD against 5 to 10 USD: twice the top of the quote (its own note: the review load grew from one item to sixteen patches and plans).",
+  "Handed over at 402k tokens (past the 380k mark; the note says ♻️); successor gen 2 waits for the key swap; the successor is a new session (new cost) started by the conductor.",
+  "Budget block complete."
+ ],
+ "guidance": [
+  "A review load of sixteen items is a different job from the quote: quote the second generation on the real load, about 15 to 20 USD per generation at this rate."
+ ],
+ "conditions": [
+  "1. A revised quote for the extra work, from cl-8.crm.conductor to Dinis, with his yes, written into setup.json budget.quote and now.md. for the successor.",
+  "2. Hand-over at 380k, not 402k: record why it passed the mark."
+ ]
+}

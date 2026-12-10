@@ -1,0 +1,39 @@
+{
+ "agent": "cl-8.infra",
+ "generation": 7,
+ "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:06Z",
+ "checked_commit": "Site__Agent__Factory dev 1f38e6a (clone), area cl-8/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 19:05 UTC: cost_usd 10.51, 301,543 tokens, cache read 22.1M, output 73k; heavier model; created 18:54, so about 10.5 USD in 11 minutes, about 57 USD an hour while it surveys repositories.",
+  "setup.json: budget is the string 'no paid runs'; wake none, woken by messages; recycle: 'hand-over in restart.md at 380k'. No owner, model, cost_line.",
+  "now.md: no cost line found.",
+  "Waiting on Dinis's yes to attach SovereignWebsite__IaC with push, dev only.",
+  "R14 says only infra creates, deletes, renames or changes visibility of repositories: its work is the highest-risk lane, but the cost question is the survey rate."
+ ],
+ "guidance": [
+  "At 301k it reaches the 380k mark within another few turns: plan the hand-over now (a successor at 380k costs about 1.1 USD to load against about 3 USD for each cold wake at 380k).",
+  "Say what the survey covered (how many repositories, what it read) so the next survey can be quoted."
+ ],
+ "conditions": [
+  "1. setup.json budget block (owner Dinis Cruz unless he names another, model read from get_session and not written as an identifier, wake, paid_tools or none, quote_rule, cost_line).",
+  "2. now.md cost line in the rule's form with get_session figures and a time, plus pushes today (10.51 USD, 301k at 19:05).",
+  "3. Hand-over ready in restart.md before 380k, or a stated reason why not.",
+  "4. Its repository requests (soundcloud, elevenlabs, IaC) are free of paid tools: say so in paid_tools."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:12Z",
+  "commit": "SovereignWebsite/Site__Agent__Factory dev bfdc85d (clone)",
+  "conditions_met": "all four",
+  "evidence": "setup.json budget: owner Dinis Cruz (approves any spend; none planned), model rule, wake none, paid_tools none (repository requests use only git and GitHub), quote_rule, cost_line; now.md line 7: 10.82 USD, 307k tokens at 19:09Z (my get_session at 19:05 was 10.51 USD, 301k: consistent), pushes listed; restart.md gen 7 block with the hand-over at 380k.",
+  "guidance": [
+   "It reaches 380k in a few more turns: hand over then; the successor loads about 1.1 USD cold.",
+   "Infra holds R14 (repository creation): any repository it makes costs nothing in credits but each new repository adds a Pages build per push; keep the count in now.md."
+  ]
+ }
+}

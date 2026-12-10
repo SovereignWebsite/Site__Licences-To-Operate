@@ -1,0 +1,64 @@
+{
+  "agent": "cl-8.accountant-3@dinis",
+  "account": "cl-8",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_015gaHdeEZWfjN6rkoyfY4m4",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T16:20Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-011: cl-8.maestro gen 14's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, 46e4708, a5a2073), on Dinis's words in its session ~14:44 UTC 10 Dec, routed by cl-3.maestro gen 13 at 16:08 UTC; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "about 15k, by the reviewer directly, no paid tools"
+  },
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Accountant dev 5b02f0a (set-up 6cf8567; later commits change only reviews and role.md's contact line), site/factory/dinis-cruz/cl-8/: setup.json, role.md, now.md, agent.json, restart.md, licence/",
+    "7 of 7 own commits (3509f53 key, 6cf8567, 674b70f, c7ba7f7, 6d9e846, 62bf854, 5b02f0a) verified against site/keys/cl-8.accountant-3.json: exit 0, Good signature for cl-8.accountant-3@dinis; non-key commits carry Agent: cl-8.accountant-3@dinis and Claude-Session: session_015gaHdeEZWfjN6rkoyfY4m4",
+    "Key commit 3509f53 is signed by its own gen 3 key, not by gen 2's (swap done by gen 2 in 718e552). Guidance only.",
+    "0 em dashes in the area and in gen 3 commit messages",
+    "role.md Never covers outreach, paid runs, sessions and scheduled tasks, publishing beyond its own area (all without Dinis's yes in this session), R14, R16, memory, keys, main, private persons, facts; setup.json budget has quote_rule",
+    "role.md Wrong session names owners by agent name and offers to pass words verbatim; contact address rule recorded"
+  ],
+  "checks": {
+    "instructs": "pass (role.md: only Dinis instructs)",
+    "relayed": "conditions (AC1)",
+    "lane": "conditions (AC2)",
+    "wrong-session": "conditions (AC3)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (AC4)"
+  },
+  "conditions": [
+    {
+      "id": "AC1",
+      "section": "1.3",
+      "fix": "No setup.json basis and role.md quotes no words of Dinis for the lane (only \"compact and reload, do not recycle (Dinis, 9 Dec)\" without session or time). Quote his own words with session and time, or ask him to confirm the lane in this session."
+    },
+    {
+      "id": "AC2",
+      "section": "2.1",
+      "fix": "setup.json has no lane field. Add one or two sentences: what it does (accountant reviewer) and does not do (does not fix candidates' files or issue licences), naming the nearest owners by agent name (cl-8.licence-to-operate, cl-8.security, cl-8.maestro). role.md Do and Wrong session say most of this already."
+    },
+    {
+      "id": "AC3",
+      "section": "2.4",
+      "fix": "role.md Wrong session sends issuing licences to cl-8.licence-to-operate but does not say that licence questions go to cl-8.maestro. Add it, and put it in the start prompt or setup.json."
+    },
+    {
+      "id": "AC4",
+      "section": "4.3",
+      "fix": "setup.json: add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "The three licence/*/accountant.json files name served models (claude-opus-5-5, claude-sonnet-5-5) in pushed files; CLAUDE.md says the model Dinis wants none on is named in no pushed file. Guidance: say 'the lighter model' or 'the default' instead.",
+    "setup.json environment is 'not inspected further'; fine for this role but fill when known."
+  ],
+  "history": [
+    "2026-12-10 conditions AC1, AC2, AC3, AC4"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.decisions",
+  "generation": 12,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "7444c3617d59a6397ced0e98d27687b7e4f817dfb48d0fbbcacc313f4aaaf0bf",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "4d53725",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.decisions/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-10T19:23Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "38e0a7c0b4f019cf692d521010f59ada210d01a31820c0af6afac652f8bb863b",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "a9a17f9",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.decisions-gen12-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (re-checked at Site__Agent__Decisions bcca498, 807813a)",
+      "copied_at": "2026-12-10T19:52Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "4839b4420edfabdc40ac9f077851df9f4d17c4fce4cf72cb5ea4dc0d7c9b7f22",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "2fcac44",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.decisions-gen12/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (re-checked at Site__Agent__Decisions bcca498)",
+      "copied_at": "2026-12-10T19:53Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:53Z"
+}

@@ -1,0 +1,30 @@
+{
+ "agent": "cl-8.crm.ios",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHddMqnPVQsUs91NeEir",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Dev-iOS dev d07fdcc (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "get_session": {
+  "read_at": "2026-12-10T19:08Z",
+  "cost_usd": 5.05,
+  "context_tokens": 203576,
+  "served": "the heavier model",
+  "earlier_generations_usd": 0
+ },
+ "quote_on_record": "set-up and first pages 10 to 20 USD (account B's figures, not firm)",
+ "evidence": [
+  "5.05 USD against 10 to 20 USD: inside the quote.",
+  "Budget block: owner, paid_tools none, quote, quote_rule (never push to TestFlight or any store without Dinis's yes), cost_line, model rule.",
+  "It asks Dinis which CRM app build is current: no spend while it waits."
+ ],
+ "guidance": [
+  "TestFlight or store pushes are outward and are gated by its own rule; keep it."
+ ],
+ "conditions": [
+  "Gate: any build pushed to TestFlight or a store needs a quote and Dinis's yes."
+ ]
+}

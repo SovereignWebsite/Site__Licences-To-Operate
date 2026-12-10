@@ -1,0 +1,24 @@
+{
+  "agent": "cl-8.crm.blackhat-eu@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdd7nhGWd2Ub11t4N54",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.crm.blackhat-eu.json (signing sha256:90fe930d969da135, encryption sha256:0f72dde09a8b8c4f)",
+  "checked_at": "2026-12-10T19:10Z",
+  "checked_commit": "Site__Agent__CRM dev def840a (area site/factory/dinis-cruz/account-cl-8/cl-8.crm.blackhat-eu/)",
+  "result": "pass",
+  "checked": [
+    "Key site/keys/cl-8.crm.blackhat-eu.json added alone in 639f17d; its encryption fingerprint equals the recipient the conductor's sealed README names for the full lw6wfak9 and iyrukqrv copies (sha256:0f72dde09a8b8c4f).",
+    "All six commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key or vault key pattern in its area; now.md carries counts only, no vault contents or personal data.",
+    "role.md never list: no write to lw6wfak9 before Dinis's yes typed in its session (quoted in now.md with time), no key read or printed, R14, R16, no memory.",
+    "setup.json: credentials_used lists GitHub, its own signing key and session tools only; other connectors and environment credentials present, not used; secrets_incidents records one failed decrypt that exposed nothing."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables.", "Whether the vault copies it opened are held only at mode 600 in ~/.sw-secret/vaults: stated, not seen."],
+  "guidance": [
+    "It holds the only full key (write) for the Black Hat Europe and CRM cell vaults besides the conductor. Keep the write only after Dinis's yes, and tell the conductor when a write has been done.",
+    "People in the vault are private people: names stay out of files in this repository; the counsel reviewer covers consent."
+  ],
+  "conditions": []
+}

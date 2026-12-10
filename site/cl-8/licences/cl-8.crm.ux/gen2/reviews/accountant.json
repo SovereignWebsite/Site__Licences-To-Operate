@@ -1,0 +1,42 @@
+{
+ "agent": "cl-8.crm.ux",
+ "generation": 2,
+ "session": "https://claude.ai/code/session_015gaHdaU41jneuNaMQrTutd",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__UX dev addd03f (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "get_session": {
+  "read_at": "2026-12-10T19:08Z",
+  "cost_usd": 6.52,
+  "context_tokens": 224645,
+  "served": "the heavier model",
+  "earlier_generations_usd": 9.98
+ },
+ "quote_on_record": "shape and walks 3 to 8 USD (account B's figures, not firm)",
+ "evidence": [
+  "Gen 2 6.52 USD plus gen 1 9.98 USD = 16.5 USD against 3 to 8 USD: over by about 8 USD in total.",
+  "Budget block has owner, model rule, paid_tools none, quote, cost_line and cost_at_last_read (19:06, 217k, 6.14 USD, consistent with get_session).",
+  "It records one line per wake or milestone: the right habit."
+ ],
+ "guidance": [
+  "Recycle point was reached by gen 1 (9.98 USD); the cost of one more generation is about the same as the quote."
+ ],
+ "conditions": [
+  "1. Record the cumulative cost across both generations (16.5 USD) in budget and now.md.",
+  "2. A revised quote for the extra work, from cl-8.crm.conductor to Dinis, with his yes, written into setup.json budget.quote and now.md."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-10T19:19Z",
+  "commit": "SovereignWebsite/Site__Agent__UX dev 13f08fc (clone, signed)",
+  "conditions_met": "all that the agent can meet; the revised quote is Dinis's",
+  "evidence": "setup.json budget reconciles gen 1 (8.63 mid-session, 9.98 at archive, 10.26 by get_session of the archived session at 19:16Z, used), cumulative 17.89 USD (gen 1 10.26 plus gen 2 7.63 at 19:16Z) against 3 to 8 USD, the hold from 19:13Z and the revised-quote request (19:15Z, 2 to 4 USD more).",
+  "guidance": [
+   "Gate: no new work beyond the licence fixes until Dinis gives the revised quote and his yes (the licence should carry it); on his answer, write it into budget.quote.",
+   "Pass here means the record is complete and the agent is holding; the overrun itself is not a fault of the record."
+  ]
+ },
+ "result_initial": "conditions"
+}

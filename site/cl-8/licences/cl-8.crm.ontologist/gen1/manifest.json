@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.crm.ontologist",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "abf2821508f89b304de32c5cf4187c216451306e97738278528f563e4c293410",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "1b88a06",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.ontologist-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: setup.json lacks generation, session, parent, title, key, recycle, lane",
+      "copied_at": "2026-12-10T19:29Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "7ae0a86918584849e59c9462b9815ca131d42834b274817ab157e09e17443a7c",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "a91dd4a",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.ontologist/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: spend over quote, revised quote from Dinis needed",
+      "copied_at": "2026-12-10T19:31Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "980bed4efe8fb2b5d34dec0cb3283ab86c1b4dcab8803e1d5579229bc9df94fa",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "93d51cf (supersedes 2cac435)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.ontologist-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:47Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:47Z"
+}

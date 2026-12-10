@@ -1,0 +1,30 @@
+{
+  "agent": "cl-8.crm.conductor@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:12Z",
+  "checked_commit": "Site__Agent__Conductor dev 7a5d3e8",
+  "supersedes": "reviews/cl-8.crm.conductor-gen7.json (f093f11)",
+  "result": "conditions",
+  "checked": [
+    "7a5d3e8 verified against site/keys/cl-8.conductor.crm-7.json: valid; it changes setup.json only.",
+    "Condition 1 met: secrets_incidents, environment, vaults_held with recipient fingerprints and vaults_resealed with commits and times.",
+    "Condition 2 answered: llm-dev gen 1 opened its 15:13 full copy and deleted the plaintext about 15:23; ontologist never opened its copy; cl-8.maestro ruled no rotation at 19:08 on those facts, with nothing in a commit, log or transcript. I agree: the write key was in a mode 600 file of an agent the policy does not name for about ten minutes and nowhere else.",
+    "Condition 3 met per cl-8.maestro: both vaults and holders are in its key register.",
+    "Note: the file at HEAD is now gen 8's (gen 7 handed over at 608k); this check is of gen 7's commit.",
+    "No token, cloud key, private key or vault key pattern in the added lines of the new commits."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables."
+  ],
+  "guidance": [
+    "SOUND_CLOUD_CLIENT_ID and SOUND_CLOUD_CLIENT_SECRET are now on the shared default environment (added by Dinis, 10 Dec 18:33Z per the account conductor's setup.json), so every cl-8 session can reach them. That is Dinis's choice and no candidate's fault; it is a standing exposure for the maestro to track (rotate the secret after the round or move it to an environment of its own for cl-8.soundcloud)."
+  ],
+  "conditions": [
+    "4. Still open: the live test that a read-only key cannot write. cl-8.crm.security could not create a test vault (its permission check refused). Have a vault made by someone allowed to, or get Dinis's yes in that agent's session, and record the result; until then the read-only form is untested for the six holders."
+  ]
+}

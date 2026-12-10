@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.elevenlabs",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "4cbc672cf0f68f9ffed5dba3fdc2a0f9b02a70eea9f451a4eee7107330a20b78",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "d20cf8b (supersedes conditions at dfa4e90; met at Site__Platform__ElevenLabs f5beb5d)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.elevenlabs/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against site/keys/cl-8.accountant-3.json at the parent)",
+      "result": "pass, with gates to carry in the licence: no generation or upload until Dinis names credit owner, plan, limit and SoundCloud account in its session; first album needs a quote and his yes",
+      "copied_at": "2026-12-10T18:36Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "04b18dad0cb3d181eb48a1fddac43eb8eb0820eee6c8ff9bc3577d9b3548b0cc",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "ba1a7b1 (supersedes conditions at 48a2654; met at Site__Platform__ElevenLabs f5beb5d)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.elevenlabs-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T18:35Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "82ff672cf03dd6df335d0aa239013b01439a92e8f3da7927626e14239c626960",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "3b9ecdb (supersedes conditions; re-checked at Site__Platform__ElevenLabs f5beb5d)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.elevenlabs-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against site/keys/cl-8.jml-4.json at the parent)",
+      "result": "pass (J3b hook files with Dinis, J5, J6 open, not blocking)",
+      "copied_at": "2026-12-10T18:33Z"
+    }
+  ],
+  "updated_at": "2026-12-10T18:36Z"
+}

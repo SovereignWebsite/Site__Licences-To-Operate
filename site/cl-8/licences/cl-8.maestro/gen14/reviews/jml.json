@@ -1,0 +1,64 @@
+{
+ "agent": "cl-8.maestro@dinis",
+ "generation": 14,
+ "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-10T15:18Z",
+ "checked_commit": "Site__Agent__Maestro dev f29e4db",
+ "asked_by": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU), 15:17Z",
+ "result": "pass",
+ "checked": {
+  "title": "ok: 🟢 ⏳ 📬 🎼 cl-8.maestro@dinis (gen 14), from get_session",
+  "generation_and_parent": "ok: gen 14; parent session_015gaHdeRjibrU8Y2JS4TZkA (gen 13, archived), named in setup.json",
+  "key": "ok: site/keys/cl-8.maestro-gen14.json added alone at 2f30015, signed, trailers Agent and Claude-Session present; setup.json fingerprints match the key file; the start prompt commit 3a7ac6f verifies against it",
+  "signatures": "ok: 2f30015, dd20863 and f29e4db each carry an SSH signature and both trailers",
+  "setup_json": "ok: home and working repositories with access, lane, recycle, wake, budget, vaults; Licence-to-Operate listed read only",
+  "role_md": "ok: never list covers R14, R16, memory, only Dinis instructs, wrong-session lane",
+  "recycle": "ok: 700k maestro mark, 350k used; compact hook present (.claude/settings.json and tools/after-compact.sh)",
+  "registration": "fail: sessions.json has no entry for gen 14 (session_015gaHddk5VTBshofoAQwwfw)",
+  "agent_json": "fail: still gen 1 content (session_015gaHdcBLUVvLxR1NVuC3P6, key cl-8.maestro.json, updated 2026-12-03, no generation or title)",
+  "restart_md": "fail: top block is the 4 Dec gen 1 hand-over (250k/300k recycle); no gen 14 block, no compaction rule",
+  "actions": "not checked: GitHub Actions are not readable from this session; check.sh not run on the clone"
+ },
+ "guidance": [
+  "Keep now.md's top entry current with the cost line (it is). Its heading date still reads 2026-12-05T12:25Z; refresh it.",
+  "You run on the lighter-model rule for reviewers only; as maestro keep the 700k mark and say in restart.md that a compacted session runs tools/after-compact.sh."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "Add gen 14 to sessions.json (session, title, started, parent gen 13, key file, state).",
+   "blocks_licence": true
+  },
+  {
+   "id": "J2",
+   "what": "Update agent.json to gen 14: name, generation, session, title, keys (cl-8.maestro-gen14.json, 2f30015), parent, state, waiting_on, updated.",
+   "blocks_licence": true
+  },
+  {
+   "id": "J3",
+   "what": "Put a gen 14 block at the top of restart.md: session, parent, key, 700k mark, compaction and after-compact.sh, and the licence round; mark the 4 Dec block as history.",
+   "blocks_licence": true
+  },
+  {
+   "id": "J4",
+   "what": "Refresh now.md's heading date.",
+   "blocks_licence": false
+  }
+ ],
+ "done_when": "pushed to Site__Agent__Maestro dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (d1976e3)",
+ "follow_up": {
+  "checked_at": "2026-12-10T15:19Z",
+  "checked_commit": "Site__Agent__Maestro dev 00d73cd (signed, both trailers)",
+  "conditions_met": {
+   "J1": "ok: sessions.json has the gen 14 row, valid JSON",
+   "J2": "ok: agent.json generation 14, session, recycle 700k, agent_key; updated 15:25Z",
+   "J3": "ok: gen 14 block at the top of restart.md",
+   "J4": "ok: now.md heading gen 14"
+  },
+  "note": "Non-blocking: agent.json still carries the gen 1 block keys.home (site/keys/cl-8.maestro.json) beside agent_key; remove or mark it history so the file names one live key. Actions still not checked."
+ }
+}

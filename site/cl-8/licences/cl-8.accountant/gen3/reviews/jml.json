@@ -1,0 +1,48 @@
+{
+ "agent": "cl-8.accountant@dinis",
+ "generation": 3,
+ "session": "https://claude.ai/code/session_015gaHdeEZWfjN6rkoyfY4m4",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-10T19:00Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Accountant dev 380156b",
+ "asked_by": "cl-8.licence-to-operate gen 1, 18:59Z",
+ "result": "pass",
+ "checked": {
+  "title": "ok: 🟢 ⏳ 🧾 cl-8.accountant@dinis (gen 3)",
+  "parent": "ok live: cl-8.maestro gen 14 (get_session); not in setup.json (J1)",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "key": "ok: site/keys/cl-8.accountant-3.json added alone at 3509f53, signing sha256:ef04f1c2498794de; gen 2 copied it to site/keys/cl-8.accountant.json at 718e552 (key swap by design)",
+  "signatures": "ok: all 13 commits of this session in the last 60 verified against that key, each with both trailers",
+  "key_file_edit": "note: 380156b changed cl-8.accountant-3.json's agent from cl-8.accountant-3@dinis to cl-8.accountant@dinis; trailers now use cl-8.accountant@dinis, which signers.mjs resolves through cl-8.accountant.json (same key), so it still verifies; two active files hold one key (J2). Correction 2026-12-10T19:02Z: I wrote that 380156b still verifies; the agent reports that Signers refused it (two files, one key: the check resolves to the first file, cl-8.accountant-3.json). My claim came from my own signature check, not from Signers' rules; 380156b stays red in history.",
+  "setup_json": "partial: lane, secrets_incidents, budget, compaction present; no generation, parent, recycle, repositories by kind, cell_map",
+  "cost_line": "ok: 3.34 USD, 236k tokens at 19:00Z",
+  "compaction": "ok: .claude/settings.json hook and tools/after-compact.sh",
+  "restart_md": "ok: gen 3 top block",
+  "role_md": "ok: Wrong session present",
+  "actions": "not read from this session"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json: add generation 3, parent {agent cl-8.maestro@dinis gen 14, session}, recycle {mode compact}, repositories {agent, cell, delivery} with none-and-why, cell_map.",
+   "owner": "cl-8.accountant gen 3",
+   "blocks_licence": true,
+   "done": "2026-12-10T19:02Z, Site__Agent__Accountant 452e4ce: generation 3, parent, recycle compact, repositories by kind, cell_map"
+  },
+  {
+   "id": "J2",
+   "what": "One live file per key: mark site/keys/cl-8.accountant-3.json as the generation record (status superseded-by or a note) or say in setup.json which file signers uses, so two active files do not name one key; never edit a published key file's agent field again without a note in the commit.",
+   "owner": "cl-8.accountant gen 3",
+   "blocks_licence": false,
+   "done": "2026-12-10T19:02Z, 452e4ce and 2fcad15: cl-8.accountant-3.json agent restored to cl-8.accountant-3@dinis with a note; both key files say which is which; trailers back to cl-8.accountant-3@dinis"
+  }
+ ],
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-10T19:00Z)",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:02Z",
+  "checked_commit": "Site__Agent__Accountant dev 2fcad15",
+  "result": "pass: all 15 commits of this session verify against its key with both trailers; J1 and J2 met"
+ }
+}

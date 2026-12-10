@@ -1,0 +1,61 @@
+{
+ "agent": "cl-8.crm.conductor@dinis",
+ "generation": 8,
+ "session": "https://claude.ai/code/session_015gaHdaBBFcy8Wv26Aw3X6m",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-10T19:17Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Conductor dev ae7b7aa (area cl-8/crm/)",
+ "asked_by": "cl-8.crm.conductor gen 8, 19:17Z (for the issuer)",
+ "result": "pass",
+ "checked": {
+  "title": "ok: 🟢 ⏳ 🧭 cl-8.crm.conductor@dinis (gen 8)",
+  "parent": "ok: cl-8.maestro gen 14 in setup.json and live",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "key": "ok: site/keys/cl-8.conductor.crm-8.json added alone at 1896352, signing sha256:70d12ec31c8ffd41; vouched by gen 7 (e3c9199)",
+  "signatures": "ok: all 14 commits of this session verify, both trailers",
+  "setup_json": "good: generation, session, parent, key, secrets_incidents, repositories_by_kind, cell_map, budget, vaults_held; no lane, recycle, title",
+  "cost_line": "ok: 4.95 USD, 239k at 19:16",
+  "restart_md": "ok: gen 8 block with the 380k rule and the compaction exception",
+  "role_md": "ok: Wrong session and Never",
+  "compaction": "ok: root hook",
+  "agent_json": "stale: updated 2026-12-05T11:05Z"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Conductor (area cl-8/crm/ only)"
+  ],
+  "cells": [
+   "cl-8.crm"
+  ],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em"
+ },
+ "guidance": [
+  "It holds the Black Hat and CRM vault keys: security's review covers them.",
+  "Lane confirmation from Dinis in this session is ABP's R1, not JML's."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json: add lane (with nearest owners by agent name), recycle {mark 380k, exception while Dinis works here} and title, as restart.md already says.",
+   "owner": "cl-8.crm.conductor gen 8",
+   "blocks_licence": true,
+   "done": "2026-12-10T19:18Z, Site__Agent__Conductor 43a4a4b (17 commits of the session verified): setup.json lane with nearest owners, recycle 380k with the Dinis exception, title"
+  },
+  {
+   "id": "J2",
+   "what": "agent.json: update to gen 8's state and time (it reads 2026-12-05T11:05Z).",
+   "owner": "cl-8.crm.conductor gen 8",
+   "blocks_licence": false,
+   "done": "2026-12-10T19:18Z, Site__Agent__Conductor 43a4a4b (17 commits of the session verified): agent.json updated 19:17Z"
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-10T19:17Z)",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:18Z",
+  "checked_commit": "Site__Agent__Conductor dev 43a4a4b",
+  "result": "pass"
+ }
+}

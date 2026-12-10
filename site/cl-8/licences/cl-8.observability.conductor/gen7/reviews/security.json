@@ -1,0 +1,30 @@
+{
+  "agent": "cl-8.observability.conductor@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:08Z",
+  "checked_commit": "Site__Agent__Conductor dev 7a5d3e81 (area site/factory/dinis-cruz/cl-8/observability/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.conductor.observability@dinis.json (signing sha256:b337c1e641601ea3) added in 88e53fc2; its trailer name is the agent id before the @, and the signer check resolves it to this file.",
+    "All 20 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid.",
+    "No token, cloud key, private key or vault key pattern in its area.",
+    "Superseded short-name key is marked, and the live file is under the full agent id as the signer check allows."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "Vaults or keys it holds beyond what its files state."
+  ],
+  "guidance": [
+    "Read-only role: keep it so; no writes outside its area."
+  ],
+  "conditions": [
+    "1. setup.json has no generation, credentials_used, secrets_incidents, environment or repositories by kind. Add them for gen 7, with the environment id and credential names reachable and used (names only).",
+    "2. It sweeps other agents' public files and may read their records: state in setup.json that it holds no key or token, reads public files only, and never quotes a point raised privately with Dinis (the panel's reporter conditions).",
+    "3. State which key file is live (cl-8.conductor.observability@dinis.json) and that the short-name file is superseded."
+  ]
+}

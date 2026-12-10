@@ -1,0 +1,51 @@
+{
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T18:22Z",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "checked_commit": "none yet: set-up under 5 minutes old, no area pushed; reviewed from get_session and the start prompt Site__Agent__Conductor 95d77d9 (starts/2026-12-10__*-gen1.md)",
+ "agent": "cl-8.elevenlabs",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB",
+ "evidence": [
+  "get_session 18:21 UTC: 1.63 USD, 138,435 tokens of context, cache read 2.38M, output 10.2k; configured and served claude-opus-5-5.",
+  "Start prompt: an album or episode every 5 songs (one song per 8 hours means every 40 hours, about 4.2 a week), built with ElevenLabs and published to SoundCloud; it already asks Dinis which SoundCloud account (status 🟡 🙋); no credit or connector used before Dinis's word.",
+  "ElevenLabs music: about 15.1 credits a second measured on account B (cl-3.elevenlabs quote.md, accountant follow-up 6 Dec); a 57.5 s take about 870 credits. Credits are only a measure of generation length; what an album needs is not stated in the start prompt."
+ ],
+ "cost_estimate": {
+  "basis": "Assumptions: context stays near 140k (cost grows with it); a run is one wake of that agent; prices are the account's own get_session figures (about 1.64 USD for the first 3 minutes at 138k tokens, which includes set-up), never a published price list. Cold wake (cache expired, gaps of 8 h or more) about 8.0 USD per million context tokens written (rules section 6): 138k gives about 1.10 USD, plus about 0.03 USD per extra call and output at about 19 USD per million.",
+  "per_run": {
+   "claude_usd": "about 1.2 to 1.6 per wake (same basis as soundcloud); an album build is likely several calls, so up to about 2 to 3 is plausible: unmeasured",
+   "service_credits": "unknown: depends on what the album contains (narration, links between songs, a cover) and its length; if music were generated at 15.1 credits a second, one minute is about 900 credits; the agent must quote this before any run"
+  },
+  "per_week": {
+   "runs": "about 4.2 albums (21 songs a week divided by 5)",
+   "claude_usd": "about 5 to 13 (4.2 runs at 1.2 to 3.0)",
+   "service_credits": "unknown until the first quote; the ElevenLabs plan and its owner are not named for cl-8"
+  },
+  "unknown": "ElevenLabs plan, credit balance and price per credit for cl-8; what the album consists of"
+ },
+ "guidance": [
+  "Quote each album in credits and USD before it runs (rules section 2), and write the actual after; account B's spend-log pattern fits.",
+  "Do not regenerate takes automatically: no automatic retries (the account C quote rule).",
+  "Combine with cl-8.soundcloud's wake where the fifth song lands, so one cold wake is saved."
+ ],
+ "conditions": [
+  "1. setup.json budget block (owner Dinis Cruz, model from get_session, wake, paid_tools with ElevenLabs plan and owner or 'unknown', quote_rule per album, cost_line now.md).",
+  "2. now.md cost line with get_session figures and a time.",
+  "3. First album: a quote in credits and USD, Dinis's yes in its own session, then the actual against the quote.",
+  "4. Name the credit owner (Dinis) and the SoundCloud account before any generation or upload."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T18:26Z",
+  "commit": "SovereignWebsite/Site__Platform__ElevenLabs dev f5beb5d (clone; contains 13d60cd; signed)",
+  "conditions_met": "1 and 2 met; 3 and 4 stand as pre-spend gates",
+  "evidence": "setup.json: budget block with paid_tools, quote_rule per album, credits_owner, soundcloud_account, cost_line; model and wake at top level (lines 7 and 48); now.md line 7 cost line from get_session 18:23Z (2.48 USD, 153k tokens, credits 0, uploads 0).",
+  "guidance": [
+   "Conditions 3 and 4 are gates, not fixes: no generation or upload until Dinis names the credit owner, plan, limit and SoundCloud account in this session, and the first album has a quote then his yes. The licence should carry them as conditions.",
+   "Small: budget.owner reads 'open: Dinis to name'; the owner is Dinis Cruz unless he names another (rules section 1). The model is written as an identifier in setup.json line 7; write it as read from get_session without the name, as the other reviewed agents do."
+  ]
+ }
+}

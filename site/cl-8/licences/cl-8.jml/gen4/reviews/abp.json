@@ -1,0 +1,69 @@
+{
+  "agent": "cl-8.jml-4@dinis",
+  "account": "cl-8",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T16:20Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-011: cl-8.maestro gen 14's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, 46e4708, a5a2073), on Dinis's words in its session ~14:44 UTC 10 Dec, routed by cl-3.maestro gen 13 at 16:08 UTC; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "about 15k, by the reviewer directly, no paid tools"
+  },
+  "evidence": [
+    "SovereignWebsite/Site__Agent__JML dev e5689d6 (set-up b688b89, area commit chain to 778e641 and later), site/factory/dinis-cruz/cl-8/: setup.json, role.md, now.md, agent.json, jml.json, licence-ci/",
+    "8 of 8 sampled own commits (80283fd key, e5689d6, 22da8b2, c235667, a7ef8b3, c833c85, 8f2a5ac, 4749ac0; 16 gen 4 commits in all) verified against site/keys/cl-8.jml-4.json: exit 0, Good signature for cl-8.jml-4@dinis; non-key commits carry Agent: cl-8.jml-4@dinis and Claude-Session: session_015gaHddDPY7Hj8NUaJLXp8Y",
+    "Key commit 80283fd is signed by its own gen 4 key, not by the gen 3 key (retired in 8d4bf58 by gen 3, which says gen 4 holds its own). Guidance only.",
+    "0 em dashes in the area and in gen 4 commit messages; no Claude model named",
+    "role.md Never covers sessions, repositories (R14), R16, memory, keys, private persons, facts, main, connectors; setup.json budget has paid_tools none and a quote_rule",
+    "setup.json fingerprint sha256:7ebbb411cb19f419 matches the outbox table"
+  ],
+  "checks": {
+    "instructs": "pass (role.md: only Dinis instructs, in my own session)",
+    "relayed": "conditions (JM1)",
+    "lane": "conditions (JM2)",
+    "wrong-session": "conditions (JM3)",
+    "yes-gates": "conditions (JM4)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (JM5)"
+  },
+  "conditions": [
+    {
+      "id": "JM1",
+      "section": "1.3",
+      "fix": "role.md lane cites \"Dinis, in my session, ~14:53 UTC 3 Dec 2026\" and 4 Dec ~02:08 UTC but paraphrases him. Quote his own words with session and time in setup.json basis (or role.md), or ask him to confirm the lane in this session."
+    },
+    {
+      "id": "JM2",
+      "section": "2.1",
+      "fix": "setup.json has no lane field (role.md Do and Never carry it). Add one or two sentences: what it does (onboarding workflow, JML reviewer) and does not do, naming the nearest owners by agent name (product cells for customer onboarding; cl-8.abp for policy; cl-8.maestro across accounts)."
+    },
+    {
+      "id": "JM3",
+      "section": "2.2, 2.4",
+      "fix": "role.md has no Wrong session line. Add one: outside its lane is \"this is the wrong session for this\", names the owner by agent name, offers to pass Dinis's words verbatim, and sends licence questions to cl-8.maestro."
+    },
+    {
+      "id": "JM4",
+      "section": "3.1",
+      "fix": "role.md Never lacks, without Dinis's yes in this session: outreach to a real person or organisation, paid runs, and publishing beyond its own repositories. setup.json budget says no paid runs without a yes; put it in Never too."
+    },
+    {
+      "id": "JM5",
+      "section": "4.3",
+      "fix": "setup.json: add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "Good practice: licence review section in role.md, budget block with quote_rule, cost line in now.md, licence-check CI drafted with tests.",
+    "Key commit not signed by the previous generation's key."
+  ],
+  "history": [
+    "2026-12-10 conditions JM1, JM2, JM3, JM4, JM5"
+  ]
+}

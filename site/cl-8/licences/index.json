@@ -1,0 +1,375 @@
+{
+  "account": "cl-8",
+  "decision_folders": [
+    {
+      "agent": "cl-8.account.conductor",
+      "generation": "gen9",
+      "folder": "/cl-8/licences/cl-8.account.conductor/gen9/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.accountant",
+      "generation": "gen3",
+      "folder": "/cl-8/licences/cl-8.accountant/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/jml.json",
+        "reviews/security-accountant.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.blackhat-eu",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.crm.blackhat-eu/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.cell",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.crm.cell/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.conductor",
+      "generation": "gen7",
+      "folder": "/cl-8/licences/cl-8.crm.conductor/gen7/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.conductor",
+      "generation": "gen8",
+      "folder": "/cl-8/licences/cl-8.crm.conductor/gen8/",
+      "files": [
+        "manifest.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.designer",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.crm.designer/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.ios",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.crm.ios/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.librarian",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.crm.librarian/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.llm-dev",
+      "generation": "gen3",
+      "folder": "/cl-8/licences/cl-8.crm.llm-dev/gen3/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.ontologist",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.crm.ontologist/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.outreach",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.crm.outreach/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.qa",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.crm.qa/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.researcher",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.crm.researcher/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.security",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.crm.security/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.crm.ux",
+      "generation": "gen2",
+      "folder": "/cl-8/licences/cl-8.crm.ux/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.decisions",
+      "generation": "gen12",
+      "folder": "/cl-8/licences/cl-8.decisions/gen12/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.elevenlabs",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.elevenlabs/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.infra",
+      "generation": "gen7",
+      "folder": "/cl-8/licences/cl-8.infra/gen7/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.jml",
+      "generation": "gen4",
+      "folder": "/cl-8/licences/cl-8.jml/gen4/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.licence-to-operate",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.licence-to-operate/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.maestro",
+      "generation": "gen14",
+      "folder": "/cl-8/licences/cl-8.maestro/gen14/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.observability.conductor",
+      "generation": "gen7",
+      "folder": "/cl-8/licences/cl-8.observability.conductor/gen7/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.padel.conductor",
+      "generation": "gen11",
+      "folder": "/cl-8/licences/cl-8.padel.conductor/gen11/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.security",
+      "generation": "gen6",
+      "folder": "/cl-8/licences/cl-8.security/gen6/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/jml.json",
+        "reviews/security-accountant.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.send.conductor",
+      "generation": "gen5",
+      "folder": "/cl-8/licences/cl-8.send.conductor/gen5/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.services.conductor",
+      "generation": "gen5",
+      "folder": "/cl-8/licences/cl-8.services.conductor/gen5/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.soundcloud",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.soundcloud/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    }
+  ],
+  "mirrored_from": {
+    "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "9b8d079",
+    "path": "site/factory/dinis-cruz/cl-8/licence-to-operate/ledger.json"
+  }
+}

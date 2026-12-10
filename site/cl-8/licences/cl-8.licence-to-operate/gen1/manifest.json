@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.licence-to-operate",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "62a8f9c521703081a17692f141f06f27c81352ccf7847f193c5f8cc1cfdf32e0",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "140c06e (supersedes conditions at 674b70f; checked at Site__Agent__Licence-to-Operate 3e738b2)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.licence-to-operate/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against site/keys/cl-8.accountant-3.json at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:00Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "415c33794301a0a8f7905067c97b093e2d26b893ba5976c2654aab074e5d4cab",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "dddd275 (checked at Site__Agent__Licence-to-Operate 3e738b2)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.licence-to-operate-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (non-blocking J1: cell_map and repositories in setup.json)",
+      "copied_at": "2026-12-10T19:03Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "bb32d379587f65c85b02f6299b1d5493803bdb57d38a968d86b6d53d321f3e77",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "04b7778 (supersedes a4cd7ea; re-checked at cc88605)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.licence-to-operate-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
+      "result": "pass (peer check; the cl-3.security-accountant review via cl-8.maestro also stands)",
+      "copied_at": "2026-12-10T19:10Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:10Z"
+}

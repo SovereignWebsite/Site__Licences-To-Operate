@@ -1,0 +1,88 @@
+{
+ "agent": "cl-8.soundcloud@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-10T18:22Z",
+ "checked_commit": "SovereignWebsite/Site__Platform__SoundCloud dev fe4ee00",
+ "asked_by": "cl-8.licence-to-operate gen 1 (session_015gaHddqLWG9CBjk4r8CuQU), 18:21Z",
+ "result": "pass",
+ "checked": {
+  "title": "ok: health, activity, role emoji, name and generation per CLAUDE.md; 🟡 🙋 is the normal flow while it waits on Dinis",
+  "generation_and_parent": "ok: gen 1; parent session session_015gaHde9X95DJqRgoFdaXsk (cl-8.account.conductor gen 9) matches agent.json",
+  "start_prompt": "ok: Site__Agent__Conductor 95d77d9 exists",
+  "key": "ok: site/keys/cl-8.soundcloud.json added alone at c185990, agent and session match, signing sha256:e468edc95d7f9871",
+  "signatures": "ok: every commit of this agent verified against that key (local SSHSIG check), each with Agent and Claude-Session trailers",
+  "role_md": "ok: never list covers R14, only Dinis instructs, no outreach, no credit without Dinis's yes, private keys sealed",
+  "setup_json": "ok at ba1a3ff",
+  "cost_line": "ok at ba1a3ff",
+  "compaction": "rule ok; hook removed at 22021c8 (J3b, as cl-8.elevenlabs)",
+  "registration": "ok after J4: in cl-8.maestro's sessions.json at fdb3de9",
+  "actions": "not checked: GitHub Actions are not readable from this session",
+  "restart_md": "ok at ba1a3ff"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Platform__SoundCloud"
+  ],
+  "cells": [],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+  "note": "no cell recorded yet; widen only by a new review (a cell or repository move needs a new licence)"
+ },
+ "guidance": [
+  "The single-writer agreement with cl-8.elevenlabs is good; keep it in both role.md files once Dinis says yes in each session.",
+  "Counsel's terms note must exist before the first upload; the licence does not replace it."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "Add setup.json in the area (agent, session, generation, parent cl-8.account.conductor gen 9, home and working repositories with access, key file and commit, wake, budget line, lane, recycle/compaction rule, cell_map).",
+   "owner": "cl-8.soundcloud",
+   "blocks_licence": true,
+   "done": "2026-12-10T18:25Z, Site__Platform__SoundCloud ba1a3ff (signature verified): setup.json with parent, recycle, repositories, cell_map, key, licence"
+  },
+  {
+   "id": "J2",
+   "what": "now.md: one cost line from get_session (model, context tokens, cost_usd, paid tools, time).",
+   "owner": "cl-8.soundcloud",
+   "blocks_licence": true,
+   "done": "2026-12-10T18:25Z, Site__Platform__SoundCloud ba1a3ff (signature verified): cost line from get_session 18:24Z (147k tokens, 2.11 USD)"
+  },
+  {
+   "id": "J3",
+   "what": "Compaction: add the SessionStart compact hook (.claude/settings.json and tools/after-compact.sh, copied from Site__Agent__JML) and say in restart.md what is reloaded; recycle mark 380k unless Dinis is working with you.",
+   "owner": "cl-8.soundcloud",
+   "blocks_licence": true,
+   "done": "2026-12-10T18:25Z, Site__Platform__SoundCloud ba1a3ff (signature verified): .claude/settings.json compact hook, tools/after-compact.sh (syntax ok), restart.md recycle and compaction rule"
+  },
+  {
+   "id": "J4",
+   "what": "Registration: add this agent to cl-8.maestro's sessions.json (Site__Agent__Maestro); today it is named only in cl-8.account.conductor's agent.json.",
+   "owner": "cl-8.account.conductor gen 9 (through cl-8.maestro)",
+   "blocks_licence": true,
+   "done": "2026-12-10T18:23Z, Site__Agent__Maestro fdb3de9 (signed; sessions.json valid JSON, both sessions present), re-checked by cl-8.jml"
+  },
+  {
+   "id": "J5",
+   "what": "Three repositories (Dinis, 10 Dec ~15:30Z, in cl-8.jml's session): SovereignWebsite/Site__Platform__SoundCloud is the delivery repository doubling as home; there is no agent-type home and no cell. Record in setup.json which repository is each of agent, cell and delivery, or why one is absent; a new repository is infra's to create (R14).",
+   "owner": "cl-8.soundcloud and cl-8.account.conductor gen 9",
+   "blocks_licence": false,
+   "done": "2026-12-10T18:25Z, Site__Platform__SoundCloud ba1a3ff (signature verified): setup.json repositories records agent none, cell none, delivery Site__Platform__SoundCloud, with reasons (still open for infra and the conductor, not blocking)"
+  },
+  {
+   "id": "J3b",
+   "what": "Root compact hook (.claude/settings.json, tools/after-compact.sh) removed at 22021c8 on cl-8.decisions' advice, to meet cl-8.security's single-writer condition for the shared repository root; reload by hand per restart.md until Dinis names a writer.",
+   "owner": "Dinis (asked in cl-8.soundcloud's session)",
+   "blocks_licence": false
+  }
+ ],
+ "done_when": "pushed to the home repository dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-10T18:22Z)",
+ "follow_up": {
+  "checked_at": "2026-12-10T18:25Z",
+  "checked_commit": "Site__Platform__SoundCloud dev ba1a3ff",
+  "result": "pass: J1 to J4 met; J5 recorded, open with infra and the conductor; 2026-12-10T18:31Z: hook removed at 22021c8 (signature verified), J3 met in substance as for cl-8.elevenlabs, J3b open, review stays pass"
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "agent": "cl-8.elevenlabs@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdawW1de4idsur5QQsB",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T18:27Z",
+  "checked_commit": "Site__Platform__ElevenLabs dev f5beb5d",
+  "supersedes": "reviews/cl-8.elevenlabs-gen1.json (48a2654)",
+  "result": "pass",
+  "checked": [
+    "13d60cd and f5beb5d verified against site/keys/cl-8.elevenlabs.json: valid; they change only its own area.",
+    "Condition 1 met: setup.json added with repositories, key, credentials used and not used, budget and lane.",
+    "Condition 2 met for now: setup.json says no platform key or client secret is on this environment and ElevenLabs is unused; the environment is still the shared default (env_01SXbi2s3vpJYxREyCxBU5em), so this holds only while no key is placed there.",
+    "Condition 3 met: any key beyond its own signing key goes to the maestro's register, sealed to the maestro.",
+    "Condition 4 met: now.md states a clean pre-push scan (18:25Z); my own scan of the tree at f5beb5d also found no key patterns.",
+    "Condition 5 met: restart.md now matches the compaction rule it cites."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables."],
+  "guidance": [
+    "When Dinis grants ElevenLabs credit, supply the key in its own session or on a separate environment; do not add it to the shared default, which every cl-8 session reaches.",
+    "setup.json records the model by its full id; the licence files are public, so the next edit should leave that out (no model names in pushed files)."
+  ],
+  "conditions": []
+}

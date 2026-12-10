@@ -1,0 +1,26 @@
+{
+ "agent": "cl-8.decisions",
+ "generation": 12,
+ "session": "https://claude.ai/code/session_015gaHdaQtFk6pL6CqHCGeWd",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:06Z",
+ "checked_commit": "Site__Agent__Decisions dev a916162 (clone), area cl-8/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 19:05 UTC: cost_usd 7.64, 266,446 tokens, cache read 18.4M, output 43k; heavier model; idle, disconnected.",
+  "setup.json: budget is the single string 'no paid runs; context recycle at 380k'; wake says none of its own, woken by messages or Dinis, no scheduled tasks; secrets_incidents []. No owner, model, paid_tools or cost_line fields.",
+  "now.md: no cost line found.",
+  "Its own lesson is a cost lesson: a single 100-event page cost about 120k; read with get_event or a subagent."
+ ],
+ "guidance": [
+  "It is the first stop for every decision, so every cl-8 agent wakes it: keep it small (compact when it nears the mark) and keep the lesson above in restart.md.",
+  "The decisions panel (security, strategy, maestro, accountant, counsel) is now partly replaced by this licence round: say in now.md whether the panel still runs, since it costs a turn per block."
+ ],
+ "conditions": [
+  "1. setup.json budget block (owner Dinis Cruz unless he names another, model read from get_session and not written as an identifier, wake, paid_tools or none, quote_rule, cost_line) (replace the one-line string).",
+  "2. now.md cost line in the rule's form with get_session figures and a time, plus pushes today (7.64 USD, 266k at 19:05).",
+  "3. State whether the panel still runs and who wakes it."
+ ]
+}

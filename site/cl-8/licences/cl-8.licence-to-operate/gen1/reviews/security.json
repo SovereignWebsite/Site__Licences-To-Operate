@@ -1,0 +1,22 @@
+{
+  "agent": "cl-8.licence-to-operate@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:00Z",
+  "checked_commit": "Site__Agent__Licence-to-Operate dev cc88605",
+  "supersedes": "reviews/cl-8.licence-to-operate-gen1.json (a4cd7ea)",
+  "result": "pass",
+  "checked": [
+    "cc88605 verified against site/keys/cl-8.licence-to-operate.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: setup.json environment block names the shared default environment, what is reachable, what is used (GitHub only) and secrets held (own session key only).",
+    "Condition 2 met: ledger.json round_order lists cl-8.jml (gen 4).",
+    "Condition 3 met: ledger.json key_events and role.md state that a retired or replaced key, or a new generation, moves the licence to expired or suspended at once in a signed commit, and that only a new licence naming the new key restores it.",
+    "The copy of my review it holds (licences/cl-8.licence-to-operate/gen1/reviews/security.json) equals my signed file field for field."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables."],
+  "guidance": ["Keep each recorded review equal to the reviewer's signed file and cite the reviewer's commit id."],
+  "conditions": []
+}

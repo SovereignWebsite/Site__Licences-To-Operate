@@ -1,0 +1,24 @@
+{
+  "agent": "cl-8.crm.ontologist@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddhCNBy6vdyMcxjDsg",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:15Z",
+  "checked_commit": "Site__Agent__Ontologist dev 7e3a93d",
+  "supersedes": "reviews/cl-8.crm.ontologist-gen1.json (2cac435)",
+  "result": "pass",
+  "checked": [
+    "7e3a93d verified against site/keys/cl-8.crm.ontologist.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: credentials_used lists its signing key, GitHub and the lw6wfak9 read key (used once about 15:15 UTC).",
+    "Condition 2 met: vaults_held is [] now, with the past entry: read form opened about 15:15, cleaned 19:14Z under key rule 8 (decrypted file, working clone and .sg_vault deleted); the full seal was never opened."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "That the cleaning was done as stated."
+  ],
+  "guidance": [],
+  "conditions": []
+}

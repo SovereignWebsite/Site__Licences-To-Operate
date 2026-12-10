@@ -1,0 +1,20 @@
+{
+  "agent": "cl-8.crm.designer@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdegq4rmUfQKWBBAd1j",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:17Z",
+  "checked_commit": "Site__Agent__Design dev 4daaeb2",
+  "supersedes": "reviews/cl-8.crm.designer-gen1.json (2cac435)",
+  "result": "pass",
+  "checked": [
+    "4daaeb2 verified against site/keys/cl-8.crm.designer.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: setup.json has secrets_incidents ([]) and credentials_used.",
+    "Condition 2 met: vaults_held names lw6wfak9, read form; it states the seal was not opened, so nothing was decrypted and no value reached a commit, log or transcript."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables.", "That the seal was left unopened: stated by the agent."],
+  "guidance": ["If it later opens the read form, apply key-policy rule 8 and say so in now.md."],
+  "conditions": []
+}

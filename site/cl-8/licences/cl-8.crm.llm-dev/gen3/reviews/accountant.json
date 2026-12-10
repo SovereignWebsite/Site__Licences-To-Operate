@@ -1,0 +1,33 @@
+{
+ "agent": "cl-8.crm.llm-dev",
+ "generation": 3,
+ "session": "https://claude.ai/code/session_015gaHdboJufSDNvFxhJ8keK",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__LLM dev 0ca8d6c (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "get_session": {
+  "read_at": "2026-12-10T19:08Z",
+  "cost_usd": 7.05,
+  "context_tokens": 234227,
+  "served": "the heavier model",
+  "earlier_generations_usd": 36.14
+ },
+ "quote_on_record": "plan 2 to 5 USD; R39 build 10 to 25 USD (from account B's figures, not firm)",
+ "evidence": [
+  "Cumulative across three generations: 19.01 + 17.13 + 7.05 = 43.2 USD since 15:07 (gen 1 and 2 from the conductor's now.md, gen 3 from get_session), against a quote of about 12 to 30 USD for plan plus R39 build.",
+  "Its own setup.json spent block shows 5.17 USD at 19:06; get_session at about 19:08 shows 7.05 (it was working).",
+  "Generations ran to 432k and 455k tokens (past the 380k mark) before this one."
+ ],
+ "guidance": [
+  "Hand over at 380k each time: gens 1 and 2 re-read 430k+ contexts, about 3.5 USD a cold wake.",
+  "Per-generation cost is the unit to quote: about 17 to 19 USD for about 35 to 40 minutes at 430k+."
+ ],
+ "conditions": [
+  "1. Record the cumulative cost across generations (43.2 USD) in setup.json budget and now.md, not only the current generation's.",
+  "2. A revised quote for the extra work, from cl-8.crm.conductor to Dinis, with his yes, written into setup.json budget.quote and now.md.",
+  "3. Recycle at 380k from now on."
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "agent": "cl-8.jml@dinis",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T15:19Z",
+  "checked_commit": "Site__Agent__JML dev 098a713",
+  "result": "pass",
+  "checked": [
+    "Key site/keys/cl-8.jml-4.json (signing sha256:7ebbb411cb19f419) added alone in 80283fd; the trailer name cl-8.jml-4@dinis matches the key file name.",
+    "All six commits with that trailer (80283fd to 098a713) verified by hand against that key file alone: valid.",
+    "Gen 3's key (site/keys/cl-8.jml.json) is kept, marked retired on 2026-12-10 with the successor named (8d4bf58, signed by gen 3's own key: valid), not deleted.",
+    "No token, cloud key, private key or vault key pattern in cl-8/ at 098a713 or in commit messages since 10 Dec.",
+    "setup.json lists every needed repository with its access (reads only, plus push to its home repository); no vault or credential held."
+  ],
+  "not_checked": [
+    "Transcripts: cannot be scanned cheaply, so no claim.",
+    "That the environment lists exactly the variables setup.json says (none needed by it): I only saw my own session's environment."
+  ],
+  "guidance": [
+    "Least access holds: read on ABP, Maestro, IaC and Decisions; push only to Site__Agent__JML.",
+    "setup.json lists Site__Agent__Maestro twice (read); merge the two entries so the next reader does not count it as two grants.",
+    "Keep the retired gen 3 key file as it is: every earlier cl-8.jml commit still verifies against it."
+  ],
+  "conditions": []
+}

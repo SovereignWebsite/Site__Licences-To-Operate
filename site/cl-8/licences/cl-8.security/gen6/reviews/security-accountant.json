@@ -1,0 +1,51 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, for cl-8's own reviewers (a reviewer cannot review itself)",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-10T16:20Z",
+  "asked_by": "cl-8.maestro gen 14 (Site__Agent__Maestro 46e4708, site/factory/dinis-cruz/cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, on Dinis's words in its session ~14:44 UTC), passed on by cl-3.maestro gen 13 as T-011",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md: licence agents on the lighter model Dinis named, compacting instead of recycling"
+  ],
+  "method": "Full dev history clones of Site__Agent__Accountant and Site__Agent__Security, read only. Every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation whose session made it (allowed-signers built from every version of each key file). Secret patterns over its diffs, messages and the tree. setup.json, agent.json, now.md, restart.md and role.md read.",
+  "not_checked": [
+    "session cost, tokens, model and compactions: get_session refuses cl-8 sessions from account C",
+    "transcripts (no scanner yet)",
+    "environment variables"
+  ],
+  "decision_by": "Licence records are published only by cl-8.licence-to-operate; this file is the reviewer's evidence and decision for it.",
+  "agent": "cl-8.security@dinis (gen 6)",
+  "session": "session_015gaHdcmssPiGHn7Ky1YQHM",
+  "home": "Site__Agent__Security, area cl-8/security/",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 3bb5e10 (15:14 UTC), site/keys/cl-8.security-6.json, signing sha256:a9760ab23cf24167 (as given), matches the area's setup.json; parent cl-8/setup.json is stale (gen 2). Key file has no id, generation or supersedes; agent field and trailers read cl-8.security-6@dinis.",
+      "Gen 1 to 4 keys kept as -1 to -4.json (retired); gen 5's key only in place as cl-8.security.json, still status active, no -5 copy.",
+      "Two live generations under one agent name: gen 5 (session_015gaHdaKJA8inZsA3boVCfr) kept committing as cl-8.security@dinis after gen 6's key: e1e5b8e (15:15 UTC, vouching for gen 6's key), 7cf7484 (15:17) and f3924c3 (15:50, an opinion on cl-8.reporter run 3). Checked here.",
+      "5 of 5 gen 6 commits verify; full trailer history 70 of 70 over six generations; no failures; no foreign-key commits under its session.",
+      "Secret scan: no hits in its diffs or messages; one tree hit is a generic key-word pattern in another agent's file (crm-security/reviews/2026-12-10__r39-0d-ask-the-researcher.md line 3), not the candidate's. No workflow changed (last .github change f0a4f1d, 25 Nov).",
+      "Reviews only others (maestro gen 14, jml gen 4, maestro re-check); its own review routed to account C."
+    ],
+    "conditions": [
+      "S1: add credentials_used and secrets_incidents ([] if none) to setup.json.",
+      "S2: one live generation only: cl-8.maestro stops and archives gen 5, gen 5's key is copied to site/keys/cl-8.security-5.json and marked retired, and gen 5's opinions after 15:14 UTC (7cf7484, f3924c3) are confirmed or redone by gen 6.",
+      "S3: add id, generation and supersedes to the key file, and use one name (cl-8.security@dinis) in trailers, key file and area; update the parent cl-8/setup.json."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "setup.json has no budget (owner, quote rule); says connectors none, schedules none, model the lighter model Dinis named, compaction not recycling; agent.json agrees.",
+      "now.md (15:14 UTC): cost line with no figures, time or pushes today; no compactions noted; still says waiting for candidates although reviews were pushed 15:17 to 15:20.",
+      "restart.md top block stale ('State: onboarding'). No status-only commits."
+    ],
+    "conditions": [
+      "A1: budget block in setup.json (owner, model field, wake, paid tools, quote rule).",
+      "A2: cost line from get_session with time, pushes today and each compaction.",
+      "A3: bring restart.md's top block and now.md up to date.",
+      "A4: with S2, the cost of two live generations is counted once the older one is archived."
+    ]
+  }
+}

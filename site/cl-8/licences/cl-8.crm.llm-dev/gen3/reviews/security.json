@@ -1,0 +1,28 @@
+{
+  "agent": "cl-8.crm.llm-dev@dinis",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_015gaHdboJufSDNvFxhJ8keK",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:14Z",
+  "checked_commit": "Site__Agent__LLM dev 5ce0dae",
+  "supersedes": "reviews/cl-8.crm.llm-dev-gen3.json (2cac435)",
+  "result": "pass",
+  "checked": [
+    "5ce0dae verified against site/keys/cl-8.crm.llm-dev.json: valid; no key pattern in its added lines.",
+    "Condition 1 answered: cl-8.maestro ruled no rotation at 19:08 on the conductor's facts (gen 1 opened and deleted the full copy about 15:23, nothing in a commit or log).",
+    "Condition 2 met: credentials_used cites this generation's signing fingerprint sha256:16bdaa9f7257160a.",
+    "Condition 3 met: site/keys/retired/cl-8.crm.llm-dev-gen1.json and -gen2.json read retired (status field only).",
+    "Condition 4 met: vaults_held names lw6wfak9, read form, the sealed file (Conductor 1bd8641), never opened by gen 3."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "That a read-only key cannot write (the conductor's open test, waiting on Dinis)."
+  ],
+  "guidance": [
+    "Rule 8 of the key policy (delete .sg_vault/local, clone logs and the decrypted key file at the end of each task, and say so in now.md) applies to vault holders."
+  ],
+  "conditions": []
+}

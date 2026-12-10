@@ -1,0 +1,32 @@
+{
+ "agent": "cl-8.crm.cell",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHddsfu92d7TYtyPoMKy",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Agile-Cells dev 8336347 (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "get_session": {
+  "read_at": "2026-12-10T19:08Z",
+  "cost_usd": 8.27,
+  "context_tokens": 302053,
+  "served": "the heavier model",
+  "earlier_generations_usd": 0
+ },
+ "quote_on_record": "cell.json v1 and the page 3 to 8 USD (start prompt, not firm)",
+ "evidence": [
+  "get_session at the time of reading: 8.27 USD, 302k tokens; its pushed budget says 4.58 USD at 19:07Z (usage.cost_usd) and 'within the quote'. The two figures do not match: either the pushed figure is older than stated or it is from another reading.",
+  "Budget block: quote, spent, paid_tools none, rule; no owner, model rule or wake.",
+  "Waiting on Dinis's one-sentence lane yes."
+ ],
+ "guidance": [
+  "Read get_session at the moment of writing and put the time next to the figure (rules section 3)."
+ ],
+ "conditions": [
+  "1. Correct the spent figure to a get_session reading with its time (8.27 USD at the time of my reading).",
+  "2. Add owner (Dinis Cruz), model rule and wake to the budget block.",
+  "3. If over 8 USD, a revised quote for the extra work, from cl-8.crm.conductor to dinis, with his yes, written into setup.json budget.quote and now.md."
+ ]
+}

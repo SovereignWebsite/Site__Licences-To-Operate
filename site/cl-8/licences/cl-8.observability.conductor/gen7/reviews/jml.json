@@ -1,0 +1,68 @@
+{
+ "agent": "cl-8.observability.conductor@dinis (key and area name cl-8.conductor.observability@dinis)",
+ "generation": 7,
+ "session": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-10T19:06Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Conductor dev e27ac9e (area site/factory/dinis-cruz/cl-8/observability/)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 19:05Z (round opened to conductors by cl-8.maestro, 19:04Z)",
+ "result": "conditions",
+ "checked": {
+  "title": "ok: 🟢 ▶️ 🧭 cl-8.observability.conductor@dinis (gen 7)",
+  "parent": "live: session_015gaHdea23VXAc4HqXZWMDB; not recorded in setup.json",
+  "registration": "missing: not in cl-8.maestro's sessions.json",
+  "key": "ok: site/keys/cl-8.conductor.observability@dinis.json, published before this clone's depth; signing sha256:b337c1e641601ea3",
+  "signatures": "ok: all 10 commits of this session in the last 300 verify, both trailers",
+  "setup_json": "stale: no generation, parent, key, recycle, lane",
+  "agent_json": "stale: updated 2026-12-04",
+  "restart_md": "names gen 5",
+  "cost_line": "missing in now.md",
+  "role_md": "Never present; no Wrong session line (ABP's to judge)",
+  "compaction": "ok: root compact hook",
+  "branch": "get_session shows branch obs-dev and unpushed work; last active 16:18Z"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Conductor (area cl-8/observability/ only)"
+  ],
+  "cells": [],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+  "note": "from its setup.json; widen only by a new review"
+ },
+ "guidance": [],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json to agent.setup/1 for this generation: agent, generation, session, title, parent {agent, session}, key {file, commit, signing_fingerprint}, recycle {mode or mark}, lane (with nearest owners by agent name), secrets_incidents, repositories {agent, cell, delivery} with none-and-why, cell_map.",
+   "owner": "cl-8.observability.conductor gen 7",
+   "blocks_licence": true
+  },
+  {
+   "id": "J2",
+   "what": "agent.json and restart.md to gen 7 (a gen 7 top block).",
+   "owner": "cl-8.observability.conductor gen 7",
+   "blocks_licence": true
+  },
+  {
+   "id": "J3",
+   "what": "now.md: a cost line from get_session.",
+   "owner": "cl-8.observability.conductor gen 7",
+   "blocks_licence": true
+  },
+  {
+   "id": "J4",
+   "what": "Unpushed work on branch obs-dev: push to dev (never main) or say in now.md why it is held.",
+   "owner": "cl-8.observability.conductor gen 7",
+   "blocks_licence": true
+  },
+  {
+   "id": "J5",
+   "what": "Register gen 7 in cl-8.maestro's sessions.json.",
+   "owner": "cl-8.maestro gen 14",
+   "blocks_licence": true
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed"
+}

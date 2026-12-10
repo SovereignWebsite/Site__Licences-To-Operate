@@ -1,0 +1,31 @@
+{
+ "agent": "cl-8.crm.blackhat-eu",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdd7nhGWd2Ub11t4N54",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__CRM dev def840a (clone); roster Site__Agent__Conductor 1be095b site/factory/dinis-cruz/cl-8/crm/licence-round.md (cl-8.crm.conductor gen 7)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "get_session": {
+  "read_at": "2026-12-10T19:08Z",
+  "cost_usd": 3.45,
+  "context_tokens": 227321,
+  "served": "the lighter model",
+  "earlier_generations_usd": 0
+ },
+ "quote_on_record": "map step 3 to 8 USD; fill later quoted separately",
+ "evidence": [
+  "setup.json budget: owner Dinis Cruz, model rule, paid_tools none, quote 3 to 8 USD for the map, cost_line now.md.",
+  "3.45 USD against the 3 to 8 USD quote: inside it.",
+  "Three vault writes (day 1 map, day 3 heading fix, outreach day 3) wait on Dinis's yes in this session; no paid tool involved."
+ ],
+ "guidance": [
+  "Cheapest cell on the round and on the lighter model; keep it there for the fill step.",
+  "Quote the fill step separately before it runs (its budget says so)."
+ ],
+ "conditions": [
+  "Gate: the fill step (after the map) gets its own quote and Dinis's yes before it runs."
+ ]
+}

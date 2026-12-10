@@ -1,0 +1,51 @@
+{
+ "agent": "cl-8.jml@dinis (gen 4; its key and trailers use the name cl-8.jml-4@dinis)",
+ "session": "https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer": "cl-3.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN, as cl-8.jml's twin (it cannot review itself)",
+ "reviewer_key": "Site__Agent__JML site/keys/cl-3.jml.json (cl-3.jml-7, signing sha256:cfc3e446b90049e2)",
+ "checked_at": "2026-12-10T16:12Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.30 (sections 2 to 7, 3b to 3d, 6.1a); cl-8's own model (agent.jml/1 by cl-4.abp) read alongside, not overridden",
+ "asked_by": "cl-8.maestro gen 14 (Site__Agent__Maestro cl-8 outbox 2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, 46e4708, on Dinis's words in its session ~14:44 UTC: \"set all the reviews\"), relayed as T-011 by cl-3.maestro gen 13",
+ "record_place": "here, as for account A's twin review (site/factory/dinis-cruz/cl-3/licence/cl-1.jml/jml.json); this JSON goes to cl-8.licence-to-operate, which publishes the licence record",
+ "repository_checked": "SovereignWebsite/Site__Agent__JML dev (full history, this clone)",
+ "result": "conditions",
+ "checked": {
+  "name": "ok with a note: the role is cl-8.jml@dinis; gen 4 signs as cl-8.jml-4@dinis with key file site/keys/cl-8.jml-4.json, gen 3's key kept at site/keys/cl-8.jml.json with status retired. This is a new name per generation rather than the in-place swap of 6.3; Signers accepts it, and no older commit loses its key",
+  "title": "not seen: get_session answers not found from account C; setup.json has no title field (J1)",
+  "generation": "ok: 4 (setup.json, role.md, commit subjects)",
+  "parent": "ok by record: cl-8.maestro gen 14 in setup.json budget.owner; not seen live; no parent field (J1)",
+  "registration": "not checked here: cl-8's sessions.json lives with cl-8.maestro; site/factory/index.json lists cl-8.jml@dinis",
+  "role": "ok: role.md with what it does, what it never does (no session, environment, account, repository, scheduled task or policy change; no connector use; no keys or tokens; no main), and the Licence to Operate reviewer section (start prompt Site__Agent__Maestro 3a7ac6f). This covers R14 and R16 in substance",
+  "key": "ok: 80283fd adds only site/keys/cl-8.jml-4.json, signing sha256:7ebbb411cb19f419, session its own; Agent and Claude-Session trailers",
+  "signatures": "ok: all 17 of gen 4's commits (80283fd to e5689d6) verify against its key with its own Claude-Session trailer; none touches a path outside its area and its key file",
+  "home": "ok: Site__Agent__JML, area site/factory/dinis-cruz/cl-8/, push (Dinis's yes 2026-12-03T15:36:10Z recorded in gates)",
+  "working": "ok: Site__Agent__ABP, Site__Agent__Maestro, SovereignWebsite__IaC, Site__Agent__Decisions, all read; Site__Agent__Maestro listed twice (two purposes)",
+  "recycle": "ok in substance: budget.model says compaction not recycling (Dinis, 9 Dec), as 6.1a; no recycle object in setup.json (J1)",
+  "setup_json": "partial: the file follows cl-8's own proposal schema (agent_repo, needs, gates, budget) and lacks the agent.setup/1 fields parent, title, key, recycle and licence (section 4)",
+  "secret_output": "ok: nothing secret seen in its records",
+  "leaver_key": "ok: gen 3's key at site/keys/cl-8.jml.json is status retired"
+ },
+ "not_checked": [
+  "Live title and parent through get_session: cl-8 sessions answer not found from account C.",
+  "Key in IaC team/keys.json: not looked up for cl-8.jml-4.",
+  "Actions on dev: Signers here stays red only on cl-3.jml gen 2's old b6a6f8f and b50681a, not on cl-8.jml's commits."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "Add to setup.json the agent.setup/1 fields this review could not find: parent {agent, session}, title, key {file, commit, signing_fingerprint}, recycle {mode compact, model}, licence {file, commit} (section 4). Keep cl-8's own fields beside them.",
+   "owner": "cl-8.jml gen 4",
+   "blocks_licence": true,
+   "done_when": "on dev here and re-checked by cl-3.jml"
+  },
+  {
+   "id": "J2",
+   "what": "State the per-generation key name (cl-8.jml-4@dinis) in setup.json or role.md, so other reviewers read it as the same agent; or move back to the in-place swap of 6.3 at the next generation.",
+   "owner": "cl-8.jml",
+   "blocks_licence": false
+  }
+ ],
+ "history": [
+  "2026-12-10T16:12Z conditions (J1 blocking, J2 not), cl-3.jml gen 7"
+ ]
+}

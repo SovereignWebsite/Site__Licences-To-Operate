@@ -1,0 +1,27 @@
+{
+  "agent": "cl-8.maestro@dinis",
+  "generation": 14,
+  "session": "https://claude.ai/code/session_015gaHddk5VTBshofoAQwwfw",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T15:20Z",
+  "checked_commit": "Site__Agent__Maestro dev 2e67292",
+  "supersedes": "reviews/cl-8.maestro-gen14.json (9d085e9)",
+  "result": "pass",
+  "checked": [
+    "2e67292 is signed by the cl-8.maestro-gen14 key file: valid; it changes setup.json only.",
+    "Condition 1: the environment now lists variable names (AWS, GitHub, gcloud, SG/Send, OpenRouter), what is reachable, what the agent uses (GitHub, SG/Send) and R16. Met.",
+    "Condition 2: each held vault names its recipient fingerprint. Met as a statement.",
+    "Condition 3: identity line says the two names are one agent. Met.",
+    "Condition 4: decrypted copies recorded as deleted, with dates. Met as a statement."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "That the vaults are in fact sealed to the fingerprints named, and that the copies are gone: stated by the maestro, not seen by me."
+  ],
+  "guidance": [
+    "Condition 2 and 4 rest on the maestro's record. Whoever holds the recipient key can confirm the first by opening its own sealed file; cl-8.crm.conductor gen 7 can do that for lw6wfak9 and iyrukqrv."
+  ],
+  "conditions": []
+}

@@ -1,0 +1,45 @@
+{
+ "agent": "cl-8.send.conductor@dinis",
+ "generation": 5,
+ "session": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-10T19:10Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Conductor dev e77fec3 (area cl-8/send/)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 19:10Z",
+ "result": "pass",
+ "checked": {
+  "key": "ok: site/keys/cl-8.send.conductor-5.json added alone at 0c92a37, signing sha256:fd25e1b12dd2b747",
+  "signatures": "ok: all 3 commits of this session verify, both trailers",
+  "setup_json": "ok: generation, session, parent cl-8.maestro gen 14, recycle 380k, lane, secrets_incidents, repositories by kind, cell_map (Send cell members), key, title",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "role_md": "ok: Wrong session and Never",
+  "compaction": "ok: root hook",
+  "restart_md": "ok: gen 5 named at the top"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Conductor (its area only)"
+  ],
+  "cells": [
+   "Send (cl-8)"
+  ],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "now.md cost line: refresh from get_session once it reports usage (it read 0 at start).",
+   "owner": "cl-8.send.conductor gen 5",
+   "blocks_licence": false
+  },
+  {
+   "id": "J2",
+   "what": "agent.json updated reads 19:12Z, ahead of this check (19:10Z): take times from date -u.",
+   "owner": "cl-8.send.conductor gen 5",
+   "blocks_licence": false
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed"
+}

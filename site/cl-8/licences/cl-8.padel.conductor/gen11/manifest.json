@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.padel.conductor",
+  "generation": 11,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "c66af7c5455bcd97d23b3f5c4a7b46e74d00a15cea34a8c2a268a790270581c0",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "1a95378 (checked at Site__Agent__Conductor 49405a2)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.padel.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, gate: no paid run in the padel cell without a quote and Dinis's yes",
+      "copied_at": "2026-12-10T19:39Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "5ea913afde6e4e1131da135c20598238e9f54d2432e6b894ca552a644d18cb2a",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "f0d2f10 (re-checked at Site__Agent__Conductor 9f71e62, 027bc12)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.padel.conductor-gen11/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (J6 non-blocking: model named in now.md)",
+      "copied_at": "2026-12-10T19:40Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "9b03621554e4cdba77c7e55960256a62d985e1fd0f1d63ca96e8a8946c62165b",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "d8face9",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.padel.conductor-gen11-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:42Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:42Z"
+}

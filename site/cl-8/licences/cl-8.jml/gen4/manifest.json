@@ -1,0 +1,48 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.jml",
+  "generation": 4,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "86cc979381348f7aaf977f6aa0b8f66bfbdb204e0da0f2e54d9e250523f02003",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "62bf854",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.jml/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against site/keys/cl-8.accountant-3.json at the parent)",
+      "result": "pass (supersedes conditions at c7ba7f7; conditions met at Site__Agent__JML 778e641)",
+      "copied_at": "2026-12-10T15:23Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "e96a29b32166631004e35f444dead2b8839892e23899534ecd6381cd15867f96",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "04bd766",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.jml-gen4.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T15:26Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "0c68c637cc8baa86d912aaf64ea249d4692485c621c34f2107c08660428c16ca",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "1b88645",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/cl-8/cl-8.jml.json",
+      "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions JM1-JM5",
+      "copied_at": "2026-12-10T19:03Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "686efc8b82f1a48b1af6536967f1964a41adf906fb1e694a82a91de21d7ce3d9",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "ea9f905",
+      "source_path": "site/factory/dinis-cruz/cl-3/licence/cl-8.jml/jml.json",
+      "source_signed_by": "cl-3.jml gen 7 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions (J1/J2 fixed by cl-8.jml, re-check asked)",
+      "copied_at": "2026-12-10T19:03Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:03Z"
+}

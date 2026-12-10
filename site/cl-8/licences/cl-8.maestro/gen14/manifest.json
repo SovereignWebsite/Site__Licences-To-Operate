@@ -1,0 +1,48 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.maestro",
+  "generation": 14,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "a43ac8a812482283a9c0e815b9d5c8f96ffb19581b62d719e41aeb79b4ecd651",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "5b02f0a",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.maestro/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against site/keys/cl-8.accountant-3.json at the parent)",
+      "result": "pass (supersedes conditions at 6d9e846; met at Site__Agent__Maestro 46e4708)",
+      "copied_at": "2026-12-10T15:25Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "b0ae295017e257231114677dea5ae1ddcd15200200c1a6c573e9087ab616144b",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "0bbfd75 (supersedes conditions at 9d085e9; met at Site__Agent__Maestro 2e67292)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.maestro-gen14-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against site/keys/cl-8.security-6.json at the parent)",
+      "result": "pass (vault recipients and deletions rest on the maestro's statement)",
+      "copied_at": "2026-12-10T15:29Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "b49df8db113d13b3166136d8e2955599e47419ac8c440bf21fe5dfe96cf57ec5",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "9387ae2 (supersedes conditions at d1976e3; met at Site__Agent__Maestro 00d73cd)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.maestro-gen14/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against site/keys/cl-8.jml-4.json at the parent)",
+      "result": "pass (note: agent.json old keys.home)",
+      "copied_at": "2026-12-10T15:28Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "ce55432e3d34daf9a2085e85ca05cb44ecfc5fdcf83aca519a2ef8e08702cb3a",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "1b88645",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/cl-8/cl-8.maestro.json",
+      "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions MA1-MA3 (cl-8.maestro says fixed in Site__Agent__Maestro 699f0b8; re-check pending)",
+      "copied_at": "2026-12-10T19:03Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:03Z"
+}

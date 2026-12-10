@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.crm.blackhat-eu",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "9e055cdc44fd426360ca393a90ca21ff1a28fd8a8186bf121bab2f18be214639",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "1b88a06",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.blackhat-eu-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:29Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "8361460e94e9b419415cc6c5e488582ccf484cd200df7343cd65e6674362886f",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "a91dd4a",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.blackhat-eu/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass with gates",
+      "copied_at": "2026-12-10T19:31Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "6070863c9b289b42cb73ccb3103b45f59e5a5e9e32ece05be7a2b185de0054e8",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "2cac435",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.blackhat-eu-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:37Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:37Z"
+}

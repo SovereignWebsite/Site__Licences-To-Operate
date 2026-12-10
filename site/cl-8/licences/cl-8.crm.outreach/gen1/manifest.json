@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.crm.outreach",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "c5a61999d0ec7ccde7db6b5cbde8f4d612748f5cd5ac97aa44a16620f8a0b9ec",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "1b88a06",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.outreach-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:29Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "89e4bf0691001b1f44d10b9dbf4a7d64656e300cd84599cd8ae59cecb228ae00",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "56b3dba (supersedes 2cac435)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.outreach-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T19:46Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "fb33462780b585734047379fe8986130fa7d06445d26fbc208a26921d3087f62",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "a6e0b80",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.outreach/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass with gate: no new work beyond licence fixes until Dinis gives the revised quote and his yes",
+      "copied_at": "2026-12-10T19:49Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:49Z"
+}

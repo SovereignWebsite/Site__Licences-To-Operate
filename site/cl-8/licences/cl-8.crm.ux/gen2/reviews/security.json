@@ -1,0 +1,25 @@
+{
+  "agent": "cl-8.crm.ux@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_015gaHdaU41jneuNaMQrTutd",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:14Z",
+  "checked_commit": "Site__Agent__UX dev ca38cf1",
+  "supersedes": "reviews/cl-8.crm.ux-gen2.json (2cac435)",
+  "result": "pass",
+  "checked": [
+    "ca38cf1 verified against site/keys/cl-8.crm.ux.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: credentials_used lists what it uses and what is present but not used (R16), and states it holds no vault."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "That a read-only key cannot write (the conductor's open test, waiting on Dinis)."
+  ],
+  "guidance": [
+    "Rule 8 of the key policy (delete .sg_vault/local, clone logs and the decrypted key file at the end of each task, and say so in now.md) applies to vault holders."
+  ],
+  "conditions": []
+}

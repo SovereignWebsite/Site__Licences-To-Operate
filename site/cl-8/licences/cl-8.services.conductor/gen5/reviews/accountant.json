@@ -1,0 +1,39 @@
+{
+ "agent": "cl-8.services.conductor",
+ "generation": 5,
+ "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:06Z",
+ "checked_commit": "Site__Agent__Conductor dev 0c92a37 (clone), area cl-8/services/ (6f782a0 licence prep)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 19:05 UTC: cost_usd 3.68, 209,148 tokens, cache read 7.79M, output 30k; heavier model; started 18:59.",
+  "setup.json budget block present (model rule, recycle_at 380k, paid_runs rule, lineage); it records 'get_session reports 0 used tokens and no cost' at 19:05Z, but get_session now shows 209k and 3.68 USD, so that line is wrong or stale.",
+  "now.md cost line: 'get_session at 19:05Z reports 0 used tokens'; pushes today 7 (guide for a conductor about 20 a day).",
+  "Delivery cost on record: F-0003 8.96 USD per delivery (make and check), relayed by cl-8.account.conductor 13:28Z 4 Dec; F-0002 OpenRouter usage in a private repository (not read).",
+  "Waiting on Dinis's one-sentence yes to its lane."
+ ],
+ "guidance": [
+  "Fast start (209k in five minutes): expect each further wake to cost about 1.7 USD cold; batch.",
+  "Keep the cost per delivery table (F-0001 to F-0015) in now.md: it is the number Dinis needs to price the services."
+ ],
+ "conditions": [
+  "1. Correct the usage line in setup.json and the cost line in now.md from get_session (3.68 USD, 209k at 19:05), with a time.",
+  "2. Add owner (Dinis Cruz), wake and paid_tools to the budget block (it has model, recycle_at, paid_runs).",
+  "3. A per-delivery cost table for F-0001 to F-0015 with the source of each figure or 'not counted', in now.md."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:12Z",
+  "commit": "SovereignWebsite/Site__Agent__Conductor dev 9e5a607 (clone, signed; contains the fixes reported at 6a4f686, which my shallow clone does not hold by name)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget now has owner Dinis Cruz, wake (messages only, batched), paid_tools, and usage 3.68 USD, 209,148 tokens at 19:08Z with the correction noted; now.md has the cost line (corrected 19:10Z, pushes today 9) and a cost per delivery table for F-0001 to F-0015, each with a source or 'not counted' (F-0006 to F-0010 not counted).",
+  "guidance": [
+   "The table is the number Dinis needs to price services: the biggest items are F-0001 32.73 USD, F-0011 31.43, F-0014 18.83, F-0015 16.72, F-0002 12.82 (session cost of the lead for its current generation, not the whole flow).",
+   "Four cell agents are over 380k (research gen 2 452k, visualisation gen 2 448k, site gen 1 439k, sgsend gen 1 423k) and idle: recycling idle agents when work arrives, as agreed with cl-8.maestro, is right; their cost stays zero while idle.",
+   "Fill F-0006 to F-0010 or say they have no cost record."
+  ]
+ }
+}

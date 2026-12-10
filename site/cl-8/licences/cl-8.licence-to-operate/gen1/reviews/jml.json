@@ -1,0 +1,40 @@
+{
+ "agent": "cl-8.licence-to-operate@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-10T18:58Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Licence-to-Operate dev 3e738b2 (range d1ef342..3e738b2)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 15:15Z (waited for its push, 18:58Z)",
+ "result": "pass",
+ "checked": {
+  "title": "ok: 🟢 ▶️ 🪪 cl-8.licence-to-operate@dinis (gen 1), from get_session",
+  "generation_and_parent": "ok: gen 1; parent cl-8.maestro gen 14 (session_015gaHddk5VTBshofoAQwwfw) in setup.json and get_session",
+  "registration": "ok: in cl-8.maestro's sessions.json (Site__Agent__Maestro dev)",
+  "key": "ok: site/keys/cl-8.licence-to-operate.json added alone at 37f04dd; agent and session match; signing sha256:870ab68fb8fd9816",
+  "signatures": "ok: all 41 commits in d1ef342..3e738b2 verified against that key (local SSHSIG check), each with Agent and Claude-Session trailers",
+  "home": "ok: Site__Agent__Licence-to-Operate dev, area site/factory/dinis-cruz/cl-8/licence-to-operate/, push since Dinis's grant ~18:57Z",
+  "working": "ok: Site__Agent__Maestro read only, never push (Dinis, ~15:10Z, in its session)",
+  "setup_json": "ok: parent, title, key, recycle, repositories, budget, lane",
+  "role_md": "ok: never list covers R14, publishing, outreach, paid runs, reviewing, issuing without four reviews, memory",
+  "recycle": "ok: mode compact (Dinis, 9 Dec); context 379k at the check; hand-over kept in restart.md",
+  "compaction": "ok: .claude/settings.json compact hook and tools/after-compact.sh at the root of its own home",
+  "cost_line": "ok: now.md, 19.52 USD and 371,591 tokens at 18:57Z from get_session",
+  "ledger": "ok: ledger.json schema licence-ledger/0.1, halt null, no licences yet; scope required on every entry (3b666b5), matching the CI draft (Site__Agent__JML e5689d6)",
+  "actions": "reported by the agent: Signers success; not read from this session"
+ },
+ "guidance": [
+  "Its context is 379k: it compacts by rule, so keep restart.md's top block current before each issue.",
+  "When it issues, every ledger entry carries scope {repositories, cells, environment}, so the Licence: trailer check can be switched on."
+ ],
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "Three repositories and cell map (Dinis, 10 Dec ~15:30Z, in cl-8.jml's session): add cell_map and repositories {agent, cell, delivery} to setup.json, with 'none and why' where one is absent.",
+   "owner": "cl-8.licence-to-operate gen 1",
+   "blocks_licence": false
+  }
+ ],
+ "never_checked": "no private key or token was read or printed"
+}

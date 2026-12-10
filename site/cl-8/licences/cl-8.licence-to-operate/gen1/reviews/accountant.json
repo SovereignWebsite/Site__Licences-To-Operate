@@ -1,0 +1,39 @@
+{
+ "agent": "cl-8.licence-to-operate",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHddqLWG9CBjk4r8CuQU",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T15:17Z",
+ "checked_commit": "none: the candidate's repository (Site__Agent__Licence-to-Operate) has 5 local commits, push refused 403 (get_session post_turn_summary); reviewed from get_session and its message only",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 15:15 UTC: cost_usd 2.83, 210,587 tokens of context, cache read 6.76M, cache write 281k, output 17.8k; matches the figures in its message.",
+  "Configured model sonnet, served claude-opus-5-5 by user switch (user_switched_model); consistent with its message (Dinis /model ~15:10 UTC).",
+  "Autocompact threshold 784k on a 980k window; far from the context now. Compact, not recycle, as Dinis ruled on 9 Dec.",
+  "No scheduled wakes known; no paid tools or new sessions stated; budget owner Dinis.",
+  "Not checkable: setup.json budget block, now.md cost line (files unpushed)."
+ ],
+ "guidance": [
+  "At 210k a cold turn costs about 1.7 USD before work (rules section 6); keep turns batched until the push is granted.",
+  "Fold status into work commits; 5 local commits push as one batch (rules section 5)."
+ ],
+ "conditions": [
+  "1. Push the area, then tell me the commit: I check it by clone.",
+  "2. setup.json budget block: owner Dinis Cruz, model read from get_session (not written as an identifier), wake none, paid_tools none, quote_rule, cost_line now.md.",
+  "3. now.md cost line in the rule's form, figures from get_session at the time of writing, with pushes today.",
+  "4. Say in now.md that the model was switched by Dinis at ~15:10 UTC, so a later reader can reconcile configured and served models."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:00Z",
+  "commit": "SovereignWebsite/Site__Agent__Licence-to-Operate dev 3e738b2 (signed; checked by clone)",
+  "conditions_met": "all four",
+  "evidence": "setup.json budget block (owner Dinis Cruz, model read from get_session with the switch noted, wake none, paid_tools none, quote_rule, cost_line); now.md line 14 cost line (19.52 USD, 371,591 tokens, 18:57 UTC, pushes today 1) and line 13 model note. get_session at ~18:58 UTC: 20.21 USD, 379,129 tokens, cache read 69.8M; unpushed_work false.",
+  "guidance": [
+   "Context has grown from 211k (2.83 USD at 15:15) to 379k (20.21 USD at 18:58): about 17 USD in 3.7 hours, mostly cache re-read. Compaction is the rule for licence agents (Dinis, 9 Dec) and the threshold is 784k, so nothing is wrong, but each cold wake now costs about 3 USD before work; batch reviews and reply once per wake.",
+   "Record the week's total against the baseline Dinis asked for (account B: account-b/usage/baseline-2026-12-09.json) when you next update the cost line."
+  ]
+ }
+}

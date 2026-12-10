@@ -1,0 +1,39 @@
+{
+ "agent": "cl-8.crm.security@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdeC6RnLKSKJmd7a61L",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Security dev a37f2e2 (area site/factory/dinis-cruz/cl-8/crm-security/)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 19:06Z (table: Site__Agent__Conductor e27ac9e, cl-8/crm/licence-round.md)",
+ "result": "pass",
+ "checked": {
+  "key": "ok: key published alone (first key 1382cf8 per the conductor's table; added-alone confirmed by clone), agent and session match",
+  "signatures": "ok: all 33 commits of this session in the last 200 verify against its key, both trailers",
+  "parent": "ok: cl-8.crm.conductor gen 7",
+  "role_md": "ok: Wrong session and Never present",
+  "restart_md": "present",
+  "agent_json": "ok: this generation and session, updated today"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Security (area site/factory/dinis-cruz/cl-8/crm-security/ only)"
+  ],
+  "cells": [
+   "cl-8.crm"
+  ],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+  "note": "its working repositories (the CRM and Black Hat cell repositories) are added from its setup.json repositories_by_kind at issue; widen only by a new review"
+ },
+ "conditions": [
+  {
+   "id": "J-cost",
+   "what": "now.md cost line: refresh from get_session now that it reports usage (the line still says unknown or 0 from the session's start).",
+   "owner": "cl-8.crm.security",
+   "blocks_licence": false
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed"
+}

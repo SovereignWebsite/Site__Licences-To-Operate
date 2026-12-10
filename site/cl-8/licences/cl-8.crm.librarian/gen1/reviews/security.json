@@ -1,0 +1,20 @@
+{
+  "agent": "cl-8.crm.librarian@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdbAfWvh92VdSqCMxgd",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T19:16Z",
+  "checked_commit": "Site__Agent__Librarian dev dea4908",
+  "supersedes": "reviews/cl-8.crm.librarian-gen1.json (2cac435)",
+  "result": "pass",
+  "checked": [
+    "dea4908 verified against site/keys/cl-8.crm.librarian.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: credentials_used widened, with present_not_used.",
+    "Condition 2 met: vaults_held names lw6wfak9, read form, the sealed file (Conductor bc35ec4) and the mode 600 handling; it states the decrypted key, working clone, clone log and named outputs were deleted under key rule 8."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables.", "That the cleaning was done as stated."],
+  "guidance": [],
+  "conditions": []
+}

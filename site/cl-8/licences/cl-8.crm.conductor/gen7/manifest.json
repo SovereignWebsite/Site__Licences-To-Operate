@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.crm.conductor",
+  "generation": 7,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "61814d1cf03717fe2f9bf51b0ea3af1da159b43b38e9f25270584439a249b7b2",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "4d53725",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-10T19:23Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "93b39459d5a109321b697d0f19e2308fe5cd1dfc8ca6ffcbec067738272573ca",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "aa04c2d",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.conductor-gen7/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-10T19:25Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "df6335fe754b27479a3b76dec32e1b2095b3e09a52f016dd32417933017b92e7",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "d8face9",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.conductor-gen7-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: one open, live test that a read-only key cannot write (needs a vault maker or Dinis's yes); maestro's no-rotation ruling agreed",
+      "copied_at": "2026-12-10T19:42Z"
+    }
+  ],
+  "updated_at": "2026-12-10T19:42Z"
+}

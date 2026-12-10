@@ -1,0 +1,52 @@
+{
+ "agent": "cl-8.crm.llm-dev@dinis",
+ "generation": 3,
+ "session": "https://claude.ai/code/session_015gaHdboJufSDNvFxhJ8keK",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-10T19:08Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__LLM dev 0ca8d6c (area site/factory/dinis-cruz/cl-8/crm/llm-dev/)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 19:06Z (table: Site__Agent__Conductor e27ac9e, cl-8/crm/licence-round.md)",
+ "result": "pass",
+ "checked": {
+  "key": "ok: key published alone (first key 141b05d per the conductor's table; added-alone confirmed by clone), agent and session match",
+  "signatures": "ok: all 5 commits of this session in the last 200 verify against its key, both trailers",
+  "parent": "ok: cl-8.crm.conductor gen 7",
+  "role_md": "ok: Wrong session and Never present",
+  "restart_md": "present",
+  "agent_json": "ok: this generation and session, updated today",
+  "registration": "ok: Site__Agent__Maestro 3b98dc0"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__LLM (area site/factory/dinis-cruz/cl-8/crm/llm-dev/ only)"
+  ],
+  "cells": [
+   "cl-8.crm"
+  ],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+  "note": "its working repositories (the CRM and Black Hat cell repositories) are added from its setup.json repositories_by_kind at issue; widen only by a new review"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json: add a lane field naming the nearest owners by agent name.",
+   "owner": "cl-8.crm.llm-dev gen 3",
+   "blocks_licence": false
+  },
+  {
+   "id": "J-reg",
+   "what": "Register gen 3 in cl-8.maestro's sessions.json.",
+   "owner": "cl-8.maestro gen 14",
+   "blocks_licence": true,
+   "done": "2026-12-10T19:11Z, Site__Agent__Maestro 3b98dc0 (sessions.json, checked by clone)"
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-10T19:08Z)",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:11Z",
+  "result": "pass: registration met; J1 lane field still open, not blocking"
+ }
+}

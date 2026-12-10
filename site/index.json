@@ -30,11 +30,21 @@
       "issuer_now": "cl-3.maestro@dinis (until the switch-over line below is set)",
       "licences": 11,
       "issued": 6
+    },
+    {
+      "account": "cl-8",
+      "owner": "dinis-cruz",
+      "ledger": "/cl-8/ledger.json",
+      "revocations": "/cl-8/revocations.json",
+      "decision_folders": "/cl-8/licences/index.json",
+      "issuer_now": "cl-8.licence-to-operate@dinis",
+      "licences": 0,
+      "issued": 0
     }
   ],
   "halt": "/halt.json",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "326c74f"
+    "commit": "9b8d079"
   }
 }
