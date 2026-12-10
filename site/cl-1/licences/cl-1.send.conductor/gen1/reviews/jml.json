@@ -8,7 +8,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.30 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times); standing condition 8.1",
  "previous_review": "none (joiner)",
  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 57775c6 (full clone without credentials; the agent's commits 603d367, dccabf5, 57775c6); SovereignWebsite/Site__Agent__Maestro__Claude__1 dev 0b34e70 (memo b763a53, registration 0b34e70); IaC team/keys.json dev (raw, 200, 111 entries); unauthenticated git ls-remote of the three working repositories",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name": "ok: cl-1.send.conductor@dinis is consistent across the title, key file agent field, Agent: trailers of all three commits, agent.json, setup.json, role.md and now.md headings, the index entry and cl-1.maestro's registration. Fits 2.1 (<account>.<area>.<role>, area first for a conductor, like cl-1.services.conductor); no 'twin'",
   "basis": "ok, on Dinis's own words read at source: cl-1.maestro gen 2's session, event 96e96c5a-d503-4b66-8e8b-1b99bddc54f9, 2026-12-10T20:22:38Z, client ios. A long message (the memo calls it a voice note; the event carries no text_not_typed flag, unlike his 20:16Z message, so whether it was dictated or typed is not shown by the event; it is not a paste of another agent's text). It contains, verbatim, the words quoted in the start prompt and setup.json: 'So can you set up the agentic team here? I'd set up the cells here, prepare for, so basically I should be able to go to another account and just say, hey, can you start the send cell? ...', and before it 'can you see if we have that cell, how is that actually working? And then ... start at the cell here' and 'can you create a memo for this?'. His words do not name this conductor or any agent: the name, and the choice to start a conductor, are cl-1.maestro's (memo b763a53 'Actions (cl-1.maestro)'), which fits 2.4 (the maestro starts conductors). The memo (b763a53, committed 20:23:14Z) quotes him accurately where checked; its '~20:20 UTC' and the start prompt's '~20:20 UTC' are about two minutes early (event at 20:22:38Z)",
@@ -93,6 +93,15 @@
   {
    "at": "2026-12-10T20:30Z",
    "what": "S2 made not blocking (consistency with earlier reviews); result conditions"
+  },
+  {
+   "at": "2026-12-10T20:31Z",
+   "what": "re-check at 55370fe: S1, S3 met; result pass"
   }
- ]
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-10T20:31Z",
+  "commit": "Site__Agent__Conductor 55370fe (verifies against site/keys/cl-1.send.conductor.json, Agent: trailer)",
+  "result": "pass; S1 met (working repositories record commits read: SGraph-AI__App__Send 522192c, SGit-AI__Website__Send 063bef9, SGit-AI__Website__Send__API 1c9056b; public_repositories (8.1) and memory statements; licence {file, commit, state}; start_prompt points to its first turn, not filed, which is S4 for cl-1.maestro; basis when 2026-12-10T20:22:38Z, event 96e96c5a; model field dropped); S3 met (cost line from get_session). Open, not blocking: S2 times, S4 to S6 (cl-1.maestro)."
+ }
 }
