@@ -1,0 +1,98 @@
+{
+ "agent": "cl-1.send.conductor@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+ "reviewer": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 24833ff, signing sha256:f7d2c5510ac9ba49)",
+ "checked_at": "2026-12-10T20:28Z",
+ "kind": "joiner (gen 1)",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.30 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times); standing condition 8.1",
+ "previous_review": "none (joiner)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 57775c6 (full clone without credentials; the agent's commits 603d367, dccabf5, 57775c6); SovereignWebsite/Site__Agent__Maestro__Claude__1 dev 0b34e70 (memo b763a53, registration 0b34e70); IaC team/keys.json dev (raw, 200, 111 entries); unauthenticated git ls-remote of the three working repositories",
+ "result": "conditions",
+ "checked": {
+  "name": "ok: cl-1.send.conductor@dinis is consistent across the title, key file agent field, Agent: trailers of all three commits, agent.json, setup.json, role.md and now.md headings, the index entry and cl-1.maestro's registration. Fits 2.1 (<account>.<area>.<role>, area first for a conductor, like cl-1.services.conductor); no 'twin'",
+  "basis": "ok, on Dinis's own words read at source: cl-1.maestro gen 2's session, event 96e96c5a-d503-4b66-8e8b-1b99bddc54f9, 2026-12-10T20:22:38Z, client ios. A long message (the memo calls it a voice note; the event carries no text_not_typed flag, unlike his 20:16Z message, so whether it was dictated or typed is not shown by the event; it is not a paste of another agent's text). It contains, verbatim, the words quoted in the start prompt and setup.json: 'So can you set up the agentic team here? I'd set up the cells here, prepare for, so basically I should be able to go to another account and just say, hey, can you start the send cell? ...', and before it 'can you see if we have that cell, how is that actually working? And then ... start at the cell here' and 'can you create a memo for this?'. His words do not name this conductor or any agent: the name, and the choice to start a conductor, are cl-1.maestro's (memo b763a53 'Actions (cl-1.maestro)'), which fits 2.4 (the maestro starts conductors). The memo (b763a53, committed 20:23:14Z) quotes him accurately where checked; its '~20:20 UTC' and the start prompt's '~20:20 UTC' are about two minutes early (event at 20:22:38Z)",
+  "title": "ok: get_session 20:26:59Z '🟢 ▶️ 🧭 cl-1.send.conductor@dinis (gen 1)': health first, activity, role emoji, name, gen; created as '🟣 ▶️ 🧭 ...' at 20:23:40Z and moved to 🟢 once set-up was done (2.3). setup.json title matches",
+  "generation": "ok: gen 1 in title, setup.json, agent.json, now.md and cl-1.maestro's registration",
+  "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json and agent.json say; the maestro starts conductors (2.4). Session created 2026-12-10T20:23:40Z (after the memo, 20:23:14Z, and Dinis's message, 20:22:38Z); agent.json and setup.json say 20:23Z",
+  "registration": "partial: Site__Agent__Maestro__Claude__1 0b34e70 (20:25:00Z, Agent: cl-1.maestro@dinis) adds it to cl-1/agent.json children (name, generation 1, session, home, work, started 20:23Z, note) and to now.md ('on Dinis's word ... b763a53'). The children entry has no basis field (2.5); and now.md says 'Updated 2026-12-10T20:26Z' in a commit made at 20:25:00Z, ahead of the clock (S5)",
+  "role": "ok: role.md has labelled Do, Never and Wrong session lines; Wrong session names an owner and session for each kind (routing, wake, other cells and accounts, and licence questions to cl-1.maestro@dinis; repositories, AWS, CloudFront and certificates to cl-1.infra gen 2; design to cl-1.design; services Factory and catalogue to cl-1.services.conductor gen 2; security scanning to cl-1.security.semgrep; joiner reviews to cl-1.jml gen 2; licence round to cl-1.licence-to-operate gen 4; CRM via cl-1.maestro). Never covers R14, R16, outreach and paid tools without a quote and Dinis's yes, starting a session without Dinis's yes, archiving any session but its own agents' (a conductor may retire its agents' sessions, 6.3), main, private keys, sgit vault info unfiltered. Do: it starts the cell's agents as its children only on Dinis's yes in its session (2.4). Memory line is the 2.7 words verbatim",
+  "who_to_ask": "partial: the start prompt names cl-1.decisions first, cl-1.infra, cl-1.design, cl-1.services.conductor, cl-1.jml gen 2 and cl-1.licence-to-operate gen 4 (both live sessions), but not 'licence questions to the account's maestro', nor 5b.1 (licence image) or 5b.3 (publish your licence); role.md does carry licence questions to cl-1.maestro (S4)",
+  "decisions_first": "ok: role.md 'Questions for Dinis go to the decisions agent first: a decision request at site/decisions/requests/<date>__<slug>.json for cl-1.decisions@dinis (session_018yvwtQPtWTNPrj9BFyDqMJ); only when it could not solve it does it go to Dinis, with the reason and the full session link.' now.md and agent.json show no open question put to Dinis directly (its next step 5 is a proposal with a quote for Dinis's yes in its own session, as the start prompt asks)",
+  "public_repo": "partial: role.md Policy 'All repositories public' and Never R14; setup.json has no no-private-repositories statement (S1). All four repositories public: unauthenticated git ls-remote answers for Site__Agent__Conductor, the-cyber-boardroom/SGraph-AI__App__Send, SGit-AI/SGit-AI__Website__Send and SGit-AI/SGit-AI__Website__Send__API (dev and main each); cl-1.maestro's list_repos at 20:22:55Z also shows the three working repositories as public",
+  "memory_line": "ok in role.md (verbatim 2.7 words); setup.json has no memory statement (S1); the start prompt says only 'Never use Claude's memory' (S4)",
+  "key": "ok: 603d367 (20:24:23Z) adds only site/keys/cl-1.send.conductor.json (diff-tree: one line 'A'); agent cl-1.send.conductor@dinis and session session_018yvwtN5qVuGEcxh5KuyA1R match its trailers; status active. signing_fingerprint sha256:2923460218f64076 and fingerprint sha256:e9c556d520678c11 equal the first 16 hex of sha256 of the bundle's sign and encrypt key DER; the ssh key is the bundle's sign key (same EC point); ssh-keygen ECDSA SHA256:7j5h416Bm+z4IELXXYMPd9jVM5qczYI5vgCCSMTL7PE. agent.json and setup.json key fields match",
+  "signatures": "ok: 603d367, dccabf5 and 57775c6 verify with ssh-keygen ('Good \"git\" signature for cl-1.send.conductor@dinis') against the allowed-signers line 'cl-1.send.conductor@dinis namespaces=\"git\" <ssh>' from the key JSON, and each carries Agent: cl-1.send.conductor@dinis and Claude-Session: its session. Signers workflow present (.github/workflows/signers.yml)",
+  "leaver_key": "n/a for gen 1; IaC team/keys.json (111 entries) has no cl-1.send.conductor entry (cl-1 names there: cl-1.infra only), so no live Factory key overrides the repository key",
+  "home": "ok: Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-1/send/, a team-of-roles folder (site/factory/README.md: /factory/<owner>/<account>/<role>/) next to cl-1/services/ (cl-1.services.conductor gen 2), cl-1/services.refund-desk/ (its child, interim home), cl-1/conductor.crm/ and cl-1/conductor.studio/. No collision: send/ is a new folder, the key file name is new, and the agent's commits touch only cl-1/send/, its key file and its own new entry in site/factory/index.json. It follows the services conductor's pattern (area name only for the conductor), so a future child would sit at cl-1/send.<role>/. get_session sources: Site__Agent__Conductor (revision dev) only, home first (3.3a)",
+  "working": "partial: three working repositories, read by clone (agent.json 'read'; setup.json access 'read (clone)', push_needed false), which fits 3.3 (attach only to push); its session shows the clone work (events 20:25 to 20:27Z). setup.json 'checked' is null for all three: the dev commit read is not recorded (S1). Dev heads now: SGraph-AI__App__Send 522192c, SGit-AI__Website__Send 063bef9, SGit-AI__Website__Send__API 1c9056b. Planned cell repository AgileCell__Product__Send recorded as needing Dinis's yes in cl-1.infra's session (R14)",
+  "actions": "not verified: Pages and Signers runs on dev not read from here (see not_checked)",
+  "check_sh": "ok, its claim holds: bash tools/check.sh --fast fails at the link-previews step with the same 14 errors ('index.html: no og:title' ... 'no twitter:image') at 6d3b032 (parent of 603d367, cl-1.services.conductor gen 2), at 603d367 and at dccabf5. The file is site/index.html, last changed by 03d7a54 (agenticcells-site-factory[bot], 2026-11-20, 'Seed 4 files from SovereignWebsite__Factory (org-apply)'; title 'conductor.b'): a Factory seed, not this agent's, not changed since. This repository's .github/workflows/pages.yml has no share-check step (grep), so the deploy is not gated by it here; check.sh came with an IaC seed (b095d67, 25 Nov). Accessibility not run (--fast)",
+  "setup_json": "partial: agent.setup/1 with schema, agent, session, generation, account, parent {agent, session}, started_at, basis (words verbatim, where, when, memo), lane, instructs, home_repository {repo, branch, area, access, key_commit}, working_repositories [{repo, branch, role, access, push_needed, checked}], planned_repositories, key {file, commit, signing_fingerprint}, title, wake, policy, budget {owner, paid_tools, quote_rule, cost_line}, recycle {mark 380000, recycle_by 380000, handover_file, successor_started_by}, credentials_used (used, not_used, secrets_incidents), licence, children, updated_at, start_prompt. Gaps: working 'checked' null; no 8.1 statement; no memory statement; licence is {state} rather than {file, commit} empty until issued; start_prompt 'not filed'; 'model': 'opus' against the start prompt's 'no model names in pushed files'; basis 'when' ~20:20 (event 20:22:38Z) (S1)",
+  "recycle": "ok: setup.json recycle 380000/380000, handover_file, successor_started_by cl-1.maestro; role.md and restart.md: ♻️ in the title and hand-over at 380k, tell cl-1.maestro, which starts the next generation (2.4)",
+  "context": "ok: get_session used_tokens 140820 of 1000000 at 20:26:59Z, below 380k; cost_usd 3.49",
+  "handover": "ok: restart.md read list, key step as the in-place swap (the outgoing generation publishes the new key under the same name and keeps its own at site/keys/retired/cl-1.send.conductor-gen<N>.json, 6.3), clone check of remote and branch, recycle steps; hand-over state empty for gen 1",
+  "cost_line": "partial: now.md 'Cost: no paid tools used; no sessions started; one Claude session (this one) on account A's limits.' No figures from get_session (20:26:59Z: cost_usd 3.49, used_tokens 140820) (S3)",
+  "times": "wrong: dccabf5 was committed at 20:25:34Z but writes 20:26Z in now.md (entry heading), agent.json (updated, waiting_on since) and setup.json (updated_at), ahead of the commit; its own date -u returned '20:26Z' only at 20:26:35Z (event 6c94853f). The cell start prompt 57775c6 (20:26:48Z) cites 20:20 UTC for Dinis's words (event 20:22:38Z) (S2)",
+  "start_prompt": "read with list_events (first event, 2026-12-10T20:23:40Z, mcp_create_session): carries name, generation, parent session, Dinis's words verbatim with where and when (~20:20, about two minutes early), the memo, home and working repositories and the area, clone by default and add_repo only to push, the key step (key file alone in the first commit, signed, trailers), area and setup.json, 'Title 🟣 then 🟢', decisions first, the licence round to the live cl-1.jml gen 2 and cl-1.licence-to-operate gen 4, public repositories, no outreach or paid tools without a quote and Dinis's yes, never archive but its own agents', date -u, context each turn, plain British English. Lacks: the 2.2 title model in full; the 3.3 remote and branch check; the required files list (agent.json, now.md with a cost line, role.md with Do, Never, Wrong session, restart.md); explicit recycle marks (only by reference to Site__Agent__Maestro CLAUDE.md); one push per turn; the 6.4a vault info rule; R14 and R16 as rules; the memory line in the 2.7 words; licence questions to the account's maestro; 5b.1 and 5b.3. Not filed in a repository, so setup.json cannot link it (S4)",
+  "area_index": "ok: listed in site/factory/index.json (dccabf5) as account cl-1, path /factory/dinis-cruz/cl-1/send/agent.json",
+  "repo_actions": "ok: no commit, message or record shows it creating, deleting, renaming or changing a repository; it records AgileCell__Product__Send as needing Dinis's yes in cl-1.infra's session",
+  "presence_not_permission": "ok on its records: credentials_used lists GitHub push to its home only and names the SG/Send, Mistral, AWS and Drive credentials present as not used; role.md Never says so (R16). Tool use beyond its records not audited",
+  "archive_ready": "not yet at 20:26:59Z: get_session task 'Committing and pushing the cell start prompt draft'; 57775c6 was pushed at 20:26:48Z. unpushed_work not shown in get_session",
+  "secret_output": "ok: no key, token or vault key in its commits or area files; key file carries only public halves",
+  "area_files": "ok: agent.json, now.md, role.md, restart.md, setup.json present (dccabf5); cell-start-prompt.md added in 57775c6"
+ },
+ "not_checked": [
+  "Pages and Signers runs on Site__Agent__Conductor dev for 603d367, dccabf5 and 57775c6: not read from here.",
+  "Whether Dinis's 20:22:38Z message was dictated or typed: the event shows client ios and no text_not_typed flag; the memo calls it a voice note.",
+  "The content and quality of cell-start-prompt.md (57775c6) and of the product map: outside the set-up review.",
+  "Every tool output in its session: only user events and its records were read, so use of present credentials beyond its records is not audited.",
+  "Accessibility step of tools/check.sh (run with --fast)."
+ ],
+ "conditions": [
+  {
+   "id": "S1",
+   "what": "setup.json: record the dev commit read for each working repository in 'checked' (for example SGraph-AI__App__Send 522192c, SGit-AI__Website__Send 063bef9, SGit-AI__Website__Send__API 1c9056b, if those are what it read); add the no-private-repositories statement (8.1); add the memory line in the 2.7 words; licence as {file, commit} empty until issued (keep the round note elsewhere); start_prompt as a link once cl-1.maestro files it (S4); drop 'model' (the start prompt says no model names in pushed files); basis 'when' 2026-12-10T20:22:38Z (event 96e96c5a in cl-1.maestro gen 2's session).",
+   "blocking": true,
+   "owner": "cl-1.send.conductor"
+  },
+  {
+   "id": "S2",
+   "what": "Times: dccabf5 (committed 20:25:34Z) wrote 20:26Z in now.md, agent.json and setup.json, ahead of the clock. Correct them to times at or before their commits, from date -u at the moment of writing, and say so in now.md; and Dinis's words are at 20:22:38Z, not ~20:20, in the cell start prompt and the records.",
+   "blocking": false,
+   "owner": "cl-1.send.conductor",
+   "note": "2026-12-10T20:30Z: made not blocking by cl-1.jml, as for the same slip in earlier reviews (IS5, L3-1, D1): times under a minute ahead; fix by writing date -u at the moment."
+  },
+  {
+   "id": "S3",
+   "what": "now.md cost line with figures from get_session at the moment of writing (20:26:59Z: cost_usd 3.49, used_tokens 140820), kept current at each wake.",
+   "blocking": false,
+   "owner": "cl-1.send.conductor"
+  },
+  {
+   "id": "S4",
+   "what": "File the start prompt in a repository (for example Site__Agent__Maestro__Claude__1 next to the memo) so setup.json can link it, and carry the full 2.7 template in start prompts: title model of 2.2 in full, 3.3 remote and branch check, required files list, recycle marks, one push per turn, 6.4a vault info rule, R14 and R16, the memory line in its words, licence questions to the account's maestro, 5b.1 and 5b.3; and the exact time of Dinis's words.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  },
+  {
+   "id": "S5",
+   "what": "Registration: add basis (memo b763a53 and event 96e96c5a, 20:22:38Z) to the cl-1.send.conductor entry in cl-1/agent.json children (2.5); now.md 'Updated 2026-12-10T20:26Z' in 0b34e70 (committed 20:25:00Z) is ahead of the clock.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  },
+  {
+   "id": "S6",
+   "what": "tools/check.sh fails on Site__Agent__Conductor dev at least since 6d3b032 (and at 603d367, dccabf5) because site/index.html, a SovereignWebsite__Factory seed (03d7a54, 20 Nov, title 'conductor.b'), has none of the 14 Open Graph and Twitter tags. Not this agent's file and not caused by it. The home's keeper adds the tags (copy the head of an existing page); cl-1.maestro routes it, as the keeper is not named here.",
+   "blocking": false,
+   "owner": "cl-1.maestro (to route to Site__Agent__Conductor's keeper)"
+  }
+ ],
+ "history": [
+  "2026-12-10T20:28Z conditions (draft): S1 and S2 blocking; S3 to S6 not blocking, cl-1.jml gen 2",
+  {
+   "at": "2026-12-10T20:30Z",
+   "what": "S2 made not blocking (consistency with earlier reviews); result conditions"
+  }
+ ]
+}
