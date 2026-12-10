@@ -5,13 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "946437a3558120afae49c5593ddf2da6b5db4de64ef12b726a269731503b4742",
+      "sha256": "f9ddf6015d9c726210c03983abd63e1495f78e03d808066d9760a9b7f075e66d",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "f7d6610e32c76c8171443d2dd58756682e0cb65f",
+      "source_commit": "5903a0194516c54a4c1e70be40f0e6e0bc01c45e",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.newsroom.crm/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:f7d2c5510ac9ba49)",
-      "copied_at": "2026-12-10T20:27Z"
+      "copied_at": "2026-12-10T20:29Z",
+      "supersedes": "conditions at f7d6610 (here 9b8d079); re-check at Site__Agent__CRM 9bf21c4: N1 to N3 met, result pass"
     }
   ],
-  "updated_at": "2026-12-10T20:27Z"
+  "updated_at": "2026-12-10T20:29Z"
 }

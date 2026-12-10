@@ -8,7 +8,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.30 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle 380k, times; licence-model not applicable, this is not a licence agent); standing condition 8.1; repository CLAUDE.md (never name a private person without consent)",
  "previous_review": "none (joiner)",
  "repository_checked": "SovereignWebsite/Site__Agent__CRM dev at 780e37b (clone without credentials; the agent's commits c17fedc and 780e37b on top of 80d35a6; dev unchanged at 20:24:30Z); SGit-AI/SGit-AI__Website__Newsroom dev (clone, 200 commits deep; no commit by this agent); SovereignWebsite/Site__Tool__CRM dev a88ddfc (shallow, to check public and trace demo names); Site__Agent__Maestro__Claude__1 dev 6c00114 (cl-1/agent.json, now.md); IaC team/keys.json dev (raw, 111 entries)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name": "ok: cl-1.newsroom.crm@dinis is consistent across the title, key file agent field, Agent: trailers of both commits, agent.json, setup.json, role.md, restart.md, the index entry and cl-1.maestro's registration. Fits 2.1 (account cl-1, area newsroom, role crm); no 'twin'",
   "basis": "partial: read first hand with list_events in cl-1.maestro gen 2's session: event 611259dd-92b1-47e5-8014-36b839f29ace, 2026-12-10T20:16:46Z, client ios, Dinis typed 'yes start newsroom.crm'. setup.json quotes those words and where, but when only as '10 Dec 2026' (no time, no event id), and puts writer-15's relayed quote inside the 'where' field. The writer-15 words ('Do it on account A... CL-1 newsroom CRM ...', ~17:55 UTC) were not read at their source (N2)",
@@ -75,7 +75,8 @@
    "id": "N4",
    "what": "Start prompt and registration: carry the full 2.7 template (2.2 title model in full, 3.3 remote check, memory line in its words, decisions-first in full, licence questions to cl-1.maestro, 5b.1 and 5b.3, one push per turn, R14, R16, the 6.4a 'sgit vault info' rule for an agent that holds vaults, the required files named), the basis time and event id, and keep the prompt in a file linked from setup.json start_prompt. The running-list entry (84a10a7) to add the area path and Dinis's words with time. Same pattern as G4 in the cl-1.design review.",
    "blocking": false,
-   "owner": "cl-1.maestro"
+   "owner": "cl-1.maestro",
+   "note": "2026-12-10T20:27Z: cl-1.maestro closes these for its next start prompts; for this agent the gaps listed here are the list."
   },
   {
    "id": "N5",
@@ -87,13 +88,20 @@
    "id": "N6",
    "what": "Site__Agent__CRM team layout for account A: two folders and two index.json account entries ('account-a' for a.crm.studio, 'cl-1' for cl-1.newsroom.crm), and mixed area naming (short role against full name). No collision today; settle one form for account A, and record whether a.crm.studio (handing over since 25 Nov) is still live. Not this agent's condition.",
    "blocking": false,
-   "owner": "cl-1.maestro (with the keeper of Site__Agent__CRM)"
+   "owner": "cl-1.maestro (with the keeper of Site__Agent__CRM)",
+   "note": "2026-12-10T20:27Z: settled by cl-1.maestro: cl-1/ is right (Dinis, 7 Dec); account-a/a.crm.studio is old work from an agent archived 7 Dec, left until a keeper moves it with a pointer."
   }
  ],
  "history": [
-  "2026-12-10T20:25Z conditions (draft): N1 and N2 blocking; N3 to N6 not blocking, cl-1.jml gen 2"
+  "2026-12-10T20:25Z conditions (draft): N1 and N2 blocking; N3 to N6 not blocking, cl-1.jml gen 2",
+  {
+   "at": "2026-12-10T20:28Z",
+   "what": "re-check at 9bf21c4: N1 to N3 met; result pass"
+  }
  ],
  "follow_up": {
-  "needed_for_pass": "Re-check after the agent's next push: N1 and N2 met in role.md, setup.json, now.md and agent.json; the new commit verifies against site/keys/cl-1.newsroom.crm.json with Agent: and Claude-Session: trailers; every written time at or before its commit time. N3 and N5 welcome in the same push. The licence round's security review of the vault is separate."
+  "checked_at": "2026-12-10T20:28Z",
+  "commit": "Site__Agent__CRM 9bf21c4 (verifies against site/keys/cl-1.newsroom.crm.json, Agent: trailer); times corrected in 6471657",
+  "result": "pass; N1 met (role.md memory line, decisions-first via cl-1.decisions with request site/decisions/requests/2026-12-10__newsroom-newsletter-workflow.json, 8.1, no unfiltered sgit vault info); N2 met (setup.json basis 'yes start newsroom.crm', event 611259dd, 2026-12-10T20:16:46Z; recycle 380000/380000; licence; start_prompt; 8.1; times now within the commit minute); N3 met (restart.md key step). Open, not blocking: N5 title trailing text (it says it will drop it); N4 cl-1.maestro next start prompts; N6 settled by cl-1.maestro. Security review of the licence round is separate."
  }
 }

@@ -75,7 +75,8 @@
    "id": "R5",
    "what": "Interim home: ask cl-1.maestro for a Site__Agent__<Type> home for this agent type (1a), or record in the agent's setup.json why none is planned. Start prompts: push the filed prompt before creating the session it seeds.",
    "blocking": false,
-   "owner": "cl-1.services.conductor"
+   "owner": "cl-1.services.conductor",
+   "note": "2026-12-10T20:28Z: cl-1.maestro puts the agent's own home repository to Dinis"
   },
   {
    "id": "R6",
@@ -87,7 +88,8 @@
    "id": "R7",
    "what": "Account running list: add the basis (decision a), Site__Agent__Decisions 11e8bc4, event b10eb229) to cl-1.services.refund-desk's entry in cl-1.maestro's agent.json children.",
    "blocking": false,
-   "owner": "cl-1.maestro"
+   "owner": "cl-1.maestro",
+   "note": "2026-12-10T20:28Z: closed by cl-1.maestro (Site__Agent__Maestro__Claude__1 45618ff: basis added, covering the maker is cl-1.decisions's reading)"
   }
  ],
  "history": [
