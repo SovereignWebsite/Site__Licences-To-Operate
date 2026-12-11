@@ -178,21 +178,24 @@
    "what": "R16 by name: setup.json credentials_used (present_not_used) and role.md's R16 line name every credential present, names only: OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN (GitHub used for git push only, if that is the case), proxy credentials for api.mistral.ai and dev.send.sgraph.ai, and the Google Drive and Claude Docs connectors.",
    "blocking": true,
    "owner": "cl-1.services.industry-review",
-   "evidence": "setup.json:77-90; role.md:7; get_environment env_01F2eAxaGUwdBEcaY4akmuF1; consistency with GD1 (cl-1.google.dev jml.json)"
+   "evidence": "setup.json:77-90; role.md:7; get_environment env_01F2eAxaGUwdBEcaY4akmuF1; consistency with GD1 (cl-1.google.dev jml.json)",
+   "met": "2026-12-11T16:40Z at 03bdec4 (re-check by the parent)"
   },
   {
    "id": "IR3",
    "what": "Decisions-first in full in role.md: a decision request in its own repository to cl-1.decisions, which reaches Dinis only when cl-1.decisions could not solve it, saying so, why, with the full session link.",
    "blocking": true,
    "owner": "cl-1.services.industry-review; cl-1.services.conductor (same gap in bedc572 line 29, as in refund-desk R1)",
-   "evidence": "role.md:9; checks-account-a.md decisions-first; refund-desk jml.json R1"
+   "evidence": "role.md:9; checks-account-a.md decisions-first; refund-desk jml.json R1",
+   "met": "2026-12-11T16:40Z at 03bdec4 (re-check by the parent)"
   },
   {
    "id": "IR4",
    "what": "restart.md: '## Key' and '## Recycle' headings for the fixed sections (the content of the 6.3 key swap is right), so hashes and successors find them.",
    "blocking": false,
    "owner": "cl-1.services.industry-review",
-   "evidence": "restart.md:3,6; parent's check-joiner WARN"
+   "evidence": "restart.md:3,6; parent's check-joiner WARN",
+   "met": "2026-12-11T16:40Z at 03bdec4 (re-check by the parent)"
   },
   {
    "id": "IR5",
@@ -206,7 +209,8 @@
    "what": "Basis words: setup.json basis.words to quote Dinis's words (or the part relied on) rather than point to request.json; event 40893cc4 and 16:28:34Z already right.",
    "blocking": false,
    "owner": "cl-1.services.industry-review",
-   "evidence": "setup.json:13; get_event 40893cc4"
+   "evidence": "setup.json:13; get_event 40893cc4",
+   "met": "2026-12-11T16:40Z at 03bdec4 (re-check by the parent)"
   },
   {
    "id": "IR7",
@@ -307,7 +311,7 @@
   "later_commit": "0c71db6, 16:35:36Z"
  },
  "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (12e5c80, signing sha256:069eaac5ba57cf40)",
- "result": "conditions: IR2 and IR3 blocking (IR1 met at 0e8e405 during the review); IR4 to IR9 not blocking",
+ "result": "pass (re-check 2026-12-11T16:40Z at Site__Agent__Conductor 03bdec4; first pass conditions IR2, IR3)",
  "parent_checks": {
   "key": "42b85db adds only site/keys/cl-1.services.industry-review.json; 42b85db, 991a236, 0c71db6 and 0e8e405 verify against it (ssh-keygen) with Agent: and Claude-Session: trailers (parent, 16:34Z and 16:38Z)",
   "basis": "get_event 40893cc4-28ba-4a2b-94c2-be103967d72c read by the parent: cl-1.maestro gen 2's session, 2026-12-11T16:28:34.226081Z, client_platform ios, no inbound_origin; Dinis asks for delivery repositories 'and actually, can you do the exact same thing for industry review?' and briefs the industry review (an analyst's ask, not named here); decision b) at Site__Agent__Decisions 191e813 not re-read by the parent",
@@ -350,6 +354,43 @@
  },
  "history": [
   "2026-12-11T16:37Z draft by the evidence sub-agent for cl-1.jml gen 4: IR1 to IR3 blocking, IR4 to IR9 not blocking",
-  "2026-12-11T16:38Z parent: IR1 met at 0e8e405; IR2, IR3 confirmed open; result conditions"
- ]
+  "2026-12-11T16:38Z parent: IR1 met at 0e8e405; IR2, IR3 confirmed open; result conditions",
+  "2026-12-11T16:40Z re-check by the parent at 03bdec4: IR2, IR3, IR4 met; pass"
+ ],
+ "recheck": {
+  "at": "2026-12-11T16:40Z",
+  "by": "cl-1.jml@dinis gen 4, inline, no subagent",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 03bdec4 (16:39:44Z); key unchanged since 42b85db",
+  "signatures": "03bdec4 verifies against the 42b85db key with Agent: and Claude-Session: trailers",
+  "check_joiner": "28 PASS, no WARN (IR4 headings now present)",
+  "IR2": "met: each of OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN, the proxy credentials for api.mistral.ai and dev.send.sgraph.ai and the Claude Docs connector named in setup.json and role.md; a pattern scan of the area for values found none",
+  "IR3": "met: role.md says a question reaches Dinis only with 'decisions could not solve it', why, and the full session link",
+  "IR4": "met: restart.md has ## Recycle and ## Key",
+  "IR6": "met per the agent; not re-read by the parent",
+  "open_not_blocking": "IR5 (habit), IR7 (cl-1.infra), IR8 (cl-1.maestro), IR9 (title at pass)",
+  "hashed_files": {
+   "area/role.md": "4b792be64c64a323c0ef89ad59d08fd6c1ec8f2504aba9ce53ae1ef2e16b527f",
+   "area/setup.json": "1a76cd9c30e170cae8441e4aaff78e496f2cadc84a84ac73750c9cc597c0e1de",
+   "area/restart.md#key": "43be889cad01efcfbd436c1cc60767a72f1dc106b63a7264220523f22f590be4",
+   "area/restart.md#recycle": "1fac57ebde646deade3d00c4eda38e64798d2a123f02ea2fb8749542c0efb026",
+   "home/.claude/settings.json": "adf32eda2493504adb2cf3db552e03e4e9fddec30bcf1a504c50bf2cb2c2aef3",
+   "home/tools/after-compact.sh": "8a22ff75097e046737e0d7ea7a13747aa519f16d745de0a1c3c510665acc9dd3"
+  },
+  "cost": {
+   "parent": {
+    "before": {
+     "at": "2026-12-11T16:39Z",
+     "context_tokens": 159532,
+     "cost_usd": 5.05
+    },
+    "after": {
+     "at": "2026-12-11T16:39Z",
+     "context_tokens": 175201,
+     "cost_usd": 5.73
+    },
+    "note": "0.68 USD covers writing the first-pass record and messages plus this re-check; no subagent"
+   },
+   "subagents": []
+  }
+ }
 }
