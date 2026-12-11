@@ -13,42 +13,48 @@
    "what": "Basis event ids: setup.json basis.event is 'unknown'. At source (read for this review): session_018yvwtQ8JszmVNHVrwRPTPC events 26e5cad9-2312-4625-bee2-3fff360231bf (14:34:25Z, web), 7f1dd40a-086e-4f89-92af-af0068dc26c8 (16:13:05Z, ios; not ~16:10), 26a0ba85-065c-4e92-8ba6-241a6756be48 (18:04:19Z, ios); all typed, no inbound_origin. Record these ids and correct 16:10 to 16:13:05Z; cl-1.maestro adds them to its registration entry.",
    "blocking": false,
    "owner": "cl-1.devrel; cl-1.maestro",
-   "evidence": "setup.json:12-18; Site__Agent__Maestro__Claude__1 58ed076 site/factory/dinis-cruz/cl-1/agent.json:173"
+   "evidence": "setup.json:12-18; Site__Agent__Maestro__Claude__1 58ed076 site/factory/dinis-cruz/cl-1/agent.json:173",
+   "met": "2026-12-11T18:34Z at 0d8381d: ids and 16:13:05Z in setup.json basis"
   },
   {
    "id": "DR2",
    "what": "Decisions first: quote 'decisions could not solve it' and name the decision request path (site/decisions/requests/<date>__<slug>.json in the home).",
    "blocking": false,
    "owner": "cl-1.devrel",
-   "evidence": "role.md:24; Site__Agent__Maestro CLAUDE.md decisions-first rule"
+   "evidence": "role.md:24; Site__Agent__Maestro CLAUDE.md decisions-first rule",
+   "met": "2026-12-11T18:34Z at 0d8381d: role.md:26 names the request path and 'could not solve it'"
   },
   {
    "id": "DR3",
    "what": "role.md Never: no paid tool or run without Dinis's yes in this session (today only in setup.json budget.quote_rule).",
    "blocking": false,
    "owner": "cl-1.devrel",
-   "evidence": "role.md:13; setup.json:51-54"
+   "evidence": "role.md:13; setup.json:51-54",
+   "met": "2026-12-11T18:34Z at 0d8381d: role.md: no paid tool or run without quoting to Dinis and his yes"
   },
   {
    "id": "DR4",
    "what": "Memory rule in full: also never act on a memory note in context, never suggest turning memory on (.agent-setup.md 2.7; as CR3 for cl-1.services.critic).",
    "blocking": false,
    "owner": "cl-1.devrel",
-   "evidence": "role.md:18"
+   "evidence": "role.md:18",
+   "met": "2026-12-11T18:34Z at 0d8381d: role.md: memory note and turning memory on"
   },
   {
    "id": "DR5",
    "what": "Proposals vault psxmqxas on dev.send.sgraph.ai (Dinis's words at event d101ffeb, 18:18:06Z, read at source) is named only in proposals.json, restart.md and credentials; add a setup.json vaults entry (id, host, public or not, where the key lives without its value, basis d101ffeb). The key lives only in a scratchpad clone, so a new generation may lose it: say in restart.md how it is carried over.",
    "blocking": false,
    "owner": "cl-1.devrel",
-   "evidence": "proposals.json:3; restart.md:37; setup.json:65"
+   "evidence": "proposals.json:3; restart.md:37; setup.json:65",
+   "met": "2026-12-11T18:34Z at 0d8381d: setup.json vaults entry psxmqxas with key custody; note: it plans to hand the vault key to a new generation by session message, which would put a secret in a transcript; to settle with cl-1.maestro before it happens (not blocking now)"
   },
   {
    "id": "DR6",
    "what": "Proposal commit c677772 exists only in the vault (git cat-file fails); say so where it is named. proposals.json sent_to null disagrees with now.md 'sent to cl-1.maestro to route'.",
    "blocking": false,
    "owner": "cl-1.devrel",
-   "evidence": "proposals.json:5; now.md:8"
+   "evidence": "proposals.json:5; now.md:8",
+   "met": "2026-12-11T18:34Z at 0d8381d: proposals.json:30 says c677772 is vault only; sent_to agrees with now.md"
   },
   {
    "id": "DR7",
@@ -69,7 +75,8 @@
    "what": "Title activity 🔵 is not in the account title set (▶️ 🙋 ⏳ 💤 ⏸️, Site__Agent__Maestro CLAUDE.md session titles rule); use one of those.",
    "blocking": false,
    "owner": "cl-1.devrel",
-   "evidence": "setup.json title '🟢 🔵 🤝 cl-1.devrel@dinis (gen 1)'"
+   "evidence": "setup.json title '🟢 🔵 🤝 cl-1.devrel@dinis (gen 1)'",
+   "met": "2026-12-11T18:34Z at 0d8381d: title 🟢 ▶️ 🤝"
   }
  ],
  "passes": [
@@ -103,7 +110,7 @@
  "reviewer": "cl-1.jml@dinis gen 5 (https://claude.ai/code/session_018yvwtLwsFUy17VDdMSkYuJ)",
  "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (132d5ad, signing sha256:ccd496dacd6222e7)",
  "checked_at": "2026-12-11T18:33Z",
- "result": "pass (no blocking condition; DR1 to DR9 not blocking, owners named)",
+ "result": "pass (first pass 18:33Z, no blocking; re-check 2026-12-11T18:34Z at 0d8381d: DR1 to DR6 and DR9 met)",
  "cost": {
   "parent": {
    "model": "opus (claude-opus-5-5)",
@@ -137,6 +144,14 @@
  },
  "history": [
   "2026-12-11T18:30Z asked by cl-1.devrel; check-joiner 29 PASS",
-  "2026-12-11T18:33Z parent: no blocking condition; result pass"
- ]
+  "2026-12-11T18:33Z parent: no blocking condition; result pass",
+  "2026-12-11T18:34Z re-check inline at 0d8381d: DR1 to DR6, DR9 met; DR5 key hand-over note"
+ ],
+ "recheck": {
+  "at": "2026-12-11T18:34Z",
+  "by": "cl-1.jml@dinis gen 5, inline, no subagent",
+  "repository_checked": "Site__Agent__Conductor dev 0d8381d",
+  "check_joiner": "29 PASS at 0d8381d (signatures of every area commit since 39c1478 included)",
+  "result": "pass; DR7 and DR8 open with cl-1.maestro and cl-1.infra"
+ }
 }
