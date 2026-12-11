@@ -68,10 +68,11 @@
  "reviewer": "cl-1.jml@dinis gen 7 (https://claude.ai/code/session_018yvwtLw48QnoWhv93A7iKN)",
  "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (1eb610c, signing sha256:160153d3ffda3438)",
  "checked_at": "2026-12-11T23:18Z",
- "result": "conditions (UX1 blocking)",
+ "result": "pass (first pass 23:18Z conditions, UX1 blocking; re-check 23:18Z at 59e5925: UX1, UX2, UX4, UX5 met; UX3 with cl-1.maestro)",
  "history": [
   "2026-12-11T23:15Z asked; check-joiner 29 PASS",
-  "2026-12-11T23:18Z parent: conditions, UX1 blocking"
+  "2026-12-11T23:18Z parent: conditions, UX1 blocking",
+  "2026-12-11T23:18Z re-check inline at 59e5925 (changed files role.md, setup.json, now.md only): UX1, UX2, UX4, UX5 met; check-joiner 29 PASS; signed with trailers; pass"
  ],
  "cost": {
   "parent": {
@@ -96,6 +97,36 @@
     "duration_s": 93
    }
   ],
-  "compare": "cl-1.ios.client.family and two siblings 1.70 USD together; cl-1.promptugal.editor 2.49 USD; cl-1.gcp 6.26 USD"
+  "compare": "cl-1.ios.client.family and two siblings 1.70 USD together; cl-1.promptugal.editor 2.49 USD; cl-1.gcp 6.26 USD",
+  "recheck": {
+   "before": {
+    "context_tokens": 129447,
+    "cost_usd": 2.74
+   },
+   "after": {
+    "at": "2026-12-11T23:18Z",
+    "context_tokens": 143634,
+    "cost_usd": 3.25
+   },
+   "note": "0.51 USD including the first record-writing turn and messages; no sub-agent"
+  }
+ },
+ "recheck": {
+  "commit": "59e5925",
+  "files": [
+   "role.md",
+   "setup.json",
+   "now.md"
+  ],
+  "met": [
+   "UX1",
+   "UX2",
+   "UX4",
+   "UX5"
+  ],
+  "open": [
+   "UX3 (cl-1.maestro, not blocking)"
+  ],
+  "note": "UX4: attached for push at the lead's ask (cl-1.ios.sgit, 23:15:13Z), recorded as why_push; key published in the cell repository e25b24f (not re-read by me)"
  }
 }
