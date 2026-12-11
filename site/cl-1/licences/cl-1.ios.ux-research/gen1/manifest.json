@@ -5,13 +5,13 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "bb7bc2705196c74bc625442c91c9b9e4f32c0ebf544692241d38057a2bddda71",
+      "sha256": "b04e1e9f3ff2c20a8bf3c357f2e113b4cf54139acd776f1e2e565c0a106ef590",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "b217015945aac199223aa914d8e24a9203aebc6e",
+      "source_commit": "5a258a9f4c3c0f651cb560fa7f4bb9f1b2d8a820",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.ios.ux-research/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:160153d3ffda3438)",
       "copied_at": "2026-12-11T23:19Z",
-      "supersedes": "conditions at 78865ec; re-check at Site__Agent__UX 59e5925 (b72b169, time corrected in b2170159): UX1, UX2, UX4, UX5 met, result pass; UX3 open with cl-1.maestro, not blocking"
+      "supersedes": "pass at b2170159; update 5a258a9f: UX3 met by cl-1.maestro (Site__Agent__Maestro__Claude__1 2c011bd, read at source); nothing open"
     }
   ],
   "updated_at": "2026-12-11T23:19Z"
