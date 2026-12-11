@@ -1,0 +1,12 @@
+{
+  "agent": "cl-8.programme.designer@dinis",
+  "generation": 1,
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T15:33Z",
+  "checked_commit": "Site__Agent__Design dev ed4c3f2 (signature valid against its key); setup.json sha256 93c66c20...8617 equals the agent's hash; diff against 2064ee3 is setup.json only",
+  "recheck_of": "cl-8.programme.designer-gen1-recheck.json (bdbf4bd)",
+  "result": "pass",
+  "met": ["environment id and credential names (names only, none used, R16), vaults_held [] are in setup.json; no value, key or network secret in the diff."]
+}

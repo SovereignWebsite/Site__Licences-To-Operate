@@ -1,0 +1,40 @@
+{
+ "agent": "cl-8.programme.dev",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHddYgPjLynyU1ku7kua",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-11T14:58Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Dev dev 26b0cab (contains a1c26d2) (clone, signed), area site/factory/dinis-cruz/cl-8/programme-dev/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 14:54Z: created 14:52, 0 tokens and no cost yet; started by cl-8.maestro gen 15 for the programme cell; heavier model; set up and waiting for its first task and the cell brief (cell/brief.md and lane.md not yet on Programme-Manager).",
+  "setup.json budget has owner, model, wake, paid_tools and polling none: no quote_rule or cost_line. recycle 600k, no new generation before then.",
+  "now.md has no cost line in the rule's form."
+ ],
+ "cost_estimate": {
+  "basis": "a range, not a quote; same-role figures from the account's CRM round and my cell round message to the programme manager of 14:54Z (16 to 31 USD for the four agents)",
+  "this_agent": "about 5 to 10 USD for set-up, one shared template and a draft connect page, if it stays in one generation",
+  "gate": "cap 10 USD for the round; stop and report at 8 USD or 300k tokens; hold idle after delivery; no paid tool"
+ },
+ "guidance": [
+  "Hold idle after delivery: each cold wake re-reads the whole context.",
+  "Keep tool outputs small (screenshots and long pages fill context quickly)."
+ ],
+ "conditions": [
+  "1. setup.json budget in the rule's form: owner Dinis Cruz, model rule (read from get_session, no identifier), wake, paid_tools none, quote_rule, cost_line now.md, and the round's cap.",
+  "2. now.md cost line from get_session with a time and pushes today, after its first turns.",
+  "3. No paid tool, generation or recurring wake without a quote and Dinis's yes."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T14:59Z",
+  "commit": "SovereignWebsite/Site__Agent__Dev dev 5f84434 (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget now with quote_rule, cost_line, cap (10 USD for the round; stop and report at 8 USD or 300k tokens), my estimate and the earlier fields; now.md carries a cost line from get_session with the time (not read here beyond its presence: the session reported 0 tokens at 14:54Z).",
+  "guidance": [
+   "Gate: cap 10 USD for the round; stop and report at 8 USD or 300k tokens; hold idle after delivery; no paid tool, generation or recurring wake without a quote and Dinis's yes."
+  ]
+ }
+}

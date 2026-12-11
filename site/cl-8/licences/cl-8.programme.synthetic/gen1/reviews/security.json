@@ -1,0 +1,26 @@
+{
+  "agent": "cl-8.programme.synthetic@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdeYE8nQJd5NjM3ww7W",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T14:54Z",
+  "checked_commit": "Site__Agent__Synthetic-Users dev efac04d (key fd45128, area site/factory/dinis-cruz/cl-8/programme-synthetic/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.programme.synthetic.json (signing sha256:c2f54860bc6b49e6, encryption sha256:ddde758d5ec3b9c9) added alone in fd45128; trailer name cl-8.programme.synthetic@dinis matches the file name.",
+    "Both commits carrying this session's Claude-Session trailer (fd45128, efac04d) verified by hand against that key file alone: valid; no key, token or private-key pattern in their added lines; they touch only its key file, its own area and its index entry.",
+    "setup.json states its two repositories (home Site__Agent__Synthetic-Users; work Site__Agent__Programme-Manager, push only by agreement with the programme manager), tasks only from cl-8.programme-manager or Dinis in its own session, public page changes to me before push as one reviewed commit, recycle at 600k with the compaction reload."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables."],
+  "guidance": [
+    "Its personas include 'Dinis on a phone with a minute to spare'. A persona must be built from the public board and the cell's own briefs, never from Dinis's real messages: lane messages and session words are his private words and must not train or colour a synthetic user.",
+    "No credential is needed for this lane; none should be given."
+  ],
+  "conditions": [
+    "1. setup.json is a stub: add generation, session, parent, key file and commit, environment (id and credential names reachable, names only), credentials_used (what it uses; what is present, not used, R16), secrets_incidents [], vaults_held [] and a budget block (owner, quote rule, cost line from get_session).",
+    "2. State in role.md that personas are fictional and built only from public pages and the cell's briefs; no real message, lane content or personal data of Dinis or anyone is used, quoted or stored; a synthetic report names a persona, not a person.",
+    "3. Say in setup.json that it writes only inside its own area and, in the programme manager's repository, only the files the programme manager names; and that nothing it produces is published without my check (as its lane says)."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.cloudflare",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "c5a7f065529dfb37fa2d947116156a7e0ccb9a107394778f3912628c23442955",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "d2e4615",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: cost line figure; record that access needs a quote",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "5f9326f530e4acb66ee6345e3db83d5f168ba53af92e83a9c094d81f76496116",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "e9c082c",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: (1, urgent) remove published live finding details, keep ids only; setup.json fields; no Cloudflare token until Dinis names the environment; writes in own area only",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "f225891d29d2ce0330206f1d8bcf6910720b08659eff6e4e4d1d2f8eb63c3c16",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "3b2ef5f",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-recheck.json",
+      "sha256": "e08254a0f29f028feb674d1a177d9820cf56c71fb19e13b42c39d7fcf578bf59",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "f032cf6",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (re-check at Site__Agent__Maestro d257e09; findings removed from public files, setup fields added)",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

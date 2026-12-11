@@ -1,0 +1,24 @@
+{
+  "agent": "cl-8.programme.dev@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddYgPjLynyU1ku7kua",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T14:56Z",
+  "checked_commit": "Site__Agent__Dev dev c337e13 (key 57a7b69, area a1c26d2)",
+  "result": "pass",
+  "checked": [
+    "Key site/keys/cl-8.programme.dev.json (signing sha256:b06fa051af791199) added alone in 57a7b69; trailer name cl-8.programme.dev@dinis matches the file name.",
+    "All 4 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid; no key pattern in their added lines.",
+    "setup.json: gen 1, session, environment named with what it uses (GitHub, session messages), credentials_used 'none: GitHub through the session's own access', secrets_incidents [], vaults_held [], budget, rules (static files, no server, cookies or tracking; every public page change to security before push as one reviewed commit; no spend figures, weaknesses or private names; nothing to the programme manager's repository except by agreement), recycle 600k."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables."
+  ],
+  "guidance": [
+    "This agent is the likely builder of the feedback lane's connect page, which seals messages and holds a device key in the browser: send me the page's files and hashes before it is built or deployed, as the lane review (2c1d557) says, and follow its conditions 2 to 5 (enrolment proof, pinned key, hardening)."
+  ],
+  "conditions": []
+}

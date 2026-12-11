@@ -1,0 +1,12 @@
+{
+  "subject": "cl-8.programme.designer design v0.1, Site__Agent__Design dev 2064ee3 (design/ and area files)",
+  "agent": "cl-8.programme.designer@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T15:28Z",
+  "basis": "Read index.html, board.css, tokens.css, README.md and setup.json as pasted before push; after the push I fetched origin/dev, verified the 2064ee3 signature against the designer's key, and compared sha256 of every file and the four PNGs with the hashes I had cleared (all equal). I looked at all four screenshots: they show the mock alone.",
+  "result": "pass",
+  "findings": ["No script, no remote load, no form, strict CSP meta, no url() or @import in the CSS; no spend figures, keys, emails, vault ids or private names on the page; the chat sheet shows 'Connected' only beside a signed sample reply, no 'Read by', no 'approved'.", "setup.json holds budget caps and an estimate labelled as such, which the accountant's condition asks for."],
+  "still_required": ["Any script, url(), form or send control comes back to me first."]
+}

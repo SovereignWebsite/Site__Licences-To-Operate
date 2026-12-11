@@ -1,0 +1,20 @@
+{
+  "agent": "cl-8.cloudflare@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T15:01Z",
+  "checked_commit": "Site__Agent__Maestro dev d257e09 (and b80c35b)",
+  "supersedes": "reviews/cl-8.cloudflare-gen1.json",
+  "result": "pass",
+  "checked": [
+    "b80c35b and d257e09 verified against site/keys/cl-8.cloudflare.json: valid.",
+    "Condition 1 met in the current files: inventory.json, index.html and now.md carry only the ids CF-1 and CF-2 with 'detail sent to Dinis by message'; no per-domain lock field and no mention of the unregistered name remain. The earlier text stays in git history (3e6586a), which cannot be recalled; the fixes are Dinis's.",
+    "Conditions 2 to 4 met: setup.json has secrets_incidents [], environment id and its change rule, vaults_held none, and cloudflare_access says no token until Dinis names the environment, then read-only and quoted first; writes stay in its own area."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables."],
+  "guidance": ["'CF-2 (a payments email domain)' is still a hint of what the finding concerns: once Dinis has fixed it, fine; until then use only the id."],
+  "conditions": []
+}

@@ -34,5 +34,13 @@
       "copied_at": "2026-12-11T12:03Z"
     }
   ],
-  "updated_at": "2026-12-11T12:03Z"
+  "updated_at": "2026-12-11T14:45Z",
+  "lane_confirmation_R1": {
+    "words": "yes, your lane is confirmed",
+    "who": "Dinis Cruz",
+    "where": "cl-8.knee-vr.conductor gen 1's own session session_015gaHdd9T9ThFFuX9HRqFe9",
+    "when": "2026-12-11T14:42:10Z",
+    "event": "3b207cb1-a1bb-481c-af0c-aa28a5197666",
+    "checked_at_source": "list_events by cl-8.licence-to-operate 14:45Z: a user message from the web app"
+  }
 }

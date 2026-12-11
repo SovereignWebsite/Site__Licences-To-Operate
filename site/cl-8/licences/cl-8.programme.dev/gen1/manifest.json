@@ -1,0 +1,58 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.programme.dev",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "c0a316f31be753a4191b20ff416600aca02752700dea6d147b3dbc80d4dd3ee9",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "58d7b8b",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "3a60f52268db168fe2c99e3feb00bb70eb27aa60b03e492951e973e58304b40e",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "6acbbd4",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev/accountant.json",
+      "source_signed_by": "cl-8 accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "349f2f202460ba864a129cacfaa5f97e29170d7b9ab5586323bfc0a7e028b27c",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "acce0c5",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-connect-page-draft.json",
+      "sha256": "225b266242f6b5098dddf9acd889b3b850f149fd7bbeeea091c64a2756574683",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "bdbf4bd",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-connect-page-draft-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions on a work draft (not the licence review): 8 lane_tool.py reader crashable by malformed messages; 9 confirmed-list and single-use enrol secret rules plus reader tests. Draft outside site/, not deployed. Licence gate: the connect page stays out of scope until Security passes it. (checked_at corrected in bdbf4bd)",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-connect-page-draft-v3.json",
+      "sha256": "ae766f38edb53b4e87233d572272f5ef1b7cdf5edc7f94da0a19e9c823c0358b",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "bdbf4bd",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-connect-page-draft-recheck2.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass on work draft v3 (Site__Agent__Dev 5b77e9e); not deployed; final built files and hashes go to Security before any send control goes live (checked_at corrected in bdbf4bd)",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

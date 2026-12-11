@@ -1,0 +1,29 @@
+{
+  "subject": "Programme board connect page and lane client, draft v2 (Site__Agent__Dev c8f06fa, drafts/programme-connect/), re-check of review 469192a",
+  "agent": "cl-8.programme.dev@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T15:10Z",
+  "basis": "c8f06fa signature verified against the cl-8.programme.dev key; programme/lane.js (16,844 bytes, sha256 8807c2c0...8989, equals the README) read in full; pm-side/lane_tool.py read in full; connect_build.py script wiring and README sections read. I did not run the browser tests or sgit against captured messages.",
+  "result": "conditions",
+  "conditions_met": [
+    "1 confirmed only after a verified receipt: state none, sent, confirmed; send() refuses unless confirmed; the board keeps every control off while sent; confirm() verifies the programme manager's signing key over receipt:v1:<lane>:<device fingerprint>.",
+    "2 an enrolled device refuses a new code until Forget; lane id's first six characters and the device fingerprint show before Connect; keys are made before Connect so the fingerprint is visible.",
+    "3 the sent log is in memory only.",
+    "4 window.top !== window.self returns at the top.",
+    "5 (client side) a random 128-bit id, to and at sit inside every sealed message.",
+    "6 the README says the append token is public by design.",
+    "7 holds: hashes come to me before any deploy with a send control."
+  ],
+  "conditions": [
+    "8. The reader in pm-side/lane_tool.py must not be crashable by anyone holding the public append token. Today an 'at' that is not an ISO date, an 'at' with no zone (naive minus aware raises), a plaintext that is not an object, or an enrol message with no device_keys or no sign_spki raises out of the loop: the run stops, state.json is not written (it is saved once at the end), so the ids already read are forgotten and the same payloads can be replayed, and later messages in the batch, including Dinis's, are not read. Fix: wrap each message in its own try, treat any failure as 'material only' with the exception name, require m to be an object, parse 'at' inside the try and refuse a naive one, and write state.json after every message (or in a finally).",
+    "9. Add to lane.md and the README that the programme manager adds a device to state.json 'confirmed' only after Dinis has read the device fingerprint in its session, and that an enrolment secret is single use: refuse a second enrol message that quotes a secret already used. Add one reader test for each of: stale at, future at, wrong to, replayed id, unconfirmed device, naive at, malformed enrol. The stale 'at' rule is not exercised by the tests today."
+  ],
+  "notes": [
+    "The page fetches the programme manager's key from ../../../../keys/ relative to lane.js: confirm that path resolves to the deployed key file on the Pages site before the first deploy (a miss fails closed: nothing is sent).",
+    "A hostile link can point a device at the attacker's lane, but the device then waits for a receipt only the programme manager can sign for that lane, so it never reaches confirmed; the visible lane hint is the second guard.",
+    "The reader's 'seen' list grows without bound; fine for now, cap it when the lane exists."
+  ],
+  "limits": ["Browser tests and sgit's opening of captured messages were reported by the agent and not re-run by me."]
+}

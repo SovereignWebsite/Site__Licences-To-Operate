@@ -1,0 +1,41 @@
+{
+ "agent": "cl-8.programme.synthetic",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdeYE8nQJd5NjM3ww7W",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-11T14:56Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Synthetic-Users dev efac04d (clone, signed), area site/factory/dinis-cruz/cl-8/programme-synthetic/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 14:54Z: created 14:52, 0 tokens and no cost yet; started by cl-8.maestro gen 15 for the programme cell; heavier model; set up, awaiting its first task and the cell brief.",
+  "setup.json keys: agent, repositories, lane, target, recycle, memory, updated: no budget block. recycle 600k with the compaction reload. now.md has no cost line.",
+  "Scope of its first round, from the programme manager: one baseline walk with Playwright, no paid tools."
+ ],
+ "cost_estimate": {
+  "basis": "a range, not a quote; from the same-role figures in the account's CRM round (see my message to the programme manager of 14:54Z for the cell round, 16 to 31 USD in all)",
+  "this_agent": "about 4 to 8 USD for set-up and one baseline walk, if it stays in one generation",
+  "gate": "cap 10 USD for the round; stop and report at 8 USD or 300k tokens; no paid tool"
+ },
+ "guidance": [
+  "A Playwright walk runs in the container: no external service cost, but each tool result of screenshots or page text can fill context fast; keep outputs small (the rule's note on images).",
+  "Hold idle after delivery; each cold wake re-reads the context."
+ ],
+ "conditions": [
+  "1. setup.json budget block in the rule's form: owner Dinis Cruz, model rule (read from get_session, no identifier), wake, paid_tools none, quote_rule, cost_line now.md, and the cap from the cell quote.",
+  "2. now.md cost line from get_session with a time and pushes today, after its first turns.",
+  "3. No paid tool, generation or recurring wake without a quote and Dinis's yes."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T15:00Z",
+  "commit": "SovereignWebsite/Site__Agent__Synthetic-Users dev 75a9946 (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget with owner Dinis Cruz, model rule, wake none, paid_tools none, quote_rule, cost_line and cap (10 USD for the round; stop and report at 8 USD or 300k tokens); now.md line 10 cost line at 14:57:43Z reporting 0 tokens, no paid tool.",
+  "guidance": [
+   "Gate: cap 10 USD; stop and report at 8 USD or 300k tokens; hold idle after delivery; no paid tool, generation or recurring wake without a quote and Dinis's yes.",
+   "Replace the 0 with the real figure after a few turns."
+  ]
+ }
+}

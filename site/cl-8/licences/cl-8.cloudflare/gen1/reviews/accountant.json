@@ -1,0 +1,31 @@
+{
+ "agent": "cl-8.cloudflare",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-11T15:01Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Maestro dev f130821 (clone, signed; contains key 4edbac2 and area 3e6586a), area site/factory/dinis-cruz/cl-8/cloudflare/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 15:00Z: created 14:51, 2.72 USD, 174,928 tokens of context, cache read 5.09M, output 23.5k; heavier model; started by cl-8.maestro gen 15; title 🟡 🙋 (asks Dinis what Cloudflare access, if any, he wants it to have).",
+  "setup.json budget: owner Dinis Cruz, model rule (no identifier), quote_rule, paid_tools none, wake (none scheduled; only on Dinis's yes), polling none, cost_line: complete in form. credentials_used: own signing key only. cloudflare_access: none; to be asked of Dinis. write_scope: its own area only.",
+  "now.md has a Cost line section, but it holds no figure: 'paid tools none; pushes today 2; no wakes scheduled'; get_session shows 2.72 USD and 175k tokens. The entries are stamped 15:10Z to 15:14Z while get_session and my clock read about 15:00Z (the JML 'time ahead of the clock' point).",
+  "Lane: read-only, public sources, no credential, no spend, no paid tool."
+ ],
+ "cost_estimate": {
+  "basis": "its own get_session figures: 2.72 USD in about 9 minutes, mostly the set-up read of 175k tokens; cold wake at that size about 1.4 USD plus calls (rules section 6).",
+  "per_wake": "about 1.5 to 3 USD at 175k to 250k",
+  "per_day": "about 5 to 20 USD at three to six wakes; zero while idle",
+  "paid": "no Cloudflare plan, credential or API spend; any access Dinis grants is a separate quote (plan, limits, payer)"
+ },
+ "guidance": [
+  "It is a read-only research role: keep outputs small; public web pages and long inventories fill context fast (inventory.json is a good place to keep results, not the chat).",
+  "If Dinis grants a Cloudflare account, the plan and any usage-based charges (Workers, R2, DNS, bandwidth) are his: quote them first with the plan limits, as I did for ElevenLabs."
+ ],
+ "conditions": [
+  "1. now.md cost line with get_session figures and an honest time: 2.72 USD, 175k tokens at 15:00Z, pushes today (and fix the stamps that read ahead of the clock).",
+  "2. Record in setup.json budget that any Cloudflare access Dinis grants needs a quote first (plan, limits, charges, payer)."
+ ]
+}

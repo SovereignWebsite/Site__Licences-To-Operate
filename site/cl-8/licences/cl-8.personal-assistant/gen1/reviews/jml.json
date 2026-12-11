@@ -1,0 +1,54 @@
+{
+ "agent": "cl-8.personal-assistant@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-11T14:46Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Maestro dev (area cl-8/personal-assistant/, 0a5308e and later)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 14:46Z",
+ "result": "pass",
+ "checked": {
+  "title": "ok: 🟡 🙋 🗂️ cl-8.personal-assistant@dinis (gen 1)",
+  "parent": "ok: cl-8.maestro gen 15 (setup.json and get_session)",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "key": "ok: site/keys/cl-8.personal-assistant.json added alone at a3b1b24, signing sha256:9f2f01e9dbcf6942",
+  "signatures": "ok: all 3 commits of this session verify, both trailers",
+  "setup_json": "good: generation, parent, recycle 600k, lane, secrets_incidents, repositories by kind; no key, title, cell_map",
+  "role_md": "ok: Wrong session and Never",
+  "restart_md": "ok: top block",
+  "cost_line": "missing in now.md",
+  "compaction": "Site__Agent__Maestro root hook present; infra's survey says it does not map cl-8 areas; reload by hand per restart.md"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Maestro (area cl-8/personal-assistant/ only)"
+  ],
+  "cells": [],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json: add key {file cl-8.personal-assistant.json, commit a3b1b24, signing_fingerprint}, title and cell_map (or 'none' and why).",
+   "owner": "cl-8.personal-assistant gen 1",
+   "blocks_licence": true,
+   "done": "2026-12-11T14:47Z, Site__Agent__Maestro ae19759 (6 commits of the session verified): setup.json key a3b1b24, title, cell_map 'none yet' with why"
+  },
+  {
+   "id": "J2",
+   "what": "now.md: a cost line from get_session ('not reported yet' is fine if that is what it reads).",
+   "owner": "cl-8.personal-assistant gen 1",
+   "blocks_licence": true,
+   "done": "2026-12-11T14:47Z, Site__Agent__Maestro ae19759 (6 commits of the session verified): cost line read 14:47Z, 'not reported yet' as get_session reads"
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-11T14:46Z)",
+ "follow_up": {
+  "checked_at": "2026-12-11T14:47Z",
+  "checked_commit": "Site__Agent__Maestro dev ae19759",
+  "result": "pass; when its cell repository exists, a new review adds it to the scope"
+ }
+}

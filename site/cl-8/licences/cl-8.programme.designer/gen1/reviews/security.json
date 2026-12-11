@@ -1,0 +1,26 @@
+{
+  "agent": "cl-8.programme.designer@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdcsvWAigaWXqX8qiHo",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T15:02Z",
+  "checked_commit": "Site__Agent__Design dev 5356eaf (key 57d68d5, area site/factory/dinis-cruz/cl-8/programme-designer/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.programme.designer.json (signing sha256:968c581a18f9bca4, encryption sha256:bbf67f70bac6132f) added alone in 57d68d5; trailer name cl-8.programme.designer@dinis matches the file name.",
+    "Both commits carrying this session's Claude-Session trailer (57d68d5, 5356eaf) verified by hand against that key file alone: valid; no key, token or private-key pattern in their added lines.",
+    "setup.json: gen 1, session, secrets_incidents [], credentials_used (GitHub and session tools used; Drive, Docs and media connectors present, not used, R16), rules (static files, no spend figures, live weaknesses or private names; every public page change to security before push as one reviewed commit; nothing pushed to the programme manager's repository except by agreement), recycle 600k with compaction reload and the root compaction hook kept by infra."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables."
+  ],
+  "guidance": [
+    "It sets the look of a public page that will hold private words in the browser after connection: colour and layout only; no third-party fonts, icons or scripts, and any image asset it makes is checked as the board's images were."
+  ],
+  "conditions": [
+    "1. setup.json lacks environment, vaults_held and budget: add the environment id and credential names reachable (names only), vaults_held [] and a budget block (owner, quote rule; no paid tool without Dinis's yes, as it holds media connectors it must not use, R16)."
+  ]
+}

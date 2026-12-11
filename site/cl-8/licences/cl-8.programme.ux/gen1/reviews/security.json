@@ -1,0 +1,26 @@
+{
+  "agent": "cl-8.programme.ux@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddZxnpThoHWw3Haz3v",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T14:56Z",
+  "checked_commit": "Site__Agent__UX dev 840d9c9 (key 8f74035, area 6b39991)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.programme.ux.json (signing sha256:26b23e5033164d25) added alone in 8f74035; trailer name cl-8.programme.ux@dinis matches the file name.",
+    "All 3 commits carrying this session's Claude-Session trailer (8f74035, 6b39991, 840d9c9) verified by hand against that key file alone: valid; no key pattern in their added lines.",
+    "setup.json: gen 1, session, secrets_incidents [], vault none held, budget block, recycle 600k with no recycle while Dinis works with it, lead cl-8.programme-manager, cell rules (static files, no spend figures, no live weaknesses, no private names, every public page change to security before push)."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables."
+  ],
+  "guidance": [
+    "The cell rules are the right ones; keep them in the cell's briefs for any new member."
+  ],
+  "conditions": [
+    "1. setup.json lacks credentials_used and environment: add what it uses (GitHub, own key, session tools), what is present and not used (R16), and the environment id with credential names reachable (names only)."
+  ]
+}

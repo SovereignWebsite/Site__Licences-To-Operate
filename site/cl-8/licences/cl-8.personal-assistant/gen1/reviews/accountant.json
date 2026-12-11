@@ -1,0 +1,45 @@
+{
+ "agent": "cl-8.personal-assistant",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdb9kDBWzV5uGzdb7ci",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-11T14:48Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Maestro dev 73d0774 (clone, signed; contains 0a5308e), area site/factory/dinis-cruz/cl-8/personal-assistant/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 14:46Z: created 14:41, 0 tokens and no cost yet; started by cl-8.maestro gen 15; heavier model; title 🟡 🙋: asks Dinis to approve three proposals.",
+  "setup.json budget: owner 'cl-8.maestro until Dinis sets one' (the rule: Dinis Cruz unless he names another), paid_tools none, wake 'none scheduled; only on Dinis's yes', polling none; no model rule, quote_rule or cost_line. recycle 600k, with 'do not recycle while Dinis is working here'.",
+  "now.md: no cost line. role.md Never covers deciding for Dinis, starting sessions, outreach, connectors without his word (R16), scheduled wakes.",
+  " Lane: owns Dinis's attention across cl-8 (what waits on him, what is ready, progress on what he asked); the programme manager owns the project view."
+ ],
+ "cost_estimate": {
+  "basis": "account's own get_session figures: a get_session read of one session returns about 1.5 to 2.5k tokens; cold wake cost per rules section 6 (about 8 USD per million written, 0.2 per million read).",
+  "per_wake": "about 1.5 to 3 USD at 200k to 300k of context",
+  "sweep": "a sweep of the live sessions (about 20 to 30 that are waiting on Dinis at any time) reads about 40 to 75k tokens, adding about 0.5 to 1.5 USD to a wake; a full pass over all 58 cl-8 sessions would be about 100 to 150k tokens",
+  "per_day": "about 10 to 30 USD at six to ten wakes (same shape as the programme manager); more if it sweeps every wake",
+  "unknown": "how often Dinis wants it woken; no schedule yet"
+ },
+ "guidance": [
+  "Its job is to read other sessions: tell it to use get_session (small) and never list_events pages (about 100k tokens each, cl-8.decisions' lesson).",
+  "It and the programme manager both read the same sessions: agree one shared snapshot (attention.json) so each wake does not re-read twelve sessions twice.",
+  "With 'only on Dinis's yes' as its wake, its cost is Dinis-driven; keep it so until he asks for a schedule, then quote it."
+ ],
+ "conditions": [
+  "1. setup.json budget in the rule's form: owner Dinis Cruz (cl-8.maestro is the parent, not the budget owner unless Dinis names it), model rule (read from get_session, no identifier), wake, paid_tools none, polling, quote_rule, cost_line now.md.",
+  "2. now.md cost line from get_session with a time and pushes today, after its first turns.",
+  "3. If it will sweep sessions on a schedule or on every wake, say which and quote it (sessions read, cost per sweep) to Dinis first."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T14:50Z",
+  "commit": "SovereignWebsite/Site__Agent__Maestro dev ae19759 (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget with owner Dinis Cruz, model rule (no identifier), quote_rule (any paid tool or recurring sweep quoted first, my estimate recorded), cost_line, paid_tools none, wake none scheduled, polling none, sweep on demand only; now.md line 15 cost line 14:47Z reporting 0 tokens and no cost (as get_session showed at my read at 14:46Z).",
+  "guidance": [
+   "Gate: no recurring or scheduled sweep without a quote and Dinis's yes; any schedule is quoted first (proposal a).",
+   "Replace the 0 with the figure and a time after a few turns; record the first week's actual against 10 to 30 USD a day."
+  ]
+ }
+}

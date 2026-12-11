@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.personal-assistant",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "d91ed3e08c2696875892702b9e852aae4d7ecff0d442958f2bec08d9ef4c4faf",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "1a74c23",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.personal-assistant-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (re-checked at Site__Agent__Maestro ae19759)",
+      "copied_at": "2026-12-11T14:51Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "251838f79072cdcf3db28203478a18e16c4cdb06a4e69ca7c3c1428f8879dfb9",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "6997ac6",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.personal-assistant/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, gate: no recurring or scheduled sweep without a quote and Dinis's yes",
+      "copied_at": "2026-12-11T14:51Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "f6961573b02b4ab51688166a020178b7949f816d9b5a87ef4502031518de8bc5",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "71a52ee (supersedes 3efef8a; re-checked at Site__Agent__Maestro 0b9a3ce)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.personal-assistant-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (names and money removed from the published page; pushed before the pass by its stop hook, content clean)",
+      "copied_at": "2026-12-11T14:52Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:52Z"
+}

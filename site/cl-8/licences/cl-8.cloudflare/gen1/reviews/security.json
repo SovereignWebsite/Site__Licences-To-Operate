@@ -1,0 +1,31 @@
+{
+  "agent": "cl-8.cloudflare@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T15:00Z",
+  "checked_commit": "Site__Agent__Maestro dev 3e6586a (key 4edbac2, area site/factory/dinis-cruz/cl-8/cloudflare/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.cloudflare.json (signing sha256:cbb57e1a1fd66cc0, encryption sha256:3c7510be4efb5fee) added alone in 4edbac2; trailer name cl-8.cloudflare@dinis matches the file name.",
+    "All 4 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid; no key, token or private-key pattern in the area.",
+    "setup.json: cloudflare_access 'none; to be asked of Dinis in this session', credentials_used its own signing key only, write scope its own area, never list covers DNS, registrar, Pages, Workers or account changes without Dinis's yes, any credential without his word (R16), spend, repositories (R14), and publishing anything sensitive."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "The accuracy of its DNS and registrar readings, which are public data."
+  ],
+  "guidance": [
+    "A Cloudflare token entered through the credential form is stored on the environment this session runs in (the shared default) and used by the proxy for every session there, not only this one. Ask Dinis for a separate environment for this agent, or a read-only token limited to zones, with a short life, and record the token's id (never its value) in the maestro's key register.",
+    "Read-only DNS and registrar checks are the right lane; keep them to what public resolvers and RDAP show."
+  ],
+  "conditions": [
+    "1. URGENT: inventory.json (findings and domains), index.html and now.md publish two live findings with their details. Remove both from every public file now, keep a finding id and a one-line pointer ('details with Dinis'), and send the detail to Dinis only, through cl-8.maestro, which holds my advice. History keeps the old text; the fixes are Dinis's.",
+    "2. setup.json lacks secrets_incidents, environment and vaults_held: add them (environment id and credential names reachable, names only; [] for the others).",
+    "3. Say in setup.json that no Cloudflare token is requested until Dinis names which environment holds it; record the token's id, scope and expiry in the key register by id only when one exists.",
+    "4. Its temporary home is Site__Agent__Maestro with push: write only in its own area, never root control files or the key register; move to its own repository when Dinis merges infra's change."
+  ]
+}

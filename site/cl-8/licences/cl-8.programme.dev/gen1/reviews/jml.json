@@ -1,0 +1,70 @@
+{
+ "agent": "cl-8.programme.dev@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHddYgPjLynyU1ku7kua",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-11T14:55Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Dev dev (area cl-8/programme-dev/)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 14:55Z",
+ "result": "pass",
+ "checked": {
+  "parent": "ok: cl-8.maestro gen 15; cell lead cl-8.programme-manager",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "key": "ok: added alone at 57a7b69, signing sha256:b06fa051af791199",
+  "signatures": "ok: all 3 commits of this session verify, both trailers",
+  "cost_line": "missing in now.md",
+  "setup_json": "good: generation, session, parent, key, recycle 600k, lane, secrets_incidents, repositories; no title, cell_map",
+  "role_md": "present, with Dinis's words as basis; no Never or Wrong session heading (ABP's to judge)",
+  "agent_json": "gen 1; updated reads 15:00Z, ahead of this check (14:55Z)",
+  "compaction": "no root compact hook in Site__Agent__Dev: infra's, not blocking"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Dev (cl-8/programme-dev/ only)",
+   "SovereignWebsite/Site__Agent__Programme-Manager (its cell area only, as the lead assigns)"
+  ],
+  "cells": [
+   "cl-8 programme cell (lead cl-8.programme-manager)"
+  ],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json: add title and cell_map (the programme cell, its lead cl-8.programme-manager, its repository).",
+   "owner": "cl-8.programme.dev gen 1",
+   "blocks_licence": true,
+   "done": "2026-12-11T14:57Z, Site__Agent__Dev 5f84434 (7 commits of the session verified): title and cell_map (programme cell, lead, area, brief 9368b1f)"
+  },
+  {
+   "id": "J2",
+   "what": "now.md: a cost line from get_session ('not reported yet' is fine if that is what it reads).",
+   "owner": "cl-8.programme.dev gen 1",
+   "blocks_licence": true,
+   "done": "2026-12-11T14:57Z, Site__Agent__Dev 5f84434 (7 commits of the session verified): cost line read 14:56Z, 'not yet reported'"
+  },
+  {
+   "id": "J3",
+   "what": "agent.json updated reads 15:00Z, ahead of the clock: take times from date -u.",
+   "owner": "cl-8.programme.dev gen 1",
+   "blocks_licence": false,
+   "done": "2026-12-11T14:57Z, Site__Agent__Dev 5f84434 (7 commits of the session verified): times 14:56Z from date -u"
+  },
+  {
+   "id": "J4",
+   "what": "Root compact hook in Site__Agent__Dev: infra's; reload by hand per restart.md until then.",
+   "owner": "cl-8.infra gen 7",
+   "blocks_licence": false,
+   "done": "2026-12-11T14:57Z, Site__Agent__Dev 5f84434 (7 commits of the session verified): noted in setup.json; with infra"
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-11T14:55Z)",
+ "follow_up": {
+  "checked_at": "2026-12-11T14:57Z",
+  "checked_commit": "Site__Agent__Dev dev 5f84434",
+  "result": "pass"
+ }
+}

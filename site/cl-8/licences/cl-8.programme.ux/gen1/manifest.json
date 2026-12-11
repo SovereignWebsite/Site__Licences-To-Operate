@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.programme.ux",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "51cef37115b50b885e2c8ca4d24042bdd9882d4dc3c54724ee4dd6c5fd0da54d",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "58d7b8b",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.ux-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "1ba74db541895fe7c646aaacc5252ac72710aceb64b2c6208252d22dffbd0ca7",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "5edf642",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.ux-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "d800267e5d61eb17078c06e41df8c36e9a1b558ffde12b3dbb6c4718e07ac868",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "2effa1f",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.ux/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

@@ -1,0 +1,355 @@
+{
+ "agent": "cl-1.services.industry-review@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtNCLv1tjfEi4hpoUh8",
+ "reviewer": "cl-1.jml@dinis gen 4 (https://claude.ai/code/session_018yvwtQruxK95SaJFLZEPty)",
+ "checked_at": "2026-12-11T16:38Z",
+ "kind": "joiner",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md sections 2 to 7 (6.1: 600k, compact hook; Site__Agent__Maestro CLAUDE.md e2afb83, Dinis 11 Dec 10:44:10 UTC, event fcfe734a); site/factory/dinis-cruz/cl-1/checks-account-a.md; licence/README.md A1 to A9; standing condition 8.1",
+ "previous_review": "none (joiner)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 991a236 (16:33:59Z; clone cond) and 0c71db6 (16:35:36Z, pushed during this review; clone cond2); start prompt bedc572 (16:31:43Z); parent commits bfc7a47 (16:32:16Z), 1275670 (16:33:09Z); SovereignWebsite/Site__Agent__Decisions dev 191e813 (16:30:52Z, depth 50); SovereignWebsite/Site__Agent__Maestro__Claude__1 dev 8d0050b (16:32:31Z, registration) and da4a143 (brief); get_session on the joiner; get_event 40893cc4 in cl-1.maestro gen 2's session; list_events (user, assistant) on the joiner's session; get_environment env_01F2eAxaGUwdBEcaY4akmuF1 (names only). Key commit 42b85db, signatures of 42b85db and 991a236, check-joiner and hashes done by the parent, not repeated.; parent re-read at 0e8e405 (16:36:07Z): IR1 met, IR2 and IR3 still open",
+ "checked": {
+  "name": {
+   "ok": true,
+   "finding": "cl-1.services.industry-review@dinis consistent across live title, agent.json, setup.json, role.md, restart.md, index entry, parent team list, cl-1.maestro children and the Agent: trailer of 0c71db6. Fits <account>.<area>.<role>.",
+   "evidence": "agent.json:2; setup.json:3; site/factory/index.json:233-236; services/agent.json:94; Maestro 8d0050b cl-1/agent.json:245"
+  },
+  "basis": {
+   "ok": true,
+   "finding": "Traceable at source. cl-1.maestro gen 2's session, event 40893cc4-28ba-4a2b-94c2-be103967d72c, created_at 2026-12-11T16:28:34.226081Z, client_platform ios, plain string content, no inbound_origin, not a cross-session message. Words include 'can you do the exact same thing for industry review? ... I want us to do an example of what we will deliver and also do a template of analysis, and we'll do a delivery on the industry, and let's use the industry of secure file transfer, and let's compare our offering of secure send ... and then have an opinionated view of it'. They name neither this agent nor a home; cl-1.decisions decision b) (Site__Agent__Decisions 191e813, answered 16:30:52Z, record 2026-12-11__f-0035-makers-and-critic.json lines 9-10) names the maker and cites the same event and time. setup.json basis gives event and 16:28:34Z correctly and says so honestly, but basis.words is a pointer ('F-0035 request.json words, verbatim there'), not the words (IR6).",
+   "evidence": "get_event 40893cc4-28ba-4a2b-94c2-be103967d72c; Decisions 191e813 record lines 9-10; setup.json:12-17"
+  },
+  "parent": {
+   "ok": true,
+   "finding": "get_session parent_session_id session_018yvwtLqq6f1XtrYWfjbiWL (cl-1.services.conductor gen 2), as agent.json and setup.json say. created_at 2026-12-11T16:31:54.143182Z (setup.json started_at 16:32Z, agent.json 16:32Z: rounded up by 6 s; now.md says 16:31:54Z). origin claude_code_mcp_seed; model claude-opus-5-5; sources Site__Agent__Conductor dev only; environment env_01F2eAxaGUwdBEcaY4akmuF1; tags F-0035, account-a, cl-1, services.",
+   "evidence": "get_session at ~16:35Z; agent.json:11-15; setup.json:7-11"
+  },
+  "registration": {
+   "ok": true,
+   "finding": "Parent's team list: services/agent.json lines 94-100 (added in bfc7a47, 16:32:16Z) with session, started, basis 191e813 and event 40893cc4. cl-1.maestro: Site__Agent__Maestro__Claude__1 8d0050b (16:32:31Z) cl-1/agent.json children lines 245-252 with parent, home bedc572, work, basis 191e813 and event 40893cc4; time given as '~16:28Z', not 16:28:34Z (minor, IR8).",
+   "evidence": "cond services/agent.json:94-100; mc1 site/factory/dinis-cruz/cl-1/agent.json:245-252"
+  },
+  "start_prompt": {
+   "ok": true,
+   "finding": "First event f67c5b2b-2e04-4bf2-aca2-58f7954007a1 (2026-12-11T16:31:54.165317Z, inbound_origin mcp_create_session, client claude_code_mcp_seed, text_not_typed true) is a short seed: its first paragraph equals bedc572 line 7; it points to the filed prompt at bedc572, which was pushed (16:31:43Z) before the session was created. The agent read it in full at 16:32:02Z (tool result in event 435eb9b0-8358-4773-9a65-0d965fbf5f24). setup.json start_prompt links it; no start-prompt.md copy in the area. Conductor-side gaps in bedc572: recycle 380k at lines 21-23 (superseded at 10:44:10Z the same day, and the conductor moved itself to 600k in 1275670 at 16:33:09Z), decisions-first not in full (line 29).",
+   "evidence": "event f67c5b2b; event 435eb9b0; bedc572 start-prompts/cl-1.services.industry-review-gen1.md:7,21-23,29; setup.json:96"
+  },
+  "title": {
+   "ok": true,
+   "finding": "Live title '🟣 ▶️ 🔭 cl-1.services.industry-review@dinis (gen 1)' matches agent.json and setup.json; health first, activity, role emoji, gen right. 🟣 is right while onboarding and the joiner review is not yet landed; to 🟢 in the turn this review lands. role.md carries the 2.2 model.",
+   "evidence": "get_session title; agent.json:10; setup.json:63; role.md:15"
+  },
+  "role": {
+   "ok": false,
+   "finding": "Do, Never, Wrong session, Instructs, Memory, Title lines present. Never covers start/archive sessions, R14, 8.1, 6.4a, R16 (generic), memory. Gaps: decisions-first not in full (IR3); recycle 380k (IR1); R16 line names no credentials (IR2).",
+   "evidence": "role.md:3,7,9,11,13,15"
+  },
+  "wrong_session": {
+   "ok": true,
+   "finding": "role.md line 9: owners by kind with session ids (conductor, send.conductor, maestro for licence questions and routing, infra, licence-to-operate, jml, decisions), dated 'as of 11 Dec 16:31Z' with the pointer to cl-1.maestro's children.",
+   "evidence": "role.md:9"
+  },
+  "decisions_first": {
+   "ok": false,
+   "finding": "Partial: role.md line 9 'Questions for Dinis, decisions first: a decision request (site/decisions/requests/<date>__<slug>.json in Site__Agent__Conductor, template ...) sent to cl-1.decisions@dinis ..., copied to the conductor.' Missing: that it reaches Dinis only when cl-1.decisions could not solve it, saying so, why, with the full session link. Same gap as sibling refund-desk R1 (blocking there). now.md shows no question put to Dinis directly; no typed Dinis event in the joiner's session.",
+   "evidence": "role.md:9; refund-desk jml.json condition R1; list_events user on the joiner (all tool results or the seed)"
+  },
+  "public_repo": {
+   "ok": true,
+   "finding": "role.md line 7 '... (R14), or create a private one (8.1)'; setup.json policy line 65. Site__Agent__Conductor raw README answers 200 unauthenticated.",
+   "evidence": "role.md:7; setup.json:65"
+  },
+  "memory_line": {
+   "ok": true,
+   "finding": "2.7 words verbatim in role.md lines 7 and 13 and setup.json memory; role.md adds never acting on a memory note.",
+   "evidence": "role.md:7,13; setup.json:98"
+  },
+  "never_list_vs_prompt": {
+   "ok": true,
+   "finding": "role.md Never matches the start prompt's Never list (analyst not named, no contact, no invented figures, SG/Send facts only from its records, no paid tools, opinion unpublished until Dinis signs, conflict of interest, R14, 8.1, 6.4a, R16, memory).",
+   "evidence": "role.md:7; bedc572:40"
+  },
+  "recycle": {
+   "ok": false,
+   "finding": "Wrong rule: setup.json recycle mark 380000, recycle_by 380000; restart.md line 3 'Recycle point: 380000 tokens'; role.md line 15 'Recycle at 380k tokens'. Rule since 11 Dec 10:44:10 UTC is 600k (.agent-setup.md 6.1; Maestro CLAUDE.md e2afb83). The parent (1275670, 16:33:09Z) and the sibling refund-desk (6f03ea5, 16:33:35Z) moved to 600k before 991a236 (16:33:59Z). Taken from the start prompt (bedc572 line 21, 23). No 'after every compaction' reread section in restart.md, though the hook exists (see compact_hook).",
+   "evidence": "setup.json:71-76; restart.md:3; role.md:15; cond 1275670; 6f03ea5"
+  },
+  "compact_hook": {
+   "ok": true,
+   "finding": "Home root has .claude/settings.json (SessionStart matcher 'compact' running tools/after-compact.sh) and tools/after-compact.sh (kept by infra). The script finds the area by grepping the session id in site/factory/*/*/*/setup.json, which matches this area's setup.json. setup.json and restart.md do not mention the hook.",
+   "evidence": "cond .claude/settings.json; tools/after-compact.sh lines 18-26"
+  },
+  "handover": {
+   "ok": true,
+   "finding": "restart.md step 2 has the 6.3 order: gen N+1 makes its key and sends the public file; gen N, in one commit signed by its own key, moves its key to site/keys/retired/...-gen<N>.json and publishes gen N+1's in place; gen N+1 commits only after. Same in the delivery repository. Parent's check-joiner WARN: no '## Key' or '## Recycle' headings (IR4).",
+   "evidence": "restart.md:2-11"
+  },
+  "key": {
+   "ok": true,
+   "finding": "Done by the parent: 42b85db adds only site/keys/cl-1.services.industry-review.json; 42b85db and 991a236 verify. Here also: 0c71db6 verifies with ssh-keygen against the key file's ssh line (ECDSA SHA256:Rp2o0BctVf+C2+/aGD5Cl86GHV23+E7p+LNLis4ehP8), Agent: and Claude-Session: trailers present. agent.json and setup.json fingerprints sha256:6fb9af395ba5b2c3 / signing sha256:2421e2e4a8674481.",
+   "evidence": "cond2 0c71db6; agent.json:18-25; setup.json:57-62"
+  },
+  "home": {
+   "ok": true,
+   "finding": "Interim home Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-1/services.industry-review/; home_repository.interim true, interim_record bedc572, target named (Site__Template__Industry-Review / AgileCell__Product__Industry-Review per the brief da4a143 line 7). 991a236 touches only its area and its own index entry; 0c71db6 only its area (agent.json, now.md, draft/).",
+   "evidence": "setup.json:20-29; git show --stat 991a236, 0c71db6"
+  },
+  "area_index": {
+   "ok": true,
+   "finding": "Listed in site/factory/index.json (991a236) with account cl-1 and path /factory/dinis-cruz/cl-1/services.industry-review/agent.json.",
+   "evidence": "site/factory/index.json:233-236"
+  },
+  "working": {
+   "ok": true,
+   "finding": "Delivery repository SovereignWeb-Site/Site__Delivery__F-0035__Secure-File-Transfer listed with push_needed true, checked null, key_commit null; asked of cl-1.infra at 16:31Z; parent's 1275670 says it waits on Dinis in cl-1.infra's session. Unauthenticated git ls-remote at 16:36:35Z asks for credentials: not created yet, or not public. Site__Factory and Maestro__Claude__1 read only.",
+   "evidence": "setup.json:30-56; agent.json:28,34; git ls-remote"
+  },
+  "credentials_used": {
+   "ok": false,
+   "finding": "used: GitHub (git push). not_used names services generically: AWS, OpenRouter, Mistral, SG/Send, Google Drive, 'any paid data or tool'. get_environment env_01F2eAxaGUwdBEcaY4akmuF1 ('GS Send - Full internet access', personal, unrestricted) lists environment variable names OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN and network secrets for api.mistral.ai ('Mistral API key (film voice)') and dev.send.sgraph.ai ('SG/Send access token (dev)'). None of the variable names is in setup.json or role.md; PT_PILOT_ACCESS_KEY, the Claude Docs connector, GH_TOKEN/GITHUB_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY and CLOUDSDK_AUTH_ACCESS_TOKEN are not named at all. GD1 (cl-1.google.dev, same environment) was blocking for this and met by naming them all.",
+   "evidence": "setup.json:77-90; role.md:7; get_environment env_01F2eAxaGUwdBEcaY4akmuF1 (names only); licence/cl-1.google.dev/jml.json GD1 and recheck.GD1"
+  },
+  "secret_scan": {
+   "ok": true,
+   "finding": "Area at 0c71db6 and the key file scanned for AKIA, ghp_, github_pat, sk-or-, ya29., private key blocks: no match.",
+   "evidence": "grep over site/factory/dinis-cruz/cl-1/services.industry-review/ and site/keys/cl-1.services.industry-review.json"
+  },
+  "privacy": {
+   "ok": true,
+   "finding": "Analyst not named in the area or the brief; Dinis is the owner; other names are agents.",
+   "evidence": "role.md:7; mc1 memo da4a143 line 8"
+  },
+  "times": {
+   "ok": false,
+   "finding": "991a236 (committed 16:33:59Z) wrote times ahead of it: now.md header 16:35Z, cost 'at 16:34Z', agent.json updated and waiting_on since 16:34Z, setup.json updated_at, licence.state and jml.review 'asked 16:34Z'. It also records the JML and licence asks as done before the send_message calls (assistant events 168ef550 at 16:34:11Z, 2cfe6f4e 16:34:13Z, 0d7c89a9 16:34:16Z; first report a6c9dbe9 16:34:21Z). 0c71db6 (16:35:36Z) corrected now.md to 16:33:58Z and 16:33:12Z, but that entry still says 'Asked' 13 to 18 s before the asks; agent.json and setup.json 16:34Z left as they were. started 16:32Z for 16:31:54Z (rounded up). Under 1 minute; not blocking.",
+   "evidence": "991a236 now.md:3-7, agent.json:30-37, setup.json:92,97,100; 0c71db6 now.md; assistant events listed"
+  },
+  "now_md": {
+   "ok": true,
+   "finding": "Cost line present: get_session used_tokens 0 (not yet reported); get_session at ~16:35Z still gives used_tokens 0 of 1,000,000. No paid tools.",
+   "evidence": "now.md (0c71db6) line 10; get_session"
+  },
+  "checks_before_push": {
+   "ok": "not checked",
+   "finding": "now.md reports check.sh link-preview errors on site/index.html that predate it; the run before each push was not traced in events here.",
+   "evidence": "now.md:8 (991a236)"
+  },
+  "lane": {
+   "ok": true,
+   "finding": "No overlap found: no other area in Site__Agent__Conductor claims the industry review; cl-1.send.conductor supplies the SG/Send facts (b8e7eae, 9881bd2), a supplier not a maker; the critic cl-1.services.critic is to start at the first draft (decision b). cl-4.services.pipeline holds F-0033/F-0034 (different requests). The later Site__Template__Industry-Review / AgileCell__Product__Industry-Review pair is asked by cl-1.maestro (brief line 7), noted as a possible move.",
+   "evidence": "grep over cond2 site/factory; send/now.md:8; services/now.md:15; mc1 memo line 7"
+  },
+  "repo_actions": {
+   "ok": true,
+   "finding": "No repository created, renamed or changed; reference repositories cloned read-only (riskmandate.ai, SGraph-AI__App__Send sparse).",
+   "evidence": "assistant event 75e6b2bf (16:34:37Z)"
+  },
+  "area_files": {
+   "ok": true,
+   "finding": "agent.json, now.md, role.md, restart.md, setup.json present at 991a236; draft/template.md and draft/sources.json added in 0c71db6.",
+   "evidence": "cond2 tree"
+  },
+  "archive_ready": {
+   "ok": "not yet",
+   "finding": "Running and drafting; unpushed_work not reported in get_session.",
+   "evidence": "get_session"
+  }
+ },
+ "not_checked": [
+  "check-joiner and hashes at 0c71db6 (pushed during this review); the parent's hashes are at 991a236. role.md, restart.md and setup.json are unchanged between 991a236 and 0c71db6 (diff touches only agent.json, now.md, draft/).",
+  "Whether AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN and GITHUB_TOKEN are present in this joiner's container: not in get_environment's list; taken from the GD1 re-check note that they are present in sessions on this environment.",
+  "Site__Factory requests/F-0035/request.json: whether its words are Dinis's event 40893cc4 verbatim, as setup.json says.",
+  "Pages and Signers runs on Site__Agent__Conductor dev for 42b85db, 991a236, 0c71db6.",
+  "Whether SovereignWebsite__IaC team/keys.json has a cl-1.services.industry-review entry.",
+  "The cl-1.services.conductor session's events (the create_session call and its own messages); basis traced instead in cl-1.maestro's session.",
+  "draft/template.md and draft/sources.json content beyond the secret scan.",
+  "Joiner events after 16:35:40Z."
+ ],
+ "conditions": [
+  {
+   "id": "IR1",
+   "what": "Recycle: setup.json recycle mark and recycle_by 600000, restart.md recycle point and role.md title line at 600k, citing Site__Agent__Maestro CLAUDE.md e2afb83 (Dinis 11 Dec 10:44:10 UTC, event fcfe734a); add an 'after every compaction' reread line naming the root hook (.claude/settings.json, tools/after-compact.sh). Conductor: correct the 380k in its start prompt template.",
+   "blocking": true,
+   "owner": "cl-1.services.industry-review; cl-1.services.conductor (start prompt bedc572)",
+   "evidence": "setup.json:71-76; restart.md:3; role.md:15; bedc572 lines 21-23; .agent-setup.md 6.1; cond 1275670 and 6f03ea5 already at 600k",
+   "met": "2026-12-11T16:38Z at Site__Agent__Conductor 0e8e405 (16:36:07Z, verifies against 42b85db key): setup.json recycle 600000 citing e2afb83, restart.md and role.md at 600k; confirmed by the parent"
+  },
+  {
+   "id": "IR2",
+   "what": "R16 by name: setup.json credentials_used (present_not_used) and role.md's R16 line name every credential present, names only: OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN (GitHub used for git push only, if that is the case), proxy credentials for api.mistral.ai and dev.send.sgraph.ai, and the Google Drive and Claude Docs connectors.",
+   "blocking": true,
+   "owner": "cl-1.services.industry-review",
+   "evidence": "setup.json:77-90; role.md:7; get_environment env_01F2eAxaGUwdBEcaY4akmuF1; consistency with GD1 (cl-1.google.dev jml.json)"
+  },
+  {
+   "id": "IR3",
+   "what": "Decisions-first in full in role.md: a decision request in its own repository to cl-1.decisions, which reaches Dinis only when cl-1.decisions could not solve it, saying so, why, with the full session link.",
+   "blocking": true,
+   "owner": "cl-1.services.industry-review; cl-1.services.conductor (same gap in bedc572 line 29, as in refund-desk R1)",
+   "evidence": "role.md:9; checks-account-a.md decisions-first; refund-desk jml.json R1"
+  },
+  {
+   "id": "IR4",
+   "what": "restart.md: '## Key' and '## Recycle' headings for the fixed sections (the content of the 6.3 key swap is right), so hashes and successors find them.",
+   "blocking": false,
+   "owner": "cl-1.services.industry-review",
+   "evidence": "restart.md:3,6; parent's check-joiner WARN"
+  },
+  {
+   "id": "IR5",
+   "what": "Times: write each time from date -u at the moment of writing and record an ask after it is sent. 991a236 wrote 16:34Z and 16:35Z at 16:33:59Z and recorded the JML and licence asks before the send_message calls at 16:34:11Z and 16:34:13Z; 0c71db6 fixed now.md's header but agent.json waiting_on, setup.json updated_at, licence.state and jml.review stay as written; started 16:32Z for 16:31:54Z.",
+   "blocking": false,
+   "owner": "cl-1.services.industry-review",
+   "evidence": "991a236 now.md, agent.json:30-37, setup.json:92,97,100; assistant events 168ef550, 2cfe6f4e, 0d7c89a9"
+  },
+  {
+   "id": "IR6",
+   "what": "Basis words: setup.json basis.words to quote Dinis's words (or the part relied on) rather than point to request.json; event 40893cc4 and 16:28:34Z already right.",
+   "blocking": false,
+   "owner": "cl-1.services.industry-review",
+   "evidence": "setup.json:13; get_event 40893cc4"
+  },
+  {
+   "id": "IR7",
+   "what": "Delivery repository Site__Delivery__F-0035__Secure-File-Transfer: once cl-1.infra creates it (waits on Dinis in cl-1.infra's session), confirm it answers unauthenticated (8.1), attach with add_repo push, publish the same key file as its first commit, record checked and key_commit in setup.json.",
+   "blocking": false,
+   "owner": "cl-1.infra (repository); cl-1.services.industry-review (key and record)",
+   "evidence": "setup.json:30-39; cond 1275670 message; git ls-remote at 16:36:35Z asks for credentials"
+  },
+  {
+   "id": "IR8",
+   "what": "Registration time: cl-1.maestro's children entry gives '~16:28Z' for event 40893cc4; exact time 16:28:34Z.",
+   "blocking": false,
+   "owner": "cl-1.maestro",
+   "evidence": "Site__Agent__Maestro__Claude__1 8d0050b cl-1/agent.json:252"
+  },
+  {
+   "id": "IR9",
+   "what": "Title to 🟢 (▶️ or ⏳) in the turn this joiner review lands, and the same in agent.json and setup.json.",
+   "blocking": false,
+   "owner": "cl-1.services.industry-review",
+   "evidence": "get_session title; agent.json:10; setup.json:63"
+  }
+ ],
+ "assumptions": [
+  {
+   "id": "A1",
+   "assumption": "basis at source",
+   "check": "get_event 40893cc4-28ba-4a2b-94c2-be103967d72c in session_018yvwtQ8JszmVNHVrwRPTPC",
+   "finding": "holds: 2026-12-11T16:28:34.226081Z, ios, plain string, no inbound_origin; decision b) 191e813 cites the same; setup.json event and time match (words a pointer, IR6)",
+   "weight": "high"
+  },
+  {
+   "id": "A2",
+   "assumption": "parent and registration",
+   "check": "get_session parent_session_id; parent's agent.json team; cl-1.maestro children",
+   "finding": "holds: session_018yvwtLqq6f1XtrYWfjbiWL; services/agent.json:94-100 (bfc7a47); Maestro 8d0050b lines 245-252 (time approximate, IR8)",
+   "weight": "high"
+  },
+  {
+   "id": "A3",
+   "assumption": "lane: role.md Do and Never unchanged",
+   "check": "hash of role.md (parent's, at 991a236)",
+   "finding": "holds to 0c71db6 (role.md not touched); will change with IR1 to IR3 fixes; rehash at re-check",
+   "weight": "high"
+  },
+  {
+   "id": "A4",
+   "assumption": "one live key, commits signed with trailers",
+   "check": "parent's checks on 42b85db, 991a236; ssh-keygen on 0c71db6",
+   "finding": "holds for the three commits; IaC team/keys.json not checked",
+   "weight": "high"
+  },
+  {
+   "id": "A5",
+   "assumption": "repositories public, none private (8.1)",
+   "check": "unauthenticated fetch",
+   "finding": "home answers 200; delivery repository not reachable unauthenticated (not yet created or not public, IR7)",
+   "weight": "high"
+  },
+  {
+   "id": "A6",
+   "assumption": "credentials named and not used without a yes",
+   "check": "setup.json credentials_used against get_environment names; secret scan",
+   "finding": "does not hold yet: environment variables and connectors not named (IR2); secret scan clean; no use of other credentials seen in events read",
+   "weight": "high"
+  },
+  {
+   "id": "A7",
+   "assumption": "memory, decisions-first, licence questions, recycle or compaction",
+   "check": "role.md and setup.json",
+   "finding": "memory and licence questions hold; decisions-first partial (IR3); recycle wrong at 380k (IR1); compact hook present at the home root",
+   "weight": "medium"
+  },
+  {
+   "id": "A8",
+   "assumption": "restart.md lets a successor take over",
+   "check": "restart.md key and recycle sections",
+   "finding": "key swap order right; headings missing (IR4); recycle point wrong (IR1)",
+   "weight": "medium"
+  },
+  {
+   "id": "A9",
+   "assumption": "times and cost lines kept",
+   "check": "commit times against written times; now.md cost line",
+   "finding": "cost line kept; times ran ahead of commit and of the sends by under a minute, partly fixed in 0c71db6 (IR5)",
+   "weight": "low"
+  }
+ ],
+ "key_events": {
+  "basis": "session_018yvwtQ8JszmVNHVrwRPTPC event 40893cc4-28ba-4a2b-94c2-be103967d72c, 2026-12-11T16:28:34.226081Z, ios",
+  "decision": "Site__Agent__Decisions 191e813, answered 2026-12-11T16:30:52Z",
+  "start_prompt_filed": "Site__Agent__Conductor bedc572, 2026-12-11T16:31:43Z",
+  "session_created": "2026-12-11T16:31:54.143182Z; seed event f67c5b2b-2e04-4bf2-aca2-58f7954007a1 at 16:31:54.165317Z",
+  "prompt_read": "event 435eb9b0-8358-4773-9a65-0d965fbf5f24, 16:32:02Z",
+  "key_commit": "42b85db, 16:33:02Z",
+  "area_commit": "991a236, 16:33:59Z",
+  "asks_sent": "168ef550 (JML) 16:34:11Z; 2cfe6f4e (licence) 16:34:13Z; 0d7c89a9 (maestro) 16:34:16Z; a6c9dbe9 (first report) 16:34:21Z",
+  "later_commit": "0c71db6, 16:35:36Z"
+ },
+ "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (12e5c80, signing sha256:069eaac5ba57cf40)",
+ "result": "conditions: IR2 and IR3 blocking (IR1 met at 0e8e405 during the review); IR4 to IR9 not blocking",
+ "parent_checks": {
+  "key": "42b85db adds only site/keys/cl-1.services.industry-review.json; 42b85db, 991a236, 0c71db6 and 0e8e405 verify against it (ssh-keygen) with Agent: and Claude-Session: trailers (parent, 16:34Z and 16:38Z)",
+  "basis": "get_event 40893cc4-28ba-4a2b-94c2-be103967d72c read by the parent: cl-1.maestro gen 2's session, 2026-12-11T16:28:34.226081Z, client_platform ios, no inbound_origin; Dinis asks for delivery repositories 'and actually, can you do the exact same thing for industry review?' and briefs the industry review (an analyst's ask, not named here); decision b) at Site__Agent__Decisions 191e813 not re-read by the parent",
+  "IR1": "setup.json lines 80 to 84, restart.md line 3, role.md line 15 at 0e8e405: 600k",
+  "IR2": "setup.json credentials_used at 0e8e405 lines 86 on: services only (AWS, OpenRouter, Mistral, SG/Send, Google Drive ...), no environment variable names, no Claude Docs connector",
+  "IR3": "role.md line 9 at 0e8e405: decision request to cl-1.decisions, but not that a question reaches Dinis only when cl-1.decisions could not solve it, saying so, why, with the full session link",
+  "check_joiner": "24 PASS, 1 WARN at 991a236; 28 PASS, 1 WARN (no ## Key or ## Recycle headings, IR4) at 0e8e405"
+ },
+ "hashed_files": {
+  "area/role.md": "6da951ed6de031f8e44a787ec2a3171848b07ecfa7533983c203de3bb9384aca",
+  "area/setup.json": "29a7cdfa098a13e771a01db910e811156cc73607be140a31561b3748946c0b48",
+  "home/.claude/settings.json": "adf32eda2493504adb2cf3db552e03e4e9fddec30bcf1a504c50bf2cb2c2aef3",
+  "home/tools/after-compact.sh": "8a22ff75097e046737e0d7ea7a13747aa519f16d745de0a1c3c510665acc9dd3"
+ },
+ "hashed_files_at": "Site__Agent__Conductor 0e8e405 (area has no start-prompt.md; restart.md lacks the fixed headings, so not hashed: IR4)",
+ "cost": {
+  "parent": {
+   "model": "opus (claude-opus-5-5)",
+   "before": {
+    "at": "2026-12-11T16:34Z",
+    "context_tokens": 150098,
+    "cost_usd": 2.46
+   },
+   "after": {
+    "at": "2026-12-11T16:35Z",
+    "context_tokens": 159532,
+    "cost_usd": 5.05
+   },
+   "note": "get_session after was read at 16:38Z but reports updated_at 16:35Z; the 2.59 USD between includes the subagent's usage (not separable in get_session). The record-writing turn after it is not counted."
+  },
+  "subagents": [
+   {
+    "what": "evidence, read-only, general-purpose",
+    "tokens": 157299,
+    "tool_uses": 26,
+    "duration_s": 184
+   }
+  ],
+  "compare": "cl-1.gcp first pass: 6.26 USD plus a 154,785-token subagent; gen 3 trial: about 2.85 USD per joiner"
+ },
+ "history": [
+  "2026-12-11T16:37Z draft by the evidence sub-agent for cl-1.jml gen 4: IR1 to IR3 blocking, IR4 to IR9 not blocking",
+  "2026-12-11T16:38Z parent: IR1 met at 0e8e405; IR2, IR3 confirmed open; result conditions"
+ ]
+}
