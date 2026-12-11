@@ -32,14 +32,14 @@
   {
    "id": "CS4",
    "blocking": false,
-   "owner": "cl-1.ios.client.family",
+   "owner": "cl-1.ios.client.small-business",
    "what": "role.md:17 memory rule short; use the full rule (never call mcp__memory__*, never act on a memory note in context, never suggest turning memory on, pausing or resetting it); role.md:16 add 'a new session' to the yes rule, as ED6, ED7.",
    "same_as": "CF5"
   },
   {
    "id": "CS5",
    "blocking": true,
-   "owner": "cl-1.ios.client.family with cl-1.ios.sgit",
+   "owner": "cl-1.ios.client.small-business with cl-1.ios.sgit",
    "what": "Persona limits. role.md:3, 7, 14 say fictional and made-up data, but not: never presents itself to anyone as a real person or customer (the Audience-Panel README: synthetic viewers are never presented as real people); uses only test accounts the cell provides; signs up for nothing, accepts no store or licence terms, makes no purchase or in-app payment, and gets no TestFlight, App Store or Apple ID access without Dinis's yes in this session on the exact action. Blocking as TM4 was (limits on acting outward): the lane is hands-on testing of an app, so these lines are needed before it acts; cheap to add. Also move 'no real people or real data' from Do (role.md:7) into Never (role.md:14).",
    "same_as": "CF6"
   }
@@ -69,10 +69,11 @@
  "reviewer": "cl-1.jml@dinis gen 6 (https://claude.ai/code/session_018yvwtNiRfNk9qsneysg6Xr)",
  "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (e18d6ab, signing sha256:280752ca0dd34f00)",
  "checked_at": "2026-12-11T22:42Z",
- "result": "conditions (CS5 blocking; CS1 to CS4 not blocking)",
+ "result": "pass (first pass 22:42Z conditions, CS5 blocking; re-check 22:45Z at 46a69cb: CS4, CS5 met)",
  "history": [
   "2026-12-11T22:37Z asked; check-joiner 29 PASS",
-  "2026-12-11T22:42Z parent: conditions, CS5 blocking"
+  "2026-12-11T22:42Z parent: conditions, CS5 blocking",
+  "2026-12-11T22:45Z re-check inline at 46a69cb: CS4, CS5 met; pass; owner fields corrected (copied as cl-1.ios.client.family, noted by the agent)"
  ],
  "cost": {
   "parent": {
@@ -99,5 +100,12 @@
    }
   ],
   "compare": "cl-1.gcp first pass 6.26 USD; cl-1.promptugal.editor 2.49 USD"
+ },
+ "recheck": {
+  "at": "2026-12-11T22:45Z",
+  "by": "cl-1.jml@dinis gen 6, inline, no sub-agent, changed files only (role.md, now.md, restart.md, agent.json)",
+  "repository_checked": "Site__Agent__Audience-Panel dev 46a69cb (signature verified against the agent's key)",
+  "check_joiner": "29 PASS at 46a69cb",
+  "result": "pass: CS5 met (role.md Never: real people or data, presenting as a real person or customer, accounts other than the cell's test accounts, sign-up, terms, purchase or payment, TestFlight, App Store or Apple ID access without Dinis's yes on the exact action), CS4 met (full memory rule; new session in the yes rule). CS1 to CS3 with cl-1.maestro and the root's keeper, not blocking."
  }
 }

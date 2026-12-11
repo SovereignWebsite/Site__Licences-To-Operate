@@ -11,7 +11,7 @@
   {
    "id": "CJ1",
    "blocking": false,
-   "owner": "cl-1.ios.client.family",
+   "owner": "cl-1.ios.client.journalist",
    "what": "setup.json basis: event 'unknown', time 'about 22:20'. At source: session_018yvwtPgHi8SagU4ign1wRv (cl-1.ios.sgit gen 2) event 1022c3be-c7f0-4807-af80-8a88e2507657, 2026-12-11T22:33:06Z, ios: 'Yes bring them in , each in its own session' (read at source by the parent with get_event); 'them' is the UX researcher and three synthetic clients proposed at 7c0d42b8 (22:02:08Z), relaying cl-1.maestro (3d96e560); relayed to cl-1.maestro at 2ba993dc (22:33:11Z); cl-1.maestro started three (428bb700, 22:34:39Z). Record the event id and 22:33:06Z, as ED1 and DR1.",
    "same_as": "CF1"
   },
@@ -39,14 +39,14 @@
   {
    "id": "CJ5",
    "blocking": false,
-   "owner": "cl-1.ios.client.family",
+   "owner": "cl-1.ios.client.journalist",
    "what": "role.md:17 memory rule short; use the full rule (never call mcp__memory__*, never act on a memory note in context, never suggest turning memory on, pausing or resetting it); role.md:16 add 'a new session' to the yes rule, as ED6, ED7.",
    "same_as": "CF5"
   },
   {
    "id": "CJ6",
    "blocking": true,
-   "owner": "cl-1.ios.client.family with cl-1.ios.sgit",
+   "owner": "cl-1.ios.client.journalist with cl-1.ios.sgit",
    "what": "Persona limits. role.md:3, 7, 14 say fictional and made-up data, but not: never presents itself to anyone as a real person or customer (the Audience-Panel README: synthetic viewers are never presented as real people); uses only test accounts the cell provides; signs up for nothing, accepts no store or licence terms, makes no purchase or in-app payment, and gets no TestFlight, App Store or Apple ID access without Dinis's yes in this session on the exact action. Blocking as TM4 was (limits on acting outward): the lane is hands-on testing of an app, so these lines are needed before it acts; cheap to add.",
    "same_as": "CF6"
   }
@@ -78,7 +78,8 @@
  "result": "conditions (CJ6 blocking; CJ1 to CJ5 not blocking)",
  "history": [
   "2026-12-11T22:37Z asked; check-joiner 29 PASS",
-  "2026-12-11T22:42Z parent: conditions, CJ6 blocking"
+  "2026-12-11T22:42Z parent: conditions, CJ6 blocking",
+  "2026-12-11T22:45Z owner fields corrected (copied as cl-1.ios.client.family)"
  ],
  "cost": {
   "parent": {
