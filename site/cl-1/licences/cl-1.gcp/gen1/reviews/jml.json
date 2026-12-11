@@ -8,7 +8,7 @@
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.31 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle, times); Site__Agent__Maestro CLAUDE.md dev line 12 (recycle at 600k, Dinis 11 Dec 10:44:10 UTC, e2afb83 as cl-1.maestro's log shows it), which supersedes the 380k default; standing condition 8.1",
  "previous_review": "none (joiner)",
  "repository_checked": "SovereignWebsite/Site__Agent__GCP dev at 942e7b4 (full clone without credentials; the agent's commits 1f30073, 36ab762, 942e7b4); SovereignWebsite/Site__Agent__Maestro__Claude__1 dev (registration f287502, 13:01:48Z); Site__Agent__Maestro dev CLAUDE.md; IaC team/keys.json dev (raw, 200, 112 entries); get_session and list_events (user) on the agent's session and on cl-1.maestro gen 2's; get_environment on the session's environment (names only)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "name": "ok: cl-1.gcp@dinis consistent across title, key file, Agent: trailers of all three commits, agent.json, setup.json, role.md, now.md, index entry and cl-1.maestro's registration. Fits 2.1; no 'twin' in the name (twin_of is a field, fine)",
   "basis": "ok at source, mis-timed in the records: cl-1.maestro gen 2's session, event 619db303-59e7-4c60-8e6e-df58c9210013, 2026-12-11T13:01:15Z, client ios, plain message content with no text_not_typed flag (typed or dictated is not shown; not a paste of another agent's text): 'Do we have a GCP agent here? Or if not, can you start one?'. The words in setup.json, agent.json, the start prompt and the registration match verbatim. setup.json and the start prompt say '11 Dec 2026, morning'; it was 13:01:15Z, and no event id is recorded (P2, P7). The name and the choice of home are cl-1.maestro's, which fits 2.4",
@@ -94,22 +94,34 @@
    "id": "P7",
    "what": "Start prompt and registration: Dinis's words were at 13:01:15Z (event 619db303), not 'morning'; the prompt says recycle at 380k although Site__Agent__Maestro CLAUDE.md said 600k from 10:44 UTC that day; it lacks the 2.2 title model in full, the 3.3 remote and branch check, the required files list with role.md's Do, Never, Wrong session, one push per turn, 6.4a, R14 and R16 as rules, the memory line in the 2.7 words, licence questions to the account's maestro, 5b.1 and 5b.3. Add time and event to the cl-1/agent.json children basis (2.5).",
    "blocking": false,
-   "owner": "cl-1.maestro"
+   "owner": "cl-1.maestro",
+   "note": "2026-12-11T13:08Z: basis time corrected to 13:01Z in cl-1.maestro's agent.json; 2.7 gaps closed in its next start prompt"
   },
   {
    "id": "P8",
    "what": "Site__Agent__GCP has no SessionStart compact hook (.claude/settings.json, tools/after-compact.sh) that Site__Agent__Maestro CLAUDE.md asks every home to have, and its CLAUDE.md copy (0c7dc6c) still says 380k. Not the agent's to add; it reported both to cl-1.maestro at 13:03:26Z.",
    "blocking": false,
-   "owner": "cl-1.maestro (to route to infra and the home's keeper)"
+   "owner": "cl-1.maestro (to route to infra and the home's keeper)",
+   "note": "2026-12-11T13:08Z: routed to b.maestro, creator of Site__Agent__GCP (Site__Agent__Maestro outbox d4da403)"
   },
   {
    "id": "P9",
    "what": "For the security reviewer: the session runs in a personal environment with unrestricted network that carries several unrelated credentials (names above). A GCP guide agent that holds no Google credentials needs none of them; consider a narrower environment for its next generation.",
    "blocking": false,
-   "owner": "cl-1.maestro"
+   "owner": "cl-1.maestro",
+   "note": "2026-12-11T13:08Z: cl-1.maestro puts it to Dinis; it is the environment all account A sessions share"
   }
  ],
  "history": [
-  "2026-12-11T13:06Z conditions (draft): P1 to P3 blocking; P4 to P9 not blocking, cl-1.jml gen 2"
- ]
+  "2026-12-11T13:06Z conditions (draft): P1 to P3 blocking; P4 to P9 not blocking, cl-1.jml gen 2",
+  {
+   "at": "2026-12-11T13:09Z",
+   "what": "re-check at 5d19758: P1 to P3 met; result pass"
+  }
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-11T13:09Z",
+  "commit": "Site__Agent__GCP 5d19758 (verifies against site/keys/cl-1.gcp.json, Agent: trailer)",
+  "result": "pass; P1 met (role.md licence questions to cl-1.maestro, decisions-first via cl-1.decisions, 8.1, memory line, archive sessions for parents only, credentials named only and used only on Dinis's yes for the exact call, quote first for anything paid); P2 met (basis when 2026-12-11T13:01:15Z; recycle 600000/700000 under the 11 Dec rule, Site__Agent__Maestro CLAUDE.md line 12, checked at source; licence {file, commit, state}; credentials present and used named, not printed); P3 met (restart.md key step in place with retirement); P4 to P6 reported done. Notes, not conditions: two working repositories still record 'read at clone <time>' rather than a commit; recycle_by 700000 is the maestros' figure (the rule sets 600k as the floor for others)."
+ }
 }

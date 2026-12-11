@@ -5,13 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "e5a48d5be32af7dcccd2ecbc4bfb42c2e53a6146bad9ab25cebc2127355eb5a7",
+      "sha256": "4faedbff3859ab2c10bcb4067ab056934615be306a0e18bac9057f3ee8818e94",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "ff8700e1783f32e0205a804e197166ea69145287",
+      "source_commit": "739b47232fff7123ae9079f2302af23c9544428c",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.gcp/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:f7d2c5510ac9ba49)",
-      "copied_at": "2026-12-11T13:08Z"
+      "copied_at": "2026-12-11T13:10Z",
+      "supersedes": "conditions at ff8700e (here 588d5da); re-check at Site__Agent__GCP 5d19758: P1 to P3 met, result pass; P9 (unrestricted network, cloud credentials present) stays for the security review"
     }
   ],
-  "updated_at": "2026-12-11T13:08Z"
+  "updated_at": "2026-12-11T13:10Z"
 }
