@@ -5,13 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "0fa5b3ca5f9e4a1cfecd6582768cd9c255f844bf28dcaff32b065bf09628947e",
+      "sha256": "776313b7b1a2c76ecd303ee5129452b359ababff243b3e10218b07d17c8266c8",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "5b1b5dbb9f1fe8f10e89ce838b61f81bdaf3b779",
+      "source_commit": "edc57d0e76b3696931f31aa04649520e3002c0f9",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.appsec.threat-modeling/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:ccd496dacd6222e7)",
-      "copied_at": "2026-12-11T21:15Z"
+      "copied_at": "2026-12-11T21:17Z",
+      "supersedes": "conditions at 5b1b5db; re-check at Site__Agent__AppSec-Threat-Modeling ad4586d: TM4 met (active testing only with Dinis's yes, own systems only), TM5 adopted (unfixed weaknesses to a vault by default), result pass"
     }
   ],
-  "updated_at": "2026-12-11T21:15Z"
+  "updated_at": "2026-12-11T21:17Z"
 }
