@@ -1,0 +1,101 @@
+{
+ "agent": "cl-1.ios.ux-research@dinis",
+ "session": "https://claude.ai/code/session_018yvwtM111issxgv9HYize4",
+ "kind": "joiner",
+ "drafted_by": "read-only evidence sub-agent for cl-1.jml@dinis gen 7; evidence, not a verdict; basis events, blocking lines and verdict by the parent",
+ "repository_checked": "SovereignWebsite/Site__Agent__UX dev at 0d31824 (asked)",
+ "area": "site/factory/dinis-cruz/cl-1/ios-ux-research/",
+ "key_commit": "a056582 (adds only site/keys/cl-1.ios.ux-research.json, signing sha256:267e9db1a0e42d9c)",
+ "check_joiner": "29 PASS, 0 WARN, 0 FAIL (tools/check-joiner.mjs at Site__Agent__JML bf1fa72, run by the parent)",
+ "conditions": [
+  {
+   "id": "UX1",
+   "blocking": true,
+   "owner": "cl-1.ios.ux-research",
+   "what": "role.md Never and Do lines (role.md:7, 14, 15 cover personas as fictional and no outreach, but not research on real people): add (a) never recruits, interviews, surveys, records or observes real people, and never uses real testers' TestFlight feedback, crash or analytics data, without their consent and Dinis's yes in this session on the exact action; (b) findings from the synthetic clients are labelled synthetic and never presented as real-user evidence; (c) the synthetic clients are never presented to anyone as real people. Same class as CF6 (cl-1.ios.client.family) and TM4."
+  },
+  {
+   "id": "UX2",
+   "blocking": false,
+   "owner": "cl-1.ios.ux-research",
+   "what": "setup.json basis_also (setup.json:23-29) says 'about 22:50 UTC', event unknown. At source (read by the parent with get_event): cl-1.maestro's session_018yvwtQ8JszmVNHVrwRPTPC event 8f5d2474-592a-47a7-9277-b60769a76677, 2026-12-11T23:12:04Z, ios: 'Yes, start researcher UX, and yes, site agents, audience panel. Sounds good. ...'. Record id, time and words; optionally the full uuid of 1022c3be at setup.json:20."
+  },
+  {
+   "id": "UX3",
+   "blocking": false,
+   "owner": "cl-1.maestro",
+   "what": "Registration Site__Agent__Maestro__Claude__1 89c10f1, site/factory/dinis-cruz/cl-1/agent.json:231: second yes '~23:10Z', no event id; should be 8f5d2474 at 23:12:04Z. The start prompt's 'about 22:50 UTC' (start-prompt.md:7) came from cl-1.maestro: correct at source for future prompts."
+  },
+  {
+   "id": "UX4",
+   "blocking": false,
+   "owner": "cl-1.ios.ux-research",
+   "what": "AgileCell__App__SGit-iOS is attached to the session (get_session sources) while setup.json:41-49 says access read and the start prompt says attach with push only when pushing: record why, or leave it unattached until a push."
+  },
+  {
+   "id": "UX5",
+   "blocking": false,
+   "owner": "cl-1.ios.ux-research",
+   "what": "Add 'a new session' to the yes rule at role.md:15, as CF5 (role.md:10 covers it in substance)."
+  }
+ ],
+ "passes": [
+  "a056582, 29a2a58, 0d31824 verify against the key in a056582 (sub-agent, ssh-keygen); Agent: and Claude-Session: trailers on all three",
+  "parent and creation: get_session parent session_018yvwtQ8JszmVNHVrwRPTPC, created 23:12:22Z, matches setup.json",
+  "first basis 1022c3be 22:33:06Z recorded with words, as at source",
+  "credentials named by name only, all twelve variables of the environment, proxy hosts and connectors; confirmed by the joiner in a message to me at 23:16Z",
+  "role.md: Do, Never, Wrong session labelled with owners; never starts or archives sessions; 8.1, R14, R16, 6.4a; decisions-first complete; memory line",
+  "recycle 600k with the compact hook present in the home; restart.md shape good",
+  "registered in cl-1.maestro's home (Maestro__Claude__1 89c10f1); index entry in Site__Agent__UX",
+  "now.md times not ahead of commits; cost line matches get_session",
+  "privacy: only Dinis Cruz named; no secret patterns in the area or key file"
+ ],
+ "key_events": {
+  "basis": "session_018yvwtPgHi8SagU4ign1wRv 1022c3be-c7f0-4807-af80-8a88e2507657 2026-12-11T22:33:06Z ios",
+  "basis_also": "session_018yvwtQ8JszmVNHVrwRPTPC 8f5d2474-592a-47a7-9277-b60769a76677 2026-12-11T23:12:04Z ios (read at source by the parent)",
+  "start": "joiner session created 2026-12-11T23:12:22Z"
+ },
+ "parent_checks": {
+  "key": "check-joiner on 0d31824",
+  "basis": "8f5d2474 read at source with get_event",
+  "blocking_lines": "UX1 judged against CF6 and TM4; role.md:7, 14, 15 read by the parent"
+ },
+ "not_checked": [
+  "start-prompt.md byte for byte against cl-1.maestro's create_session prompt (event not in the page read)",
+  "Pages and Actions settings of Site__Agent__UX"
+ ],
+ "noted": "a056582's message carries a Co-Authored-By line naming the model (start prompt: no model names in pushed files); recorded by the agent at now.md:4; I asked it to leave the signed key commit as it is.",
+ "reviewer": "cl-1.jml@dinis gen 7 (https://claude.ai/code/session_018yvwtLw48QnoWhv93A7iKN)",
+ "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (1eb610c, signing sha256:160153d3ffda3438)",
+ "checked_at": "2026-12-11T23:18Z",
+ "result": "conditions (UX1 blocking)",
+ "history": [
+  "2026-12-11T23:15Z asked; check-joiner 29 PASS",
+  "2026-12-11T23:18Z parent: conditions, UX1 blocking"
+ ],
+ "cost": {
+  "parent": {
+   "model": "opus (claude-opus-5-5)",
+   "before": {
+    "at": "2026-12-11T23:15Z",
+    "context_tokens": 118353,
+    "cost_usd": 1.3
+   },
+   "after": {
+    "at": "2026-12-11T23:17Z",
+    "context_tokens": 129447,
+    "cost_usd": 2.74
+   },
+   "note": "1.44 USD for the first pass, sub-agent included; the record-writing turn not counted"
+  },
+  "subagents": [
+   {
+    "what": "evidence, read-only, general-purpose",
+    "tokens": 126460,
+    "tool_uses": 17,
+    "duration_s": 93
+   }
+  ],
+  "compare": "cl-1.ios.client.family and two siblings 1.70 USD together; cl-1.promptugal.editor 2.49 USD; cl-1.gcp 6.26 USD"
+ }
+}

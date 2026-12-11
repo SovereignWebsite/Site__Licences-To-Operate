@@ -1,0 +1,17 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.ios.ux-research",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "c1e74e8a1249ef06629323f3d1d92d6f904230abe464934f9ff27b3a65ecaeba",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "78865ecd4c3734c3dd592264d178d4a04e2dd202",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.ios.ux-research/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:160153d3ffda3438)",
+      "copied_at": "2026-12-11T23:18Z"
+    }
+  ],
+  "updated_at": "2026-12-11T23:18Z"
+}
