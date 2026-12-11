@@ -1,0 +1,17 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.promptugal.editor",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "b74f8abcc54b6bba0f9a08bbdd064f50f232d729b64a8c62b7abdeee1af0df5e",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "49871f4f506809db54119b881851f193cda2055a",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.promptugal.editor/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:280752ca0dd34f00)",
+      "copied_at": "2026-12-11T22:09Z"
+    }
+  ],
+  "updated_at": "2026-12-11T22:09Z"
+}
