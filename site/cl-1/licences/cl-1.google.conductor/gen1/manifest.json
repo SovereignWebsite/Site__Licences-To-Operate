@@ -5,13 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "abae61b6d9a4efe2d0384c795fea73804274ba81f3f3606075ed47477af7f097",
+      "sha256": "6c2fd7a512dd3a92b033aaac206a3d475c414f51d6659529ef4fb8f3decd336b",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "8c4800f3fad0bbdc2aeb05202d07b89d485927ae",
+      "source_commit": "bef1a6747af7d00794f5efd1c1f378b550f74e2b",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.google.conductor/jml.json",
-      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:e5ea6c25d4e27b97, cl-1.jml gen 3)",
-      "copied_at": "2026-12-11T14:32Z"
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:e5ea6c25d4e27b97)",
+      "copied_at": "2026-12-11T14:34Z",
+      "supersedes": "conditions at 8c4800f; re-check at Site__Agent__Conductor c33c45f: GC1, GC2 met, result pass"
     }
   ],
-  "updated_at": "2026-12-11T14:32Z"
+  "updated_at": "2026-12-11T14:34Z"
 }

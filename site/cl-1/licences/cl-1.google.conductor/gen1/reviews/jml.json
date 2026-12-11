@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
  "reviewer": "cl-1.jml@dinis (gen 3), session https://claude.ai/code/session_018yvwtMfaF7Q3TT3L9hfrmr (evidence by a read-only sub-agent)",
  "reviewer_key": "site/keys/cl-1.jml.json (signing sha256:e5ea6c25d4e27b97, published 911b1f8)",
- "checked_at": "2026-12-11T14:33Z",
+ "checked_at": "2026-12-11T14:31Z",
  "kind": "joiner (gen 1), conductor of the Google platform cell",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle, licence-model, carry-forward, times); Site__Agent__Maestro CLAUDE.md dev at 29cc437 lines 8 (maestro starts conductors), 12 (recycle at 600k, event fcfe734a), 18 (conductor names put the area first), 22 (R14), 23 (R16), 25 (memory); licence/README.md (record format, A1 to A9)",
  "previous_review": "none (joiner)",
  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev (key 9433419 at 14:23:12Z, area 81f4aba at 14:25:05Z; later commits such as 5ea2ac4 not reviewed); SovereignWebsite/Site__Agent__Maestro__Claude__1 dev at 3d8bbc5; Site__Agent__Maestro dev at 29cc437; Site__Agent__GCP dev at dab7774; list_events (user, assistant) on the agent's session, cl-1.maestro gen 2's session and cl-1.gcp's session; get_session on the agent; get_environment env_01F2eAxaGUwdBEcaY4akmuF1 (names only)",
- "result": "conditions: GC1 and GC2 blocking",
+ "result": "pass (re-check 2026-12-11T14:34Z; first pass conditions)",
  "hashed_files": "see /tmp/claude-0/s/909698191964/scratchpad/check-google.txt (parent's check-joiner --hash run)",
  "cost": {
   "parent": {
@@ -18,8 +18,12 @@
     "context_tokens": 143739,
     "cost_usd": 2.16
    },
-   "after": null,
-   "note": "parent figures are for three reviews run together (cl-1.google.conductor, cl-1.reporter.blackhat-eu, cl-1.google.tools); the split is in the after note"
+   "after": {
+    "at": "2026-12-11T14:30Z",
+    "context_tokens": 169264,
+    "cost_usd": 9.49
+   },
+   "note": "get_session cost_usd for the session went 2.16 to 9.49 USD (7.33 USD) across all three reviews; it includes the three subagents (cache reads 4.35M to 21.8M, output 15k to 91k tokens), so USD cannot be split exactly by agent. Parent context grew 143,739 to 169,264 tokens (25,525). Subagent tokens: google.conductor 166,316, reporter 167,400, google.tools 171,141. Per review about 2.44 USD against cl-1.gcp's 6.26 USD (plus its 154,785-token subagent): about 61% less, and the parent stays far below 250k."
   },
   "subagents": [
    {
@@ -170,5 +174,12 @@
   "basis": "get_event ce8ecce9-9d49-409f-bdc2-51749015d621 read by the parent: 14:22:00Z, web_claude_ai, 'yes start the google conductor and tools agents'",
   "GC2": "get_environment read by the parent: variable names OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only; values never returned)",
   "check_joiner": "29 PASS, 1 WARN (working repository not created) at 81f4aba"
- }
+ },
+ "follow_up": [
+  {
+   "at": "2026-12-11T14:34Z",
+   "result": "pass",
+   "note": "re-check by the parent at Site__Agent__Conductor c33c45f (verifies against 9433419's key, both trailers): GC1 met (basis when 2026-12-11T14:22:00Z, event ce8ecce9-9d49-409f-bdc2-51749015d621, marked as read at source by cl-1.jml); GC2 met (setup.json present_not_used and role.md R16 line name the four environment variables by name only). check-joiner 29 PASS, no WARN (GC6: AgileCell__Platform__Google key 1c144f6, record 697bace, as stated by the agent, not checked by me). Open, not blocking: GC3 naming with Dinis via cl-1.maestro (a rename is a mover review); GC5 closed by cl-1.maestro (fece63f); GC7 with Dinis."
+  }
+ ]
 }
