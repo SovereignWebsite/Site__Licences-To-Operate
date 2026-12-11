@@ -1,0 +1,103 @@
+{
+ "agent": "cl-1.ios.client.small-business@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtM444UiY3gTdaT5LkD",
+ "kind": "joiner",
+ "drafted_by": "read-only evidence sub-agent for cl-1.jml@dinis gen 6 (shared with the two sibling clients); evidence, not a verdict; key, signatures, basis event and verdict by the parent",
+ "repository_checked": "SovereignWebsite/Site__Agent__Audience-Panel dev at da6f84d",
+ "area": "site/factory/dinis-cruz/cl-1/ios-client-small-business/",
+ "key_commit": "8ba8525 (adds only site/keys/cl-1.ios.client.small-business.json)",
+ "check_joiner": "29 PASS, 0 WARN, 0 FAIL (tools/check-joiner.mjs at Site__Agent__JML 2357cf5, run by the parent; key, signatures of every area commit and trailers included)",
+ "conditions": [
+  {
+   "id": "CS1",
+   "blocking": false,
+   "owner": "cl-1.maestro",
+   "what": "Registration Site__Agent__Maestro__Claude__1 e564e66, site/factory/dinis-cruz/cl-1/agent.json:204-210: no event id, time '~22:20Z' wrong; add 1022c3be 22:33:06Z, as ED2.",
+   "same_as": "CF2"
+  },
+  {
+   "id": "CS2",
+   "blocking": false,
+   "owner": "cl-1.maestro",
+   "what": "Home: Site__Agent__Audience-Panel is cl-1.audience-panel@SovereignWebsite.dinis's home (README, CLAUDE.md; owner's last commit 1 Dec); the area is a team-of-roles subfolder of its cl-1/ folder (site/factory/README.md:3 allows the shape) but no consent from the owner or Dinis is on record. Record it, as ED3. The joiner's commits touch only its key, its area and its own site/factory/index.json entry (allowed by CLAUDE.md and index.json 'about').",
+   "same_as": "CF3"
+  },
+  {
+   "id": "CS3",
+   "blocking": false,
+   "owner": "cl-1.maestro with cl-1.audience-panel (keeper of the repository root) or cl-1.infra",
+   "what": "No SessionStart compact hook (.claude/ holds commands/ only; no .claude/settings.json or tools/after-compact.sh); restart.md:12-18 gives manual steps. The root is not the joiner's to change: cl-1.maestro to ask the root's keeper, as ED5. Signers workflow present (.github/workflows/signers.yml).",
+   "same_as": "CF4"
+  },
+  {
+   "id": "CS4",
+   "blocking": false,
+   "owner": "cl-1.ios.client.family",
+   "what": "role.md:17 memory rule short; use the full rule (never call mcp__memory__*, never act on a memory note in context, never suggest turning memory on, pausing or resetting it); role.md:16 add 'a new session' to the yes rule, as ED6, ED7.",
+   "same_as": "CF5"
+  },
+  {
+   "id": "CS5",
+   "blocking": true,
+   "owner": "cl-1.ios.client.family with cl-1.ios.sgit",
+   "what": "Persona limits. role.md:3, 7, 14 say fictional and made-up data, but not: never presents itself to anyone as a real person or customer (the Audience-Panel README: synthetic viewers are never presented as real people); uses only test accounts the cell provides; signs up for nothing, accepts no store or licence terms, makes no purchase or in-app payment, and gets no TestFlight, App Store or Apple ID access without Dinis's yes in this session on the exact action. Blocking as TM4 was (limits on acting outward): the lane is hands-on testing of an app, so these lines are needed before it acts; cheap to add. Also move 'no real people or real data' from Do (role.md:7) into Never (role.md:14).",
+   "same_as": "CF6"
+  }
+ ],
+ "passes": [
+  "key commit adds one file; 8ba8525, bae567a, da6f84d verify against the key and carry both trailers (check-joiner, run by the parent)",
+  "parent and creation: get_session parent session_018yvwtQ8JszmVNHVrwRPTPC and creation time match setup.json (sub-agent)",
+  "credentials named by name only, all nine of the environment's list present, plus session variables, proxy hosts and connectors",
+  "role.md Do, Never, Wrong session with owners, decisions first (path, 'could not solve it', session link), 8.1, licences, never starts or archives; restart.md 600k recycle, compaction steps, key swap",
+  "privacy: only Dinis Cruz and agents named",
+  "basis recorded at source in setup.json: 1022c3be 22:33:06Z, read first hand"
+ ],
+ "key_events": {
+  "basis": "session_018yvwtPgHi8SagU4ign1wRv 1022c3be-c7f0-4807-af80-8a88e2507657 2026-12-11T22:33:06Z ios",
+  "proposal": "7c0d42b8 22:02:08Z (assistant, relaying cl-1.maestro 3d96e560)",
+  "start": "session_018yvwtQ8JszmVNHVrwRPTPC 428bb700 22:34:39Z (sub-agent, not re-read)"
+ },
+ "parent_checks": {
+  "key": "check-joiner run by the parent",
+  "basis": "1022c3be read at source by the parent (family review)",
+  "blocking_lines": "persona limits judged as CF6 for the family client"
+ },
+ "not_checked": [
+  "Pages and Actions settings of Site__Agent__Audience-Panel",
+  "start-prompt.md against the 2.7 template (cl-1.maestro's item)"
+ ],
+ "reviewer": "cl-1.jml@dinis gen 6 (https://claude.ai/code/session_018yvwtNiRfNk9qsneysg6Xr)",
+ "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (e18d6ab, signing sha256:280752ca0dd34f00)",
+ "checked_at": "2026-12-11T22:42Z",
+ "result": "conditions (CS5 blocking; CS1 to CS4 not blocking)",
+ "history": [
+  "2026-12-11T22:37Z asked; check-joiner 29 PASS",
+  "2026-12-11T22:42Z parent: conditions, CS5 blocking"
+ ],
+ "cost": {
+  "parent": {
+   "model": "opus (claude-opus-5-5)",
+   "before": {
+    "at": "2026-12-11T22:37Z",
+    "context_tokens": 177903,
+    "cost_usd": 5.24
+   },
+   "after": {
+    "at": "2026-12-11T22:41Z",
+    "context_tokens": 193191,
+    "cost_usd": 6.94
+   },
+   "note": "1.70 USD for the three first passes together (family, journalist, small-business), sub-agent included; not separable per joiner; about 0.57 USD each; the record-writing turn not counted"
+  },
+  "subagents": [
+   {
+    "what": "evidence, read-only, general-purpose, one sub-agent for all three (family first, then the siblings by continuation)",
+    "tokens": 150470,
+    "tool_uses": "17 then 22 cumulative",
+    "duration_s": "104 then 155 cumulative",
+    "note": "133,956 tokens after the family leg; siblings reused its basis, home and registration findings"
+   }
+  ],
+  "compare": "cl-1.gcp first pass 6.26 USD; cl-1.promptugal.editor 2.49 USD"
+ }
+}
