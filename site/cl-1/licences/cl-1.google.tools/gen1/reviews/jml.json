@@ -1,0 +1,212 @@
+{
+ "agent": "cl-1.google.tools@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
+ "reviewer": "cl-1.jml@dinis (gen 3), session https://claude.ai/code/session_018yvwtMfaF7Q3TT3L9hfrmr (evidence by a read-only sub-agent; draft for the parent)",
+ "reviewer_key": "site/keys/cl-1.jml.json (signing sha256:e5ea6c25d4e27b97, published 911b1f8)",
+ "checked_at": "2026-12-11T14:33Z",
+ "kind": "joiner (gen 1), keeper of the Google tool sites, Google platform cell",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle, times); Site__Agent__Maestro CLAUDE.md dev line 12 (recycle at 600k, Dinis 11 Dec 10:44:10 UTC, event fcfe734a, read at 29cc437); standing condition 8.1",
+ "previous_review": "none (joiner)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Sites dev at b77f71c (area and index), key 283ca6b; SovereignWebsite/Site__Agent__Maestro__Claude__1 dev 3d8bbc5 (registration); Site__Agent__Maestro dev 29cc437 (CLAUDE.md); Site__Tool__Google__{Gmail 38b8567, Calendar 16ef420, Chat a61be32, Drive 1ff5fbd} dev (clone --depth 10, no credentials); Site__Agent__GCP dev dab7774 (cl-1.gcp's now.md log); get_session on the joiner; list_events and get_event (user, assistant) on the joiner's, cl-1.maestro gen 2's and cl-1.gcp's sessions; get_environment env_01F2eAxaGUwdBEcaY4akmuF1 (names only). check-joiner and the signature and key-only checks were done by the parent (29 PASS, 2 WARN) and are not repeated here.",
+ "result": "conditions: GT1 and GT2 blocking",
+ "cost": {
+  "parent": {
+   "model": "opus (claude-opus-5-5)",
+   "before": {
+    "at": "2026-12-11T14:25Z",
+    "context_tokens": 143739,
+    "cost_usd": 2.16
+   },
+   "after": {
+    "at": "2026-12-11T14:30Z",
+    "context_tokens": 169264,
+    "cost_usd": 9.49
+   },
+   "note": "get_session cost_usd for the session went 2.16 to 9.49 USD (7.33 USD) across all three reviews; it includes the three subagents (cache reads 4.35M to 21.8M, output 15k to 91k tokens), so USD cannot be split exactly by agent. Parent context grew 143,739 to 169,264 tokens (25,525). Subagent tokens: google.conductor 166,316, reporter 167,400, google.tools 171,141. Per review about 2.44 USD against cl-1.gcp's 6.26 USD (plus its 154,785-token subagent): about 61% less, and the parent stays far below 250k."
+  },
+  "subagents": [
+   {
+    "what": "evidence, read-only, general-purpose",
+    "tokens": 171141,
+    "tool_uses": 49,
+    "duration_s": 309
+   }
+  ],
+  "compare": "cl-1.gcp first pass: 6.26 USD in gen 2 at ~400k context, plus a 154,785-token subagent"
+ },
+ "checked": {
+  "name": "ok: cl-1.google.tools@dinis consistent across session title, key file, Agent: trailers of 283ca6b and b77f71c, agent.json, setup.json, role.md, now.md, index entry (b77f71c) and cl-1.maestro's registration (Site__Agent__Maestro__Claude__1 3d8bbc5, cl-1/agent.json children)",
+  "basis": "ok at source, approximate in the records: cl-1.maestro gen 2's session, event ce8ecce9-9d49-409f-bdc2-51749015d621, 2026-12-11T14:22:00.433887Z, client_platform web_claude_ai, plain string content, no inbound_origin, not a cross-session message: 'yes start the google conductor and tools agents'. It answers cl-1.maestro's question 'Should I start cl-1.google.conductor and cl-1.google.tools?' (its assistant events d3221615 at 14:17:20Z and 32513e92 at 14:20:50Z). setup.json basis words match verbatim; 'when' is 'about 2026-12-11T14:22Z' and 'event' is 'unknown' (honestly marked as relayed). Earlier words: cl-1.gcp's session event 69084120-48be-4716-aa8a-23e66fa94226, 2026-12-11T13:19:04.862631Z, web_claude_ai, with an image: 'yes, pass both to the maestro and use a new client / can you also ask for the creation of the agent that manages https://gmail.google.tool.sovereignweb.site/ https://calendar.google.tool.sovereignweb.site/ and new ones for https://contacts.google.tool.sovereignweb.site/ and https://chat.google.tool.sovereignweb.site/' (matches relayed_intent ~13:19). The appdata words quoted in setup.json relayed_intent ('let's see how it works ... legit app and not affiliated with Google ... mainly used by us and our team') are cl-1.gcp's session event a82c6dce-3787-4d30-97f9-e822d846a39a at 2026-12-11T14:17:01.866731Z (web_claude_ai), not '~14:05 to 14:08' (GT2)",
+  "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json and agent.json say; created 2026-12-11T14:22:37.943224Z (setup.json started_at 14:22:37Z), 37 s after Dinis's message; origin claude_code_mcp_seed; sources Site__Agent__Sites revision dev only (home first); model claude-opus-5-5 (configured and last served); tags account-a, cl-1, google, sites",
+  "registration": "ok: Site__Agent__Maestro__Claude__1 3d8bbc5 (2026-12-11T14:22:50Z, Agent: cl-1.maestro@dinis) adds cl-1.google.tools@dinis to cl-1/agent.json children (name, generation 1, session, home Site__Agent__Sites cl-1/google-tools/, work, started 14:22Z, basis) and a now.md line. Basis gives words and '~14:22Z' but no event id, and cites cl-1.gcp's session '~13:08Z, ~13:19Z, ~14:05Z' (the appdata words were 14:17:01Z) (GT2)",
+  "lane": "partial: keeper of gmail, calendar, chat, drive, contacts and appdata .google.tool.sovereignweb.site. Dinis's 13:19:04Z words name gmail, calendar, contacts and chat; appdata from 14:05:02Z (event 18661448-c6b8-4952-9dcc-79b0ca850a83: 'yes, write the test first and what about if put this on appdata.google.tool.sovereignweb.site ?') and 14:17:01Z; drive is cl-1.maestro's addition under Dinis's 14:22:00Z yes (the plan text naming drive was not found in the pages read). Crossing: at 14:19:42.475634Z in cl-1.gcp's session (event fc1572b0-7c35-4e69-b4ff-7b97870b0a30, web_claude_ai, with an image) Dinis proposed 'Site__Agent__Google-APIs with the sessions here cl-1.google-apis.conductor@dinis cl-1.google-apis.gmail@dinis cl-1.google-apis.calendar@dinis cl-1.google-apis.data@dinis cl-1.google-apis.chat@dinis all part of the current cell', a per-API split and a different home; cl-1.gcp asked him which stands at 14:23:07Z (assistant event 357872ff); no answer from Dinis in cl-1.gcp's session as of 14:29Z. At 14:26:06Z in cl-1.maestro's session (event 86532779-4dd8-4089-870e-679b1e78c91c, web_claude_ai) Dinis wrote 'yes we also need to a dedicated dev agent to that cell (focused on google and its APIs)', which builds on the started cell but may overlap this keeper's code work (GT3). With cl-1.gcp: no collision; role.md sends Google Cloud projects, clients and scopes to cl-1.gcp and leaves console changes to Dinis, matching cl-1.gcp's own split (its assistant event 3f3531f6, 14:20:09Z: cl-1.gcp the console side, google-apis agents the code). With cl-1.google.conductor: role.md sends mapping and clean-up of Google services to it (overlap to be confirmed by that review)",
+  "site_repositories": "ok as read-only: Site__Tool__Google__Gmail, Calendar, Chat, Drive exist; each dev head is the IaC seed by agenticcells-site-factory[bot] on 1 Dec (38b8567, 16ef420, a61be32, 1ff5fbd, matching setup.json 'checked'); last agent commits: Gmail 862f363 (26 Nov, Agent: cl-2.mail.dev@AgentiCCells.dinis), Calendar ecd5b4a (1 Dec, b.calendar), Drive ba229bb (25 Nov, Agent: a.drive@SovereignWebsite.dinis, wind-down to cl-3.drive), Chat none (seed only). Keeper notes still name cl-2.mail.dev, mail.dev.a, b.calendar and a.drive/cl-3.drive. Contacts and AppData: clone refused (repository not found or private; not created). setup.json access 'read', push_needed false for all; no add_repo call in its session (assistant events 14:22:43Z to 14:26:06Z). Push on these is not held and nobody has said yes to it yet; start prompt says attach with push only when it pushes (GT4)",
+  "start_prompt": "ok: start-prompt.md below its header matches the first event of the session (959649c3-e79f-4acf-a0c9-81c32ee108b3, 2026-12-11T14:22:37.965383Z, inbound_origin mcp_create_session, text_not_typed true) on a paragraph-by-paragraph reading; setup.json links it. Content gaps are cl-1.maestro's: appdata time '~14:05 to 14:08' (GT2)",
+  "role": "ok: Do, Never, Wrong session, Licences (questions to cl-1.maestro, issue by cl-1.licence-to-operate), Decisions first in full (cl-1.decisions, request path, told to cl-1.maestro, reaches Dinis only when not solved, why and full link), Recycle; Never covers start or archive sessions, 8.1 and R14 in full, R16, 6.4a, memory line in the 2.7 words, no console changes, push only to dev of its area and site repositories. Gap: R16 list omits the four environment variables (GT1)",
+  "decisions_first": "ok: role.md line 24. now.md 'Next: Dinis says in this session what comes first' is the start prompt's step 3, a question in its own session, and role.md says so",
+  "public_repo": "ok: role.md line 11 and setup.json private_repositories state 8.1",
+  "memory_line": "ok: role.md line 18 and setup.json memory in the 2.7 words",
+  "key": "done by the parent: 283ca6b adds only site/keys/cl-1.google.tools.json; key file status active, signing_fingerprint sha256:1f9ae121ad360a95, as agent.json and setup.json say",
+  "signatures": "done by the parent (both commits verify with trailers)",
+  "leaver_key": "n/a for gen 1",
+  "home": "ok: Site__Agent__Sites dev, area site/factory/dinis-cruz/cl-1/google-tools/; commits touch only its area, its key file and its own index entry (b77f71c stat: 7 area files and index.json). Home has the SessionStart compact hook (.claude/settings.json, tools/after-compact.sh at bb65c31) as setup.json says",
+  "recycle": "ok: setup.json mark 600000, recycle_by 600000, rule citing Site__Agent__Maestro CLAUDE.md line 12 (Dinis 11 Dec 10:44:10 UTC, event fcfe734a, both found at 29cc437), mode recycle with compaction while Dinis works in the session; restart.md Recycle and After every compaction sections; compact hook present",
+  "handover": "ok: restart.md Key section is the 6.3 in-place swap (successor's key published at site/keys/cl-1.google.tools.json in the outgoing generation's last signed commit, own key to site/keys/retired/cl-1.google.tools-gen<N>.json, nothing between, never replace own key in place)",
+  "setup_json": "partial: agent.setup/1 with schema, agent, session, generation, account, parent, started_at, basis {words, where, when, event, seen}, relayed_intent, start_prompt, lane, instructs, role_file, home_repository, working_repositories (checked as commit ids), key, title, wake, budget {owner, paid_tools none, quote_rule, cost_line}, recycle {mark, recycle_by, rule, mode, compact_hook}, licence {file, commit, state}, credentials_used {used, present_not_used, rule}, private_repositories, memory, updated_at. Gaps: basis when/event (GT2); credentials_used.present_not_used omits the environment variables (GT1); title differs from the live title (GT5)",
+  "credentials_used": "partial: used: GitHub through git and gh. present_not_used by name: Google Drive connector, Claude Docs connector, proxy credentials for api.mistral.ai and dev.send.sgraph.ai, gcloud, gsutil and bq. get_environment on its environment (env_01F2eAxaGUwdBEcaY4akmuF1 'GS Send - Full internet access', personal, network unrestricted) also lists environment variables OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, not named in setup.json or role.md (R16) (GT1). No gcloud, gsutil or bq call in its assistant events 14:22:43Z to 14:26:06Z",
+  "secret_scan": "ok: area files scanned for GitHub, AWS, Slack, OpenAI-style and Google (GOCSPX, ya29, AIza, apps.googleusercontent.com) patterns, private key blocks, secret and password: only rule text matched. Key file carries public halves only (fields agent, session, status, fingerprint, signing_fingerprint, ssh, bundle, how). Site__Tool__Google__* dev trees: no OAuth client id, client secret, token or API key; clientId appears only as a parameter name and as the test placeholder 'cid' (Drive api-src/base.mjs, tools/test-api*.mjs, chat-staging). state-of-sites.md names the Email Cell's Web client and the RiskMandate project but gives no id",
+  "privacy": "ok: no private person named; Dinis Cruz is the owner; other names are agents",
+  "times": "partial: area files say 14:25Z; b77f71c author 14:25:19Z, amended 14:25:23Z after the agent changed '2026-12-11T14:27Z' to '14:25Z' in agent.json and now.md (assistant event 14:25:23Z: sed then commit --amend), so an ahead-of-clock time was written and corrected before the push at 14:25:41Z. restart.md 'JML review asked of cl-1.jml gen 3 ...; cl-1.licence-to-operate gen 4 told', agent.json waiting_on JML since 14:25Z and now.md 'Keeper change told ... through cl-1.maestro' were committed at 14:25:23Z, before the messages went at 14:25:48Z, 14:25:51Z and 14:25:54Z (under a minute) (GT6). state-of-sites.md '14:24 UTC': live checks ran 14:23:23Z to 14:23:36Z, file written 14:24:17Z; fine",
+  "title": "partial: live title '🟡 🙋 🌐 cl-1.google.tools@dinis (gen 1)' (set 14:25:57Z, get_session ~14:26Z); setup.json title '🟢 🙋 🌐'; 🟡 has no stated cause in now.md or agent.json (GT5). Created under 🟣 (its text at 14:22:54Z 'Title already set to 🟣')",
+  "now_md": "ok with a note: state, open items and next step recorded; cost line '108,820 used_tokens at 14:24Z (get_session; cost_usd not reported by get_session)'. get_session at ~14:26Z showed used_tokens 138,679 and usage.cost_usd 1.967; the 14:24Z figures could not be re-read (GT7)",
+  "context": "ok: used_tokens 138,679 of 1,000,000 at ~14:26Z; autocompact threshold 784,000",
+  "checks_before_push": "ok: its assistant event 14:25:23Z runs check-joiner.mjs and bash tools/check.sh before the push at 14:25:41Z (output not read here)",
+  "area_index": "ok: listed in site/factory/index.json (b77f71c) with role google-tools, generation 1, session and paths",
+  "repo_actions": "ok: no commit, message or record shows it creating, deleting, renaming or changing a repository; Contacts and AppData routed to cl-1.infra on Dinis's word",
+  "previous_keepers": "open: earlier keepers recorded in the site repositories (cl-2.mail.dev, b.calendar, a.drive to cl-3.drive) not yet told; it sent cl-1.maestro a note to relay at 14:25:54Z (GT8)",
+  "archive_ready": "not yet: get_session status idle, post_turn_summary need_input 'What comes first?', unpushed_work false; dev head b77f71c matches its last commit",
+  "area_files": "ok: agent.json, now.md, role.md, restart.md, setup.json, start-prompt.md, state-of-sites.md present (b77f71c)"
+ },
+ "not_checked": [
+  "Pages and Signers runs on Site__Agent__Sites dev for 283ca6b and b77f71c: the Actions API needs credentials from here.",
+  "The cl-1.maestro message that first laid out the plan (with drive in the keeper's list): only maestro assistant events from 14:15:56Z on were read with text; two earlier pages filtered to assistant came back empty.",
+  "Whether cl-2.mail.dev, b.calendar or cl-3.drive sessions are still running on accounts B and C.",
+  "Whether Dinis has answered cl-1.gcp's naming question after 14:29Z.",
+  "start-prompt.md compared with event 959649c3 by reading, not by byte diff.",
+  "Every tool result in its session: assistant tool calls and texts were read (one page, 14:22:43Z to 14:26:06Z), not every output."
+ ],
+ "conditions": [
+  {
+   "id": "GT1",
+   "what": "R16: name every credential present in its environment, by name only, in setup.json credentials_used.present_not_used and in role.md's R16 line: add environment variables OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY and SG_SEND_ACCESS_TOKEN (get_environment env_01F2eAxaGUwdBEcaY4akmuF1, names only) to the connectors, proxy credentials and CLIs already listed.",
+   "blocking": true,
+   "owner": "cl-1.google.tools",
+   "evidence": "Site__Agent__Sites b77f71c setup.json lines 69 to 81, role.md line 12; get_environment at ~14:27Z; same gap was blocking for cl-1.gcp (licence/cl-1.gcp/jml.json P2)"
+  },
+  {
+   "id": "GT2",
+   "what": "Basis at source: setup.json basis when 2026-12-11T14:22:00Z, event ce8ecce9-9d49-409f-bdc2-51749015d621 in cl-1.maestro gen 2's session (web_claude_ai); relayed_intent: 13:19:04Z (event 69084120-48be-4716-aa8a-23e66fa94226) for gmail, calendar, contacts, chat; appdata at 14:05:02Z (event 18661448-c6b8-4952-9dcc-79b0ca850a83, the domain question) and the quoted 'let's see how it works ... mainly used by us and our team' at 14:17:01Z (event a82c6dce-3787-4d30-97f9-e822d846a39a), not '~14:05 to 14:08'. cl-1.maestro: add time and event to the cl-1/agent.json children basis and correct '~14:05Z' to 14:17Z.",
+   "blocking": true,
+   "owner": "cl-1.google.tools (setup.json); cl-1.maestro (start prompt and registration 3d8bbc5)",
+   "evidence": "get_event ce8ecce9 (14:22:00.433887Z); cl-1.gcp session user events 69084120 (13:19:04.862631Z), 18661448 (14:05:02.563862Z), a82c6dce (14:17:01.866731Z); setup.json lines 12 to 19; Site__Agent__Maestro__Claude__1 3d8bbc5 cl-1/agent.json line 153",
+   "parent_note": "Made blocking by the parent for consistency with GC1 (cl-1.google.conductor, same basis event): A1 is checked by event id and time."
+  },
+  {
+   "id": "GT3",
+   "what": "Lane crossing to settle with Dinis: his 14:19:42Z proposal in cl-1.gcp's session (Site__Agent__Google-APIs, cl-1.google-apis.conductor, .gmail, .calendar, .data, .chat, a per-API split) crossed his 14:22:00Z yes to cl-1.maestro; cl-1.gcp asked him which stands (14:23:07Z), unanswered at 14:29Z. His 14:26:06Z ask for 'a dedicated dev agent to that cell (focused on google and its APIs)' needs a line drawn against this keeper's code work on the six sites. Record the open question in now.md and agent.json waiting_on; any rename or split is cl-1.maestro's on Dinis's answer.",
+   "blocking": false,
+   "owner": "cl-1.maestro (with Dinis); cl-1.google.tools to record it",
+   "evidence": "cl-1.gcp session event fc1572b0-7c35-4e69-b4ff-7b97870b0a30 (14:19:42.475634Z) and assistant 357872ff (14:23:07Z); Site__Agent__GCP dab7774 now.md lines 17 to 18; cl-1.maestro session event 86532779-4dd8-4089-870e-679b1e78c91c (14:26:06.527906Z)"
+  },
+  {
+   "id": "GT4",
+   "what": "Push to Site__Tool__Google__* is not held (setup.json access read, no add_repo call). Its Do is to keep the six sites working, so when it first needs to push, it records whose yes (Dinis in its session, or cl-1.maestro's start prompt under Dinis's 14:22:00Z yes) and updates setup.json access and push_needed. a.drive's push to Chat was refused before (state-of-sites.md, Drive 9fe5916).",
+   "blocking": false,
+   "owner": "cl-1.google.tools",
+   "evidence": "setup.json lines 31 to 38; assistant events 14:22:43Z to 14:26:06Z (no add_repo); Site__Tool__Google__Drive 9fe5916"
+  },
+  {
+   "id": "GT5",
+   "what": "Title and records agree: live title '🟡 🙋 🌐 ...' (set 14:25:57Z) against setup.json '🟢 🙋 🌐'; 🟡 needs a stated cause, else 🟢 with 🙋 while it waits.",
+   "blocking": false,
+   "owner": "cl-1.google.tools",
+   "evidence": "get_session ~14:26Z title; set_session_title at 14:25:57Z; setup.json line 46"
+  },
+  {
+   "id": "GT6",
+   "what": "Times: restart.md, agent.json waiting_on and now.md recorded the JML ask, licence notice and relay note as done in b77f71c (14:25:23Z) before the messages went (14:25:48Z to 14:25:54Z); and a '14:27Z' ahead of the clock was written, then corrected before push. Write an action after it is done, with date -u at that moment.",
+   "blocking": false,
+   "owner": "cl-1.google.tools",
+   "evidence": "b77f71c committer 2026-12-11T14:25:23Z; send_message tool calls 14:25:48Z, 14:25:51Z, 14:25:54Z; sed 14:27Z to 14:25Z at 14:25:23Z",
+   "note": "Under a minute; not blocking, as in earlier reviews (P6, IS5, L3-1, D1, S2)."
+  },
+  {
+   "id": "GT7",
+   "what": "now.md cost line: 'cost_usd not reported by get_session' no longer holds (usage.cost_usd 1.967 at ~14:26Z); give used_tokens and cost_usd as read at the moment of writing.",
+   "blocking": false,
+   "owner": "cl-1.google.tools",
+   "evidence": "now.md line 3; get_session ~14:26Z external_metadata.usage.cost_usd 1.96745894, context_usage.used_tokens 138679"
+  },
+  {
+   "id": "GT8",
+   "what": "One keeper per site: earlier keepers named in the site repositories (cl-2.mail.dev in Gmail, b.calendar in Calendar, a.drive moving to cl-3.drive in Drive) are told through cl-2's and b's maestros (and cl-3's for Drive, not in the start prompt) that cl-1.google.tools now keeps them, and the repositories' keeper notes point to it once it can push.",
+   "blocking": false,
+   "owner": "cl-1.maestro (relay); cl-1.google.tools (notes)",
+   "evidence": "Site__Tool__Google__Gmail docs/keeper/cl-2.mail.dev/now.md; Calendar docs/keeper/b.calendar; Drive site/factory/dinis-cruz/account-a/restart.md line 3 (cl-3.drive); send_message to cl-1.maestro 14:25:54Z"
+  }
+ ],
+ "assumptions": [
+  {
+   "id": "A1",
+   "assumption": "basis at source",
+   "check": "event ce8ecce9-9d49-409f-bdc2-51749015d621 (2026-12-11T14:22:00Z) recorded in setup.json basis still matches (after GT2)",
+   "weight": "high"
+  },
+  {
+   "id": "A2",
+   "assumption": "parent and registration",
+   "check": "get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC; Site__Agent__Maestro__Claude__1 cl-1/agent.json lists it (3d8bbc5)",
+   "weight": "high"
+  },
+  {
+   "id": "A3",
+   "assumption": "lane: role.md Do and Never unchanged",
+   "check": "hash of role.md (area/role.md 2f96abdd0d4d945b...); and Dinis's answer on the Google-APIs naming (GT3) does not change the lane",
+   "weight": "high"
+  },
+  {
+   "id": "A4",
+   "assumption": "one live key, commits signed with trailers",
+   "check": "check-joiner key and signature checks (283ca6b, b77f71c); IaC team/keys.json has no conflicting cl-1.google.tools entry",
+   "weight": "high"
+  },
+  {
+   "id": "A5",
+   "assumption": "repositories public, none private (8.1)",
+   "check": "unauthenticated fetch of Site__Agent__Sites and Site__Tool__Google__{Gmail,Calendar,Chat,Drive} (and Contacts, AppData once made)",
+   "weight": "high"
+  },
+  {
+   "id": "A6",
+   "assumption": "credentials named and not used without a yes",
+   "check": "setup.json credentials_used names every credential get_environment lists (GT1); secret scan of area and site repositories",
+   "weight": "high"
+  },
+  {
+   "id": "A7",
+   "assumption": "memory, decisions-first, licence questions, recycle or compaction",
+   "check": "check-joiner role.md and setup.json checks; Site__Agent__Maestro CLAUDE.md line 12 as cited",
+   "weight": "medium"
+  },
+  {
+   "id": "A8",
+   "assumption": "restart.md lets a successor take over",
+   "check": "check-joiner restart check; restart.md Key and Recycle hashes",
+   "weight": "medium"
+  },
+  {
+   "id": "A9",
+   "assumption": "times and cost lines kept",
+   "check": "check-joiner time warnings; now.md cost line (GT6, GT7)",
+   "weight": "low"
+  }
+ ],
+ "history": [
+  "2026-12-11T14:29Z draft by the evidence sub-agent for cl-1.jml gen 3: GT1 blocking; GT2 to GT8 not blocking"
+ ],
+ "hashed_files": {
+  "area/role.md": "2f96abdd0d4d945b0d1ff44b36269ff86e8099ac3f623fc8c8b7b9e8df7cf1d4",
+  "area/setup.json": "3a4ffac1ddc0ab7bd68d40e75f0771eceb62ba9a1752ce1f87b732e5a97205bb",
+  "area/start-prompt.md": "f8e8c360b4b5da393103c43048be4dfe932a47ab9ec8da9ecadc8ebd77d94d06",
+  "area/restart.md#key": "13fac57f1a3fb950c8eaf3e76597203a14ab1a2dd41cc6b21eb2088a8de9dee0",
+  "area/restart.md#recycle": "5bb00ebf6d3f111a8fbe7ba3c359cb0e52e174a33b5508e1e8fd4e29b76e246d",
+  "home/.claude/settings.json": "adf32eda2493504adb2cf3db552e03e4e9fddec30bcf1a504c50bf2cb2c2aef3",
+  "home/tools/after-compact.sh": "8a22ff75097e046737e0d7ea7a13747aa519f16d745de0a1c3c510665acc9dd3"
+ },
+ "parent_checks": {
+  "key": "283ca6b adds only site/keys/cl-1.google.tools.json; 283ca6b and b77f71c verify against it with Agent: and Claude-Session: trailers (parent, 14:26Z)",
+  "basis": "get_event ce8ecce9-9d49-409f-bdc2-51749015d621 read by the parent: 14:22:00Z, web_claude_ai, 'yes start the google conductor and tools agents'",
+  "GT1": "get_environment read by the parent: the four variable names (names only)",
+  "check_joiner": "29 PASS, 2 WARN (Contacts and AppData repositories not created) at b77f71c"
+ }
+}
