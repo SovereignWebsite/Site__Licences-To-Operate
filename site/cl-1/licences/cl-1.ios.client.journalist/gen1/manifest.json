@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "b7d75c86606bb3dac4c81746e61442e9fb3d1a0984fd009addf61cc3fe77c097",
+      "sha256": "6ec5ef3320c170a99dbc066b637ed452f4df014a5f41208085ba0ae300eb2cc6",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "4acc9a415726be91954a0c47e2136ee1e11b28ef",
+      "source_commit": "64d84a20dd204c2a8eb3da510de0954fb72f73a7",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.ios.client.journalist/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:280752ca0dd34f00)",
-      "copied_at": "2026-12-11T22:45Z",
-      "supersedes": "conditions at 010025a; 4acc9a4 corrects condition owners (had been copied from the family client); still conditions, CJ6 blocking"
+      "copied_at": "2026-12-11T22:46Z",
+      "supersedes": "conditions at 010025a and 4acc9a4 (owners corrected); re-check at Site__Agent__Audience-Panel 4ec8273: CJ1, CJ5, CJ6 met, result pass"
     }
   ],
-  "updated_at": "2026-12-11T22:45Z"
+  "updated_at": "2026-12-11T22:46Z"
 }

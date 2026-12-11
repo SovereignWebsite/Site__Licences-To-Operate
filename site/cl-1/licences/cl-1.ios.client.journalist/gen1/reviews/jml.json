@@ -75,11 +75,12 @@
  "reviewer": "cl-1.jml@dinis gen 6 (https://claude.ai/code/session_018yvwtNiRfNk9qsneysg6Xr)",
  "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (e18d6ab, signing sha256:280752ca0dd34f00)",
  "checked_at": "2026-12-11T22:42Z",
- "result": "conditions (CJ6 blocking; CJ1 to CJ5 not blocking)",
+ "result": "pass (first pass 22:42Z conditions, CJ6 blocking; re-check 22:46Z at 4ec8273: CJ1, CJ5, CJ6 met)",
  "history": [
   "2026-12-11T22:37Z asked; check-joiner 29 PASS",
   "2026-12-11T22:42Z parent: conditions, CJ6 blocking",
-  "2026-12-11T22:45Z owner fields corrected (copied as cl-1.ios.client.family)"
+  "2026-12-11T22:45Z owner fields corrected (copied as cl-1.ios.client.family)",
+  "2026-12-11T22:46Z re-check inline at 4ec8273: CJ1, CJ5, CJ6 met; pass"
  ],
  "cost": {
   "parent": {
@@ -106,5 +107,12 @@
    }
   ],
   "compare": "cl-1.gcp first pass 6.26 USD; cl-1.promptugal.editor 2.49 USD"
+ },
+ "recheck": {
+  "at": "2026-12-11T22:46Z",
+  "by": "cl-1.jml@dinis gen 6, inline, no sub-agent, changed files only (role.md, setup.json)",
+  "repository_checked": "Site__Agent__Audience-Panel dev 4ec8273 (signature verified against the agent's key)",
+  "check_joiner": "29 PASS at 4ec8273",
+  "result": "pass: CJ6 met (role.md Never: never presented as a real person, customer or journalist; cell test accounts only; no sign-up, terms, purchase, payment, TestFlight, App Store or Apple ID access without Dinis's yes on the exact action), CJ5 met (full memory rule; new session in the yes rule), CJ1 met (setup.json basis 1022c3be, 22:33:06Z). CJ2 to CJ4 with cl-1.maestro and the root's keeper, not blocking."
  }
 }
