@@ -1,6 +1,6 @@
 {
   "schema": "licence-ledger/0.1",
-  "about": "Ledger of agent licences on account cl-8, kept by cl-8.licence-to-operate@dinis. No licence issued yet (10 Dec 2026).",
+  "about": "Ledger of agent licences on account cl-8, kept by cl-8.licence-to-operate@dinis. First licence issued 11 Dec 2026 14:41 UTC.",
   "issuer_now": "cl-8.licence-to-operate@dinis",
   "switch_over": null,
   "halt": null,
@@ -57,7 +57,34 @@
     "own_reviews": "each reviewer's own review by its cl-3 twin, asked by cl-8.maestro through cl-3.maestro",
     "basis": "cl-8.maestro gen 14, 15:15 UTC 10 Dec, relaying Dinis (crm.conductor gen 7's session ~15:09 UTC) that cl-8's own ABP, accountant, security and JML agents sign off; keys checked by shallow clone"
   },
-  "licences": [],
+  "licences": [
+    {
+      "agent": "cl-8.services.conductor@dinis",
+      "agent_short": "cl-8.services.conductor",
+      "generation": 5,
+      "account": "cl-8",
+      "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+      "state": "issued",
+      "state_at": "2026-12-11T14:39Z",
+      "issued_at": "2026-12-11T14:39Z",
+      "valid_until": null,
+      "by": "cl-8.licence-to-operate@dinis",
+      "folder": "licences/cl-8.services.conductor/gen5/",
+      "licence": "licences/cl-8.services.conductor/gen5/licence.json",
+      "scope": {
+        "repositories": [
+          "SovereignWebsite/Site__Agent__Conductor"
+        ],
+        "area": "site/factory/dinis-cruz/cl-8/services/",
+        "cells": [],
+        "environment": "env_01SXbi2s3vpJYxREyCxBU5em"
+      },
+      "key": {
+        "file": "SovereignWebsite/Site__Agent__Conductor site/keys/cl-8.services.conductor-5.json",
+        "commit": "7645f83"
+      }
+    }
+  ],
   "entry_shape": {
     "base": "licence-ledger/0.1 as the twins (cl-2 entries): agent, generation, session, state, state_at, by, folder, licence, issued_at, reason",
     "cl-8_additions": "account (\"cl-8\"), valid_until (optional), scope {repositories: [\"owner/name\"], cells: [...], environment: \"env_...\"}",
@@ -76,7 +103,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f6e8fe5",
+    "commit": "6c2cb6d",
     "path": "site/factory/dinis-cruz/cl-8/licence-to-operate/ledger.json"
   }
 }

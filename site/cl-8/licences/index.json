@@ -407,6 +407,7 @@
       "generation": "gen5",
       "folder": "/cl-8/licences/cl-8.services.conductor/gen5/",
       "files": [
+        "licence.json",
         "manifest.json",
         "reviews/abp.json",
         "reviews/accountant.json",
@@ -414,7 +415,7 @@
         "reviews/security.json"
       ],
       "decided": false,
-      "licensed": false
+      "licensed": true
     },
     {
       "agent": "cl-8.soundcloud",
@@ -445,7 +446,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f6e8fe5",
+    "commit": "6c2cb6d",
     "path": "site/factory/dinis-cruz/cl-8/licence-to-operate/ledger.json"
   }
 }

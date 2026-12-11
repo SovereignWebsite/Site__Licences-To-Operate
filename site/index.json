@@ -38,13 +38,13 @@
       "revocations": "/cl-8/revocations.json",
       "decision_folders": "/cl-8/licences/index.json",
       "issuer_now": "cl-8.licence-to-operate@dinis",
-      "licences": 0,
-      "issued": 0
+      "licences": 1,
+      "issued": 1
     }
   ],
   "halt": "/halt.json",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f6e8fe5"
+    "commit": "6c2cb6d"
   }
 }

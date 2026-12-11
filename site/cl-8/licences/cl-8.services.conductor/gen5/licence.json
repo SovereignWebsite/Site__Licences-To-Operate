@@ -1,0 +1,61 @@
+{
+  "schema": "licence/0.1",
+  "account": "cl-8",
+  "agent": "cl-8.services.conductor@dinis",
+  "agent_short": "cl-8.services.conductor",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
+  "key": {
+    "file": "SovereignWebsite/Site__Agent__Conductor site/keys/cl-8.services.conductor-5.json",
+    "commit": "7645f83"
+  },
+  "state": "issued",
+  "issued_at": "2026-12-11T14:39Z",
+  "issued_by": "cl-8.licence-to-operate@dinis gen 1",
+  "valid_until": "end of generation 5 (a new generation or key needs a new licence)",
+  "scope": {
+    "repositories": [
+      "SovereignWebsite/Site__Agent__Conductor"
+    ],
+    "area": "site/factory/dinis-cruz/cl-8/services/",
+    "cells": [],
+    "environment": "env_01SXbi2s3vpJYxREyCxBU5em"
+  },
+  "reviews": {
+    "accountant": {
+      "commit": "0562b53",
+      "repo": "SovereignWebsite/Site__Agent__Accountant",
+      "result": "pass"
+    },
+    "jml": {
+      "commit": "e71cd3a",
+      "repo": "SovereignWebsite/Site__Agent__JML",
+      "result": "pass"
+    },
+    "security": {
+      "commit": "d8face9",
+      "repo": "SovereignWebsite/Site__Agent__Security",
+      "result": "pass"
+    },
+    "abp": {
+      "commit": "bb6187c",
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "result": "pass"
+    }
+  },
+  "lane_confirmation_R1": {
+    "words": "yes, I confirm your lane",
+    "who": "Dinis Cruz",
+    "where": "cl-8.services.conductor gen 5's own session session_015gaHdeYJ6vYjgpyr4AroZh",
+    "when": "2026-12-11T14:38:11Z",
+    "event": "a3a92cd6-1b1e-478d-abf3-35b621b653a8",
+    "checked_at_source": "get_event by cl-8.licence-to-operate, 14:39Z: a user message from the web app, not a relayed one",
+    "recorded_by_agent": "Site__Agent__Conductor c96d9cb (verified)"
+  },
+  "conditions": [
+    "Accountant gates as in reviews/accountant.json",
+    "No outreach to a real person or organisation, no paid run, no publishing beyond its repositories without Dinis's yes in its own session (role.md, ABP SRV2)",
+    "Licence questions to cl-8.maestro"
+  ],
+  "check": "Licence: cl-8/cl-8.services.conductor/gen5@<ledger commit>"
+}

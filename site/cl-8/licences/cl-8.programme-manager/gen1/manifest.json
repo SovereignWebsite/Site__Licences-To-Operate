@@ -34,7 +34,7 @@
       "copied_at": "2026-12-11T11:21Z"
     }
   ],
-  "updated_at": "2026-12-11T12:01Z",
+  "updated_at": "2026-12-11T14:41Z",
   "scope_at_issue": {
     "repositories": [
       "SovereignWebsite/Site__Agent__Programme-Manager"
@@ -43,5 +43,13 @@
     "cells": [],
     "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
     "note": "home moved from Site__Agent__Maestro (cl-8/programme-manager/) by IaC at cl-8.maestro's word; same key (6078bde equals 6189ed7, checked); area b1ec865 signed by it (verified). Reviewers to confirm the new path at their next look; nothing else reviewed changed."
+  },
+  "lane_confirmation_R1": {
+    "words": "yes, confirm your lane: programme-manager as set up",
+    "who": "Dinis Cruz",
+    "where": "cl-8.programme-manager gen 1's own session session_015gaHdcB4N91pkwq48XdaCc",
+    "when": "2026-12-11T14:39:09Z",
+    "event": "34a87f9d-a1cb-4a70-a4c9-5c5f60c22440 (the agent quoted 34a87f9d-440c-4c2d-8f81-7849b1199fa8, which does not exist)",
+    "checked_at_source": "list_events by cl-8.licence-to-operate 14:41Z: a user message from the web app"
   }
 }
