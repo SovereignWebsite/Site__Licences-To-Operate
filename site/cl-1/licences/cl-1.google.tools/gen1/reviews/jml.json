@@ -3,12 +3,12 @@
  "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
  "reviewer": "cl-1.jml@dinis (gen 3), session https://claude.ai/code/session_018yvwtMfaF7Q3TT3L9hfrmr (evidence by a read-only sub-agent; draft for the parent)",
  "reviewer_key": "site/keys/cl-1.jml.json (signing sha256:e5ea6c25d4e27b97, published 911b1f8)",
- "checked_at": "2026-12-11T14:33Z",
+ "checked_at": "2026-12-11T14:31Z",
  "kind": "joiner (gen 1), keeper of the Google tool sites, Google platform cell",
  "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle, times); Site__Agent__Maestro CLAUDE.md dev line 12 (recycle at 600k, Dinis 11 Dec 10:44:10 UTC, event fcfe734a, read at 29cc437); standing condition 8.1",
  "previous_review": "none (joiner)",
  "repository_checked": "SovereignWebsite/Site__Agent__Sites dev at b77f71c (area and index), key 283ca6b; SovereignWebsite/Site__Agent__Maestro__Claude__1 dev 3d8bbc5 (registration); Site__Agent__Maestro dev 29cc437 (CLAUDE.md); Site__Tool__Google__{Gmail 38b8567, Calendar 16ef420, Chat a61be32, Drive 1ff5fbd} dev (clone --depth 10, no credentials); Site__Agent__GCP dev dab7774 (cl-1.gcp's now.md log); get_session on the joiner; list_events and get_event (user, assistant) on the joiner's, cl-1.maestro gen 2's and cl-1.gcp's sessions; get_environment env_01F2eAxaGUwdBEcaY4akmuF1 (names only). check-joiner and the signature and key-only checks were done by the parent (29 PASS, 2 WARN) and are not repeated here.",
- "result": "conditions: GT1 and GT2 blocking",
+ "result": "pass (re-check 2026-12-11T14:34Z; first pass conditions)",
  "cost": {
   "parent": {
    "model": "opus (claude-opus-5-5)",
@@ -208,5 +208,12 @@
   "basis": "get_event ce8ecce9-9d49-409f-bdc2-51749015d621 read by the parent: 14:22:00Z, web_claude_ai, 'yes start the google conductor and tools agents'",
   "GT1": "get_environment read by the parent: the four variable names (names only)",
   "check_joiner": "29 PASS, 2 WARN (Contacts and AppData repositories not created) at b77f71c"
- }
+ },
+ "follow_up": [
+  {
+   "at": "2026-12-11T14:34Z",
+   "result": "pass",
+   "note": "re-check by the parent at Site__Agent__Sites 258d177 (cd7c37d and 258d177 verify against 283ca6b's key, both trailers): GT1 met (four environment variables named, names only, in setup.json present_not_used and role.md); GT2 met (basis when 2026-12-11T14:22:00Z, event ce8ecce9-9d49-409f-bdc2-51749015d621). check-joiner 29 PASS, no WARN. GT5 and GT7 met as stated. Open, not blocking: GT3 naming (Dinis via cl-1.maestro; a rename is a mover review), GT4 first push waits on Dinis's yes, GT6 noted; GT8 closed by cl-1.maestro (b7cecf5, not checked by me)."
+  }
+ ]
 }
