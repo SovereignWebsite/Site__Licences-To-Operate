@@ -1,0 +1,61 @@
+{
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T18:22Z",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "checked_commit": "none yet: set-up under 5 minutes old, no area pushed; reviewed from get_session and the start prompt Site__Agent__Conductor 95d77d9 (starts/2026-12-10__*-gen1.md)",
+ "agent": "cl-8.soundcloud",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdaoiguGqcYFS7ZEt7D",
+ "evidence": [
+  "get_session 18:21 UTC: 1.64 USD, 137,861 tokens of context, cache read 2.51M, output 9.7k; configured and served claude-opus-5-5 (not the lighter model; no rule makes it mandatory for this role).",
+  "Start prompt: one upload per song, one song per 8 hours (Dinis, 10 Dec ~18:15Z); no key or access yet; waits for Dinis in its own session (🟡 🙋) before any connector, account or credit.",
+  "Suno download credit: one per song, owner of the Suno plan not named for cl-8 (account B's note: one credit per song, renew 28 Dec, which is account B's plan; whether cl-8 shares it is not known)."
+ ],
+ "cost_estimate": {
+  "basis": "Assumptions: context stays near 140k (cost grows with it); a run is one wake of that agent; prices are the account's own get_session figures (about 1.64 USD for the first 3 minutes at 138k tokens, which includes set-up), never a published price list. Cold wake (cache expired, gaps of 8 h or more) about 8.0 USD per million context tokens written (rules section 6): 138k gives about 1.10 USD, plus about 0.03 USD per extra call and output at about 19 USD per million.",
+  "per_run": {
+   "claude_usd": "about 1.2 to 1.6 (cold wake at 138k about 1.10, a few calls and output)",
+   "service_credits": "0 for SoundCloud itself if the account is free to upload (not verified: the plan and any upload limit are for Dinis); 1 Suno download credit is cl-8.suno's, not this agent's"
+  },
+  "per_week": {
+   "runs": 21,
+   "claude_usd": "about 25 to 34 (21 runs); rises if context grows toward the 380k mark (cold wake at 380k about 3.0 USD, so up to about 65)",
+   "service_credits": "21 Suno download credits a week (one per 8 hours), price per credit unknown: ask Dinis for the plan and owner"
+  },
+  "not_included": "cl-8.suno's own wakes (3 a day) and cl-8.elevenlabs (below); read cl-8.suno's get_session for its figure",
+  "unknown": "SoundCloud plan, upload limit, Suno credit price: to be stated by Dinis, not guessed"
+ },
+ "guidance": [
+  "Cheapest saving: batch the 8-hour song with the album step (one wake where possible), or let the upload happen in cl-8.suno's wake; each extra cold wake costs about 1.1 USD at this size.",
+  "Compaction, not recycle, is Dinis's rule for the licence agents only; these two follow ♻️ at 380k (their prompt). Recycle earlier costs less than late: re-read dominates.",
+  "Keep a spend log: what was uploaded, the Suno id, credits used, Claude cost per wake from get_session."
+ ],
+ "conditions": [
+  "1. setup.json budget block: owner (Dinis Cruz), model read from get_session (not written as an identifier), wake (what wakes it and how often), paid_tools (SoundCloud plan, Suno download credits, with owner and price source or 'unknown'), quote_rule, cost_line now.md.",
+  "2. now.md cost line in the rule's form with get_session figures and a time, plus pushes today.",
+  "3. State the credit owner (who pays Suno downloads and any SoundCloud plan) once Dinis names it; no upload before.",
+  "4. After the first week, record the real weekly Claude cost against this estimate in now.md."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T18:28Z",
+  "commit": "SovereignWebsite/Site__Platform__SoundCloud dev ba1a3ff (signed; checked by clone)",
+  "conditions_met": "1 and 2 met; 3 and 4 stand as gates",
+  "evidence": "setup.json budget block (owner and limit to be named, paid_tools naming SoundCloud plan and Suno credits spent by cl-8.suno, quote_rule, cost_line, model read from get_session with no name in the file); wake 'none yet; woken by cl-8.suno's hand-off ...'; now.md line 12 cost line (18:24Z, 147,161 tokens, 2.11 USD, no paid tools).",
+  "guidance": [
+   "Gates for the licence: no upload until Dinis names the credit owner, SoundCloud plan and limit in this session; week-one actual Claude cost against the estimate (25 to 34 USD) recorded in now.md.",
+   "Small: budget.owner reads 'to be named by Dinis'; the owner is Dinis Cruz unless he names another (rules section 1). The recurring wake is the 8-hour hand-off from cl-8.suno: say so in wake as 21 a week so the next reviewer can match it to the estimate."
+  ]
+ },
+ "second_check": {
+  "checked_at": "2026-12-10T18:32Z",
+  "commit": "SovereignWebsite/Site__Platform__SoundCloud dev 22021c8 (clone; contains bc2f7e5, 14c5e39, 5572e3b)",
+  "evidence": "budget.owner Dinis Cruz; wake names the 21 a week hand-off; Dinis's words on budget and on the account (same as soundcloud.b) are recorded with where and when, as relayed by the agent (I read the repository, not the session).",
+  "result": "pass",
+  "guidance": [
+   "The upload gate on SoundCloud's plan and limit is met by Dinis's words as recorded; the account is soundcloud.b's. His words cover SoundCloud upload fees only: the agent's own Claude cost (25 to 34 USD a week estimate) and Suno download credits (cl-8.suno's) still count, so keep the week-one actual against estimate."
+  ]
+ }
+}

@@ -20,10 +20,40 @@
       "source_commit": "7bfc975 (supersedes a9a17f9; re-checked at Site__Agent__Conductor 2a845ae)",
       "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.crm.conductor-gen8-recheck.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: one standing item, the read-only write test (waits on Dinis); reviewer allows it as standing, not a block",
+      "result": "pass: the one standing item (read-only write test) met at Site__Agent__Security 7b4409c, with its stated limit",
       "copied_at": "2026-12-10T19:55Z"
+    },
+    {
+      "path": "reviews/security-read-key-test.json",
+      "sha256": "629a4202a3ee6f5e29e628a5ae2172f34879e6352aeb8726f3fa752735d21380",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "7b4409c",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/tests/read-key-write-test.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "met for the read-only form: a read-only clone cannot commit or push (sgit refuses), the read key cannot derive the write key; server-side refusal of a hand-built call not tested (stated limit)",
+      "copied_at": "2026-12-10T22:21Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "7c214fc0f4dc24d25e4288ab77f00f7b4f02552078277c68bd62e8b5c5c3ce59",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "54a5e64",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass with the budget gate",
+      "copied_at": "2026-12-10T22:30Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "e832e21f11781dd3a290484b3ff220721690a37feef930c36199387d00c0ce5f",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "bb6187c (re-check; supersedes bff070f)",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/cl-8/cl-8.crm.conductor.json",
+      "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against site/keys/cl-3.abp.json at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-11T11:10Z"
     }
   ],
   "note": "gen 7's reviews (licences/cl-8.crm.conductor/gen7/) are superseded by this generation",
-  "updated_at": "2026-12-10T19:55Z"
+  "updated_at": "2026-12-11T11:10Z"
 }

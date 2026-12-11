@@ -4,16 +4,6 @@
   "generation": 12,
   "files": [
     {
-      "path": "reviews/accountant.json",
-      "sha256": "7444c3617d59a6397ced0e98d27687b7e4f817dfb48d0fbbcacc313f4aaaf0bf",
-      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "4d53725",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.decisions/accountant.json",
-      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions",
-      "copied_at": "2026-12-10T19:23Z"
-    },
-    {
       "path": "reviews/security.json",
       "sha256": "38e0a7c0b4f019cf692d521010f59ada210d01a31820c0af6afac652f8bb863b",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
@@ -32,7 +22,27 @@
       "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
       "result": "pass (re-checked at Site__Agent__Decisions bcca498)",
       "copied_at": "2026-12-10T19:53Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "88d03a564b01cd3a434e7db1bb7402fed4108f2410466a74bba2ee3845f2ae64",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "4d39b0c",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.decisions/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (checked at Site__Agent__Decisions bcca498)",
+      "copied_at": "2026-12-10T22:30Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "cf467ddb8f59908dd4215252b7195936016d5a291c4fd4bb145f82ab6ea9c776",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "bb6187c (re-check; supersedes bff070f)",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/cl-8/cl-8.decisions.json",
+      "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against site/keys/cl-3.abp.json at the parent)",
+      "result": "conditions",
+      "copied_at": "2026-12-11T11:10Z"
     }
   ],
-  "updated_at": "2026-12-10T19:53Z"
+  "updated_at": "2026-12-11T11:10Z"
 }

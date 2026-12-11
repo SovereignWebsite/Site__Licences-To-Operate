@@ -1,0 +1,39 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.maestro",
+  "generation": 15,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "320a8f05d40e46d78294b107e29892f7df509f0f540f117f71cf792cedf7d25c",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "575018b (checked at Site__Agent__Maestro d00d835)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.maestro/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass carried from gen 14 (non-blocking: gen 15 cost line; harvest per_run_cost about 2 to 3 USD)",
+      "copied_at": "2026-12-10T22:38Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "b8ee370f0edc77ea8ac45aa132b89858324ac45995e828d398801bacfd97aa21",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "ed92b4c (re-checked at Site__Agent__Maestro 33b6a03)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.maestro-gen15/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T22:42Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "e6f5e9f112615d1f9137d00aeac89c57897556f55d87b1a696c8941c1e43464a",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "353fbde (supersedes 0952136; re-checked at Site__Agent__Maestro 8444e4a)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.maestro-gen15-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (guidance: cl-8.vault gen 1 to confirm its holding)",
+      "copied_at": "2026-12-10T22:44Z"
+    }
+  ],
+  "note": "gen 14's reviews (licences/cl-8.maestro/gen14/) superseded by gen 15",
+  "updated_at": "2026-12-10T22:44Z"
+}

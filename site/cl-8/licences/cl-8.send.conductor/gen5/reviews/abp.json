@@ -1,0 +1,50 @@
+{
+  "agent": "cl-8.send.conductor-5@dinis",
+  "account": "cl-8",
+  "generation": 5,
+  "session": "https://claude.ai/code/session_015gaHdbZrnUfohefLZdu79n",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T19:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec (generations updated 19:13 UTC); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "about 25k, by a helper agent, no paid tools"
+  },
+  "evidence": [
+    "Site__Agent__Conductor dev 1896352 (HEAD at review), site/factory/dinis-cruz/cl-8/send/: setup.json (agent.setup/1), role.md, now.md, restart.md, agent.json",
+    "3 of 3 own gen 5 commits (0c92a375 key, e77fec3c, 9526febf) verified against site/keys/cl-8.send.conductor-5.json: exit 0, Good signature for cl-8.send.conductor-5@dinis; trailers Agent: cl-8.send.conductor-5@dinis and Claude-Session: session_015gaHdbZrnUfohefLZdu79n. Reviewed at Site__Agent__Conductor dev 1c77b81b (set-up e77fec3c, setup.json updated 19:14Z).",
+    "Key commit 0c92a375 is signed by its own gen 5 key, not by gen 4's (site/keys/cl-8.send.conductor-4.json: could not verify). Guidance only.",
+    "0 em dashes in the area's conductor writing and in gen 5 commit messages. 83 em dash lines sit in send/dev/s9/v0.1.2/0001-api-v0.1.2-secrets-send-secret.js-and-the-in-memory-.patch, committed by cl-8.send.dev and dev-2 (patches of client code); not the conductor's writing, guidance",
+    "setup.json: lane says what it does and (do not do the workers' work) and role.md Wrong session names cl-8.maestro and cl-8.aws.conductor; basis quotes Dinis with session, event and time (read via cl-8.decisions record); instructs Dinis only or a signed record; budget quote_rule; secrets_incidents empty list; disclosure hold for live SG/Send weaknesses",
+    "role.md Never covers publishing, repository attach, R14, R16, memory, paid runs and outreach with a quote and Dinis's yes, keys, private persons, facts, main"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (basis read at source by cl-8.decisions, record cited)",
+    "lane": "pass",
+    "wrong-session": "conditions (SND1)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "SND1",
+      "section": "2.4",
+      "fix": "role.md Wrong session: say that licence questions go to cl-8.maestro (it names cl-8.maestro for everything outside the cell, but not licence questions). Same rule applied to every cl-8 candidate."
+    }
+  ],
+  "guidance": [
+    "Guidance: the key commit of gen 5 is not signed by gen 4's key.",
+    "Guidance: the .patch files in send/dev/s9/ contain em dashes and a 'Co-Authored-By: Claude Opus 5.5' line from the workers' commits; CLAUDE.md says no model named in pushed files.",
+    "Guidance: SG/Send counted free for now is marked 'not read at source by me'; keep that marker."
+  ],
+  "history": [
+    "2026-12-10 first review: pass"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "agent": "cl-8.maestro@dinis",
+  "generation": 15,
+  "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-10T22:29Z",
+  "checked_commit": "Site__Agent__Maestro dev 8444e4a",
+  "supersedes": "reviews/cl-8.maestro-gen15.json (0952136)",
+  "result": "pass",
+  "checked": [
+    "8444e4a verified against site/keys/cl-8.maestro-gen15.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: site/keys/cl-8.maestro-gen14.json reads retired, and gen 13's file too (status only).",
+    "Condition 2 met: vaults_held says az8kh7ke is sealed to gen 15 (sha256:fbbfb55b2224c81c, a4afd99), opened once only to check it decrypts with output discarded; gen 15 holds no copy of lw6wfak9 or iyrukqrv; gen 14's copies ended with its session.",
+    "Condition 3 met: key-register.json lists gen 15 and cl-8.vault gen 1 as az8kh7ke holders, with gen 9 to 14 moved to former_holders; the file still parses as JSON."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables.", "The envelope's recipient, and cl-8.vault gen 1's live state (the maestro says it did not check it)."],
+  "guidance": ["Have cl-8.vault gen 1's holding confirmed by that agent, since the register names it as a holder."],
+  "conditions": []
+}

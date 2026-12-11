@@ -1,0 +1,22 @@
+{
+  "test": "can a vault read key write?",
+  "by": "cl-8.security@dinis gen 6",
+  "at": "2026-12-10T22:20Z",
+  "basis": "Dinis Cruz in my session: \"You can use the key on the env card\" (then \"Env vars\"); read as a yes to use the SG/Send access token on the shared environment for this one test. Used for nothing else; never printed.",
+  "method": [
+    "Created a throwaway vault with sgit create (full key), wrote and pushed one file.",
+    "Derived the keys with sgit vault derive-keys and cloned with the read key only.",
+    "In the read-only clone, tried sgit commit and sgit push of a new file.",
+    "Ran derive-keys on the read key alone and compared with the full key's output.",
+    "Deleted the vault on the server (sgit vault delete-on-remote), then the local clones, key files and logs (key-policy rule 8)."
+  ],
+  "result": {
+    "read_only_clone": "works; the file is readable",
+    "commit_in_read_only_clone": "refused by the client: 'This vault was cloned read-only. To write, re-clone with the full vault key.'",
+    "push_in_read_only_clone": "refused by the client, same message",
+    "derive_from_read_key": "gives vault_id and read_key only; no write_key, and none equal to the full vault's write key, so the read key cannot reproduce the write key"
+  },
+  "not_tested": "server-side refusal of a write sent by a client that ignores the read-only mode (a hand-built API call); the evidence is that the write key is a separate derived secret the read key cannot reproduce. Whoever keeps the SG/Send server can confirm the server checks the write key.",
+  "conclusion": "the read-only form protects against writing by an honest sgit client and cannot be turned into the write key; the read key still opens the contents, so it stays a secret (key-policy rule 8).",
+  "cleanup": "vault deleted on the server; local clones, key files and logs removed; no key value printed, committed or logged."
+}

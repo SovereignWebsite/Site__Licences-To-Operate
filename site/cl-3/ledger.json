@@ -142,7 +142,18 @@
       "state": "issued",
       "account": "cl-3",
       "scope": null,
-      "valid_until": null
+      "valid_until": null,
+      "amendments": [
+        {
+          "at": "2026-12-11T11:20Z",
+          "condition_was": "Recycle before 375k",
+          "read_as": "not before 600k (no new generation before 600k; the compact hook reloads state)",
+          "basis": "Dinis Cruz, 11 Dec 2026 10:44:10 UTC, in cl-8.aws.conductor gen 8's session (Site__Agent__Maestro CLAUDE.md e2afb83, 'Supersedes the 380k default'); Site__Agent__JML standard 0.33 (510d458) reads earlier marks under the new one",
+          "asked_by": "cl-3.maestro@dinis gen 13 (issuer until the switch-over), 11 Dec ~11:15 UTC",
+          "kind": "note of Dinis's later rule, not a new grant; no new round",
+          "recorded_by": "cl-3.licence-to-operate@dinis gen 2"
+        }
+      ]
     },
     {
       "agent": "cl-3.services.video@dinis",
@@ -154,7 +165,18 @@
       "state": "issued",
       "account": "cl-3",
       "scope": null,
-      "valid_until": null
+      "valid_until": null,
+      "amendments": [
+        {
+          "at": "2026-12-11T11:25Z",
+          "condition_was": "Recycle by 300k (agent rule); no making work in its conductor's session.",
+          "read_as": "not before 600k (no new generation before 600k; the compact hook reloads state)",
+          "basis": "Dinis Cruz, 11 Dec 2026 10:44:10 UTC, in cl-8.aws.conductor gen 8's session (Site__Agent__Maestro CLAUDE.md e2afb83, 'Supersedes the 380k default'); Site__Agent__JML standard 0.33 (510d458) reads earlier marks under the new one",
+          "asked_by": "cl-3.maestro@dinis gen 13 (issuer until the switch-over), 11 Dec ~11:15 UTC",
+          "kind": "note of Dinis's later rule, not a new grant; no new round",
+          "recorded_by": "cl-3.licence-to-operate@dinis gen 2"
+        }
+      ]
     },
     {
       "agent": "cl-3.suno@dinis",
@@ -194,7 +216,18 @@
       "state": "issued",
       "account": "cl-3",
       "scope": null,
-      "valid_until": null
+      "valid_until": null,
+      "amendments": [
+        {
+          "at": "2026-12-11T11:20Z",
+          "condition_was": "♻️ at 250k, recycled by 300k",
+          "read_as": "not before 600k (no new generation before 600k; the compact hook reloads state)",
+          "basis": "Dinis Cruz, 11 Dec 2026 10:44:10 UTC, in cl-8.aws.conductor gen 8's session (Site__Agent__Maestro CLAUDE.md e2afb83, 'Supersedes the 380k default'); Site__Agent__JML standard 0.33 (510d458) reads earlier marks under the new one",
+          "asked_by": "cl-3.maestro@dinis gen 13 (issuer until the switch-over), 11 Dec ~11:15 UTC",
+          "kind": "note of Dinis's later rule, not a new grant; no new round",
+          "recorded_by": "cl-3.licence-to-operate@dinis gen 2"
+        }
+      ]
     },
     {
       "agent": "cl-3.conductor@dinis",
@@ -210,7 +243,18 @@
       "state": "issued",
       "account": "cl-3",
       "scope": null,
-      "valid_until": null
+      "valid_until": null,
+      "amendments": [
+        {
+          "at": "2026-12-11T11:25Z",
+          "condition_was": "A2 (accountant): set the ♻️ mark below 375k (gen 6 ended at about 363k).",
+          "read_as": "not before 600k (no new generation before 600k; the compact hook reloads state)",
+          "basis": "Dinis Cruz, 11 Dec 2026 10:44:10 UTC, in cl-8.aws.conductor gen 8's session (Site__Agent__Maestro CLAUDE.md e2afb83, 'Supersedes the 380k default'); Site__Agent__JML standard 0.33 (510d458) reads earlier marks under the new one",
+          "asked_by": "cl-3.maestro@dinis gen 13 (issuer until the switch-over), 11 Dec ~11:15 UTC",
+          "kind": "note of Dinis's later rule, not a new grant; no new round",
+          "recorded_by": "cl-3.licence-to-operate@dinis gen 2"
+        }
+      ]
     },
     {
       "agent": "cl-3.services.conductor@dinis",
@@ -226,7 +270,18 @@
       "state": "issued",
       "account": "cl-3",
       "scope": null,
-      "valid_until": null
+      "valid_until": null,
+      "amendments": [
+        {
+          "at": "2026-12-11T11:20Z",
+          "condition_was": "A2: ♻️ below 375k",
+          "read_as": "not before 600k (no new generation before 600k; the compact hook reloads state)",
+          "basis": "Dinis Cruz, 11 Dec 2026 10:44:10 UTC, in cl-8.aws.conductor gen 8's session (Site__Agent__Maestro CLAUDE.md e2afb83, 'Supersedes the 380k default'); Site__Agent__JML standard 0.33 (510d458) reads earlier marks under the new one",
+          "asked_by": "cl-3.maestro@dinis gen 13 (issuer until the switch-over), 11 Dec ~11:15 UTC",
+          "kind": "note of Dinis's later rule, not a new grant; no new round",
+          "recorded_by": "cl-3.licence-to-operate@dinis gen 2"
+        }
+      ]
     }
   ],
   "licence_trailer": {
@@ -237,7 +292,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "5b35657",
+    "commit": "588d5da",
     "path": "site/factory/dinis-cruz/cl-3/licence-to-operate/ledger.json"
   }
 }

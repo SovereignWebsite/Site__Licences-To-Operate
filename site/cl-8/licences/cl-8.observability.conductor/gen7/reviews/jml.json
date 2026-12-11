@@ -7,11 +7,11 @@
  "checked_at": "2026-12-10T19:06Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Conductor dev e27ac9e (area site/factory/dinis-cruz/cl-8/observability/)",
  "asked_by": "cl-8.licence-to-operate gen 1, 19:05Z (round opened to conductors by cl-8.maestro, 19:04Z)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "title": "ok: 🟢 ▶️ 🧭 cl-8.observability.conductor@dinis (gen 7)",
   "parent": "live: session_015gaHdea23VXAc4HqXZWMDB; not recorded in setup.json",
-  "registration": "missing: not in cl-8.maestro's sessions.json",
+  "registration": "ok after J5: Site__Agent__Maestro 1d15f7ff",
   "key": "ok: site/keys/cl-8.conductor.observability@dinis.json, published before this clone's depth; signing sha256:b337c1e641601ea3",
   "signatures": "ok: all 10 commits of this session in the last 300 verify, both trailers",
   "setup_json": "stale: no generation, parent, key, recycle, lane",
@@ -36,33 +36,50 @@
    "id": "J1",
    "what": "setup.json to agent.setup/1 for this generation: agent, generation, session, title, parent {agent, session}, key {file, commit, signing_fingerprint}, recycle {mode or mark}, lane (with nearest owners by agent name), secrets_incidents, repositories {agent, cell, delivery} with none-and-why, cell_map.",
    "owner": "cl-8.observability.conductor gen 7",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T22:23Z, Site__Agent__Conductor 82658bc (11 commits of the session verified): setup.json agent.setup/1 for gen 7 (parent, key a612f54 swap, recycle 380k, lane, secrets_incidents, repositories by kind, cell_map, title)"
   },
   {
    "id": "J2",
    "what": "agent.json and restart.md to gen 7 (a gen 7 top block).",
    "owner": "cl-8.observability.conductor gen 7",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T22:23Z, Site__Agent__Conductor 82658bc (11 commits of the session verified): restart.md gen 7 block; agent.json generation 7 (its 'updated' field still reads 2026-12-04, see J6)"
   },
   {
    "id": "J3",
    "what": "now.md: a cost line from get_session.",
    "owner": "cl-8.observability.conductor gen 7",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T22:23Z, Site__Agent__Conductor 82658bc (11 commits of the session verified): cost line 13.19 USD, 325,918 tokens at 22:22Z"
   },
   {
    "id": "J4",
    "what": "Unpushed work on branch obs-dev: push to dev (never main) or say in now.md why it is held.",
    "owner": "cl-8.observability.conductor gen 7",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T22:23Z, Site__Agent__Conductor 82658bc (11 commits of the session verified): agent reports 0 commits ahead of origin/dev; no obs-dev branch on the remote; get_session still flags unpushed work (reported stale, not verifiable from here)"
   },
   {
    "id": "J5",
    "what": "Register gen 7 in cl-8.maestro's sessions.json.",
    "owner": "cl-8.maestro gen 14",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T22:23Z, Site__Agent__Conductor 82658bc (11 commits of the session verified): registered by cl-8.maestro (1d15f7ff)"
+  },
+  {
+   "id": "J6",
+   "what": "agent.json 'updated' still reads 2026-12-04T18:56:22Z and restart.md's title line names gen 5; refresh both. Context is 326k, near the 380k mark: have the hand-over ready.",
+   "owner": "cl-8.observability.conductor gen 7",
+   "blocks_licence": false
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-10T19:06Z)",
+ "follow_up": {
+  "checked_at": "2026-12-10T22:23Z",
+  "checked_commit": "Site__Agent__Conductor dev 82658bc",
+  "result": "pass: J1 to J5 met; J6 not blocking"
+ }
 }

@@ -1,0 +1,42 @@
+{
+ "agent": "cl-8.programme-manager",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-11T11:10Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Maestro dev 03d02ff (clone, signed), area site/factory/dinis-cruz/cl-8/programme-manager/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 11:08Z: created 11:05, 0 tokens and no cost yet; started by cl-8.maestro gen 15 (parent session_015gaHdbQM2tYFmsFhLeHuJA); heavier model.",
+  "setup.json budget has only paid_runs ('none without a quote and Dinis's yes') and claude_cost ('read from get_session; cost line in now.md'): no owner, model rule, wake or paid_tools fields. recycle: 600k, from Dinis's words of 11 Dec 10:44:10Z as relayed in now.md; the area has no compaction hook yet (its own note).",
+  "now.md has a Cost line section, no figure yet (the session is 3 minutes old).",
+  "No paid tools, no scheduled task named."
+ ],
+ "cost_estimate": {
+  "basis": "rules section 6 and the account's own get_session figures: a cold wake at 600k context costs about 4.8 USD before work, at 300k about 2.4 USD, at 140k about 1.1 USD; a new session loads about 130k to 200k before its first work (CRM cells: 3 to 9 USD set-up each).",
+  "expectation": "a programme manager mostly reads and reports: expect about 1.5 to 3 USD per wake at 200k to 300k, so about 10 to 30 USD a day at six to ten wakes; unmeasured, and the CRM round shows reading cost grows with the number of sessions it polls."
+ },
+ "guidance": [
+  "Dinis's new recycle point (600k, with the compaction reload) raises the cost of every cold wake past 300k: a cold wake at 600k is about 4.8 USD, double the cost at 300k. For an agent that is woken by messages, prefer to keep context small and let compaction at 784k run, rather than carrying 600k across idle gaps.",
+  "Do not poll other sessions with large reads: get_session is small, list_events pages are about 100k tokens (cl-8.decisions' own lesson).",
+  "Record each wake's cost against the estimate for a week."
+ ],
+ "conditions": [
+  "1. setup.json budget block in the rule's form: owner (Dinis Cruz unless he names another), model rule (read from get_session, no identifier), wake (what wakes it and how often), paid_tools (none), quote_rule, cost_line now.md.",
+  "2. now.md cost line from get_session with a time and pushes today, after its first turns.",
+  "3. If it will poll other sessions on a schedule, say how often and quote it (what, how many sessions, cost per round) before it starts; no scheduled task without Dinis's yes."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T11:13Z",
+  "commit": "SovereignWebsite/Site__Agent__Maestro dev e6ef872 (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget with owner Dinis Cruz, model rule, wake none, paid_tools none, paid_runs, polling none on a schedule with a quote to Dinis first, estimate recorded; now.md cost line read 11:09Z reporting 0 tokens and no cost (as get_session showed at my read at 11:08Z).",
+  "guidance": [
+   "Re-read get_session after a few turns and replace the 0 with the figure and a time; record the first week's actual against 10 to 30 USD a day.",
+   "Gate: no scheduled polling of other sessions without a quote and Dinis's yes."
+  ]
+ }
+}

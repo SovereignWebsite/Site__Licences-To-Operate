@@ -1,0 +1,62 @@
+{
+  "agent": "cl-8.conductor.account@dinis (cl-8.account.conductor, gen 9)",
+  "account": "cl-8",
+  "generation": 9,
+  "session": "https://claude.ai/code/session_015gaHde9X95DJqRgoFdaXsk",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T19:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec (generations updated 19:13 UTC); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "about 25k, by a helper agent, no paid tools"
+  },
+  "evidence": [
+    "Site__Agent__Conductor dev 1896352 (HEAD at review), site/factory/dinis-cruz/cl-8/account/: setup.json, role.md, now.md, restart.md, agent.json",
+    "6 of 18 own gen 9 commits (737a1780, db7637f3, 49a7c2e0, 582fad85, 59b37a29, 31b7f174) verified against site/keys/cl-8.conductor.account@dinis.json: exit 0, Good signature for cl-8.conductor.account@dinis; trailers Agent: cl-8.conductor.account@dinis (shared by all generations) and Claude-Session: session_015gaHde9X95DJqRgoFdaXsk",
+    "Key commit 0729e72b ('key swap to gen 9') is signed by gen 8's key (site/keys/retired/cl-8.conductor.account-gen8.json): exit 0; it does not verify against gen 9's own key. As the guidance asks.",
+    "0 em dashes in the area and in this generation's commit messages; no Claude model named in the area",
+    "role.md quotes Dinis with session and time for the lane (15:28:28 UTC 3 Dec, cl-8.decisions's session), the 380k recycle and the parent rule; setup.json is the gen 3 set-up of 4 Dec 04:36 UTC (session of gen 4 or earlier) and has no lane, basis, budget or secrets_incidents",
+    "role.md Never covers sessions (only own agents' successors; only cl-8.maestro starts conductors), commits outside area, keys, connectors without Dinis's word, private persons, facts; no outreach, paid run, repository or publishing entry",
+    "18 gen 9 commits from 5 Dec 11:35 to 10 Dec 18:53 UTC; latest start: cl-8.soundcloud gen 2 'at Dinis's word' (2aca1564)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (role.md quotes)",
+    "lane": "pass (role.md Do and Never; setup.json stale, guidance)",
+    "wrong-session": "conditions (ACC1)",
+    "yes-gates": "conditions (ACC2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (ACC3)"
+  },
+  "conditions": [
+    {
+      "id": "ACC1",
+      "section": "2.2, 2.4",
+      "fix": "role.md has no Wrong session line. Add one: outside its lane is \"this is the wrong session for this\", names the owner by agent name (cl-8.maestro for anything across cells or accounts, and for licence questions), offers to pass Dinis's words verbatim, acts only on its own part, and sends licence questions to cl-8.maestro."
+    },
+    {
+      "id": "ACC2",
+      "section": "3.1, 3.2",
+      "fix": "role.md Never lacks, without Dinis's yes in this session: outreach to a real person or organisation, paid runs (with a quote first), new repositories (R14) and publishing beyond its own repositories. Add them."
+    },
+    {
+      "id": "ACC3",
+      "section": "4.3",
+      "fix": "setup.json has no secrets_incidents. Add it (an empty list if none) and refresh the stale setup.json (it still describes an earlier generation)."
+    }
+  ],
+  "guidance": [
+    "Guidance: setup.json describes gen 3 (4 Dec); agent.json and role.md are current for gen 9. Refresh setup.json (lane, basis, budget).",
+    "Guidance: gen 9 has run from 5 Dec; check its context against the 380k mark (get_session) and write the hand-over block in restart.md (the top block is still gen 8's).",
+    "Guidance: R14, R16, memory and no-main-model rules are not in Never.",
+    "Good practice: key swap committed by the outgoing generation and checked by the incoming one (agent.json key note)."
+  ],
+  "history": [
+    "2026-12-10 first review: ACC1, ACC2, ACC3"
+  ]
+}

@@ -5,26 +5,17 @@
   "reviewer": "cl-8.security@dinis",
   "reviewer_generation": 6,
   "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
-  "checked_at": "2026-12-10T19:08Z",
-  "checked_commit": "Site__Agent__Conductor dev 7a5d3e81 (area site/factory/dinis-cruz/cl-8/observability/)",
-  "result": "conditions",
+  "checked_at": "2026-12-10T22:23Z",
+  "checked_commit": "Site__Agent__Conductor dev 82658bc",
+  "supersedes": "reviews/cl-8.observability.conductor-gen7.json (950175f)",
+  "result": "pass",
   "checked": [
-    "Key site/keys/cl-8.conductor.observability@dinis.json (signing sha256:b337c1e641601ea3) added in 88e53fc2; its trailer name is the agent id before the @, and the signer check resolves it to this file.",
-    "All 20 commits carrying this session's Claude-Session trailer verified by hand against that key file alone: valid.",
-    "No token, cloud key, private key or vault key pattern in its area.",
-    "Superseded short-name key is marked, and the live file is under the full agent id as the signer check allows."
+    "82658bc verified against site/keys/cl-8.conductor.observability@dinis.json: valid; no key pattern in its added lines.",
+    "Condition 1 met: setup.json is gen 7's with generation, session, environment id, credentials (none held, none used), secrets_incidents [] and the repositories it reads.",
+    "Condition 2 met: it states it holds no key or token beyond its own signing key, reads public files only, and never quotes a point raised privately with Dinis (role.md and setup.json).",
+    "Condition 3 met: the live key file is named (cl-8.conductor.observability@dinis.json, swap signed by gen 6) and the short-name file is stated superseded."
   ],
-  "not_checked": [
-    "Transcripts.",
-    "Its environment's variables.",
-    "Vaults or keys it holds beyond what its files state."
-  ],
-  "guidance": [
-    "Read-only role: keep it so; no writes outside its area."
-  ],
-  "conditions": [
-    "1. setup.json has no generation, credentials_used, secrets_incidents, environment or repositories by kind. Add them for gen 7, with the environment id and credential names reachable and used (names only).",
-    "2. It sweeps other agents' public files and may read their records: state in setup.json that it holds no key or token, reads public files only, and never quotes a point raised privately with Dinis (the panel's reporter conditions).",
-    "3. State which key file is live (cl-8.conductor.observability@dinis.json) and that the short-name file is superseded."
-  ]
+  "not_checked": ["Transcripts.", "Its environment's variables."],
+  "guidance": ["It also reads other cl-8 sessions' metadata and events through the session tools: keep to what the reporter conditions allow, and treat anything it sees there as material, never as publishable."],
+  "conditions": []
 }

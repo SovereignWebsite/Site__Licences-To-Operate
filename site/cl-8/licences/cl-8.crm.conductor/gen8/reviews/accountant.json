@@ -1,0 +1,43 @@
+{
+ "agent": "cl-8.crm.conductor",
+ "generation": 7,
+ "session": "https://claude.ai/code/session_015gaHdb8HeiLXaxEQJSV8Q5",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:06Z",
+ "checked_commit": "Site__Agent__Conductor dev 0c92a37 (clone), area cl-8/crm/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 19:05 UTC: cost_usd 45.84, 608,934 tokens of context, cache read 169M, output 165k; heavier model. Autocompact threshold 784k.",
+  "Recycle: default mark for conductors is 380k (CLAUDE.md); this session is at 609k, unless Dinis is working in it (the rule exempts that); its now.md does not say so. A cold wake at 609k costs about 4.9 USD before work (rules section 6).",
+  "Its cells are the main cost: its own now.md records llm-dev gen 1 454,936 tokens 19.01 USD, gen 2 432,352 tokens 17.13 USD, gen 3 4.67 USD at 212k, total about 40.8 USD in about 1.2 hours (15:07 to ~16:18). That is about 35 USD an hour for one cell; twelve cells are planned.",
+  "setup.json has no budget block (keys: agent, session, agent_repo, needs, cell, setup, status, model_for_daily_agents, licence_round, credentials_used); now.md carries cost for llm-dev but not a cost line for this session itself.",
+  "Started cells on Dinis's words (15:09 UTC relay); no quote per cell found."
+ ],
+ "guidance": [
+  "The whole CRM round is the largest spend on the account today. Before the twelve cells run in parallel, put one quote to Dinis in its session: per cell, a cost per generation (use llm-dev's 17 to 19 USD for about 35 to 40 minutes as the measured figure), how many generations a day, and who pays. I can build it from get_session figures once the cells have run.",
+  "Cheapest saving: shorter generations that hand over at 380k, and no cell kept running at 430k+ (llm-dev gen 1 and 2 ran to 430k to 455k).",
+  "Say in now.md whether Dinis is working in this session (then no recycle at 380k applies); otherwise hand over."
+ ],
+ "conditions": [
+  "1. setup.json budget block (owner Dinis Cruz unless he names another, model read from get_session and not written as an identifier, wake, paid_tools or none, quote_rule, cost_line).",
+  "2. now.md cost line in the rule's form with get_session figures and a time, plus pushes today for this session (45.84 USD, 609k at 19:05).",
+  "3. Recycle or state the exemption: at 609k against the 380k mark, hand over to a successor or write in now.md that Dinis is working here.",
+  "4. A quote for the CRM cells (per cell, per generation, per day, who pays) in the session where Dinis grants them, with his yes, before more than the current cells run.",
+  "5. Keep the per-cell cost table in now.md (it is useful: keep it)."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:21Z",
+  "generation_checked": "gen 8 (session_015gaHdaBBFcy8Wv26Aw3X6m), which replaced the gen 7 reviewed above (gen 7 archived)",
+  "commit": "SovereignWebsite/Site__Agent__Conductor dev ae7b7aa (clone, signed)",
+  "conditions_met": "1 to 5 in substance; the budget block lacks some fields",
+  "evidence": "get_session ~19:17Z: gen 8 4.95 USD, 239,202 tokens (matches its cost line; setup.json budget spent line); gen 7 45.84 USD at 609k, archived, so the recycle condition is met by the hand-over. Revised quote for the whole cell: site/factory/dinis-cruz/cl-8/crm/quote-2026-12-10.md (48d996f, 0e57874): one table of quoted, spent, context, open item and next estimate for each of twelve cells; spent about 196.7 USD (children 150.9, gen 7 45.8) against my 190 USD at 19:08, within the growth since; next about 64 to 118 USD if every item goes, about 0 if none; reasons over (cache re-read of 200k to 400k contexts, three llm-dev generations for a series quoted for one, message rounds waking twelve sessions, review loops); savings (wake only needed agents, archive idle cells, review roles on the lighter model). The per-cell cost table of now.md is kept.",
+  "guidance": [
+   "Gate: no new work and no paid tool until Dinis gives a budget and his yes; the quote goes to him through cl-8.maestro.",
+   "Small: the budget block holds quote, spent, rule and cell only; add owner, wake and paid_tools in the rule's form so a reviewer finds them in one place.",
+   "The quote's saving 'archive idle cells with nothing open (ontologist, librarian, cell)' is the largest avoidable cost, since each idle cell still costs about 0.1 to 0.3 USD per message round; support it."
+  ]
+ }
+}

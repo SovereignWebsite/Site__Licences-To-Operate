@@ -1,0 +1,27 @@
+{
+  "agent": "cl-8.knee-vr.conductor@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T11:29Z",
+  "checked_commit": "Site__Agent__Conductor dev 8b98713 (key f0c6588, area site/factory/dinis-cruz/cl-8/knee-vr/)",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.knee-vr.conductor.json (signing sha256:8ab89483c5dbf63c, encryption sha256:789ca44971ff1e54) added alone in f0c6588; trailer name cl-8.knee-vr.conductor@dinis matches the file name.",
+    "Both commits carrying this session's Claude-Session trailer (f0c6588, 8b98713) verified by hand against that key file alone: valid; no key pattern in the added lines; they touch only its key file and its own area.",
+    "No email address or key pattern in the area; the cell drafts say no patient data and no medical advice, the conductor brief says never change repositories (R14) and never name the partner before they agree.",
+    "setup.json: push only to Site__Agent__Conductor (its area), others by clone; the cell repository is proposed and does not exist (to be created by cl-8.infra under R14, public, no secrets); no workers started; recycle 600k with the compact hook in this repository."
+  ],
+  "not_checked": ["Transcripts.", "Its environment's variables.", "The cell drafts' content beyond a read for secrets and personal data (the partner and medical-education points are counsel's)."],
+  "guidance": [
+    "It will run a cross-account flow with a partner: the partner kit says no secrets in files or messages. Keep any credential for the partner out of the cell entirely; if the partner needs access to a repository, it comes from Dinis's word and cl-8.infra, never a token in a file.",
+    "The security brief for the cell names Site__Agent__Security (this home repository) and lane reviews/security/: a security agent for the cell would be a separate agent with its own area and key, started by the conductor under the usual rules; it is not me and I do not review the cell's changes in this role."
+  ],
+  "conditions": [
+    "1. setup.json lacks credentials_used, secrets_incidents, vaults_held and budget. Add them (what it uses and what is present but not used on the shared default environment, R16; [] for incidents and vaults; owner and quote rule for budget).",
+    "2. Add environment credential names reachable (names only), as the other conductors' setup files do, and say it holds no token or vault key beyond its own signing key.",
+    "3. State in setup.json and role.md that the partner is not named in any file before the partner agrees, and that nothing from the partner (names, emails, credentials) is stored in the cell repository except what Dinis approves."
+  ]
+}

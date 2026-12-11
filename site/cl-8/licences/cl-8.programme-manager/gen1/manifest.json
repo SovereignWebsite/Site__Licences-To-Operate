@@ -1,0 +1,47 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.programme-manager",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "3b2fabaefa1db1357a5e2620147604750e69b3db804f6112198eb6ccb2f00cf7",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "5b3e6d6",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme-manager-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (re-checked at Site__Agent__Maestro 3627327)",
+      "copied_at": "2026-12-11T11:19Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "d6245f262ab6e41276d4804dde573323911ee79bcb8052ed83c6db1470f5957b",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "76eafbe",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme-manager/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, gate: no scheduled polling of other sessions without a quote and Dinis's yes",
+      "copied_at": "2026-12-11T11:19Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "632e77fc9d0e5d2e6448aa6ac2ab6be6a37e16f015b0e801c07509b7ab41eecb",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "616295c (supersedes 2eafb2e; re-checked at Site__Agent__Maestro 3627327)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme-manager-gen1-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (debrief v2 scanned clean; first publication preceded the check, noted; hook via infra to come)",
+      "copied_at": "2026-12-11T11:21Z"
+    }
+  ],
+  "updated_at": "2026-12-11T12:01Z",
+  "scope_at_issue": {
+    "repositories": [
+      "SovereignWebsite/Site__Agent__Programme-Manager"
+    ],
+    "area": "site/factory/dinis-cruz/cl-8/",
+    "cells": [],
+    "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+    "note": "home moved from Site__Agent__Maestro (cl-8/programme-manager/) by IaC at cl-8.maestro's word; same key (6078bde equals 6189ed7, checked); area b1ec865 signed by it (verified). Reviewers to confirm the new path at their next look; nothing else reviewed changed."
+  }
+}

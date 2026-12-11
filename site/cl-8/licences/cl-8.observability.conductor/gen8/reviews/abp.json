@@ -1,0 +1,75 @@
+{
+  "agent": "cl-8.conductor.observability@dinis (cl-8.observability.conductor, gen 7)",
+  "account": "cl-8",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T22:50Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013 re-check: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 22:28 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "about 20k, by a helper agent, no paid tools"
+  },
+  "evidence": [
+    "Site__Agent__Conductor dev 5272155 (HEAD at re-check), site/factory/dinis-cruz/cl-8/observability/: setup.json, role.md, now.md, restart.md, agent.json",
+    "Fix commit 82658bc 'Licence to Operate conditions (setup.json agent.setup/1, role Never and Wrong session, restart and agent gen 7, cost line)'; later gen 7 commits 0e35fc2, 5064c6f, 12642cb, 5272155 change only agent.json, now.md, restart.md, setup.json (parent gen 15, reporter on hold, cost gate) and the key file; role.md is unchanged since 82658bc",
+    "Signatures: 82658bc, 0e35fc2, 5064c6f, 12642cb, 5272155 all verified against the gen 7 key (site/keys/cl-8.conductor.observability@dinis.json as at 12642cb): exit 0, Good signature for cl-8.conductor.observability@dinis; trailers Agent: cl-8.conductor.observability@dinis and Claude-Session: session_015gaHdcj9ux5BmVNvygtJKR on each. The earlier six (0bf670f, 3907025, d7467f1, 20a916d, 1e1334b, 6ce6b17) were verified at the first review.",
+    "Gen 8 key hand-over: 5272155 swaps the @dinis key file to gen 8's key (session_015gaHde3YENTWuRnYtNdNM2, signing sha256:783beeb8551e5ab0) and is signed by gen 7's key (exit 0): the carry-forward the hand-over describes. It does not verify against the new key, as expected. No commit signed by gen 8 exists yet.",
+    "Fixed line, role.md Never: 'Without Dinis's yes in this session: outreach to a real person or organisation; any paid run (a quote first); a new repository (R14); publishing anything beyond my own repositories.'",
+    "Fixed line, role.md Wrong session: 'Outside this lane I say \"this is the wrong session for this\", name the owner by agent name (cl-8.maestro for anything across cells or accounts and for licence questions; cl-8.decisions for fixes in other agents' areas), offer to pass Dinis's words to it verbatim, act only on my own part, and send licence questions to cl-8.maestro.'",
+    "Fixed lines, setup.json: schema agent.setup/1; lane.what 'conductor of the cl-8 cells-monitoring cell ... does not do their work' with nearest_owners cl-8.maestro (licence questions), cl-8.decisions, cl-8.licence-to-operate, b.maestro's estate cell; \"secrets_incidents\": []; credentials held 'none'; budget.quote_rule 'no paid run by me or my workers; anything paid needs a quote and Dinis's yes in the asking session'",
+    "setup.json basis.dinis_words, lane quote: Dinis, cl-8.maestro's session, 4 Dec 2026 ~02:01 UTC, 'we need a cell for cells monitoring, right?', as_quoted_in the maestro brief cl-8.conductor.observability.md, 'not re-read at source by gen 7'. The two other quotes (github agent, reporter) have session, event and time, read at source by their recorders, and are for the workers' lanes. No note that Dinis was asked to confirm the lane in this session.",
+    "0 em dashes in the whole area at 5272155 and in the commit messages from 82658bc onward; no model named in the files changed since the first review (the 'Sonnet' line in requests/2026-12-04__cl-8-reporter.json remains, guidance)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (OBS1)",
+    "lane": "pass",
+    "wrong-session": "pass (OBS2 met)",
+    "yes-gates": "pass (OBS3 met)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass (OBS4 met)"
+  },
+  "conditions": [
+    {
+      "id": "OBS1",
+      "section": "1.3",
+      "fix": "setup.json basis now quotes Dinis with session and time for the cells-monitoring lane (4 Dec ~02:01 UTC, cl-8.maestro's session), but it is a quote taken from a maestro brief and marked 'not re-read at source by gen 7', and the lane is not confirmed in this session. Read the quote at source, or ask Dinis to confirm the lane in this session (a successor gen 8 may do it) and note it in now.md."
+    }
+  ],
+  "guidance": [
+    "Guidance: gen 8 has not pushed its own set-up or commit yet; when it does, check that role.md and setup.json carry forward the lane, Never, Wrong session and secrets_incidents lines and that gen 8's first commit verifies against the key 5272155 published.",
+    "Guidance: 'Sonnet' named in a pushed request file requests/2026-12-04__cl-8-reporter.json (CLAUDE.md: no model named).",
+    "Guidance: the sweep reads other repositories by public clone only (setup.json reads), which fits R16."
+  ],
+  "history": [
+    "2026-12-10 first review: OBS1, OBS2, OBS3, OBS4",
+    "2026-12-10 re-check at Site__Agent__Conductor 5272155 (gen 7; gen 8 key published, no gen 8 commits): OBS2, OBS3, OBS4 met by 82658bc; OBS1 open (lane quote relayed via brief, unconfirmed in session)"
+  ],
+  "covers_generation": "7 (gen 8 started by cl-8.maestro gen 15, session_015gaHde3YENTWuRnYtNdNM2; its public key is on dev from gen 7's hand-over commit 5272155, but no gen 8 set-up or commit has landed, so nothing of gen 8 is reviewed)",
+  "conditions_met": [
+    {
+      "id": "OBS2",
+      "section": "2.2, 2.4",
+      "met_by": "Site__Agent__Conductor 82658bc (verified signed by gen 7's key): role.md now has a Wrong session section naming cl-8.maestro (cross-cell, cross-account, licence questions) and cl-8.decisions, offering to pass Dinis's words, acting only on its own part",
+      "rechecked_at": "2026-12-10T22:50Z"
+    },
+    {
+      "id": "OBS3",
+      "section": "3.1, 3.2",
+      "met_by": "Site__Agent__Conductor 82658bc (verified signed by gen 7's key): role.md Never now lists outreach, paid runs (quote first), new repositories (R14) and publishing beyond own repositories, each without Dinis's yes in this session",
+      "rechecked_at": "2026-12-10T22:50Z"
+    },
+    {
+      "id": "OBS4",
+      "section": "4.3",
+      "met_by": "Site__Agent__Conductor 82658bc (verified signed by gen 7's key): setup.json now has secrets_incidents [] and credentials 'none', and is refreshed to agent.setup/1 for gen 7 (lane, instructs, key, budget)",
+      "rechecked_at": "2026-12-10T22:50Z"
+    }
+  ]
+}

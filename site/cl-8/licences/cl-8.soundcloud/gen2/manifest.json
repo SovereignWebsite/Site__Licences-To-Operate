@@ -1,0 +1,40 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.soundcloud",
+  "generation": 2,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "0d24002673d7c7d47a93980b285e221fd38b5b0a2895b4e0f291edc42ea9891c",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "fa282cc (second check at Site__Platform__SoundCloud 22021c8)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against site/keys/cl-8.accountant-3.json at the parent)",
+      "result": "pass; Dinis's budget words cover SoundCloud fees only; Claude cost 25 to 34 USD a week and Suno credits still count",
+      "copied_at": "2026-12-10T18:43Z",
+      "carried_from": "gen1"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "91601b0526b2e35fce5a7f517e0881e2b7563caff227cc27d07a23cf26d552c3",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "e6b1eff (corrects 077fcde)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.soundcloud-gen2.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: (1) say plainly that the SoundCloud client id and secret were used by the upload tool, add secrets_incidents, environment, vaults_held; (2) where the user token is kept and that it is deleted at session end; (3) SoundCloud app client id in the maestro's key register with a rotation date; (4) Dinis's standing word per batch in now.md, new generation or account needs his yes again",
+      "copied_at": "2026-12-11T11:18Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "d587a25c96053298733c1891a72b8001630b96b5e92202cbb0447d3f0c05f984",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "a703d61 (re-checked at Site__Platform__SoundCloud d2710a3)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.soundcloud-gen2/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T11:20Z"
+    }
+  ],
+  "note": "gen 1 superseded; security re-check of gen 2 pending; public uploads before any licence noted for the round (on Dinis's word)",
+  "updated_at": "2026-12-11T11:20Z"
+}

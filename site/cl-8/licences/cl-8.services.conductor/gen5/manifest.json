@@ -32,7 +32,17 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "pass",
       "copied_at": "2026-12-10T19:42Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "b4761554386074767ca6844c5619fdc0c313e86209faf62cfb915f58ce64ef41",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "bb6187c (re-check; supersedes bff070f)",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/cl-8/cl-8.services.conductor.json",
+      "source_signed_by": "cl-3.abp gen 7 (verified with ssh-keygen against site/keys/cl-3.abp.json at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T11:10Z"
     }
   ],
-  "updated_at": "2026-12-10T19:42Z"
+  "updated_at": "2026-12-11T11:10Z"
 }

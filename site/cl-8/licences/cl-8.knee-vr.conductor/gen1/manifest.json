@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.knee-vr.conductor",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "dd9cd96223fce557f425986dbadc0f2f2792709bb3772b36e04ca33e07381954",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "ef5c817 (checked at Site__Agent__Conductor 8b98713)",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.knee-vr.conductor-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: credentials_used, secrets_incidents, vaults_held, budget; environment and credentials reachable; partner not named before agreement, no partner data stored except as Dinis approves",
+      "copied_at": "2026-12-11T11:32Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "08b3cf0bf798e49176db191ce99c7bc399931b9e05eccef8cf20ced58817edb4",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "146daf1 (re-checked at Site__Agent__Conductor 3f9f6c7)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.knee-vr.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass with gates: no worker before Dinis names where each role runs and who pays; a quote per worker and his yes, one at a time",
+      "copied_at": "2026-12-11T11:34Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "0a4d0708e1f676c83dce511d462b611db4f7684ad768a4d5ef07d9d9f2bc8c0d",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "998f585 (scope review)",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.knee-vr.conductor-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass; scope adds SovereignWebsite/AgileCell__Education__Knee-VR and cell AgileCell__Education__Knee-VR (key published there 1ca78ab, same signing key)",
+      "copied_at": "2026-12-11T12:03Z"
+    }
+  ],
+  "updated_at": "2026-12-11T12:03Z"
+}

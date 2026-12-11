@@ -1,0 +1,70 @@
+{
+ "agent": "cl-8.soundcloud@dinis",
+ "generation": 2,
+ "session": "https://claude.ai/code/session_015gaHdanayo9m1r9R4NCJmW",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-11T11:10Z",
+ "checked_commit": "SovereignWebsite/Site__Platform__SoundCloud dev (area cl-8/soundcloud/)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 11:10Z",
+ "result": "pass",
+ "checked": {
+  "key": "ok: in-place swap of site/keys/cl-8.soundcloud.json at 134182e, signed by gen 1 with gen 1's trailers; gen 1's key kept as cl-8.soundcloud-1.json; the file now names gen 2's session, signing sha256:f20a61e1ff6e4acc",
+  "signatures": "ok: all 15 commits of gen 2's session verify against the new key, both trailers",
+  "parent": "ok: cl-8.account.conductor gen 9 (setup.json and get_session)",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "setup_json": "good: generation 2, session, parent, key, recycle 600k, lane, repositories by kind; no secrets_incidents; cell_map is an empty list",
+  "title": "🟣 ▶️ ☁️ cl-8.soundcloud@dinis (gen 2): 🟣 is for onboarding only, and gen 2 has worked since 10 Dec 18:35Z",
+  "cost_line": "stale: now.md's cost line is gen 1's (2.11 USD at 18:24Z 10 Dec); gen 2's session shows about 14.52 USD and 299k tokens",
+  "restart_md": "general steps; no gen 2 top block",
+  "compaction": "ok: root hook"
+ },
+ "notes": [
+  "The issuer reports eight public uploads to SoundCloud on Dinis's word in gen 2's own session (Site__Platform__SoundCloud 38e8226, c36d550) before any cl-8 licence was issued. Dinis's word in the agent's session is the authority; this is recorded for the licence round and cl-8.maestro, not as a JML condition."
+ ],
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Platform__SoundCloud (area cl-8/soundcloud/ and its data files)"
+  ],
+  "cells": [],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "now.md: a gen 2 cost line from get_session (tokens, cost_usd, time).",
+   "owner": "cl-8.soundcloud gen 2",
+   "blocks_licence": true,
+   "done": "2026-12-11T11:11Z, Site__Platform__SoundCloud d2710a3 (16 commits of the session verified): gen 2 cost line 14.52 USD, 298,909 tokens at 11:11Z, Suno credits named"
+  },
+  {
+   "id": "J2",
+   "what": "restart.md: a gen 2 top block (session, key 134182e, parent, 600k rule, what to reload, open items, uploads so far).",
+   "owner": "cl-8.soundcloud gen 2",
+   "blocks_licence": true,
+   "done": "2026-12-11T11:11Z, Site__Platform__SoundCloud d2710a3 (16 commits of the session verified): restart.md 'Gen 2 (current)' block"
+  },
+  {
+   "id": "J3",
+   "what": "setup.json: secrets_incidents ([] if none), and cell_map as 'none' with the reason rather than an empty list.",
+   "owner": "cl-8.soundcloud gen 2",
+   "blocks_licence": false,
+   "done": "2026-12-11T11:11Z, Site__Platform__SoundCloud d2710a3 (16 commits of the session verified): secrets_incidents [] and cell_map 'none' with the reason"
+  },
+  {
+   "id": "J4",
+   "what": "Title: 🟣 is for onboarding only; move to 🟢 (or 🟡 🙋 while waiting on Dinis).",
+   "owner": "cl-8.soundcloud gen 2",
+   "blocks_licence": false,
+   "done": "2026-12-11T11:11Z, Site__Platform__SoundCloud d2710a3 (16 commits of the session verified): title 🟢 🙋 (reported; get_session not re-read)"
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-11T11:10Z)",
+ "follow_up": {
+  "checked_at": "2026-12-11T11:11Z",
+  "checked_commit": "Site__Platform__SoundCloud dev d2710a3",
+  "result": "pass"
+ }
+}

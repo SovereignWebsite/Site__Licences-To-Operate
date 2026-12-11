@@ -1,0 +1,48 @@
+{
+ "agent": "cl-8.observability.conductor@dinis (key and area name cl-8.conductor.observability@dinis)",
+ "generation": 8,
+ "session": "https://claude.ai/code/session_015gaHde3YENTWuRnYtNdNM2",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-10T22:30Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Conductor dev (after 9ce552b; area cl-8/observability/)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 22:29Z (short re-check on the gen 7 pass)",
+ "result": "pass",
+ "checked": {
+  "key": "ok: in-place swap of site/keys/cl-8.conductor.observability@dinis.json at 5272155, signed by gen 7's key with gen 7's trailers (one file changed); the file now names gen 8's session, signing sha256:783beeb8551e5ab0",
+  "signatures": "ok: gen 8's commit(s) so far verify against the new key, both trailers",
+  "parent": "ok: cl-8.maestro gen 15 (setup.json and get_session)",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "setup_json": "ok: generation 8, session, parent, key; carried over from gen 7's pass",
+  "restart_md": "ok: gen 8 block",
+  "title_live": "🟢 ⏳ 🧭 cl-8.observability.conductor@dinis (gen 8)"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Conductor (area cl-8/observability/ only)"
+  ],
+  "cells": [],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "now.md: a gen 8 cost line from get_session (the latest is gen 7's hand-over line).",
+   "owner": "cl-8.observability.conductor gen 8",
+   "blocks_licence": false
+  },
+  {
+   "id": "J2",
+   "what": "setup.json title still 🟣 (live is 🟢); agent.json updated reads 22:31:00Z, ahead of this check (22:29Z): take times from date -u.",
+   "owner": "cl-8.observability.conductor gen 8",
+   "blocks_licence": false
+  },
+  {
+   "id": "J3",
+   "what": "get_session flags unpushed work: push to dev or say why in now.md.",
+   "owner": "cl-8.observability.conductor gen 8",
+   "blocks_licence": false
+  }
+ ],
+ "never_checked": "no private key or token was read or printed"
+}

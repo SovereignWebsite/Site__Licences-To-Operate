@@ -5,13 +5,13 @@
   "files": [
     {
       "path": "reviews/accountant.json",
-      "sha256": "4cbc672cf0f68f9ffed5dba3fdc2a0f9b02a70eea9f451a4eee7107330a20b78",
+      "sha256": "a7fd15ae00169fa675d29a8f735ae465754f9bf007b9a38c475ebf7ce7682c95",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "d20cf8b (supersedes conditions at dfa4e90; met at Site__Platform__ElevenLabs f5beb5d)",
+      "source_commit": "604e64b (credit grant checked at Site__Platform__ElevenLabs b70f9d2)",
       "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.elevenlabs/accountant.json",
       "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against site/keys/cl-8.accountant-3.json at the parent)",
-      "result": "pass, with gates to carry in the licence: no generation or upload until Dinis names credit owner, plan, limit and SoundCloud account in its session; first album needs a quote and his yes",
-      "copied_at": "2026-12-10T18:36Z"
+      "result": "pass; credit-owner and limit gates met (Dinis 22:19Z in its session: 5,000 credits per album, 15,000 total until the 14 Dec 16:21Z reset); per-album quote still required",
+      "copied_at": "2026-12-10T22:23Z"
     },
     {
       "path": "reviews/security.json",
@@ -34,5 +34,5 @@
       "copied_at": "2026-12-10T18:33Z"
     }
   ],
-  "updated_at": "2026-12-10T18:36Z"
+  "updated_at": "2026-12-10T22:23Z"
 }

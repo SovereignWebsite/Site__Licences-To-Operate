@@ -1,0 +1,115 @@
+{
+ "agent": "cl-1.gcp@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
+ "reviewer": "cl-1.jml@dinis (gen 2), session https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 24833ff, signing sha256:f7d2c5510ac9ba49)",
+ "checked_at": "2026-12-11T13:06Z",
+ "kind": "joiner (gen 1), cloud (Google Cloud) agent",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.31 (sections 2 to 7); site/factory/dinis-cruz/cl-1/checks-account-a.md (decisions-first, public-repo 8.1, recycle, times); Site__Agent__Maestro CLAUDE.md dev line 12 (recycle at 600k, Dinis 11 Dec 10:44:10 UTC, e2afb83 as cl-1.maestro's log shows it), which supersedes the 380k default; standing condition 8.1",
+ "previous_review": "none (joiner)",
+ "repository_checked": "SovereignWebsite/Site__Agent__GCP dev at 942e7b4 (full clone without credentials; the agent's commits 1f30073, 36ab762, 942e7b4); SovereignWebsite/Site__Agent__Maestro__Claude__1 dev (registration f287502, 13:01:48Z); Site__Agent__Maestro dev CLAUDE.md; IaC team/keys.json dev (raw, 200, 112 entries); get_session and list_events (user) on the agent's session and on cl-1.maestro gen 2's; get_environment on the session's environment (names only)",
+ "result": "conditions",
+ "checked": {
+  "name": "ok: cl-1.gcp@dinis consistent across title, key file, Agent: trailers of all three commits, agent.json, setup.json, role.md, now.md, index entry and cl-1.maestro's registration. Fits 2.1; no 'twin' in the name (twin_of is a field, fine)",
+  "basis": "ok at source, mis-timed in the records: cl-1.maestro gen 2's session, event 619db303-59e7-4c60-8e6e-df58c9210013, 2026-12-11T13:01:15Z, client ios, plain message content with no text_not_typed flag (typed or dictated is not shown; not a paste of another agent's text): 'Do we have a GCP agent here? Or if not, can you start one?'. The words in setup.json, agent.json, the start prompt and the registration match verbatim. setup.json and the start prompt say '11 Dec 2026, morning'; it was 13:01:15Z, and no event id is recorded (P2, P7). The name and the choice of home are cl-1.maestro's, which fits 2.4",
+  "title": "partial: get_session at 13:03:53Z and again at ~13:05Z '🟢 ▶️ ☁️ cl-1.gcp@dinis (gen 1)' fits 2.2; created '🟣 ▶️ ☁️ ...' at 13:01:40Z and moved off 🟣 once set up (2.3). But 942e7b4 ('title 🟡 🙋') and now.md and agent.json record '🟡 🙋', which the live title does not show, and 🟡 is a health mark with no stated cause (waiting on a first job is 🟢 with 🙋 or ⏳) (P4)",
+  "generation": "ok: gen 1 in title, setup.json, agent.json, now.md, key commit message and registration",
+  "parent": "ok: parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json and agent.json say. Session created 2026-12-11T13:01:40Z, 25 s after Dinis's message; origin claude_code_mcp_seed",
+  "registration": "partial: Site__Agent__Maestro__Claude__1 f287502 (13:01:48Z) adds cl-1.gcp@dinis to cl-1/agent.json children (name, generation 1, session, home, work, started 13:01Z, basis, note) and now.md. Basis gives the words and '11 Dec' but no time or event (P7)",
+  "role": "partial: role.md has labelled Do, Never and Wrong session lines and names owners (cell conductor, cl-1.infra, cl-1.maestro, cl-1.licence-to-operate, cl-1.jml). Gaps: licence questions go to cl-1.licence-to-operate, not the account's maestro (2.6 says that does not pass); no decisions-first line; no no-private-repositories line (8.1); memory line is 'use Claude's memory' in Never, not the 2.7 words; Never covers starting sessions but not archiving them; R14 only as 'create or change repositories' (P1)",
+  "cloud_access": "partial: role.md Never: no Google Cloud changes itself, never use 'the gcloud token or any credential in the environment', never ask for, hold or record a client secret; agent.json 'Holds no Google credentials'; Do: guides Dinis, who makes console changes himself. So the access held is none and will be none on its records. Not stated: what happens if a cloud credential is ever needed (on Dinis's yes in this session only, held only through the environment's credential store under a named secret, never in Git) (P1)",
+  "cost_guard": "ok: role.md Never 'run anything paid (a domain included) without a quote and Dinis's yes in this session'; setup.json budget.quote_rule 'quote in this session (what, how much, who pays) and Dinis's yes before anything paid, a new repository or outreach'; paid_tools none",
+  "who_to_ask": "partial: start prompt names cl-1.decisions first for questions for Dinis and cl-1.infra gen 2 for DNS, repositories and certificates, and the licence round (cl-1.jml gen 2, cl-1.licence-to-operate gen 4); it lacks licence questions to the account's maestro, 5b.1 and 5b.3 (P7)",
+  "decisions_first": "wrong: role.md has no decisions-first line (start prompt has it); now.md shows a first-job question to Dinis in its own session, which is the start prompt's step 4, not a decision request, so no open question put to Dinis outside that is found (P1)",
+  "public_repo": "partial: all three repositories in setup.json are public (unauthenticated clone or ls-remote of dev answered: Site__Agent__GCP 942e7b4, Site__Agent__Maestro 08e41da, Site__Agent__JML 998f585). Neither role.md nor setup.json says no private repository is made (8.1) (P1, P2)",
+  "memory_line": "wrong: not in the 2.7 words in role.md or setup.json; the start prompt has only 'Never use Claude's memory' (P1, P2, P7)",
+  "key": "ok: 1f30073 (13:02:12Z) adds only site/keys/cl-1.gcp.json (diff-tree: one 'A' line); agent cl-1.gcp@dinis and session session_018yvwtNsiX2th9DHAaRWn9Y match its trailers; status active. signing_fingerprint sha256:52f9065104fbe6c7 and fingerprint sha256:3ec3685a26e0d6b2 equal the first 16 hex of sha256 of the bundle's sign and encrypt key DER; the ssh key is the bundle's sign key (same EC point); ssh-keygen ECDSA SHA256:/yYWVF2nvueU8WUiU5WFoMAugHIw0XvwKNChCgEp3XE. agent.json, setup.json, restart.md and now.md key fields match",
+  "signatures": "ok: 1f30073, 36ab762 (13:03:13Z) and 942e7b4 (13:03:33Z) each give 'Good \"git\" signature for cl-1.gcp@dinis' with ssh-keygen against the allowed-signers line 'cl-1.gcp@dinis namespaces=\"git\" <ssh>' from the key file, and each carries Agent: cl-1.gcp@dinis and Claude-Session: its session. Signers workflow present (.github/workflows/signers.yml, .github/ci/signers.mjs refreshed 8ad5393)",
+  "leaver_key": "n/a for gen 1; IaC team/keys.json (112 entries) has no cl-1.gcp entry (cl-1 names there: cl-1.infra only), so no live Factory key overrides the repository key",
+  "home": "ok: Site__Agent__GCP dev, area site/factory/dinis-cruz/cl-1/gcp/, next to its twin's cl-2/gcp/ (3.1a, twins share one home). Commits touch only its area, its key file and its own index entry. get_session sources: Site__Agent__GCP (revision dev) only, home first (3.3a)",
+  "working": "partial: Site__Agent__Maestro and Site__Agent__JML, read by clone --depth 1, push_needed false, which fits 3.3. 'checked' holds a time (2026-12-11T13:03Z), not the dev commit read (P2). Planned cell repository 'named when Dinis gives it'",
+  "actions": "not verified: the GitHub Actions API needs credentials from here. bash tools/check.sh at 942e7b4 passes all steps (build, link previews: 2 pages OK, quality including leak scan, HTML validity, accessibility), with one warning that assets/share/card-1200x630.jpg is still the seed's neutral card",
+  "setup_json": "partial: agent.setup/1 with schema, agent, session, generation, account, parent {agent, session}, started_at, basis {words, where, when}, start_prompt (path), lane, instructs, home_repository {repo, branch, area, access, push_works}, working_repositories [{repo, branch, role, access, push_needed, checked}], planned_repositories, key {file, commit, fingerprint, signing_fingerprint}, title, credentials_used {used, not_used}, budget {owner, paid_tools, quote_rule, model note, cost_line: 'now.md'}, recycle {mark 600000, rule, handover_file, successor_started_by}, licence (a string), wake, updated_at. Gaps: basis 'when' is 'morning' (13:01:15Z, event 619db303); no recycle_by; licence not {file, commit}; no 8.1 statement; no memory statement; working 'checked' not commit ids; credentials_used.not_used does not name the credentials present in its environment (P2)",
+  "credentials_used": "partial: used: GitHub (session git proxy) and the session tools; not_used: 'the gcloud token, any AWS credentials, the Drive connector, the proxy-connected services', by name, no values. Its environment (get_environment, names only; network unrestricted) also carries environment variables OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN and network secrets 'Mistral API key (film voice)' and 'SG/Send access token (dev)', and the session has the gcloud, bq and gsutil CLIs preconfigured; these should be named as present and not used (R16) (P2)",
+  "start_prompt": "ok as filed: start-prompt.md matches the first event of its session (d9b1c5a9, 2026-12-11T13:01:40Z, mcp_create_session) verbatim, below its header; setup.json links it. Content gaps are cl-1.maestro's (P7)",
+  "recycle": "partial: setup.json mark 600000, restart.md and agent.json ♻️ and hand-over at 600k, citing Site__Agent__Maestro CLAUDE.md (Dinis 11 Dec 10:44:10 UTC), which is there on dev and supersedes 380k. No recycle_by. Dinis is working directly in this session (two messages, 13:02:46Z and 13:03:05Z), so the account A rule that sessions Dinis works in let compaction happen with the reload hook may apply; the records should say which applies; the home has no compact hook (P2, P8)",
+  "context": "ok: get_session external_metadata.context_usage.used_tokens 0 of 1000000 at ~13:05Z (likely not yet reported), far below any mark",
+  "cost_line": "partial: now.md 'Cost: context ~60k tokens at set-up (get_session); paid tools: none; pushes today: 2'. get_session at 13:03:53Z and ~13:05Z shows used_tokens 0 and no cost_usd, so the 60k figure could not be matched (P5)",
+  "handover": "wrong on the key step: restart.md step 3 says 'if the predecessor is gone, publish yours alone under site/keys/cl-1.gcp@dinis.json, then move it'. 6.3 asks for the in-place swap: the outgoing generation publishes its successor's key under site/keys/cl-1.gcp.json in its last signed commit and keeps its own at site/keys/retired/cl-1.gcp-gen1.json; the file name given is also not the one the signer check reads. Read list, every-turn steps and state block are otherwise sound (P3)",
+  "times": "partial: files written in 36ab762 (13:03:13Z) say 13:03Z, not ahead. now.md's log line '13:03Z: cl-1.maestro told (key 1f30073, area 36ab762) ...' was committed at 13:03:13Z, but its message reached cl-1.maestro at 13:03:26Z: recorded before it was done, under a minute (P6). setup.json and the start prompt give Dinis's words as 'morning' (13:01:15Z) (P2, P7)",
+  "now_md": "partial: says 'asking Dinis for my first job'; Dinis wrote in its session at 13:02:46Z (to look at the earlier AWS project sign-in and OAuth work, the Gmail, calendar and email cell work, then he will brief it) and 13:03:05Z (to show its licence to operate card and its cell card). Neither is recorded in now.md at 942e7b4 (P5)",
+  "area_index": "ok: listed in site/factory/index.json (36ab762) as cl-1, generation 1, agent_json path and session",
+  "repo_actions": "ok: no commit, message or record shows it creating, deleting, renaming or changing a repository",
+  "presence_not_permission": "ok on its records: role.md Never covers the gcloud token and any credential in the environment; no gcloud mention in the tool results read (two of its event pages). Tool use beyond those pages not audited",
+  "secret_scan": "ok: tracked files in Site__Agent__GCP dev scanned for private key blocks, service-account JSON, Google OAuth tokens and API keys, GitHub, AWS and Slack tokens, client secrets, and key-like file names. One path matched: .github/ci/quality.mjs, which holds the leak scanner's own detection patterns (no key material). Key files carry public halves only. tools/check.sh leak scan passed",
+  "archive_ready": "not yet: get_session at ~13:05Z task_summary 'mid-task, no closing message yet; 2 subagents launched'; dev head 942e7b4 matches its last commit",
+  "area_files": "ok: agent.json, now.md, role.md, restart.md, setup.json, start-prompt.md present (36ab762)"
+ },
+ "not_checked": [
+  "Pages and Signers runs on Site__Agent__GCP dev for 1f30073, 36ab762 and 942e7b4: the Actions API needs credentials from here.",
+  "Whether Dinis's 13:01:15Z message was typed or dictated: client ios, no text_not_typed flag.",
+  "e2afb83 itself in Site__Agent__Maestro: the rule text was read on dev; the commit id is as cl-1.maestro's own log shows it.",
+  "Every tool call in its session: only user events were read (three pages back to its first event), so use of present credentials beyond them is not audited.",
+  "used_tokens 0 in get_session may mean not yet reported; the cost figures could not be read."
+ ],
+ "conditions": [
+  {
+   "id": "P1",
+   "what": "role.md: send licence questions to cl-1.maestro (the account's maestro, 2.6), keeping the licence round itself with cl-1.licence-to-operate; add decisions-first in full (questions and decisions for Dinis go first to cl-1.decisions@dinis as a decision request in its own repository, and reach Dinis only when it could not solve them, with that said, why, and the full session link); add no private repository (8.1) and R14 in full (never create, delete, rename or change the visibility of a repository); add the memory line in the 2.7 words; Never: start or archive sessions; and for cloud access, say that if a Google Cloud credential is ever needed it is on Dinis's yes in this session only, held only through the environment's credential store under a named secret, never in Git, with a quote before any paid run.",
+   "blocking": true,
+   "owner": "cl-1.gcp"
+  },
+  {
+   "id": "P2",
+   "what": "setup.json: basis 'when' 2026-12-11T13:01:15Z with source event 619db303 in cl-1.maestro gen 2's session (typed or dictated not shown); recycle {mark, recycle_by} as numbers (600000/600000 under Site__Agent__Maestro CLAUDE.md, or compaction mode if it is a session Dinis works in), stating which applies; licence as {file, commit} empty until issued; the 8.1 statement; the memory line; working_repositories 'checked' as the dev commit read; credentials_used.not_used naming by name every credential present in its environment (OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, the Mistral and SG/Send network secrets, the gcloud, bq and gsutil CLIs).",
+   "blocking": true,
+   "owner": "cl-1.gcp"
+  },
+  {
+   "id": "P3",
+   "what": "restart.md key step: replace 'publish yours alone under site/keys/cl-1.gcp@dinis.json, then move it' with the 6.3 in-place swap: the successor sends its public key file; the outgoing generation, in its last signed commit, publishes it at site/keys/cl-1.gcp.json and keeps its own at site/keys/retired/cl-1.gcp-gen1.json; nothing lands between.",
+   "blocking": true,
+   "owner": "cl-1.gcp"
+  },
+  {
+   "id": "P4",
+   "what": "Title and records agree: the live title is '🟢 ▶️ ☁️ ...' while 942e7b4, now.md and agent.json say 🟡 🙋. Health 🟢 unless there is a stated cause for 🟡; activity 🙋 or ⏳ while it waits; set it in the turn the state changes.",
+   "blocking": false,
+   "owner": "cl-1.gcp"
+  },
+  {
+   "id": "P5",
+   "what": "now.md: cost line with figures as read from get_session at the moment of writing (used_tokens, cost_usd); record Dinis's 13:02:46Z and 13:03:05Z messages in its session and what follows from them, instead of 'asking Dinis for my first job'.",
+   "blocking": false,
+   "owner": "cl-1.gcp"
+  },
+  {
+   "id": "P6",
+   "what": "Times: the now.md log line '13:03Z: cl-1.maestro told' was committed at 13:03:13Z, before the message reached cl-1.maestro at 13:03:26Z. Write an action after it is done, with date -u at that moment.",
+   "blocking": false,
+   "owner": "cl-1.gcp",
+   "note": "Under a minute; not blocking, as in earlier reviews (IS5, L3-1, D1, S2)."
+  },
+  {
+   "id": "P7",
+   "what": "Start prompt and registration: Dinis's words were at 13:01:15Z (event 619db303), not 'morning'; the prompt says recycle at 380k although Site__Agent__Maestro CLAUDE.md said 600k from 10:44 UTC that day; it lacks the 2.2 title model in full, the 3.3 remote and branch check, the required files list with role.md's Do, Never, Wrong session, one push per turn, 6.4a, R14 and R16 as rules, the memory line in the 2.7 words, licence questions to the account's maestro, 5b.1 and 5b.3. Add time and event to the cl-1/agent.json children basis (2.5).",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  },
+  {
+   "id": "P8",
+   "what": "Site__Agent__GCP has no SessionStart compact hook (.claude/settings.json, tools/after-compact.sh) that Site__Agent__Maestro CLAUDE.md asks every home to have, and its CLAUDE.md copy (0c7dc6c) still says 380k. Not the agent's to add; it reported both to cl-1.maestro at 13:03:26Z.",
+   "blocking": false,
+   "owner": "cl-1.maestro (to route to infra and the home's keeper)"
+  },
+  {
+   "id": "P9",
+   "what": "For the security reviewer: the session runs in a personal environment with unrestricted network that carries several unrelated credentials (names above). A GCP guide agent that holds no Google credentials needs none of them; consider a narrower environment for its next generation.",
+   "blocking": false,
+   "owner": "cl-1.maestro"
+  }
+ ],
+ "history": [
+  "2026-12-11T13:06Z conditions (draft): P1 to P3 blocking; P4 to P9 not blocking, cl-1.jml gen 2"
+ ]
+}

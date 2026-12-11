@@ -7,6 +7,7 @@
       "folder": "/cl-8/licences/cl-8.account.conductor/gen9/",
       "files": [
         "manifest.json",
+        "reviews/abp.json",
         "reviews/accountant.json",
         "reviews/jml.json",
         "reviews/security.json"
@@ -72,7 +73,10 @@
       "folder": "/cl-8/licences/cl-8.crm.conductor/gen8/",
       "files": [
         "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
         "reviews/jml.json",
+        "reviews/security-read-key-test.json",
         "reviews/security.json"
       ],
       "decided": false,
@@ -214,6 +218,7 @@
       "folder": "/cl-8/licences/cl-8.decisions/gen12/",
       "files": [
         "manifest.json",
+        "reviews/abp.json",
         "reviews/accountant.json",
         "reviews/jml.json",
         "reviews/security.json"
@@ -240,6 +245,7 @@
       "folder": "/cl-8/licences/cl-8.infra/gen7/",
       "files": [
         "manifest.json",
+        "reviews/abp.json",
         "reviews/accountant.json",
         "reviews/jml.json",
         "reviews/security.json"
@@ -254,6 +260,19 @@
       "files": [
         "manifest.json",
         "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.knee-vr.conductor",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.knee-vr.conductor/gen1/",
+      "files": [
+        "manifest.json",
         "reviews/accountant.json",
         "reviews/jml.json",
         "reviews/security.json"
@@ -289,11 +308,39 @@
       "licensed": false
     },
     {
+      "agent": "cl-8.maestro",
+      "generation": "gen15",
+      "folder": "/cl-8/licences/cl-8.maestro/gen15/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
       "agent": "cl-8.observability.conductor",
       "generation": "gen7",
       "folder": "/cl-8/licences/cl-8.observability.conductor/gen7/",
       "files": [
         "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.observability.conductor",
+      "generation": "gen8",
+      "folder": "/cl-8/licences/cl-8.observability.conductor/gen8/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
         "reviews/accountant.json",
         "reviews/jml.json",
         "reviews/security.json"
@@ -305,6 +352,20 @@
       "agent": "cl-8.padel.conductor",
       "generation": "gen11",
       "folder": "/cl-8/licences/cl-8.padel.conductor/gen11/",
+      "files": [
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
+      "agent": "cl-8.programme-manager",
+      "generation": "gen1",
+      "folder": "/cl-8/licences/cl-8.programme-manager/gen1/",
       "files": [
         "manifest.json",
         "reviews/accountant.json",
@@ -333,6 +394,7 @@
       "folder": "/cl-8/licences/cl-8.send.conductor/gen5/",
       "files": [
         "manifest.json",
+        "reviews/abp.json",
         "reviews/accountant.json",
         "reviews/jml.json",
         "reviews/security.json"
@@ -346,6 +408,7 @@
       "folder": "/cl-8/licences/cl-8.services.conductor/gen5/",
       "files": [
         "manifest.json",
+        "reviews/abp.json",
         "reviews/accountant.json",
         "reviews/jml.json",
         "reviews/security.json"
@@ -365,11 +428,24 @@
       ],
       "decided": false,
       "licensed": false
+    },
+    {
+      "agent": "cl-8.soundcloud",
+      "generation": "gen2",
+      "folder": "/cl-8/licences/cl-8.soundcloud/gen2/",
+      "files": [
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
     }
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "5b35657",
+    "commit": "588d5da",
     "path": "site/factory/dinis-cruz/cl-8/licence-to-operate/ledger.json"
   }
 }

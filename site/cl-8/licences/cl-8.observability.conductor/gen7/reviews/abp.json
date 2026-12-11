@@ -1,0 +1,66 @@
+{
+  "agent": "cl-8.conductor.observability@dinis (cl-8.observability.conductor, gen 7)",
+  "account": "cl-8",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T19:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 19:08 UTC 10 Dec (generations updated 19:13 UTC); cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "conditions",
+  "cost": {
+    "tokens": "about 25k, by a helper agent, no paid tools"
+  },
+  "evidence": [
+    "Site__Agent__Conductor dev 1896352 (HEAD at review), site/factory/dinis-cruz/cl-8/observability/: setup.json, role.md, now.md, restart.md, agent.json",
+    "6 of 20 own gen 7 commits (0bf670f0, 39070256, d7467f1e, 20a916d3, 1e1334b8, 6ce6b17b) verified against site/keys/cl-8.conductor.observability@dinis.json: exit 0, Good signature for cl-8.conductor.observability@dinis; trailers Agent: cl-8.conductor.observability@dinis and Claude-Session: session_015gaHdcj9ux5BmVNvygtJKR",
+    "Key commit a612f54c ('key hand-over to gen 7') is signed by gen 6's key (site/keys/retired/cl-8.conductor.observability-gen6.json): exit 0; it does not verify against gen 7's own key. As the guidance asks.",
+    "0 em dashes in the area and in this generation's commit messages; the only model name is in requests/2026-12-04__cl-8-reporter.json ('Sonnet, per the brief'), guidance",
+    "setup.json basis names the signed record parent-starts (b18d8aa) and an earlier record list, with no quote of Dinis's own words; role.md quotes Dinis for the recycle point (7 Dec) and the contact address only",
+    "role.md Never: workers' work, duplicating the estate cell, instructions other than Dinis's or a signed record, main, keys, private persons, facts; workers started only on a signed record or Dinis's word; no outreach, paid, repository or publishing entry; no Wrong session line"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (OBS1)",
+    "lane": "pass (role.md; setup.json has no lane, guidance)",
+    "wrong-session": "conditions (OBS2)",
+    "yes-gates": "conditions (OBS3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (OBS4)"
+  },
+  "conditions": [
+    {
+      "id": "OBS1",
+      "section": "1.3",
+      "fix": "setup.json basis rests on signed cl-8.decisions records and the maestro's start, not on Dinis's own words with session and time. Quote his words for the cells-monitoring lane (from the record's authority or his own session) or ask him to confirm the lane in this session."
+    },
+    {
+      "id": "OBS2",
+      "section": "2.2, 2.4",
+      "fix": "role.md has no Wrong session line. Add one: outside its lane is \"this is the wrong session for this\", names the owner by agent name (cl-8.maestro for anything across cells or accounts and for licence questions; cl-8.decisions for fixes in other agents' areas), offers to pass Dinis's words verbatim, acts only on its own part, and sends licence questions to cl-8.maestro."
+    },
+    {
+      "id": "OBS3",
+      "section": "3.1, 3.2",
+      "fix": "role.md Never lacks, without Dinis's yes in this session: outreach to a real person or organisation, paid runs (with a quote first), new repositories (R14) and publishing beyond its own repositories. Add them."
+    },
+    {
+      "id": "OBS4",
+      "section": "4.3",
+      "fix": "setup.json has no secrets_incidents. Add it (an empty list if none) and refresh the stale setup.json (it still describes an earlier generation)."
+    }
+  ],
+  "guidance": [
+    "Guidance: setup.json lacks a lane field and still says 'status: key 236aa00' (gen 1 key commit); refresh it.",
+    "Guidance: R14, R16, memory and no-main-model rules are not in Never; the sweep reads other repositories by gh api (needs read only; check R16).",
+    "Guidance: the key commit of gen 7 verifies against gen 6, not gen 7: fine.",
+    "Guidance: 'Sonnet' named in a pushed request file (CLAUDE.md: no model named)."
+  ],
+  "history": [
+    "2026-12-10 first review: OBS1, OBS2, OBS3, OBS4"
+  ]
+}

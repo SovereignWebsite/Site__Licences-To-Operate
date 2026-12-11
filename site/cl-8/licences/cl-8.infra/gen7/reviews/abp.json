@@ -1,0 +1,55 @@
+{
+  "agent": "cl-8.factory@dinis (name in new records: cl-8.infra, gen 7)",
+  "account": "cl-8",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdaqqh1MU4cEtqJ1b7x",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T22:40Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for cl-8 as: licence questions go to cl-8.maestro",
+  "by_reference": "T-013 re-check: cl-8.maestro's outbox (Site__Agent__Maestro cl-8/outbox/2026-12-10__to-cl-3-maestro__cl-8-licence-reviewers-own-reviews.md, sections 18:23 to 19:34 UTC), routed by cl-3.maestro gen 13 at 22:23 UTC 10 Dec; cl-3.abp reviews while cl-8.abp gen 3 is blocked. Read-only, by clone; evidence by a helper agent, reviewer spot-checked and decided.",
+  "publish_by": "cl-8.licence-to-operate gen 1",
+  "result": "pass",
+  "cost": {
+    "tokens": "about 25k, by a helper agent, no paid tools"
+  },
+  "evidence": [
+    "Site__Agent__Factory dev bfdc85d (HEAD at review), site/factory/dinis-cruz/cl-8/: setup.json (v1), role.md, now.md, agent.json, restart.md",
+    "5 of 5 own gen 7 commits after the swap (94de379, b2cef78, 1f38e6a, 7230489, bfdc85d) verified against site/keys/cl-8.factory.json: exit 0, Good signature for cl-8.factory@dinis; trailers Agent: cl-8.factory@dinis and Claude-Session: session_015gaHdaqqh1MU4cEtqJ1b7x",
+    "Key commit 950657b ('key swap to generation 7') carries gen 6's session trailer (session_015gaHdd2HndnXQN854PZtmJ) and verifies against gen 6's retired key (site/keys/retired/cl-8.factory.gen6.json): exit 0. As the guidance asks; it is not signed by the gen 7 key.",
+    "0 em dashes in the area and in this generation's commit messages; no Claude model named in the area (commit trailers aside)",
+    "setup.json: lane names what it does (root control files, IaC requests, survey), instructs Dinis only, budget with quote_rule, secrets_incidents empty list; role.md Never covers R14 (requests only, Org apply does it on Dinis's merge), publishing, outreach, paid runs, connectors, sessions, keys, private persons, main",
+    "role.md quotes Dinis with session and time for the root files (10 Dec 18:52:57Z, cl-8.maestro gen 14's session) and the three-repository survey (15:25:11Z and 15:29:52Z, cl-8.jml gen 4's session)",
+    "Re-check: a9a9f74 verified against site/keys/cl-8.factory.json: exit 0, Good signature for cl-8.factory@dinis; trailers Agent: cl-8.factory@dinis, Claude-Session: session_015gaHdaqqh1MU4cEtqJ1b7x. 0 em dashes. Guidance: role.md links cl-8.maestro by gen 14's session (session_015gaHddk5VTBshofoAQwwfw); cl-8.maestro is now gen 15 (session_015gaHdbQM2tYFmsFhLeHuJA)."
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (role.md quotes; setup.json has no basis block, guidance)",
+    "lane": "pass",
+    "wrong-session": "conditions (INF1)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [],
+  "guidance": [
+    "Guidance: infra pushes root files in Site__Platform__SoundCloud and Site__Platform__ElevenLabs; the role cites Dinis's yes at 18:52:57Z for that. Keep each push tied to that quote.",
+    "Guidance: setup.json lacks a basis block; role.md carries the quotes. Copy one into setup.json.",
+    "Guidance: gen 7 commit messages end with a Claude model name in a Co-Authored-By trailer (CLAUDE.md says no model named in pushed files); the attribution line is the harness's, so leave it unless Dinis says otherwise."
+  ],
+  "history": [
+    "2026-12-10 first review: INF1",
+    "2026-12-10 re-check at Site__Agent__Factory a9a9f74: INF1 met; result pass"
+  ],
+  "conditions_met": [
+    {
+      "id": "INF1",
+      "section": "2.2, 2.4",
+      "met_by": "Site__Agent__Factory a9a9f74, role.md: 'Wrong session: ... cl-8.maestro@dinis (session_015gaHddk5VTBshofoAQwwfw) for anything across cells or accounts and for licence questions; cl-8.aws.conductor@dinis for AWS. I offer to pass his words on verbatim, and act only on my own part. Licence questions go to cl-8.maestro.'",
+      "rechecked_at": "2026-12-10T22:40Z"
+    }
+  ],
+  "re_check_head": "Site__Agent__Factory a9a9f74"
+}

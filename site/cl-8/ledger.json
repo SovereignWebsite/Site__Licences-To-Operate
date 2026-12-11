@@ -21,8 +21,8 @@
   "round_order": [
     "cl-8.licence-to-operate (gen 1)",
     "cl-8.jml (gen 4)",
-    "cl-8.maestro (gen 14)",
-    "cl-8.soundcloud (gen 1)",
+    "cl-8.maestro (gen 15; gen 14 archived)",
+    "cl-8.soundcloud (gen 2; gen 1 replaced ~18:35Z 10 Dec)",
     "cl-8.elevenlabs (gen 1)",
     "cl-8.accountant (gen 3)",
     "cl-8.security (gen 6)",
@@ -33,7 +33,7 @@
     "cl-8.send.conductor (gen 5)",
     "cl-8.padel.conductor (gen 11)",
     "cl-8.account.conductor (gen 9)",
-    "cl-8.observability.conductor (gen 7)",
+    "cl-8.observability.conductor (gen 8; gen 7 archived)",
     "cl-8.crm.blackhat-eu (gen 1)",
     "cl-8.crm.llm-dev (gen 3)",
     "cl-8.crm.ontologist (gen 1)",
@@ -45,7 +45,9 @@
     "cl-8.crm.ios (gen 1)",
     "cl-8.crm.security (gen 1)",
     "cl-8.crm.qa (gen 1)",
-    "cl-8.crm.cell (gen 1)"
+    "cl-8.crm.cell (gen 1)",
+    "cl-8.programme-manager (gen 1)",
+    "cl-8.knee-vr.conductor (gen 1)"
   ],
   "reviewers": {
     "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",
@@ -74,7 +76,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "5b35657",
+    "commit": "588d5da",
     "path": "site/factory/dinis-cruz/cl-8/licence-to-operate/ledger.json"
   }
 }

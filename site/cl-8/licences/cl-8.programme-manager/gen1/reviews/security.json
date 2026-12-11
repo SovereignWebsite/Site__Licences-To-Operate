@@ -1,0 +1,23 @@
+{
+  "agent": "cl-8.programme-manager@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdcB4N91pkwq48XdaCc",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T11:11Z",
+  "checked_commit": "Site__Agent__Maestro dev 3627327",
+  "supersedes": "reviews/cl-8.programme-manager-gen1.json (2eafb2e)",
+  "result": "pass",
+  "checked": [
+    "3627327 and the first publication b0e769b verified against site/keys/cl-8.programme-manager.json: valid; no key pattern in the added lines.",
+    "Debrief v2 scanned by me: the page (index.html) and the text of the PDF (about 7,000 characters) hold no vault id (lw6wfak9, iyrukqrv, az8kh7ke, 5yxjm2l6), no key or token pattern, no email address, no fingerprint, and none of the first names the JML cards incident exposed; the only links are to the maestro site's own assets and page.",
+    "Condition 1 met: secrets_incidents [], credentials_used states none and that no environment credential is read or used.",
+    "Condition 2 met: writes and role.md 'Where I write' limit it to its own area of Site__Agent__Maestro, never root control files, the key register or others' keys, until its own repository exists.",
+    "Condition 3 met in substance: publish_check is stated and was run on both versions; but the debrief was first published (b0e769b) before the check was sent to me. No harm found in b0e769b by my scan of v2 only; I did not scan b0e769b's PDF separately.",
+    "Condition 4 stated: compaction_hook none yet, to come via cl-8.infra with Dinis's yes; manual reload from restart.md meanwhile."
+  ],
+  "not_checked": ["Transcripts.", "The first published version's PDF (b0e769b) beyond its commit; v2 supersedes it.", "Its environment's variables."],
+  "guidance": ["Send each later debrief commit to me before it is published, as the publish_check line says; the scan I ran is the pattern, not a tool it can lean on.", "The hook is still to be requested from cl-8.infra."],
+  "conditions": []
+}

@@ -7,7 +7,7 @@
  "checked_at": "2026-12-10T19:06Z",
  "checked_commit": "Site__Agent__Decisions dev a916162 (clone), area cl-8/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 19:05 UTC: cost_usd 7.64, 266,446 tokens, cache read 18.4M, output 43k; heavier model; idle, disconnected.",
   "setup.json: budget is the single string 'no paid runs; context recycle at 380k'; wake says none of its own, woken by messages or Dinis, no scheduled tasks; secrets_incidents []. No owner, model, paid_tools or cost_line fields.",
@@ -22,5 +22,16 @@
   "1. setup.json budget block (owner Dinis Cruz unless he names another, model read from get_session and not written as an identifier, wake, paid_tools or none, quote_rule, cost_line) (replace the one-line string).",
   "2. now.md cost line in the rule's form with get_session figures and a time, plus pushes today (7.64 USD, 266k at 19:05).",
   "3. State whether the panel still runs and who wakes it."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-10T19:19Z",
+  "commit": "SovereignWebsite/Site__Agent__Decisions dev bcca498 (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget block with owner Dinis Cruz, model rule, wake, paid_tools none, quote_rule, cost_line and the 100-event lesson; now.md line 486 cost line (7.64 USD, 266,446 tokens, 19:15:49Z, pushes today 14); line 487 says the five-member panel still runs for any decision under a delegation, woken one block per decision, none open; whether the licence round replaces it is Dinis's.",
+  "guidance": [
+   "now.md is 487 lines and the cost and panel lines are at the bottom: put them at the top, and move the early history to a history file; every wake re-reads it at 266k context.",
+   "Small: the panel line is stamped 19:20Z but was written before then."
+  ]
+ }
 }

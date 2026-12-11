@@ -4,16 +4,6 @@
   "generation": 1,
   "files": [
     {
-      "path": "reviews/jml.json",
-      "sha256": "dd1aac708bc241242fbcfd74714a24c6ef1095092ea22700bdc0a9fe95a471f4",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "1b88a06",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.cell-gen1/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "conditions: setup.json lacks generation, session, parent, title, key, recycle, lane",
-      "copied_at": "2026-12-10T19:29Z"
-    },
-    {
       "path": "reviews/accountant.json",
       "sha256": "7a141452cd32312e42a5496b1bfc241dbe1cb7885f7fc82d853fcdbf5f30a7d5",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
@@ -32,7 +22,17 @@
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "pass",
       "copied_at": "2026-12-10T19:47Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "2c1ef797c5f05f51e8b80c5c9086ca6c7e7b315f923ef6769ef98b5dad903ee1",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "8781e90",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.crm.cell-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-10T22:43Z"
     }
   ],
-  "updated_at": "2026-12-10T19:47Z"
+  "updated_at": "2026-12-10T22:43Z"
 }

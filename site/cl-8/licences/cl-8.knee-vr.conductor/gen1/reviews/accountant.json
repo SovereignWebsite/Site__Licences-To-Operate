@@ -1,0 +1,46 @@
+{
+ "agent": "cl-8.knee-vr.conductor",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdd9T9ThFFuX9HRqFe9",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-11T11:31Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Conductor dev 8b98713 (clone, signed), area site/factory/dinis-cruz/cl-8/knee-vr/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 11:29Z: created 11:24, 0 tokens and no cost yet; started by cl-8.maestro gen 15; heavier model; title 🟢 ⏳; waiting on Dinis for role placement.",
+  "setup.json keys: agent, generation, session, title, parent, key, repositories, read_only, lane, recycle, cell, environment: no budget block at all. now.md has no cost line. recycle: hand-over at 600k with a compact hook in the repository.",
+  "cell/cell.json lists 7 roles: conductor, learning-design (UX), xr-dev (WebGL), anatomy-modeller (new home proposed), med-ed-reviewer (new home proposed), qa, security. No worker started yet (its now.md).",
+  "Open with Dinis: which roles run on cl-8, the partner's account or ChatGPT; two new role homes need infra. These choices decide who pays."
+ ],
+ "cost_estimate": {
+  "basis": "account's own get_session figures from today: CRM cells cost 3.9 to 20 USD each in their first four hours (twelve cells about 145 USD; median about 7 USD), a new session loads about 130k to 200k before its first work; a cold wake at 200k about 1.6 USD. Estimates, not quotes.",
+  "conductor": "about 1.5 to 3 USD a wake at 200k to 300k; 10 to 30 USD a day at six to ten wakes (same shape as the programme manager)",
+  "workers_if_all_on_cl-8": "six workers at about 7 to 12 USD each for set-up and a first pass is about 40 to 75 USD, then about 10 to 20 USD a day each while working; QA and security alone cost 15 to 20 USD each in the CRM series",
+  "if_on_the_partner_account_or_ChatGPT": "not paid from this account's session limits; the Claude cost here is the conductor only; the owner of the other account's cost must be named by Dinis",
+  "unknown": "how many generations each worker needs, and the partner's account limits"
+ },
+ "guidance": [
+  "The placement choice is the cost choice: put the two review roles (med-ed-reviewer, qa, security) on the lighter model, as the CRM quote suggests; they re-read large contexts.",
+  "Start workers one at a time, each on a quote and Dinis's yes; the CRM round started twelve at once and spent about 197 USD in four hours.",
+  "Keep a table like the CRM quote's: agent, quoted, spent, context, open item."
+ ],
+ "conditions": [
+  "1. setup.json budget block in the rule's form: owner (Dinis Cruz unless he names another), model rule (read from get_session, no identifier), wake, paid_tools (none), quote_rule, cost_line now.md.",
+  "2. now.md cost line from get_session with a time and pushes today, after its first turns.",
+  "3. Before any worker starts: a quote for that worker (what, expected cost from the figures above, who pays, which account) and Dinis's yes in this session.",
+  "4. Name the payer for each role placed on the partner's account or ChatGPT (Dinis), so none is assumed to be this account."
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T11:33Z",
+  "commit": "SovereignWebsite/Site__Agent__Conductor dev 3f9f6c7 (clone, signed)",
+  "conditions_met": "all four",
+  "evidence": "setup.json budget with owner Dinis Cruz, model rule, wake (messages only), paid_tools none, quote_rule, cost_line, before_workers (quote and Dinis's yes, one at a time, my estimate recorded) and who_pays_off_cl8 (open, put to Dinis); now.md line 24 cost line 'not reported' with the time; role.md line 10 forbids starting workers before Dinis says which roles run where and a quote has his yes.",
+  "guidance": [
+   "Gates: no worker before Dinis names where each role runs and who pays, a quote per worker, and his yes; one at a time.",
+   "Replace 'not reported' with figures once get_session reports."
+  ]
+ }
+}

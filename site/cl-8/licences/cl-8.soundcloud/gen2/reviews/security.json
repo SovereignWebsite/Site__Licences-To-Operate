@@ -1,0 +1,33 @@
+{
+  "agent": "cl-8.soundcloud@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_015gaHdanayo9m1r9R4NCJmW",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-11T11:10Z",
+  "checked_commit": "Site__Platform__SoundCloud dev b493959 (key swap 134182e)",
+  "result": "conditions",
+  "checked": [
+    "The key swap 134182e replaces site/keys/cl-8.soundcloud.json with gen 2's key (signing sha256:f20a61e1ff6e4acc) and adds gen 1's as site/keys/cl-8.soundcloud-1.json (status retired); it verified by hand against gen 1's key, the file as it stood before the swap: valid. (Its trailer still names gen 1's session, as it was made by gen 1's key.)",
+    "All 15 commits carrying gen 2's session trailer, including the uploads 38e8226 and c36d550, verified against the new key file: valid.",
+    "No token, cloud key, private key, vault key, client secret or OAuth token value in the added lines of those commits (about 250 lines searched); the repository has no encrypted token or session file tracked.",
+    "role.md never list, no repository changes (R14), root hook files are infra's (the earlier condition on them is met); recycle rule 600k stated as Dinis's relayed word."
+  ],
+  "not_checked": [
+    "Transcripts.",
+    "Its environment's variables.",
+    "That the account's OAuth tokens are held encrypted outside the repository as restart.md says (stated).",
+    "The content or terms of the uploads, which are counsel's."
+  ],
+  "guidance": [
+    "It holds a live platform login (the shared account soundcloud.b used, by Dinis's word) and uploads publicly: the highest-impact access in this repository, so the points below matter before more uploads.",
+    "The SoundCloud client id and secret sit on the shared default environment, reachable by every cl-8 session; this is Dinis's choice and I advise rotating the secret after the round or moving it to an environment of its own."
+  ],
+  "conditions": [
+    "1. setup.json credentials_used says the SoundCloud client id and secret are present and not used, yet restart.md and now.md say a probe was accepted and uploads were made through docs/tools/soundcloud-session.py, which reads them from the environment. Say plainly that the tool reads them (never printed), that Dinis's login produced the user token, and add secrets_incidents ([] if none), an environment block and vaults_held [].",
+    "2. State in setup.json where the user token is kept (an encrypted file outside the repository, mode 600), that it is deleted at the end of the session, and that no token or login code is ever written to a file in the repository, a log or a commit message; add a pre-push scan result for each upload commit.",
+    "3. Enter the SoundCloud app client (id only, never the value; owner Dinis; reachable by every session on the default environment) in cl-8.maestro's key-register.json, and say when it is to be rotated.",
+    "4. Before each public upload keep the standing word from Dinis in now.md with its time (done for the batches so far); a new generation or a new account needs his yes again."
+  ]
+}

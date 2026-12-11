@@ -1,0 +1,27 @@
+{
+ "agent": "cl-8.observability.conductor",
+ "generation": 7,
+ "session": "https://claude.ai/code/session_015gaHdcj9ux5BmVNvygtJKR",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-10T19:06Z",
+ "checked_commit": "Site__Agent__Conductor dev 0c92a37 (clone), area cl-8/observability/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 19:05 UTC: cost_usd 13.19, 325,918 tokens, cache read 36.0M, output 65k; heavier model; idle since 16:18, disconnected; unpushed_work true, current branch obs-dev.",
+  "setup.json keys: agent, session, agent_repo, needs, cell, setup, status, updated, basis: no budget block; now.md has no cost line.",
+  "Reporter runs: run 4 at 16:18 (747 records, 204 open, 87 waiting on Dinis). How a run is started and what it costs is not recorded; no scheduled task is named.",
+  "At 326k it is near the 380k mark."
+ ],
+ "guidance": [
+  "The reporter's per-run cost is the number to record: read get_session of the reporter session after a run and put it in now.md.",
+  "Unpushed work on branch obs-dev: push or say why not, before the session ends."
+ ],
+ "conditions": [
+  "1. setup.json budget block (owner Dinis Cruz unless he names another, model read from get_session and not written as an identifier, wake, paid_tools or none, quote_rule, cost_line) (wake and what starts a reporter run).",
+  "2. now.md cost line in the rule's form with get_session figures and a time, plus pushes today (13.19 USD, 326k at 19:05).",
+  "3. Push the work on obs-dev (or state why it is held) and tell me the commit.",
+  "4. Record the per-run cost of the reporter."
+ ]
+}

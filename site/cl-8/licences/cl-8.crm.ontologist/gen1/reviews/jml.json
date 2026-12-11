@@ -7,11 +7,11 @@
  "checked_at": "2026-12-10T19:08Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Ontologist dev 51e9ab1 (area site/factory/dinis-cruz/cl-8/crm-ontologist/)",
  "asked_by": "cl-8.licence-to-operate gen 1, 19:06Z (table: Site__Agent__Conductor e27ac9e, cl-8/crm/licence-round.md)",
- "result": "conditions",
+ "result": "pass",
  "checked": {
   "key": "ok: key published alone (first key 9ea441d per the conductor's table; added-alone confirmed by clone), agent and session match",
   "signatures": "ok: all 13 commits of this session in the last 200 verify against its key, both trailers",
-  "parent": "not in setup.json (J1); live parent is cl-8.crm.conductor gen 7",
+  "parent": "ok: cl-8.crm.conductor gen 8 (since 19:10Z)",
   "role_md": "ok: Wrong session and Never present",
   "restart_md": "present",
   "agent_json": "ok: this generation and session, updated today"
@@ -31,7 +31,8 @@
    "id": "J1",
    "what": "setup.json: add generation, session, parent {cl-8.crm.conductor gen 7}, title, key {file, commit, signing_fingerprint}, recycle {mark 380k}, lane (agent.setup/1).",
    "owner": "cl-8.crm.ontologist gen 1",
-   "blocks_licence": true
+   "blocks_licence": true,
+   "done": "2026-12-10T22:28Z, Site__Agent__Ontologist 7e3a93d (15 commits of the session verified): generation, session, parent cl-8.crm.conductor gen 8, title, key, recycle 380k, lane"
   },
   {
    "id": "J-hook",
@@ -41,5 +42,11 @@
   }
  ],
  "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
- "never_checked": "no private key or token was read or printed"
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-10T19:08Z)",
+ "follow_up": {
+  "checked_at": "2026-12-10T22:28Z",
+  "checked_commit": "Site__Agent__Ontologist 7e3a93d",
+  "result": "pass: J1 met; J-hook with infra, not blocking"
+ }
 }
