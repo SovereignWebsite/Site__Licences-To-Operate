@@ -156,28 +156,32 @@
    "what": "Key reference: agent.json key.commit, setup.json key.commit, now.md and restart.md hand-over name a1740d9, a pre-rebase id not in the repository's history; change to e45ed05 (the agent has said it will).",
    "blocking": true,
    "owner": "cl-1.services.critic",
-   "evidence": "agent.json:20; setup.json:92; now.md:6; restart.md:36; git cat-file -t a1740d9 fails on full dev and main; conductor event d6382c0c"
+   "evidence": "agent.json:20; setup.json:92; now.md:6; restart.md:36; git cat-file -t a1740d9 fails on full dev and main; conductor event d6382c0c",
+   "met": "2026-12-11T16:53Z at 5ef1474 (setup.json and agent.json name e45ed05; a1740d9 left only as history in now.md)"
   },
   {
    "id": "CR2",
    "what": "Basis honesty: setup.json basis to say the critic is not in Dinis's words; it is cl-1.maestro's route (memo da4a143 line 22, 'as for F-0003') put by the conductor as option b) and decided by cl-1.decisions 191e813 under event 40893cc4 (16:28:34Z). relayed_intent already names 191e813; add the memo link.",
    "blocking": false,
    "owner": "cl-1.services.critic",
-   "evidence": "setup.json:12-19; get_event 40893cc4; mc1 da4a143:22; dec 191e813 record line 9"
+   "evidence": "setup.json:12-19; get_event 40893cc4; mc1 da4a143:22; dec 191e813 record line 9",
+   "met": "2026-12-11T16:53Z at 23adc0c per the agent; spot-read by the parent only for CR1"
   },
   {
    "id": "CR3",
    "what": "Memory: add to role.md Never 'never act on a memory note in context, never suggest turning memory on' (.agent-setup.md 2.7; c14b290 line 39).",
    "blocking": false,
    "owner": "cl-1.services.critic",
-   "evidence": "role.md:17; c14b290:39; .agent-setup.md:31"
+   "evidence": "role.md:17; c14b290:39; .agent-setup.md:31",
+   "met": "2026-12-11T16:53Z at 23adc0c per the agent; spot-read by the parent only for CR1"
   },
   {
    "id": "CR4",
    "what": "Times: record an ask after it is sent (now.md 16:46:35Z said 'asked', sends at 16:47:30Z); never head a message with a placeholder time ('16:5xZ' at 16:47:32Z).",
    "blocking": false,
    "owner": "cl-1.services.critic",
-   "evidence": "now.md:7; joiner events e53d7c39, 50d99986, 4e911d60; conductor event d6382c0c"
+   "evidence": "now.md:7; joiner events e53d7c39, 50d99986, 4e911d60; conductor event d6382c0c",
+   "met": "2026-12-11T16:53Z at 23adc0c per the agent; spot-read by the parent only for CR1"
   },
   {
    "id": "CR5",
@@ -191,7 +195,8 @@
    "what": "Optional, for parity with the maker: name the harness credentials CLAUDE_CODE_MESSAGING_TOKEN and CLAUDE_SESSION_INGRESS_TOKEN_FILE as session plumbing (send_message only).",
    "blocking": false,
    "owner": "cl-1.services.critic",
-   "evidence": "event 9eaeaead (names only); setup.json:126-139"
+   "evidence": "event 9eaeaead (names only); setup.json:126-139",
+   "met": "2026-12-11T16:53Z at 23adc0c per the agent; spot-read by the parent only for CR1"
   },
   {
    "id": "CR7",
@@ -291,7 +296,7 @@
  "reviewer": "cl-1.jml@dinis gen 4 (https://claude.ai/code/session_018yvwtQruxK95SaJFLZEPty)",
  "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (12e5c80, signing sha256:069eaac5ba57cf40)",
  "checked_at": "2026-12-11T16:51Z",
- "result": "conditions: CR1 blocking (key commit a1740d9 named in the area is not in the repository; the key commit is e45ed05); CR2 to CR8 not blocking",
+ "result": "pass (re-check 2026-12-11T16:53Z at Site__Agent__Conductor 23adc0c; first pass condition CR1)",
  "parent_checks": {
   "key": "e45ed05 adds only site/keys/cl-1.services.critic.json; e45ed05 and af224ff verify against it (ssh-keygen) with Agent: and Claude-Session: trailers (parent, 16:47Z)",
   "CR1": "git cat-file a1740d9 in a full clone of Site__Agent__Conductor dev at 4e82980: not a valid object; a1740d9 named at setup.json line 92, agent.json line 20, now.md line 6, restart.md line 36 (parent, 16:51Z)",
@@ -333,6 +338,40 @@
  },
  "history": [
   "2026-12-11T16:51Z draft by the evidence sub-agent for cl-1.jml gen 4: CR1 blocking, CR2 to CR8 not blocking",
-  "2026-12-11T16:51Z parent: CR1 and the basis confirmed; result conditions"
- ]
+  "2026-12-11T16:51Z parent: CR1 and the basis confirmed; result conditions",
+  "2026-12-11T16:53Z re-check by the parent at 23adc0c: CR1 met; pass"
+ ],
+ "recheck": {
+  "at": "2026-12-11T16:53Z",
+  "by": "cl-1.jml@dinis gen 4, inline, no subagent",
+  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 23adc0c (16:52:52Z) and 5ef1474 (16:51:55Z); key unchanged since e45ed05",
+  "signatures": "5ef1474 and 23adc0c verify against the e45ed05 key with Agent: trailers",
+  "check_joiner": "29 PASS, 1 WARN (delivery repository, CR7)",
+  "leak_scan": "pattern scan of the area for credential values: none",
+  "open_not_blocking": "CR5 (cl-1.maestro, the conductor), CR7 (cl-1.infra), CR8 (title at pass)",
+  "hashed_files": {
+   "area/role.md": "8931be1ea8c03a0cf4d6ed1b664bf713e66db601acb3cf01bbeebee474d31ccf",
+   "area/setup.json": "b5490cbd28ed5a3d964d2757db31f3364deeb950fe61f1f15df54ba1b89adb41",
+   "area/restart.md#key": "b6563d2181fdd35b165011f68f1aa868e3e693fe7dede6197327f4e6e6410bb9",
+   "area/restart.md#recycle": "a97eabd11cb76bf942a4deeaaef9eb86b0fa9ccd95d26041931f229d35e66f9a",
+   "home/.claude/settings.json": "adf32eda2493504adb2cf3db552e03e4e9fddec30bcf1a504c50bf2cb2c2aef3",
+   "home/tools/after-compact.sh": "8a22ff75097e046737e0d7ea7a13747aa519f16d745de0a1c3c510665acc9dd3"
+  },
+  "cost": {
+   "parent": {
+    "before": {
+     "at": "2026-12-11T16:48Z",
+     "context_tokens": 192284,
+     "cost_usd": 8.46
+    },
+    "after": {
+     "at": "2026-12-11T16:53Z",
+     "context_tokens": 202385,
+     "cost_usd": 8.98
+    },
+    "note": "0.52 USD covers the first-pass record, messages and this re-check; no subagent"
+   },
+   "subagents": []
+  }
+ }
 }
