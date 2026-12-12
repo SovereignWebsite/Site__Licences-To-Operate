@@ -5,13 +5,13 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "93e37bd31917cae235343f078f495d49aea395ae5957dd7e87c0441e73843e5d",
+      "sha256": "edbdfaa19b560a82982afe629b8552aca2230a4468970619ad48b69bf3c678dd",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "0f233cb970dd2c2e6de481a45297bed98f7b9636",
+      "source_commit": "dd0adf0a6cab5a579593620baf70a09c2ea451e2",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.security.incident/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:160153d3ffda3438)",
       "copied_at": "2026-12-12T02:11Z",
-      "supersedes": "conditions at 1ca564a; re-check at Site__Agent__Security 9427e68: SI1 to SI4, SI5, SI6, SI8 met, result pass; SI7 open with cl-1.maestro, not blocking"
+      "supersedes": "pass at 0f233cb; update dd0adf0a: Site__Agent__Security 6ab37cc read (scope narrowed, cl-1.maestro withdrew the organisation-wide sweep), still pass; SI7 met by cl-1.maestro (Maestro__Claude__1 272ec5c, read at source); nothing open"
     }
   ],
   "updated_at": "2026-12-12T02:11Z"
