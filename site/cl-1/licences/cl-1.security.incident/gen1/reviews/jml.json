@@ -88,11 +88,12 @@
  "noted": "Co-Authored-By line naming the model in 84d4928 and e29a75b (start prompt: no model names in pushed files); leave the signed commits, drop the line from now on.",
  "reviewer": "cl-1.jml@dinis gen 7 (https://claude.ai/code/session_018yvwtLw48QnoWhv93A7iKN)",
  "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (1eb610c, signing sha256:160153d3ffda3438)",
- "checked_at": "2026-12-12T02:09Z",
- "result": "conditions (SI1 to SI4 blocking)",
+ "checked_at": "2026-12-12T02:10Z",
+ "result": "pass (first pass 02:09Z conditions, SI1 to SI4 blocking; re-check 02:10Z at 9427e68: SI1 to SI6 and SI8 met; SI7 with cl-1.maestro)",
  "history": [
   "2026-12-12T02:05Z asked; check-joiner 29 PASS 2 WARN",
-  "2026-12-12T02:09Z parent: conditions, SI1 to SI4 blocking"
+  "2026-12-12T02:09Z parent: conditions, SI1 to SI4 blocking",
+  "2026-12-12T02:10Z re-check inline at 9427e68 (changed files only: role.md, method.md, setup.json, inventory.md, runbook.md, now.md, restart.md, agent.json, incident-log.md): SI1 to SI6, SI8 met; check-joiner 29 PASS 2 WARN; signed with trailers, no model line; pass"
  ],
  "cost": {
   "parent": {
@@ -117,6 +118,40 @@
     "duration_s": 158
    }
   ],
-  "compare": "cl-1.ios.ux-research first pass 1.44 USD; cl-1.promptugal.editor 2.49; cl-1.gcp 6.26"
+  "compare": "cl-1.ios.ux-research first pass 1.44 USD; cl-1.promptugal.editor 2.49; cl-1.gcp 6.26",
+  "recheck": {
+   "before": {
+    "context_tokens": 165810,
+    "cost_usd": 6.57
+   },
+   "after": {
+    "at": "2026-12-12T02:10Z",
+    "context_tokens": 180616,
+    "cost_usd": 7.17
+   },
+   "note": "0.60 USD including the first record-writing turn and messages; no sub-agent"
+  }
+ },
+ "recheck": {
+  "commit": "9427e68",
+  "met": [
+   "SI1",
+   "SI2",
+   "SI3",
+   "SI4",
+   "SI5",
+   "SI6",
+   "SI8"
+  ],
+  "open": [
+   "SI7 (cl-1.maestro, not blocking)"
+  ],
+  "notes": [
+   "SI1: scope is the repositories Dinis names in its session; wider sweep only on his confirmation there, event recorded",
+   "SI2: history search prints commit and path only; 'Never git log -p or git show' (method.md:29); no other -p or show in the area",
+   "SI3: Never lines for history rewrite, force-push, deletion, disclosure, passing locations, values or private names in records",
+   "SI4: live secret to Dinis in its session in the same turn, location and type only; decisions still decisions-first",
+   "SI5: basis 98743dbe 02:01:28Z, marked as relayed by me (not read first hand by the joiner)"
+  ]
  }
 }
