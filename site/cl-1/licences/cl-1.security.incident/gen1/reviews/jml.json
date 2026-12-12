@@ -1,0 +1,122 @@
+{
+ "agent": "cl-1.security.incident@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNa2tmfZFabDk5HqxW",
+ "kind": "joiner",
+ "drafted_by": "read-only evidence sub-agent for cl-1.jml@dinis gen 7; evidence, not a verdict; basis event, blocking lines and verdict by the parent",
+ "repository_checked": "SovereignWebsite/Site__Agent__Security dev at e29a75b (asked)",
+ "area": "site/factory/dinis-cruz/cl-1/security-incident/",
+ "key_commit": "84d4928 (adds only site/keys/cl-1.security.incident.json)",
+ "check_joiner": "29 PASS, 2 WARN (working repositories 'none yet': Dinis has named none; not a condition), 0 FAIL (tools/check-joiner.mjs at Site__Agent__JML 5a258a9, run by the parent)",
+ "conditions": [
+  {
+   "id": "SI1",
+   "blocking": true,
+   "owner": "cl-1.security.incident",
+   "what": "Scope: role.md:7 and setup.json:41-46 add a read-only sweep of 'the public repositories of SovereignWebsite, SovereignWeb-Site, SGit-AI, PrompTugal, the-cyber-boardroom and related organisations', marked 'on Dinis's word in this session'. Dinis's words at source (98743dbe, 02:01:28Z) are only 'some hashicorp secrets I have in a number of repos'; the organisations came from cl-1.maestro's start prompt (start-prompt.md:12) and 'related organisations' is open. Limit scope to the repositories Dinis names in its session, or keep the sweep only once he confirms it there (record the event)."
+  },
+  {
+   "id": "SI2",
+   "blocking": true,
+   "owner": "cl-1.security.incident",
+   "what": "method.md:28 'git log -p -S<name> ... with values masked': git log -p prints whole diffs, values included, with no masking step. Replace with a search that prints only commit, path and name (e.g. git log --all -S<name> --format=%h --name-only)."
+  },
+  {
+   "id": "SI3",
+   "blocking": true,
+   "owner": "cl-1.security.incident",
+   "what": "role.md Never (:15-17 cover values, rotation, settings, outreach): add no rewriting history, force-pushing, or deleting files, branches or Actions secrets; no disclosure to HashiCorp, vendors, providers, the press or the public; no passing of locations to other agents (cl-1.security.semgrep included) without Dinis's yes in this session on the exact action. Incident records hold no secret values and no private persons' names; owners named by role. Same class as TM4, UX1."
+  },
+  {
+   "id": "SI4",
+   "blocking": true,
+   "owner": "cl-1.security.incident",
+   "what": "Reporting (role.md:29 'Reports to cl-1.maestro', no speed): say that a found exposed or live secret goes to Dinis in its session in the same turn, by location and type only, and how that sits with decisions-first (role.md:25)."
+  },
+  {
+   "id": "SI5",
+   "blocking": false,
+   "owner": "cl-1.security.incident",
+   "what": "setup.json:15-16 basis time and event 'unknown': at source cl-1.maestro's session event 98743dbe-b5bd-4a94-8b59-4e0cd57cd5ce, 2026-12-12T02:01:28Z, web_claude_ai (read by the parent with get_event)."
+  },
+  {
+   "id": "SI6",
+   "blocking": false,
+   "owner": "cl-1.security.incident",
+   "what": "inventory.md:12 and runbook.md:22 would publish must/should counts and 'item N of M rotated' while the incident is open: keep them in the vault until rotation is done; public area shows status only (for the security review)."
+  },
+  {
+   "id": "SI7",
+   "blocking": false,
+   "owner": "cl-1.maestro",
+   "what": "Registration Site__Agent__Maestro__Claude__1 dc451f0 agent.json:239-240: add event 98743dbe and 02:01:28Z. The organisation-wide sweep in the start prompt went beyond Dinis's words."
+  },
+  {
+   "id": "SI8",
+   "blocking": false,
+   "owner": "cl-1.security.incident",
+   "what": "Memory rule in full (as TM3); refresh the cost line from get_session; say whether SG_SEND_ACCESS_TOKEN and GIT_ASKPASS are present; title ⏳ or 🙋 rather than 💤 while waiting for Dinis."
+  }
+ ],
+ "passes": [
+  "84d4928 and e29a75b verify against the key; Agent: and Claude-Session: trailers",
+  "84d4928 changes only the key file",
+  "parent and creation match get_session (02:01:51Z)",
+  "basis words quoted exactly",
+  "recycle 600k with the compact hook present",
+  "role.md: labelled lines with owners; never starts or archives sessions; R14, R16, 6.4a; decisions-first; never reads, prints, copies or commits a secret value; never tests a found credential or calls provider APIs; Dinis rotates",
+  "start-prompt.md matches cl-1.maestro's create_session prompt (event 70216153, read by paragraph)",
+  "now.md times not ahead of commits; restart.md shape good",
+  "registered (Maestro__Claude__1 dc451f0); index entry present",
+  "privacy: only Dinis Cruz named; no secret patterns in area or key file",
+  "credential names given in a message to me at 02:06Z"
+ ],
+ "key_events": {
+  "basis": "session_018yvwtQ8JszmVNHVrwRPTPC 98743dbe-b5bd-4a94-8b59-4e0cd57cd5ce 2026-12-12T02:01:28Z web_claude_ai (read at source by the parent)",
+  "start": "70216153 02:01:50Z create_session; joiner created 02:01:51Z"
+ },
+ "parent_checks": {
+  "key": "check-joiner on e29a75b",
+  "basis": "98743dbe read with get_event",
+  "blocking_lines": "method.md:28, role.md:7, 15-17 and setup.json:41-46 read by the parent"
+ },
+ "not_checked": [
+  "start-prompt.md byte for byte",
+  "bulletin facts in incident-log.md:8",
+  "how the credential names were collected",
+  "Pages and Actions settings of Site__Agent__Security"
+ ],
+ "noted": "Co-Authored-By line naming the model in 84d4928 and e29a75b (start prompt: no model names in pushed files); leave the signed commits, drop the line from now on.",
+ "reviewer": "cl-1.jml@dinis gen 7 (https://claude.ai/code/session_018yvwtLw48QnoWhv93A7iKN)",
+ "reviewer_key": "Site__Agent__JML site/keys/cl-1.jml.json (1eb610c, signing sha256:160153d3ffda3438)",
+ "checked_at": "2026-12-12T02:09Z",
+ "result": "conditions (SI1 to SI4 blocking)",
+ "history": [
+  "2026-12-12T02:05Z asked; check-joiner 29 PASS 2 WARN",
+  "2026-12-12T02:09Z parent: conditions, SI1 to SI4 blocking"
+ ],
+ "cost": {
+  "parent": {
+   "model": "opus (claude-opus-5-5)",
+   "before": {
+    "at": "2026-12-12T02:06Z",
+    "context_tokens": 156453,
+    "cost_usd": 3.86
+   },
+   "after": {
+    "at": "2026-12-12T02:09Z",
+    "context_tokens": 165810,
+    "cost_usd": 6.57
+   },
+   "note": "2.71 USD for the first pass, sub-agent included; record-writing turn not counted"
+  },
+  "subagents": [
+   {
+    "what": "evidence, read-only, general-purpose",
+    "tokens": 143754,
+    "tool_uses": 25,
+    "duration_s": 158
+   }
+  ],
+  "compare": "cl-1.ios.ux-research first pass 1.44 USD; cl-1.promptugal.editor 2.49; cl-1.gcp 6.26"
+ }
+}
