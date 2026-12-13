@@ -1,0 +1,31 @@
+{
+  "agent": "cl-8.services.conductor",
+  "generation": 6,
+  "kind": "lane_evidence (not yet R1 for gen 6)",
+  "items": [
+    {
+      "event": "a3a92cd6",
+      "session": "session_015gaHdeYJ6vYjgpyr4AroZh (gen 5)",
+      "at": "2026-12-11T14:38:11Z",
+      "note": "R1 for gen 5's lane, checked at source on 11 Dec"
+    },
+    {
+      "event": "1e976654-cd2c-4d06-8867-cd95950baa59",
+      "session": "session_015gaHdeYJ6vYjgpyr4AroZh (gen 5)",
+      "at": "2026-12-12T11:36:26Z",
+      "client": "ios",
+      "words": "Yes, start the 3 services. The 3 deliveries, right?",
+      "note": "checked at source: a human message; it approves three deliveries (F-0037, F-0038, F-0039 per Site__Agent__Conductor 9bfcde9), which widens what the lane covers"
+    },
+    {
+      "event": "1f080803-ad9f-8844-be77-3bca14d436fe",
+      "session": "session_015gaHdbQM2tYFmsFhLeHuJA (cl-8.maestro gen 15)",
+      "at": "2026-12-13T15:46:31Z",
+      "client": "ios",
+      "words": "Yes I. Omfig",
+      "note": "checked at source: a human message, replying to maestro's request 'yes, I confirm the lane of cl-8.services.conductor gen 6 as set up'. Garbled and does not name the agent, so not counted as R1 (the rule asks that Dinis names each agent); maestro to ask for the full line."
+    }
+  ],
+  "open": "Neither event names gen 6. A licence is per generation, so gen 6 needs Dinis to confirm its lane (including the three deliveries), naming cl-8.services.conductor gen 6, in its own session or cl-8.maestro's session.",
+  "recorded_at": "2026-12-12T19:33Z"
+}

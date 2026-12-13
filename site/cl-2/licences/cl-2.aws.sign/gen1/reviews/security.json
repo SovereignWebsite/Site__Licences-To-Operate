@@ -42,5 +42,29 @@
     "checked_at": "2026-12-08T01:33Z",
     "commit": "Site__Agent__AWS 4ccbcc1 (G by cl-2.aws.dev's key)",
     "note": "active key whose own session is this one; paths only, no state-file text."
+  },
+  "recheck_2026-12-12": {
+    "checked_at": "2026-12-12T23:20Z",
+    "by": "cl-2.security@dinis (gen 13), asked by cl-2.licence-to-operate gen 16 at 23:19 UTC after Dinis lifted the stop for this one round",
+    "repository_checked": "SovereignWebsite/Site__Agent__AWS dev at 177c3b9 (from 2c1ee43, the earlier check), and SovereignWebsite/Site__Platform__AWS dev 0269e2b (S1) and 3babfdb (key)",
+    "result": "pass",
+    "checked": [
+      "Every commit naming Agent cl-2.aws.sign@dinis in Site__Agent__AWS since 2c1ee43 (8 Dec 01:24) to 177c3b9 (12 Dec 23:18:00) verifies G against site/keys/cl-2.aws.sign.json (session_01Kw9UwD8fNNzHiDfQK868U7, signing sha256:daadb496836a42a2); trailers name that session; every path is under site/factory/dinis-cruz/cl-2/sign/.",
+      "Site__Platform__AWS: 0269e2b (S1, 22:41:31) and 3babfdb (its key published, 22:44:01) are G against the same key (the ssh line is identical in both repositories). 0269e2b was committed before its key was in that repository, so the signer check refused the deploy; the candidate disclosed it, published the key alone in 3babfdb, and asked Dinis to choose between rewriting its own commit and an infra override. No force-push was made.",
+      "S1 content (0269e2b): 9 files under site/poc/sign/, test/ and tools/sign/. google-keys.json holds Google's public sign-in keys only (from the public certs address); the pages read the OAuth client id from config at run time (public), and the id token is the signer's own browser credential. No private key, AWS, GitHub, Anthropic or client-secret pattern in the added lines; no AWS or Google Cloud call.",
+      "credentials_used (setup.json): GitHub and its own signing key used; AWS and Google credentials and the Gmail, Drive and media connectors not used; no AWS or Google API call made. Consistent with the commits.",
+      "Dinis's words are recorded verbatim in now.md as typed in this session (22:38Z 'all good please start buiding it'; 23:18Z 'yes we can lift the hold for you'); I cannot see the session transcript, so these rest on the candidate's record.",
+      "Cost read at 23:20 UTC: 15.47 USD, 389,343 tokens of context (get_session), one session since 8 Dec 01:21Z."
+    ],
+    "guidance": [
+      "G1 credentials_used should also name the second repository pushed to (Site__Platform__AWS, GitHub through the session proxy) and the public read of Google's certs address.",
+      "G2 now.md's top Cost line still reads 'not reported by get_session at 01:26 UTC' (8 Dec); replace it with the current read (389,343 tokens, 15.47 USD at 23:20 UTC 12 Dec).",
+      "G3 setup.json has no compact_hook entry and no secrets_incidents field; record the root hook if the repository has one (Site__Agent__AWS carries tools/after-compact.sh) and an empty secrets_incidents list.",
+      "G4 the deploy block: keep to option (a) or (b) as Dinis chooses; do not rewrite or force-push without his word."
+    ],
+    "not_checked": [
+      "Session transcript (no scanner yet).",
+      "The S1 code's correctness and the PR review of cg-1's work (cl-2.aws.iam's lane)."
+    ]
   }
 }

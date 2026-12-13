@@ -1,0 +1,48 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.cloudflare.broker",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "55cd1befc3b7384eb48bdc944a61dca18f5198fe4876f13d14ef631d8525e2a2",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "6a96402",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare.broker-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass for set-up and a design-only lane; not for code, token use or deploy (seven design items listed, and withdrawal of the raw proxy-injected token from the shared environment)",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "154ca897a146811e1c1685e7e107bc42705240fcbaee72408f2641a274faae4b",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "823d571",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.broker/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass for design only stands; draft1_quote conditions before any build (KV writes 1,000 a day; Zero Trust free seats unconfirmed; Workers Logs allowance unread)",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-design-draft1.json",
+      "sha256": "9f15e2708852c4e5d3309ccea65e86ef59d7de7c3ff4d82607ce7fac506f37e9",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "3cffcac",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare.broker-design-draft1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions (8) on design draft 1: deploy path and token custody; Dinis sets the secret; worker.invoke confused deputy; least scope; public-door flood; resolve to-confirm items; logging; code before deploy. Lane pass 6a96402 stands for set-up only",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "e60d8991579c161c2deef5dff9c3b8d0bc98b6bab35046ee77dd083dbd0bcf7f",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "2463910",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.broker-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, all items done (re-check at Site__Agent__Cloudflare 90879e4)",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

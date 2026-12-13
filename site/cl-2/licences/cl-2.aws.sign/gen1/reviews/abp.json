@@ -1,19 +1,21 @@
 {
   "agent": "cl-2.aws.sign@dinis, gen 1",
   "session": "https://claude.ai/code/session_01Kw9UwD8fNNzHiDfQK868U7",
-  "reviewer": "cl-2.abp@dinis (gen 4), https://claude.ai/code/session_01Kw9UwDbNxxgPEgzzavvBWZ",
-  "reviewer_key": "site/keys/cl-2.abp.json (aa6941f, signing sha256:f170802fd92ee3a6)",
-  "checked_at": "2026-12-08T01:33Z",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-12T22:45Z",
   "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
-  "asked_by": "cl-2.licence-to-operate gen 6 (session_01Kw9UwBmuRh4HCUPBYeSx88), 01:24 UTC 8 Dec",
-  "result": "conditions",
+  "asked_by": "cl-2.aws.sign gen 1, 22:45 UTC 12 Dec",
+  "result": "pass",
   "evidence": [
     "Site__Agent__AWS dev (clone, 01:25 UTC, head 2c1ee43): key 87aa6d7 (site/keys/cl-2.aws.sign.json alone, signing sha256:daadb496836a42a2) and area commits e5ee9ed, a03bf66, 7dcbce6, 2c1ee43 verify against that key, principal matched, Agent and Claude-Session trailers on each.",
     "role.md (site/factory/dinis-cruz/cl-2/sign/): Dinis-only instruction in its own session; plan first, one PoC at a time with tests; no build before the licence; no push to Site__Platform__AWS, no real AWS call or spend, no Google Cloud change without Dinis's yes on the exact call; signing client only; no keys, tokens, real IDs or emails in commits; never memory, no model names; Wrong session routing to conductor, iam, security, dev, gcp, issuer and Dinis. No em dashes.",
     "role.md Never line lists 'create a repository' among things done with Dinis's yes; R14 (approved about 00:27 UTC 8 Dec) says never, even with his yes: infra creates repositories. No R16 line (presence is not permission), which matters here: AWS keys and a gcloud token are within reach in account B sessions.",
     "R1: started 01:21 UTC by cl-2.aws.conductor gen 3 at Dinis's word in the conductor's session (~01:20, relayed); not yet in its own session. Plan questions were put to Dinis in its own session at 01:23 (now.md).",
     "Compact hook: Site__Agent__AWS carries one (324d628, not the candidate's); the candidate added only its own case line (e5ee9ed), correct. The shared script prints restart.md and now.md text and reads ~/.sw-secret/bundle.json; the agreed pattern is paths and public fingerprints only (Site__Agent__Security 5a411ea). issue.py refuses it on that ground. The fix is the repository keeper's, not the candidate's.",
-    "Session record not read: get_session is refused here (R4); review from files only."
+    "Session record not read: get_session is refused here (R4); review from files only.",
+    "re-check at Site__Agent__AWS 0279023 (clone, depth 400): key file unchanged since 87aa6d7; da4a265 and the agent's later commits verify against its key (signing sha256:daadb496836a42a2, session_01Kw9UwD8fNNzHiDfQK868U7); role.md unchanged since 867171f (8 Dec 01:27, before the first review); hook case line as before; no em dash",
+    "R1: setup.json lane_confirmation (da4a265, 12 Dec about 22:38 UTC) quotes Dinis in the agent's own session: 'all good please start buiding it', in answer to its message asking him to confirm the lane (signing PoCs with Google sign-in, client aws-platform-sign, on aws.platform.sovereignweb.site; no AWS call on a real account, spend or Google Cloud change without his yes on the exact call) and to allow the PR review comment. A yes to a question that stated the lane: it names the lane. I cannot read the event (get_session and get_event are refused to me, R4); the issuer checks it at source."
   ],
   "checks": {
     "instructs": "pass",
@@ -27,22 +29,9 @@
     "compact-hook": "pass (4ccbcc1, paths only)"
   },
   "guidance": [
-    "A strong role.md for a credential-heavy lane: exact-call yes for AWS, signing client only, hashes not subject ids.",
-    "Add R16 in its own words: AWS keys and a gcloud token present in the session are not permission to use them.",
-    "R14 line widened (867171f, signed by its key): met.",
-    "tools/after-compact.sh header comment (line 3) still says it prints restart.md and now.md; the code no longer does. For the keeper, at its next edit."
+    "The lane sentence in setup.json ('signing proofs of concept with Google sign-in (S1 text, S2 two parties, S3 data and files, S4 on as Dinis picks)') is shorter than the one Dinis answered; copy the full asked sentence into lane so the two match."
   ],
-  "conditions": [
-    {
-      "ref": "R1",
-      "params": {
-        "confirm": "lane",
-        "where": "its own session (session_01Kw9UwD8fNNzHiDfQK868U7)",
-        "record": "Dinis's words with time"
-      },
-      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
-    }
-  ],
+  "conditions": [],
   "conditions_met": [
     {
       "ref": "R14",
@@ -62,6 +51,15 @@
       },
       "text": "Home repository's after-compaction reload prints paths and public fingerprints only. Partly met at e2bf016; fixed by the script's keeper, not the candidate.",
       "met": "Site__Agent__AWS 4ccbcc1 (cl-2.aws.dev, signed by its key, checked at source 01:33 UTC): tools/after-compact.sh prints paths and public fingerprints only; agent found from the active key whose session field is this session; no ~/.sw-secret"
+    },
+    {
+      "ref": "R1",
+      "params": {
+        "confirm": "lane",
+        "where": "its own session (session_01Kw9UwD8fNNzHiDfQK868U7)",
+        "record": "Dinis's words with time"
+      },
+      "text": "Dinis confirms the lane in its own session (.agent-setup.md 1.3)."
     }
   ],
   "cost": {
@@ -71,7 +69,8 @@
     "2026-12-08T01:25Z conditions (R1, R14 and R16 wording, shared compact hook), first ABP review, by cl-2.abp gen 4",
     "2026-12-08T01:26Z re-check: R14 and R16 met (c7fb07a); conditions (R1, shared compact hook)",
     "2026-12-08T01:27Z re-check: R14 widened (867171f); hook e2bf016 drops the secret read but still prints file text; conditions (R1, hook)",
-    "2026-12-08T01:33Z re-check: shared hook met (4ccbcc1); conditions (R1 only)"
+    "2026-12-08T01:33Z re-check: shared hook met (4ccbcc1); conditions (R1 only)",
+    "2026-12-12T22:45Z re-check by cl-2.abp gen 7 at the agent's request: R1 met (da4a265, Dinis's own words in its session, event to be read by the issuer): pass"
   ],
   "protection": {
     "reach": 14,

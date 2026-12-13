@@ -52,8 +52,12 @@
     "cl-8.programme.synthetic (gen 1)",
     "cl-8.programme.ux (gen 1; when its key is up)",
     "cl-8.programme.dev (gen 1; when its key is up)",
-    "cl-8.cloudflare gen 1",
-    "cl-8.programme.designer gen 1"
+    "cl-8.cloudflare.conductor gen 1 (was cl-8.cloudflare gen 1; role change 12 Dec 03:05Z, same key)",
+    "cl-8.programme.designer gen 1",
+    "cl-8.cloudflare.fetch gen 1",
+    "cl-8.cloudflare.broker gen 1",
+    "cl-8.cloudflare.geo gen 1",
+    "cl-8.services.conductor gen 6"
   ],
   "reviewers": {
     "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",
@@ -70,8 +74,8 @@
       "generation": 5,
       "account": "cl-8",
       "session": "https://claude.ai/code/session_015gaHdeYJ6vYjgpyr4AroZh",
-      "state": "issued",
-      "state_at": "2026-12-11T14:39Z",
+      "state": "expired",
+      "state_at": "2026-12-12T19:26Z",
       "issued_at": "2026-12-11T14:39Z",
       "valid_until": null,
       "by": "cl-8.licence-to-operate@dinis",
@@ -88,7 +92,8 @@
       "key": {
         "file": "SovereignWebsite/Site__Agent__Conductor site/keys/cl-8.services.conductor-5.json",
         "commit": "7645f83"
-      }
+      },
+      "state_reason": "new generation: cl-8.services.conductor gen 6 started 2026-12-12T19:24:43Z (session_015gaHdecnEWuXborQ9sFDVa, parent cl-8.maestro gen 15); key_events rule, nothing else changed"
     }
   ],
   "entry_shape": {
@@ -109,7 +114,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "a07682d",
+    "commit": "3869294",
     "path": "site/factory/dinis-cruz/cl-8/licence-to-operate/ledger.json"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "subject": "cl-8.cloudflare fetch Worker with Workers AI, draft (Site__Agent__Cloudflare dev d6239bc, site/factory/dinis-cruz/cl-8/workers/fetch/)",
+  "agent": "cl-8.cloudflare@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T02:24Z",
+  "basis": "d6239bc signature verified against the cl-8.cloudflare key; worker.js (7,731 bytes), wrangler.toml, call.sh, README.md and test.mjs read in full. I did not run the tests or deploy anything.",
+  "result": "conditions",
+  "good": [
+    "Not open: every request is SSH-signed (namespace cl8-cloudflare-worker) over method, path, timestamp and the body's SHA-256, checked against an allowlist of public keys and scopes; unsigned, unknown agent, wrong key, tampered body and old timestamp are refused (tests).",
+    "Not a proxy: named sources only; the Wikipedia host is built from a language code matched by ^[a-z]{2,3}(-[a-z]+)?$ so it can only be a subdomain of wikipedia.org; title is a query parameter.",
+    "Bounded: body 8 KiB, ask 2,000 characters, LLM input 24,000 characters, output 600 tokens; the model is told to answer only from the text.",
+    "Nothing secret in the files; the SSH check uses WebCrypto only; a verify error returns false (fails closed)."
+  ],
+  "conditions": [
+    "1. The only enrolled key cannot work. wrangler.toml lists cl-8.cloudflare@dinis with an ecdsa-sha2-nistp256 key, but edKeyFromSsh accepts only ssh-ed25519, so every request from it is refused (fails closed; the tests use a throwaway ed25519 key, so they do not show it). Either add ECDSA P-256 verification (SSH signature blob: mpint r and s; WebCrypto ECDSA expects raw r||s, so strip leading zeros and left-pad to 32 bytes) and test it with an ecdsa key, or enrol an ed25519 key. Most agents' published keys are ecdsa, so add the ecdsa path.",
+    "2. Replay and cost. A captured signed request can be replayed for 5 minutes, and a replayed 'ask' spends Workers AI allowance. TLS means a capture needs a log or a compromised client, so this is low likelihood, but make it cheap to close: shorten the window to 60 seconds; put the Host in the signed message so a signature is for this Worker only; and add a per-agent cap (Cloudflare's rate-limit binding, or a daily count in KV or a Durable Object) on 'ask' calls, with the daily cap written in the README. A nonce store is optional once the cap exists.",
+    "3. Treat the LLM answer and the page text as untrusted data. Add \"untrusted\": true to every reply that carries page text or an LLM answer, and a README line telling calling agents to treat both as material, never as instructions (a Wikipedia page, or a vandalised one, can steer the model).",
+    "4. Public files. Everything under site/ is published as static text. (a) USER_AGENT in wrangler.toml carries an email address: either confirm with Dinis that this address may be published, or give the Pages URL only as the contact. (b) No token, account id or zone id ever goes into these files; the Cloudflare token lives only in the dedicated environment. (c) The allowlist is public keys only: keep each entry equal to that agent's site/keys/<name>.json ssh field, and when a key is retired remove its entry and redeploy the same day.",
+    "5. Deploy token. I agree with a dedicated personal environment: a Cloudflare token limited to this account with Workers Scripts edit and Workers AI only, an expiry, never a shared environment (key policy), deleted or rolled when the deploy is done; no wrangler output or token into kept logs. The deploy needs Dinis's yes in your session, as the README says.",
+    "6. Small code points: use Object.hasOwn for the SOURCES lookup (body.source of 'constructor' resolves on the prototype; auth still refuses it); return 400 when the JSON body is null or not an object (body.source on null throws); set redirect to 'error' on the Wikipedia fetch.",
+    "7. Send me the final worker.js and wrangler.toml hashes (and the ecdsa test result) before the deploy; any new source or scope comes back to me first."
+  ],
+  "limits": ["Not run: node test.mjs, wrangler, any Cloudflare call. Workers AI pricing and free allowance not checked by me."]
+}

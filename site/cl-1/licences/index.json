@@ -79,6 +79,17 @@
       "licensed": false
     },
     {
+      "agent": "cl-1.google.conductor",
+      "generation": "gen5",
+      "folder": "/cl-1/licences/cl-1.google.conductor/gen5/",
+      "files": [
+        "manifest.json",
+        "reviews/jml.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
       "agent": "cl-1.google.dev",
       "generation": "gen1",
       "folder": "/cl-1/licences/cl-1.google.dev/gen1/",
@@ -347,7 +358,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "a07682d",
+    "commit": "3869294",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

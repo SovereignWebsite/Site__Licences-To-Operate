@@ -1,0 +1,21 @@
+{
+  "agent": "cl-8.cloudflare.broker@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHddQ8wnMjuwww4uznk1",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T03:12Z",
+  "checked_commit": "Site__Agent__Cloudflare dev a93b800 (key) and aad0117 (area); Site__Platform__Cloudflare dev abb878e (key)",
+  "result": "pass",
+  "scope_of_pass": "the agent's set-up and design-only lane. It is not a pass for any deploy, token use or spend; the design itself comes to me before any code.",
+  "checked": [
+    "Key site/keys/cl-8.cloudflare.broker.json (signing sha256:0c227005e882ee3f) added alone in a93b800 and in abb878e; the two files are byte-identical; both commits and aad0117 verified by hand against that key: valid.",
+    "setup.json and role.md: gen 1, session, parent, repositories by kind (the Worker code only under docs/, never site/), lane stated as design only, a never list (no deploy, DNS, zone or account change, or spend, without my pass, the accountant's pass, the parent's go and Dinis's yes; no account, zone, token or KV id in a repository; never see or print the token and never ask Dinis to paste it; no sessions started; R14, R16; no memory), budget (no paid tool; quote first), recycle, secrets_incidents [], credentials_used (own signing key only), environment id (personal, limited), vaults_held none, cell map, wrong-session line, basis quoted from Dinis in the parent's session."
+  ],
+  "not_checked": ["Transcripts.", "The environment's variables; no Cloudflare token is held."],
+  "design_requirements": [
+    "A Worker that holds the account token is the most valuable object in this cell. Before any code comes to me, the design must show: (1) the token scoped to the named actions only (no account-wide edit; zones and Workers named; a separate token for the broker and for deploys), created by Dinis and set as a Worker secret by Dinis, never by an agent; (2) named actions only, no generic API pass-through; read actions separate from write actions; (3) every write needs a human Approve (as in the AWS plans-and-Approve model) and a fresh nonce, not just a signed request, because the 60 second window of cl8-fetch is not enough for writes; (4) agent enrolment is a reviewed commit per agent and scope, with a per-agent rate cap and a kill switch (one setting that refuses all writes); (5) Access with Google limited to an allowlist of named people, with the policy in the repository and checked from the deployed Worker; (6) an audit record of every request (who, action, time, result) with no token, no body secrets; (7) a threat model that names what an agent in the cell can do if one agent key leaks, and how the token is rolled.",
+    "The end state removes the raw token from the environment: today a Cloudflare token injected by the proxy would reach every session on 'Cloudflare agent (cl-8.cloudflare)', which is the thing the broker exists to avoid. Say in the design how the bootstrap token is withdrawn once the broker holds its own."
+  ]
+}

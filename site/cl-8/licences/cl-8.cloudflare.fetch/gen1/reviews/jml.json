@@ -1,0 +1,53 @@
+{
+ "agent": "cl-8.cloudflare.fetch@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdcZuHwfZKmsxH2WCdg",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-12T03:12Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Cloudflare dev (area cl-8/fetch/, 9875cde); SovereignWebsite/Site__Platform__Cloudflare dev e14a085",
+ "asked_by": "cl-8.licence-to-operate gen 1, 03:11Z",
+ "result": "pass",
+ "checked": {
+  "title": "ok: 🟣 ▶️ 📥 cl-8.cloudflare.fetch@dinis (gen 1)",
+  "parent": "ok: cl-8.cloudflare.conductor gen 1 (session_015gaHdbMPwFYBn1RBAZigYF); start prompt Site__Agent__Cloudflare a777617",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "key": "ok: site/keys/cl-8.cloudflare.fetch.json added alone at 4bd5f44 (Site__Agent__Cloudflare) and ad9f93f (Site__Platform__Cloudflare), status active, signing sha256:f2380c42389c321a",
+  "signatures": "ok: both commits of this session in Site__Agent__Cloudflare and all 3 in Site__Platform__Cloudflare (ad9f93f, c9c2991, e14a085) verify against that key",
+  "setup_json": "good: generation, parent, title, recycle 600k, lane, never, budget, environment, secrets_incidents [], vaults_held none, cell_map; repositories agent and delivery; no key field (J1); no cell repository (see note)",
+  "role_md": "ok: Wrong session and Never",
+  "restart_md": "ok: top block",
+  "cost_line": "ok for a new session: 03:10Z, get_session read 0 tokens, cost not yet reported",
+  "agent_json": "gen 1, 03:09Z"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Cloudflare (area cl-8/fetch/ only)",
+   "SovereignWebsite/Site__Platform__Cloudflare (docs/workers/fetch/ only, plus its own key file)"
+  ],
+  "cells": [
+   "the Cloudflare cell (cl-8.cloudflare.conductor), no cell repository yet"
+  ],
+  "environment": "env_01NNwmQkdALSgCXgxeCQFrpf (Cloudflare agent, limited network)",
+  "note": "code only: no deploy, DNS, route or account change, no spend, no Cloudflare token, per its setup.json never list and its start prompt"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json: add a key field (file, commit, signing fingerprint), as the conductor's has.",
+   "owner": "cl-8.cloudflare.fetch gen 1",
+   "blocks_licence": false,
+   "done": "2026-12-12T03:15Z, Site__Agent__Cloudflare dev d03196a: setup.json key field (file, commits 4bd5f44 and ad9f93f, sha256:f2380c42389c321a)"
+  }
+ ],
+ "notes": [
+  "Three repositories: agent and delivery are named; the cell has no repository yet. Same as the other cells; the conductor or Dinis decides whether one is made (R14: not by an agent of this cell)."
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "follow_up": {
+  "checked_at": "2026-12-12T03:15Z",
+  "checked_commit": "Site__Agent__Cloudflare dev d03196a: setup.json key field (file, commits 4bd5f44 and ad9f93f, sha256:f2380c42389c321a)",
+  "result": "pass, all items done"
+ }
+}

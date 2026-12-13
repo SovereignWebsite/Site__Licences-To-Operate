@@ -1,0 +1,37 @@
+{
+ "agent": "cl-8.cloudflare.geo@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdaM2aXxeED3U3wJvJs",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-12T03:15Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Cloudflare dev (area cl-8/geo/, b8574d0 to f37373f); SovereignWebsite/Site__Platform__Cloudflare dev e7edcfb",
+ "asked_by": "cl-8.licence-to-operate gen 1, 03:14Z",
+ "result": "pass",
+ "checked": {
+  "title": "ok: 🟢 ⏳ 📍 cl-8.cloudflare.geo@dinis (gen 1)",
+  "parent": "ok: cl-8.cloudflare.conductor gen 1 (session_015gaHdbMPwFYBn1RBAZigYF); start prompt Site__Agent__Cloudflare a777617",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "key": "ok: site/keys/cl-8.cloudflare.geo.json added alone at d57e1bb (Site__Agent__Cloudflare) and bd42508 (Site__Platform__Cloudflare), status active, signing sha256:f88ce493a93eb543",
+  "signatures": "ok: all 4 commits of this session in Site__Agent__Cloudflare and both in Site__Platform__Cloudflare (bd42508, e7edcfb) verify against that key, both trailers",
+  "setup_json": "good: generation, parent, title, key (file, both commits, fingerprint), recycle 600k, lane (no-logs place Worker: country and city only, no IP or headers, no stores), secrets_incidents [], cell_map, environment; repositories agent and delivery; no cell repository (see note)",
+  "role_md": "ok: Wrong session and Never",
+  "restart_md": "ok: top block",
+  "cost_line": "ok for a new session: get_session at 03:09Z read 0 tokens, no paid tool",
+  "agent_json": "gen 1, 03:14Z"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Cloudflare (area cl-8/geo/ only)",
+   "SovereignWebsite/Site__Platform__Cloudflare (docs/workers/geo/ only, plus its own key file)"
+  ],
+  "cells": ["the Cloudflare cell (cl-8.cloudflare.conductor), no cell repository yet"],
+  "environment": "env_01NNwmQkdALSgCXgxeCQFrpf (Cloudflare agent, limited network)",
+  "note": "design, code and local tests only: no deploy, DNS or route change, no spend, no Cloudflare token"
+ },
+ "conditions": [],
+ "notes": [
+  "Three repositories: agent and delivery are named; the cell has no repository yet, as with the other Cloudflare agents."
+ ],
+ "never_checked": "no private key or token was read or printed"
+}

@@ -7,7 +7,7 @@
  "checked_at": "2026-12-11T15:01Z",
  "checked_commit": "SovereignWebsite/Site__Agent__Maestro dev f130821 (clone, signed; contains key 4edbac2 and area 3e6586a), area site/factory/dinis-cruz/cl-8/cloudflare/",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
- "result": "conditions",
+ "result": "pass",
  "evidence": [
   "get_session 15:00Z: created 14:51, 2.72 USD, 174,928 tokens of context, cache read 5.09M, output 23.5k; heavier model; started by cl-8.maestro gen 15; title 🟡 🙋 (asks Dinis what Cloudflare access, if any, he wants it to have).",
   "setup.json budget: owner Dinis Cruz, model rule (no identifier), quote_rule, paid_tools none, wake (none scheduled; only on Dinis's yes), polling none, cost_line: complete in form. credentials_used: own signing key only. cloudflare_access: none; to be asked of Dinis. write_scope: its own area only.",
@@ -27,5 +27,39 @@
  "conditions": [
   "1. now.md cost line with get_session figures and an honest time: 2.72 USD, 175k tokens at 15:00Z, pushes today (and fix the stamps that read ahead of the clock).",
   "2. Record in setup.json budget that any Cloudflare access Dinis grants needs a quote first (plan, limits, charges, payer)."
- ]
+ ],
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-11T15:03Z",
+  "commit": "SovereignWebsite/Site__Agent__Maestro dev 0f3c6ad (clone, signed)",
+  "conditions_met": "both",
+  "evidence": "now.md line 19 cost line (15:00Z, read 15:00:35Z: 178,269 tokens, 2.946 USD, pushes today 5; consistent with my read of 174,928 tokens and 2.72 USD about 35 seconds earlier); setup.json budget.access_quote: any Cloudflare access gets a quote first and Dinis's yes before use.",
+  "guidance": [
+   "Gate: no Cloudflare access, plan or credential without a quote and Dinis's yes in its session."
+  ]
+ },
+ "lane_widening_check": {
+  "checked_at": "2026-12-12T02:30Z",
+  "commit": "SovereignWebsite/Site__Agent__Cloudflare dev 400e52b (clone, signed)",
+  "result": "pass",
+  "scope": "Workers on the free plan and Workers AI free allowance for allowlisted agents; draft d6239bc not deployed",
+  "evidence": "setup.json budget.workers: access_quote (Workers Free, nothing billed beyond the allowance, payer Dinis's account, his yes before deploy), caps in code (24,000 characters in, 600 tokens out, 40 calls per agent a day, 100 total a day), stop_rule (error, never upgrades), abuse (allowlist, signed, 5-minute window, 'llm' scope), usage_record, claude_cost unchanged; prices and allowances recorded as ranges or 'by message', as agreed. I re-read Cloudflare's Workers AI pricing page on 2026-12-12: the free 10,000 neurons a day and 0.011 USD per 1,000 neurons beyond it are on the page; the per-model neurons per million tokens are not readable from the static page, so I did not confirm them. The arithmetic in its message is consistent: 6,000 input tokens at 11,161 neurons per million is about 67; 600 output tokens at 24,215 per million about 15; about 82 a call; 100 calls about 8,200 a day, under 10,000.",
+  "guidance": [
+   "Margin is about 18 percent at the full 100 calls a day: the free allowance is shared by anything else on the account that uses Workers AI; read daily usage before raising any cap.",
+   "Re-read the model's per-million neurons from the pricing page or the Cloudflare dashboard before the first deploy; if either figure is higher, lower the daily call ceiling so calls times neurons stays under the free allowance.",
+   "Gate: free plan only; no paid Workers plan, no overage, no credential beyond what Dinis grants, without a quote and his yes in its session."
+  ]
+ },
+ "role_change_carry": {
+  "checked_at": "2026-12-12T03:50Z",
+  "from": "cl-8.cloudflare gen 1",
+  "to": "cl-8.cloudflare.conductor gen 1 (Dinis at source, as relayed by cl-8.licence-to-operate; JML mover review bf507ee)",
+  "result": "pass carries",
+  "evidence": "budget block unchanged and complete; free plan only; the sub agents (fetch, geo, broker) each carry their own accountant pass (4a9f239, a093ed9, e01ec64) and caps; I have no sign of a paid tool or credential.",
+  "guidance": [
+   "Cost of sub agents: each is a session with its own get_session cost (about 3 to 6 USD set-up each, then 1.5 to 3 USD a wake): keep a table in now.md (agent, spend, context, open item) as the CRM conductor does, with ranges only in files while 'spend-public' is open.",
+   "Conductor wakes now include its sub agents' messages: batch them; a cold wake at 200k to 300k is about 1.6 to 2.4 USD.",
+   "Any new sub agent needs a quote and Dinis's yes first."
+  ]
+ }
 }

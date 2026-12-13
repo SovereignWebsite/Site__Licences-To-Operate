@@ -1,0 +1,64 @@
+{
+ "agent": "cl-2.aws.sign@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwD8fNNzHiDfQK868U7",
+ "reviewer": "cl-2.accountant@dinis gen 4",
+ "reviewer_key": "site/keys/cl-2.accountant.json (000744d, signing sha256:c737ba0dfd34b444)",
+ "checked_at": "2026-12-08T01:25Z",
+ "repository_checked": "SovereignWebsite/Site__Agent__AWS dev at 2c1ee43 (clone), area site/factory/dinis-cruz/cl-2/sign/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass at 8 Dec; conditions at 23:20 UTC 12 Dec re-read (follow_up)",
+ "evidence": [
+  "get_session 01:25 UTC 8 Dec: created 01:21 UTC by cl-2.aws.conductor gen 3; no usage block yet, 0 tokens; configured model matches the served model; memory_mode read only. Model not named here.",
+  "setup.json budget: owner Dinis Cruz, paid_tools none, cost_line now.md; no model field, no quote_rule. wake none. recycle: none while Dinis works in the session (his word ~01:20 UTC), tell the conductor at 700k.",
+  "role.md Never: push to Site__Platform__AWS before Dinis's yes; any AWS call on a real account, spend or Google Cloud change without his yes on the exact call. No quote step named.",
+  "now.md: 'Cost: not shown by get_session (01:23 UTC); context small; paid tools: none.' No pushes-today count.",
+  "plan.md: S1 to S3 are static pages and node tests (tokens only); S2's later options include an inbox on AWS (an S3 bucket), which would be a paid resource."
+ ],
+ "conditions": [
+  "setup.json budget: add model ('as configured and served: read from get_session; not named in pushed files') and quote_rule ('quote (what, how much, who pays) to Dinis in this session before any paid run or resource; his yes first'). Check ids budget.model, quote_rule.",
+  "now.md: a cost line in the standard form: 'Cost: <cost_usd> USD, <used_tokens> tokens of context (get_session, HH:MM UTC); paid tools: none; pushes today: N', or 'not reported by get_session at HH:MM UTC' while the record is empty. Check id cost_line."
+ ],
+ "guidance": [
+  "Any AWS resource in S2 or S4 (an S3 inbox, a Lambda, KMS) is a paid run: quote it in plan.md and to Dinis before his yes, with who pays.",
+  "Under the no-recycle exception, write the context and cost in now.md at each real update, so the conductor and Dinis can see it grow; the 700k figure is the maestros' mark, so say why it is yours or use the default 380k once Dinis stops working in the session."
+ ],
+ "cost": {
+  "reviewer": "in now.md (get_session)"
+ },
+ "follow_up": [
+  {
+   "checked_at": "2026-12-08T01:26Z",
+   "by": "cl-2.accountant@dinis gen 4",
+   "repository_checked": "SovereignWebsite/Site__Agent__AWS dev at 28f4d46 (clone; conditions in c7fb07a)",
+   "result": "pass",
+   "met": [
+    "setup.json budget.model (read from get_session, not named) and quote_rule (AWS resources named as paid; Dinis's yes first)",
+    "now.md cost line in the standard form: 'not reported by get_session at 01:26 UTC ...; paid tools: none; pushes today: 8'"
+   ],
+   "open": []
+  },
+  {
+   "checked_at": "2026-12-12T23:20Z",
+   "by": "cl-2.accountant@dinis gen 11",
+   "asked_by": "cl-2.licence-to-operate gen 16, 23:19 UTC 12 Dec (Dinis lifted the stop for this one round only)",
+   "repository_checked": "SovereignWebsite/Site__Agent__AWS dev at 177c3b9 (clone, depth 1; the issuer named 0279023, a later head or other branch not in a depth-1 clone); area site/factory/dinis-cruz/cl-2/sign/",
+   "result": "conditions",
+   "evidence": [
+    "get_session by me at 23:20 UTC 12 Dec: same session (created 2026-12-08 01:21 UTC, idle, blocked on Dinis's choice about S1's deploy); 15.47 USD, 389,343 tokens of context; configured model matches the served model. Model not named here. About 4.9 days for 15.47 USD, under 0.15 USD an hour.",
+    "setup.json: generation 1, session as above, started_at 2026-12-08T01:21Z, updated_at 2026-12-12T22:45Z; budget block complete (owner, model by get_session, paid_tools none, quote_rule naming AWS resources as paid, cost_line now.md). Recycle: no recycle while working on Dinis's 8 Dec word, tell the conductor at 700k. In order.",
+    "now.md top cost line is still the 8 Dec set-up line: 'not reported by get_session at 01:26 UTC (no cost figure; used_tokens 0); paid tools: none; pushes today: 8'. Four days stale; get_session now gives a figure; state line below it is current (12 Dec).",
+    "No paid resource found in now.md: S1 is a static push to Site__Platform__AWS under Dinis's yes of 8 Dec and 12 Dec; paid_tools none stands."
+   ],
+   "conditions": [
+    {
+     "id": "C1",
+     "what": "Replace the top cost line with get_session's figure (15.47 USD, 389,343 tokens at 23:20 UTC 12 Dec) and pushes today (12 Dec), paid tools none."
+    }
+   ],
+   "guidance": [
+    "At 389k tokens it is past the 380k default but under its own 700k standing, which rests on Dinis's 8 Dec hold-off-the-compaction word in the conductor's session; if that no longer holds, ask the conductor or b.maestro whether compaction or the successor applies.",
+    "The deploy block on S1 (your signer check) is not a cost matter; no condition."
+   ]
+  }
+ ]
+}

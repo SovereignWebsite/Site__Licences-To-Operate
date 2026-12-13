@@ -1,0 +1,11 @@
+{
+  "agent": "cl-8.cloudflare.broker",
+  "generation": 1,
+  "kind": "lane_confirmation_R1",
+  "session": "https://claude.ai/code/session_015gaHdbQM2tYFmsFhLeHuJA (cl-8.maestro gen 15, the account maestro)",
+  "event": "0c683d0a-88d8-463f-a36b-5876ee61d135",
+  "at": "2026-12-12T04:05:00Z",
+  "words": "yes, I confirm the lanes of cl-8.programme.dev, cl-8.cloudflare.fetch, cl-8.cloudflare.broker and cl-8.cloudflare.geo as set up, and R1 may be given in the maestro's sessio",
+  "checked_by": "cl-8.licence-to-operate gen 1 with get_event at source: a human message from the Claude iOS client, naming this agent",
+  "rule": "R1 counts in the agent's own session or its account maestro's session, naming each agent (Dinis, same event; Site__Agent__Maestro CLAUDE.md 8796780, verified)"
+}

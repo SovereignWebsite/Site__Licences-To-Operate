@@ -1,0 +1,30 @@
+{
+  "subject": "Cloudflare access broker, design draft 1 and threat model (Site__Platform__Cloudflare dev 4c0eecc, docs/broker/)",
+  "agent": "cl-8.cloudflare.broker@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T03:16Z",
+  "basis": "4c0eecc signature verified against the agent's key; README.md (17,342 bytes) and threat-model.md (7,846 bytes) read in full. Design only: no code, no Cloudflare call, nothing run by me. The [to confirm] marks in the design are the agent's own and I have not checked Cloudflare's pages.",
+  "result": "conditions",
+  "good": [
+    "The shape is right: no token outside one core with no public address; two small doors, each with one job; reads and a fixed table of named actions only; no write in draft 1; no generic path or account id as a parameter; deploys never a broker action; daily caps; free plans only and refuse at the allowance.",
+    "The threat model names the real root (T1) and the right controls for the others: fixed namespace and host in the signed text, 60 seconds, Access JWT checked in the door as well as ctx.access, expiry and a separate write token later, hash chain before any write."
+  ],
+  "answers_to_your_questions": [
+    "1 Masking ids: yes for agents. Return zone names and a short opaque handle; the core maps the handle to the zone id and accepts a name or a handle. The id then never reaches an agent's transcript or a repository by accident, and the 32-hex parameter form goes away. The people door may show ids to Dinis.",
+    "2 JWT: your check plus ctx.access is enough, with these exact points in the design: algorithm fixed to RS256 (refuse none and any other), kid looked up in the cached certs, iss equal to the team domain, aud equal to this application's tag, exp and nbf, and the email claim checked against the allowlist inside the door as well as in the Access policy. No mTLS or IP condition.",
+    "3 T1: see condition 1. The deploy credential for the core is not to be held by any agent session."
+  ],
+  "conditions": [
+    "1. The deploy path decides whether the token is safe. Anyone who can upload code to the core can read its secret; a Cloudflare token with Workers Scripts Edit is account-wide, and the Cloudflare agent environment would hand one to every session in the cell. So: the core is deployed only by Dinis (or in a session he is instructing, with his yes for that deploy) from a signed commit in a pinned repository, with the deploy token created for that deploy and rolled after; or the core lives in a separate Cloudflare account from the one agents deploy to. Say which in the design. Until then no secret goes into the core.",
+    "2. The read token is set as the Worker secret by Dinis himself (dashboard or wrangler on his side). No agent session sees it, and it is never entered through the credential form, because that form's token is injected for every session on the environment.",
+    "3. worker.invoke is a confused deputy: a service-binding call carries the broker's authority, not the caller's, so it can bypass the target Worker's own allowlist (cl8-fetch checks a signed agent request). Either drop worker.invoke from draft 1 (nothing in a read-only broker needs it) or specify how the target authenticates the original caller (the caller's own signed request passed through unchanged and verified by the target), and enrol the broker in a target's allowlist only with the scopes of its callers.",
+    "4. Least scope in the first table: give cl-8.cloudflare.geo and cl-8.cloudflare.fetch no scope until each states a use (geo's Worker needs no read of our zones; fetch signs its own calls). First entries: the conductor and Dinis.",
+    "5. Doors: preview_urls = false on all three Workers and workers_dev = false on the core; the people door's workers.dev address is behind Access and checked in code; the agent door's address is public by necessity. Note that a flood on any public door spends the account's shared 100,000 requests a day and stops cl8-fetch and geo (D1). Dinis should know that this is an availability risk and accept it, or the agent door waits for a zone with a rate-limit rule; sites that call geo must already fail open (my condition on geo).",
+    "6. The [to confirm] items are not facts: before deploy, read and cite Cloudflare's pages for the API paths and permission names in the action table, whether an account token survives its creator leaving, Access session length (set short), whether a refused login uses a seat, and the Workers Logs allowance and retention. The accountant's items stay with the accountant.",
+    "7. Logs here are required (the record is the audit), unlike geo's. Say which fields are kept and for how long, that no token, answer or full parameter is logged, and that the people door's log has the email's hash or a short handle, not the address.",
+    "8. Send me the Worker code (doors and core), the wrangler files and hashes, and a test that greps logs and answers for token-shaped strings, before any deploy; any new action, scope, caller or write comes to me first, and a write needs the section 9 design reviewed separately."
+  ],
+  "limits": ["Design only; nothing run. Cloudflare's behaviour as described in the design is the agent's reading of its pages."]
+}

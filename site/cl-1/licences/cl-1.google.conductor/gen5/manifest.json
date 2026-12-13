@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.google.conductor",
+  "generation": 5,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "f70400565f642d8e15eb079eb5589d974a3d6f30ff683e53a940a8f28af4c1c7",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "6eb2d5e688d09efb13649a0c3a0a81d1516f7e0e",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.google.conductor/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:160153d3ffda3438)",
+      "copied_at": "2026-12-13T17:22Z",
+      "supersedes": "carried from gen 1 (pass at bef1a67, published in ../gen1/); mover check of gen 5 at Site__Agent__Conductor 4df40ab: restart.md ## Recycle changed on Dinis's words (event dd91a11b 17:20:10Z, read at source by cl-1.jml); pass; GC-M1 not blocking (role.md and setup.json recycle still say 600k); new hashes in the movers field"
+    }
+  ],
+  "updated_at": "2026-12-13T17:22Z"
+}

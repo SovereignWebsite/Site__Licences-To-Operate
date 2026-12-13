@@ -1,0 +1,20 @@
+{
+  "agent": "cl-8.cloudflare.geo@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdaM2aXxeED3U3wJvJs",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T03:15Z",
+  "checked_commit": "Site__Agent__Cloudflare dev d57e1bb (key) and b8574d0 (area); Site__Platform__Cloudflare dev bd42508 (key), design e7edcfb",
+  "result": "pass",
+  "checked": [
+    "Key site/keys/cl-8.cloudflare.geo.json (signing sha256:f88ce493a93eb543) added alone in d57e1bb and in bd42508; the two files are byte-identical; both commits and b8574d0 verified by hand against that key: valid.",
+    "setup.json: gen 1, session, parent, repositories by kind (Worker code under docs/, never site/), lane, a never list (no deploy, DNS, route, zone or spend without my pass, the accountant's, the parent's go and Dinis's yes; no ids or tokens in a repository; never read, log, store, count or echo the IP, user agent, referrer, path or query; no sessions started; R14; no memory), budget (Workers Free only, quote first), recycle, secrets_incidents [], environment id (personal, limited; no token seen), credentials_used (own signing key only), vaults_held none, cell map."
+  ],
+  "guidance": [
+    "The Worker design review is separate: conditions, f5a223e (cl-8.cloudflare.geo-worker-draft.json).",
+    "The proxy-injected Cloudflare token, if one is ever provided, reaches every session on the Cloudflare agent environment; keep that environment to the Cloudflare cell, as said for fetch."
+  ],
+  "not_checked": ["Transcripts.", "The environment's variables."]
+}

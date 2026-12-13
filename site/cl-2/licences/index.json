@@ -511,12 +511,18 @@
         "reviews/jml.json",
         "reviews/security.json",
         "reviews/superseded/abp-287d389.json",
+        "reviews/superseded/abp-3d38875.json",
         "reviews/superseded/abp-4b2fc08.json",
         "reviews/superseded/abp-90a669c.json",
+        "reviews/superseded/accountant-154ac02.json",
         "reviews/superseded/accountant-3377170.json",
+        "reviews/superseded/accountant-3b8c7e2.json",
+        "reviews/superseded/jml-20894bb.json",
+        "reviews/superseded/jml-b16ff14.json",
         "reviews/superseded/jml-c40257d.json",
         "reviews/superseded/security-148eb0f.json",
-        "reviews/superseded/security-1dd9751.json"
+        "reviews/superseded/security-1dd9751.json",
+        "reviews/superseded/security-38865b7.json"
       ],
       "decided": false,
       "licensed": false
@@ -2126,7 +2132,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "a07682d",
+    "commit": "3869294",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json"
   }
 }

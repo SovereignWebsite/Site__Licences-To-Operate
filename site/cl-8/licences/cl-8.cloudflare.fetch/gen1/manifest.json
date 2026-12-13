@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.cloudflare.fetch",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "a7b00e6c8bc33287eaab0a25f6881416fbb6a53e2bd02ce8411e35f28783ed3a",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "7cad4f4",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare.fetch-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass; code c9c2991 byte-identical to the 9275882 passed at aebc9fd; notes: setup.json caps_in_code says 100 (code 80); the Cloudflare token on env_01NNwmQkdALSgCXgxeCQFrpf reaches every session there, keep that environment to the Cloudflare cell; enrolling agents or sources comes to Security",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "308aae7825f9f74a833bb76a2b5bb3e6c4e1f8ce1ce7885a4670eb6d52e26c40",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "a3e471c",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.fetch-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (all items done)",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "6fe70c56230e9040c8185df495b3a6e3929b3d25de51bb1da4d7ab12d2d36e20",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "8749a11",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.fetch/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

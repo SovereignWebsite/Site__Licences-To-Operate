@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.cloudflare.geo",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "0b9921abc4a78d7f57d27b3715fe12cbf3d71ae58a9ab579a01195b3ff98b32e",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "a093ed9",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.geo/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "491604937975ff1278d2cce88d9894ef9f0aad9761a67dae50490cb5996f577a",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "6def2fc",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.cloudflare.geo-gen1.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (licence: set-up and design lane); Worker design review separate, conditions at f5a223e",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "f0ca8d2f6b18258e46d39a74e72fbe08803f5094c12857e23bd45f6f66cbc843",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "a3e471c",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.cloudflare.geo-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (all items done)",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

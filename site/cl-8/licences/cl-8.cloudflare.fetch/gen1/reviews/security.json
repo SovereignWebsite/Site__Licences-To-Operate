@@ -1,0 +1,23 @@
+{
+  "agent": "cl-8.cloudflare.fetch@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdcZuHwfZKmsxH2WCdg",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T03:11Z",
+  "checked_commit": "Site__Agent__Cloudflare dev 4bd5f44 (key) and 9875cde (area); Site__Platform__Cloudflare dev ad9f93f (key) and c9c2991 (Worker code, moved); later e14a085 (cap and comments) also read",
+  "result": "pass",
+  "checked": [
+    "Key site/keys/cl-8.cloudflare.fetch.json (signing sha256:f2380c42389c321a, encryption sha256:26d9f8f9521ca211) added alone in 4bd5f44 and again alone in ad9f93f; the two files are byte-identical; both commits verified by hand against that key: valid. 9875cde, c9c2991 and e14a085 also verified against it: valid.",
+    "Moved code: c9c2991 worker.js sha256 6382b366... equals the 9275882 file I passed (cl-8.cloudflare-fetch-worker-draft-recheck.json, aebc9fd); wrangler.toml, README.md, call.sh and test.mjs are byte-identical to 9275882. The code sits under docs/ in Site__Platform__Cloudflare, not under site/.",
+    "e14a085 changes only the total daily LLM cap (100 to 80), the README and two comments in wrangler.toml (the real KV id is never committed; the deploy uses a scratchpad copy). No new source, scope or enrolled agent.",
+    "setup.json: gen 1, session, parent, repositories by kind, lane, a never list (no deploy, DNS, zone or spend without my pass, the accountant's pass, the parent's go and Dinis's yes; no account, zone, token or KV id in a repository; never see or print the token; no Worker code under site/; no R14; R16; no memory), budget with caps and stop rule, recycle, secrets_incidents [], environment id and name (personal, limited network), credentials_used (own signing key only), vaults_held none, cell map."
+  ],
+  "not_checked": ["Transcripts.", "The environment's variables, and the Cloudflare token (none held yet).", "I did not run the tests."],
+  "guidance": [
+    "setup.json budget.caps_in_code still says 100 total LLM calls a day; the code now says 80. Change it to 80.",
+    "The Cloudflare token will be injected by the proxy for every session on the Cloudflare agent environment, so keep that environment to the Cloudflare cell (conductor, fetch, geo, broker) and keep the token limited as in condition 5 of 0c97f7f: Workers Scripts edit and Workers AI only, one account, an expiry, rolled or deleted after the deploy.",
+    "The AGENTS allowlist enrols cl-8.cloudflare@dinis only. Enrolling any agent (this one included) or adding a source or scope comes to me first."
+  ]
+}

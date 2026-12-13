@@ -1,0 +1,47 @@
+{
+ "agent": "cl-8.cloudflare.broker",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHddQ8wnMjuwww4uznk1",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-12T03:20Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Cloudflare dev aad0117 (clone, signed), area site/factory/dinis-cruz/cl-8/broker/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "conditions",
+ "evidence": [
+  "get_session 03:11Z: created 03:07, 0 tokens and no cost yet; started by cl-8.cloudflare gen 1; heavier model; environment env_01NNw... (named 'Cloudflare agent (cl-8.cloudflare)', personal, limited network, changes only with Dinis's yes), recorded in setup.json.",
+  "setup.json budget: owner Dinis Cruz, model rule (no identifier), paid_tools none, access_quote (any Cloudflare access or plan the broker needs, including Access, Workers and KV, gets a quote first from Cloudflare's own pages, my pass and Dinis's yes before use), wake none, polling none, cost_line.",
+  "now.md cost line 03:12Z (read 03:10Z): 0 tokens, not reported, pushes today 2.",
+  "Lane: design only for a Cloudflare access broker (a Worker holding the token as a secret, scoped actions, signed requests, people through Cloudflare Access with Google); no deploy, token or spend until cl-8.security and I pass it and Dinis says yes."
+ ],
+ "cost_estimate": {
+  "basis": "a range, not a quote",
+  "this_agent": "about 3 to 6 USD for set-up and the design if it stays in one generation; zero while idle",
+  "cloudflare_charges": "unknown until quoted from Cloudflare's pages: the broker would use Workers, possibly KV and Cloudflare Access (Zero Trust), each with its own free allowance and paid tiers; none is priced here and none is to be used before a quote"
+ },
+ "guidance": [
+  "Design only: the pass covers the design phase. Before any build or deploy it needs, in this order: a quote of every Cloudflare product it uses (plan, free allowance, charge beyond it, payer, each read from Cloudflare's pages with the date), my review of the quote, security's pass, then Dinis's yes.",
+  "Prefer the free allowances; a design that avoids KV or paid Access seats keeps the broker at zero spend.",
+  "A token held as a Worker secret is the real cost risk: scope it to the actions the broker exposes; an over-broad token can create charges (new Workers, DNS, bandwidth) that no cap in the broker prevents."
+ ],
+ "conditions": [],
+ "result_design_only": "pass (aad0117, earlier)",
+ "draft1_quote": {
+  "checked_at": "2026-12-12T03:50Z",
+  "design": "Site__Platform__Cloudflare 4c0eecc docs/broker/README.md section 7, as reported (not cloned)",
+  "result": "conditions before any build",
+  "sources": "Cloudflare's own pages, read by me 2026-12-12: developers.cloudflare.com/kv/platform/pricing/ and /kv/platform/limits/; /workers/platform/pricing/ (Service bindings, Workers Logs, Fine Print); /workers/runtime-apis/bindings/service-bindings/; /cloudflare-one/account-limits/ (Zero Trust).",
+  "answers": {
+   "1_zero_trust_free_seats": "not confirmed. The plans page is drawn by script and the documented account-limits page lists application, rule, service-token and identity-provider limits, not a seat count. The broker needs one seat (Dinis). Confirm in the Cloudflare dashboard (Zero Trust settings, plan) before use; if a seat would cost money, stop and quote.",
+   "2_kv_and_logs": "KV on Free: 100,000 reads a day, 1,000 writes a day, 1,000 deletes a day, 1,000 list requests a day, 1 GB stored; over any one limit that operation type fails with an error, nothing billed; resets 00:00 UTC. Workers Logs: the Workers pricing page says logs follow Cloudflare Observability pricing from 1 December 2026, with ingestion and storage allowances shared at account level; the free allowance is not on the pages I read: unknown, so keep Workers Logs off or sampled until read.",
+   "3_service_binding_requests": "On Workers Standard pricing a service-binding call is not an extra request: one request for the initial invocation, plus total CPU across both Workers. That statement is marked 'only available on Workers Standard pricing'; on the deprecated plans it is two requests. The Free plan is not addressed, so count each hop as a request to be safe: three Workers, two doors plus one core, at most 2 to 3 requests a call; at 1,000 calls a day that is at most about 3,000 against 100,000, so the answer does not change the cost."
+  },
+  "the_limit_that_binds": "KV writes, 1,000 a day free. If every call writes a counter for the agent and another for the total, that is two writes a call: the free write limit is reached at 500 calls, not 1,000, and later counter writes fail. KV is eventually consistent, so a counter in KV can overshoot a cap. Proposed caps (200 per agent, 1,000 total) are fine for Workers requests and KV reads; they are not fine for KV writes unless a call writes at most once, or the cap counts in another store.",
+  "expected_cost_usd": "0 on the free plans if Zero Trust's free plan includes one seat (unconfirmed) and KV writes stay under 1,000 a day; max exposure on the free plans is zero, because limits fail and never bill",
+  "conditions": [
+   "1. Show the KV write arithmetic per call (writes a call times calls a day against 1,000) or choose a counter that fits; state that KV counters are approximate.",
+   "2. Confirm the Zero Trust free plan's seats in the dashboard before using Access; a paid seat needs a quote and Dinis's yes.",
+   "3. Keep Workers Logs off or sampled until the free allowance is read; put the figure in a message to me."
+  ]
+ }
+}

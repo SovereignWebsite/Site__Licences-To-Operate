@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.services.conductor",
+  "generation": 6,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "c276fe9be6d077576354af82271607505e597c8f479febb149dc4a7128fb0114",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "b84cbee",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.services.conductor-gen6.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass; notes: update setup.json environment block, vaults_held []",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "a1308fb32f1762f4f91e5165838e9f42fd6e02f83b102a012d6fff58b004e70c",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "f9b8521",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.services.conductor-gen6/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, all items done (re-check at Site__Agent__Conductor c1e6187); scope Site__Agent__Conductor cl-8/services/ and its key file, Site__Factory read only, env_01SXbi2s3vpJYxREyCxBU5em, Services cell as conductor",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "5e262092f9f3d359d93c2698d0ddc7540f85bd8d474a8a1aae51f8ce9dca375a",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "6874bf3",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.services.conductor/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (generation_6.follow_up, all three conditions met, checked Site__Agent__Conductor 1bc5ab1); quote for F-0037 to F-0039 about 5 to 25 USD more Claude cost, paid tools excluded and need their own quote and Dinis's yes",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

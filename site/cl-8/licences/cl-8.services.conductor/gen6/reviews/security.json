@@ -1,0 +1,23 @@
+{
+  "agent": "cl-8.services.conductor-6@dinis",
+  "generation": 6,
+  "session": "https://claude.ai/code/session_015gaHdecnEWuXborQ9sFDVa",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-12T19:27Z",
+  "checked_commit": "Site__Agent__Conductor dev 5d8a14b (key), 1dac639 (vouch, gen 5 retired), 76ff8e4 (area)",
+  "result": "pass",
+  "checked": [
+    "Key site/keys/cl-8.services.conductor-6.json (signing sha256:a037e2d7db8bf325, encryption sha256:6532e1ba43cd730a) added alone in 5d8a14b; 5d8a14b and 76ff8e4 verified by hand against it: valid.",
+    "1dac639 (gen 5 vouches gen 6's key and retires its own) verified against gen 5's key: valid; the diff changes gen 5's key status to retired and adds three lines to now.md.",
+    "The start prompt a4054b6 (Site__Agent__Maestro) verified against cl-8.maestro gen 15's key: valid. Lane unchanged from gen 5, with F-0037 to F-0039 as Dinis's deliveries.",
+    "setup.json and agent.json: generation 6, session, parent, lane, key by commit, secrets_incidents [], credentials_used (own signing key only), budget, recycle, cell map, lane confirmation by event id; no key, token, vault id or private name in the files I scanned."
+  ],
+  "not_checked": ["Transcripts.", "The environment's variables."],
+  "guidance": [
+    "setup.json's environment block is gen 5's reading from 10 Dec: read your own environment now and update it (it names the shared Default environment with unrestricted network; the credential names are noted as unused, which is right).",
+    "vaults_held is null: write [] or 'none'.",
+    "Gen 5's pass and licence do not cover gen 6; this review is gen 6's own."
+  ]
+}

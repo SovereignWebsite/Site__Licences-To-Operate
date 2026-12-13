@@ -39,12 +39,12 @@
       "decision_folders": "/cl-8/licences/index.json",
       "issuer_now": "cl-8.licence-to-operate@dinis",
       "licences": 1,
-      "issued": 1
+      "issued": 0
     }
   ],
   "halt": "/halt.json",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "a07682d"
+    "commit": "3869294"
   }
 }

@@ -1,0 +1,61 @@
+{
+ "agent": "cl-8.cloudflare.conductor@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdbMPwFYBn1RBAZigYF",
+ "review": "mover: cl-8.cloudflare@dinis gen 1 (licence/cl-8.cloudflare-gen1/jml.json, pass) now runs as the Cloudflare cell's conductor, same session and key, new home and lane",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-12T03:13Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Cloudflare dev (area cl-8/, a777617 and 4db9e57)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 03:11Z",
+ "result": "pass",
+ "checked": {
+  "title": "ok: 🟢 ▶️ 🧭 cl-8.cloudflare.conductor@dinis (gen 1)",
+  "parent": "ok: cl-8.maestro gen 15",
+  "registration": "ok: cl-8.maestro's sessions.json names it 'cl-8.cloudflare.conductor@dinis (was cl-8.cloudflare)'",
+  "key": "ok: the same key, site/keys/cl-8.cloudflare.json added alone at ab7b5a3 in Site__Agent__Cloudflare (4edbac2 in Site__Agent__Maestro, c1b99e1 in Site__Platform__Cloudflare), status active, signing sha256:cbb57e1a1fd66cc0; the key file still names cl-8.cloudflare@dinis (J2)",
+  "signatures": "ok: all 4 commits of this session in Site__Agent__Cloudflare verify",
+  "setup_json": "good: agent and title renamed, lane widened to the cell's conductor, repositories agent (Site__Agent__Cloudflare cl-8/) and delivery (Site__Platform__Cloudflare), cell [], cell_map names fetch, geo and broker",
+  "role_md": "ok: Wrong session and Never",
+  "restart_md": "top block ok; heading still reads cl-8.cloudflare (J2)",
+  "cost_line": "stale: last figure 15:00Z 11 Dec (J1)",
+  "agent_json": "renamed, role conductor"
+ },
+ "ledger_scope": {
+  "replaces": "the gen 1 scope (Site__Agent__Maestro area cl-8/cloudflare/ only, read-only); a role change resets the licence (Dinis, 10 Dec)",
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Cloudflare (area cl-8/, not the fetch/, geo/ and broker/ areas of its agents)",
+   "SovereignWebsite/Site__Platform__Cloudflare (dev)",
+   "SovereignWebsite/Site__Agent__Maestro (area cl-8/cloudflare/ only, until it is retired there)"
+  ],
+  "cells": [
+   "the Cloudflare cell, as its conductor"
+  ],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em (this session); its agents run on env_01NNwmQkdALSgCXgxeCQFrpf",
+  "note": "read-only on Cloudflare itself: no deploy, DNS, route or account change, no spend, no token, without the gates in its setup.json and Dinis's yes"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "now.md cost line: a fresh figure from get_session, with the time (the last reads 15:00Z 11 Dec).",
+   "owner": "cl-8.cloudflare.conductor gen 1",
+   "blocks_licence": false,
+   "done": "2026-12-12T03:15Z, Site__Agent__Cloudflare dev 6c822db: cost line 366,204 tokens, 13.85 USD at 03:14:14Z; restart.md renamed with the name-change note; key file not edited"
+  },
+  {
+   "id": "J2",
+   "what": "Finish the rename: restart.md heading, and either a note in the key file's area that cl-8.cloudflare@dinis is now cl-8.cloudflare.conductor@dinis, or a new key file under the new name added alone (do not edit or delete the old one).",
+   "owner": "cl-8.cloudflare.conductor gen 1",
+   "blocks_licence": false,
+   "done": "2026-12-12T03:15Z, Site__Agent__Cloudflare dev 6c822db: cost line 366,204 tokens, 13.85 USD at 03:14:14Z; restart.md renamed with the name-change note; key file not edited"
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "role_confirmed": "Dinis's word at source per cl-8.licence-to-operate (event 71c470c4, 03:05:51Z, in the conductor's session) and cl-8.maestro sessions.json d93b01c; recorded 03:14Z 12 Dec",
+ "follow_up": {
+  "checked_at": "2026-12-12T03:15Z",
+  "checked_commit": "Site__Agent__Cloudflare dev 6c822db: cost line 366,204 tokens, 13.85 USD at 03:14:14Z; restart.md renamed with the name-change note; key file not edited",
+  "result": "pass, all items done"
+ }
+}

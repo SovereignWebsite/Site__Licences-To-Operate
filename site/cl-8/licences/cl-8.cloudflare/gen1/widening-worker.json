@@ -1,0 +1,23 @@
+{
+  "agent": "cl-8.cloudflare",
+  "generation": 1,
+  "kind": "lane_widening_request",
+  "lane": "cl8-fetch Worker(s): fetch public pages (Wikipedia first) and make LLM calls with Workers AI; authenticated callers only (agents first, website later)",
+  "dinis_words_checked_at_source": [
+    {
+      "event": "59790215-91b7-4b32-9f5c-3f2f2d13fe2c",
+      "at": "2026-12-12T02:17:18Z",
+      "words": "ok, so what I would like you to build here first is a worker or a set of workers that can fetch some pages and can make some LLM calls."
+    },
+    {
+      "event": "f8f0f8f1-4c9b-4c6a-b3d0-3d0bdc79ee86",
+      "at": "2026-12-12T02:19:29Z",
+      "words": "use Workers AI, code in your area for now ... these should not be open workers ... you should not be with Maestro here ... add that site _agent _ Cloudflare."
+    }
+  ],
+  "checked_by": "cl-8.licence-to-operate gen 1 with list_events at source: human messages from the claude.ai web client in the agent's own session",
+  "home_move": "Site__Agent__Maestro cl-8/cloudflare/ to SovereignWebsite/Site__Agent__Cloudflare (area 9b6151e); key ab7b5a3 is the same key as 4edbac2 (compared), so the key_events rule is not triggered",
+  "state": "pending: Security re-check of 9275882 from its own repository (cloudflare cites a pass in ee4c4ac), dedicated environment to be recorded. Until then the licence covers public sources only.",
+  "recorded_at": "2026-12-12T02:30Z",
+  "accountant": "pass with gates, Site__Agent__Accountant 9e367bd (verified): free plan only; re-read model neurons before first deploy; no paid plan without a quote and Dinis yes"
+}

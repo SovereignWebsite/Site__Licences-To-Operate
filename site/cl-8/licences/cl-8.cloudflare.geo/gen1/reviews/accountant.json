@@ -1,0 +1,35 @@
+{
+ "agent": "cl-8.cloudflare.geo",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdaM2aXxeED3U3wJvJs",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-12T03:35Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Cloudflare dev d03196a (clone, signed), area site/factory/dinis-cruz/cl-8/geo/; design at Site__Platform__Cloudflare e7edcfb as reported (not cloned)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 03:14Z: created 03:07, 0 tokens and no cost yet; started by cl-8.cloudflare gen 1; heavier model; environment env_01NNw... (dedicated Cloudflare environment, recorded).",
+  "setup.json budget: owner Dinis Cruz, model rule (no identifier), quote_rule, access_quote (Workers Free only; any Worker, route, custom hostname or rate-limit rule gets my quote and Dinis's yes; a hostname needing a paid plan or Cloudflare for SaaS is quoted separately), paid_tools none, wake none, polling none, cost_line. now.md cost line 03:09Z: 0 tokens, no paid tool.",
+  "Design asked for a quote: one Worker on Workers Free, no bindings, no storage, no Workers AI; hostname options A to D; load one call per reader tab after consent."
+ ],
+ "quote": {
+  "what": "geo Worker on Cloudflare Workers Free plus one hostname route",
+  "sources": "Cloudflare's own pages, re-read by me on 2026-12-12: developers.cloudflare.com/workers/platform/limits/ (Workers Free 100,000 requests a day, 10 ms CPU a request); developers.cloudflare.com/cloudflare-for-platforms/cloudflare-for-saas/plans/ (hostnames included 100 on the self-serve plans, price per additional hostname 0.10 USD). Not re-read: the plan tables for options C and D (Business and Enterprise), which are not recommended.",
+  "expected_cost_usd": "0 under option A (DNS moved to Cloudflare, Free plan) and under option B (Cloudflare for SaaS on a zone of ours, one hostname against 100 included); 0.10 USD a month per hostname beyond 100 under B (not needed)",
+  "max_exposure": "zero while on the free plan: beyond 100,000 requests a day calls fail with an error and nothing is billed; a paid plan, Business (option C) or Enterprise (option D), is outside this quote",
+  "load": "unknown reader numbers; one call per reader tab after consent; 100,000 a day is the ceiling",
+  "payer": "Dinis's Cloudflare account unless he says otherwise",
+  "claude_cost": "unchanged: about 1.5 to 3 USD a wake, about 3 to 6 USD for this design phase"
+ },
+ "guidance": [
+  "Option A and B cost the same (nothing): the choice is about the live domain, not money. Moving promptugal.news to Cloudflare DNS (A) changes a live site's DNS: Dinis's decision in its session, with a rollback plan.",
+  "Count the readers: if a day passes 100,000 calls, readers hit errors, not charges; add a client-side fallback so the page still works without the geo call.",
+  "Rate-limit rule: the Free plan allows one; check it does not also cover other traffic on the zone."
+ ],
+ "conditions": [],
+ "gates": [
+  "No deploy, route, DNS change or custom hostname before security's pass, the parent and Dinis's yes in this agent's session.",
+  "Free plan only; no Business or Enterprise plan without a fresh quote and his yes."
+ ]
+}

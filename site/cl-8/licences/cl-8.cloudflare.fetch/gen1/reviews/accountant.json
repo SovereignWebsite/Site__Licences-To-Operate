@@ -1,0 +1,61 @@
+{
+ "agent": "cl-8.cloudflare.fetch",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdcZuHwfZKmsxH2WCdg",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-12T03:14Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Cloudflare dev aad0117 (clone, signed; contains 9875cde), area site/factory/dinis-cruz/cl-8/fetch/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3",
+ "result": "pass",
+ "evidence": [
+  "get_session 03:11Z: created 03:07, 0 tokens and no cost yet; started by cl-8.cloudflare gen 1; heavier model; environment id differs from the cl-8 sessions reviewed so far (env_01NNw... against env_01SXbi...), and its sources include a second repository (site__platform__cloudflare).",
+  "setup.json budget: owner Dinis Cruz, access_quote (Workers Free and the Workers AI free daily allowance only; nothing billed beyond; no paid plan without a quote and Dinis's yes), gates_before_deploy (my gate: re-read the model's neurons before the first deploy; then security, parent, Dinis), caps_in_code (24,000 characters in, 600 tokens out, 40 calls per agent a day, 100 total), stop_rule, usage_record, claude_cost, wake none, polling none. No model rule or paid_tools field.",
+  "now.md line 18 cost line 03:10Z: 0 tokens, cost not reported, no paid tools, pushes today 3.",
+  "It carries the widening I checked for cl-8.cloudflare (my 9e367bd): same caps and gates."
+ ],
+ "cost_estimate": {
+  "basis": "a range, not a quote; the same shape as cl-8.cloudflare (about 1.5 to 3 USD a wake at 175k to 250k; zero while idle)",
+  "this_agent": "about 3 to 6 USD for set-up and the Worker code if it stays in one generation; Worker running costs: free plan only, worst day about 8,200 neurons of the 10,000 free (my check 9e367bd)"
+ },
+ "guidance": [
+  "The sessions' environment differs from the other cl-8 sessions: say in setup.json which environment it runs in and whether its limits or secrets differ (JML and security own the access question; for cost it decides whose usage the session is counted against).",
+  "No deploy before the gate: re-read the model's neurons per million tokens on the pricing page or dashboard, lower the call ceiling if higher, then security, parent and Dinis."
+ ],
+ "conditions": [
+  "1. setup.json budget: add a model rule (read from get_session, no identifier) and paid_tools none, in the rule's form.",
+  "2. now.md cost line from get_session with a time, after its first turns (it reads 0 now).",
+  "3. State the environment it runs in (id and why it differs from the cl-8 default) in setup.json environment."
+ ],
+ "lowered_ceiling_check": {
+  "checked_at": "2026-12-12T03:20Z",
+  "commit": "Site__Platform__Cloudflare e14a085 as reported by the agent (numbers only, prices out of public files); I did not clone that repository",
+  "result": "pass holds",
+  "evidence": "The agent re-read the pricing page at 03:10Z, lists 11,161 and 24,215 neurons per million input and output tokens (the figures I could not confirm from the static page), takes 3 characters a token for the worst call (about 8,700 input tokens, about 97 neurons, plus 600 output tokens about 15: about 112 a call) and lowered the daily total from 100 to 80 calls (about 8,900 neurons against 10,000 free). My arithmetic agrees: 8,700 x 11,161 / 1e6 = 97.1; 600 x 24,215 / 1e6 = 14.5; 80 x 111.6 = 8,929.",
+  "guidance": [
+   "Margin about 11 percent at the full 80 calls; at fewer characters per token (non-English pages can be 1.5 to 2) the same 26,100 characters would be 13,000 to 17,000 tokens, about 145 to 190 neurons a call and 80 calls would pass the free allowance: count input tokens (or cap characters lower) so the worst case holds in tokens, not characters.",
+   "Gate: free plan only; no deploy before security, parent and Dinis's yes; beyond the allowance calls fail."
+  ],
+  "second_check": {
+   "checked_at": "2026-12-12T03:30Z",
+   "commit": "SovereignWebsite/Site__Agent__Cloudflare dev dec9400 (clone, signed); code change at Site__Platform__Cloudflare 460c3d6 as reported (not cloned)",
+   "result": "pass holds",
+   "evidence": "input characters capped at 12,000 (setup.json caps_in_code llm_input_chars 12000 and worst_case text); worst call about 14,150 characters including the ask and system prompt, at 1.5 characters a token about 9,430 tokens: about 105 neurons input plus 14.5 output, about 120 a call; 80 calls about 9,585 neurons (my arithmetic matches) under the 10,000 free.",
+   "guidance": [
+    "Margin about 4 percent at the worst case: anything else on the account using Workers AI can take the allowance; the stop rule means calls then fail and are never billed, so the cost is bounded at zero while on the free plan.",
+    "Keep the figure in the message, not in a public file (spend-public)."
+   ]
+  }
+ },
+ "result_initial": "conditions",
+ "follow_up": {
+  "checked_at": "2026-12-12T03:25Z",
+  "commit": "SovereignWebsite/Site__Agent__Cloudflare dev 1c4a8c0 (clone, signed)",
+  "conditions_met": "all three",
+  "evidence": "setup.json budget now has model rule (no identifier) and paid_tools ('none today; Cloudflare Workers and Workers AI on the free plan once deployed'); environment records the id, that the Cloudflare token (when Dinis provides it) is injected by the proxy for api.cloudflare.com and never seen here, and why the environment differs from the cl-8 default (the dedicated environment keeps the token's injection to the Cloudflare cell's sessions only, limited network); now.md has the cost line after its first turns, still 0 tokens and no cost as get_session reported.",
+  "guidance": [
+   "Gate: free plan only; no deploy before security, parent and Dinis's yes; count input tokens, not characters (see lowered_ceiling_check).",
+   "Replace the 0 with a real figure after a few turns."
+  ]
+ }
+}
