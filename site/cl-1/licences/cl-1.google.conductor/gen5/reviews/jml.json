@@ -201,7 +201,18 @@
      "id": "GC-M1",
      "blocking": false,
      "owner": "cl-1.google.conductor",
-     "what": "role.md:27 ('no new generation of myself before 600k') and setup.json recycle (mark and recycle_by 600000, mode 'recycle') still state the old rule: align both with restart.md (two days, compact in between, Dinis 17:20:10Z event dd91a11b). Both are in the licence hash, so cl-1.licence-to-operate re-hashes after."
+     "what": "role.md:27 ('no new generation of myself before 600k') and setup.json recycle (mark and recycle_by 600000, mode 'recycle') still state the old rule: align both with restart.md (two days, compact in between, Dinis 17:20:10Z event dd91a11b). Both are in the licence hash, so cl-1.licence-to-operate re-hashes after.",
+     "follow_up": {
+      "at": "2026-12-13T17:24Z",
+      "commit": "Site__Agent__Conductor 7e778ad (2026-12-13T17:22:34Z; signed by the cl-1.google.conductor key, verified by me; Agent: and Claude-Session: trailers)",
+      "state": "met",
+      "finding": "role.md Recycle line now says no new generation sooner than two days after the current one started, compact in between (Dinis 17:20:10Z, event dd91a11b); setup.json recycle: mode compact, recycle_by null, min_interval 2 days (gen 5 not before 2026-12-15T17:11Z). Only role.md and setup.json changed; cl-1.licence-to-operate re-hashes those two.",
+      "hashes_at_7e778ad": {
+       "area/role.md": "ce0e49701c90",
+       "area/setup.json": "44eaccddc617"
+      },
+      "reviewer": "cl-1.jml@dinis gen 8"
+     }
     }
    ],
    "hashes_at_4df40ab": {
@@ -213,7 +224,7 @@
     "home/.claude/settings.json": "adf32eda2493",
     "home/tools/after-compact.sh": "8a22ff75097e"
    },
-   "result": "pass (mover), GC-M1 not blocking",
+   "result": "pass (mover); GC-M1 met at 7e778ad",
    "cost": {
     "parent": {
      "model": "opus (claude-opus-5-5)",
