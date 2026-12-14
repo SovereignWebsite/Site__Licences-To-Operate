@@ -81,7 +81,7 @@
    "what": "Start prompt left out setup.json and a home (start-prompt.md:10); a conductor starts its agents (2.4), here cl-1.maestro did; the register gives the workplace as home. For the security review, not JML: unsigned ChatGPT branch commits authored as Dinis Cruz in this repository."
   }
  ],
- "result": "conditions: HT1, HT2, HT3 blocking",
+ "result": "pass at re-check (8594cb4), interim home; was conditions",
  "assumptions": "A1 to A9 as licence/README.md",
  "cost": {
   "parent": {
@@ -106,5 +106,27 @@
  },
  "hashed_files_warnings": [
   "WARN hash: docs/keeper/cl-1.health.template/setup.json missing"
- ]
+ ],
+ "follow_up": {
+  "at": "2026-12-14T15:16Z",
+  "commit": "Site__Template__Health-Check 8594cb4 (2026-12-14T15:14:29Z; signed by its key, verified by me)",
+  "check_joiner": "all PASS but key-commit-signature (54d47f2 published by cl-1.google.conductor: HT4, accepted, recorded in setup.json key.commit)",
+  "met": "HT2 setup.json from the template; HT3 role.md lines; HT5 restart.md; HT6 title 🧰 and 🔴 while blocked; HT1 interim home recorded in setup.json (home Site__Agent__Conductor cl-1/health.template/ waiting on Dinis's yes for the push attach), which HT1 allowed",
+  "open_not_blocking": [
+   "HT1: move the keeper area to Site__Agent__Conductor and list it in index.json once Dinis says yes to the attach; then a mover check",
+   "HT8: earlier squashes stay as they are; noted for future ones",
+   "HT9 with cl-1.maestro"
+  ],
+  "hashes_at_8594cb4": {
+   "area/role.md": "d80fa356772d",
+   "area/setup.json": "62a8b6bd117e",
+   "area/start-prompt.md": "e9fa2f5f51f9",
+   "area/restart.md#key": "3e5aa370b4b4",
+   "area/restart.md#recycle": "1f8927c681ce",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "b2fbc82f76bb"
+  },
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 8"
+ }
 }

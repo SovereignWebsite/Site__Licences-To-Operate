@@ -5,13 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "1ac52432a8cf1eb58db9a98bd69da5ad33be677abef24435a22cabb63c1b6952",
+      "sha256": "59184fc7713bd11556a88e274ea0de3e71ab3aa3d6e32f2e584e3a738960962b",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "2fb87771f0458413bb5733a2b7da37d2407f2027",
+      "source_commit": "c3e64b0be709cecb122bea4c8564ba90d759e778",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.template/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
-      "copied_at": "2026-12-14T15:11Z"
+      "copied_at": "2026-12-14T15:16Z",
+      "supersedes": "conditions at 2fb8777; re-check at Site__Template__Health-Check 8594cb4: pass with an interim home (HT1 open until Dinis's yes to the Site__Agent__Conductor attach, then a mover check); hashes role.md d80fa356772d, setup.json 62a8b6bd117e, restart.md#key 3e5aa370b4b4, restart.md#recycle 1f8927c681ce"
     }
   ],
-  "updated_at": "2026-12-14T15:11Z"
+  "updated_at": "2026-12-14T15:16Z"
 }
