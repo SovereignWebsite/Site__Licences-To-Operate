@@ -63,7 +63,7 @@
    "what": "Its register (Site__Agent__Maestro__Claude__1 agent.json:208-219) gives home Site__Health__Metrics (the workplace; the home is Site__Agent__Conductor) and started 18:46Z (session created 18:48:05Z)."
   }
  ],
- "result": "conditions: HM1 and HM2 blocking",
+ "result": "pass at re-check (fe575d4); was conditions",
  "assumptions": "A1 to A9 as licence/README.md",
  "cost": {
   "parent": {
@@ -86,5 +86,32 @@
   "area/restart.md#recycle": "91c51d3c08ab",
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "follow_up": {
+  "at": "2026-12-14T15:11Z",
+  "commit": "Site__Agent__Conductor fe575d4 (2026-12-14T15:10:41Z; signed by the gen 2 key, verified by me; both trailers)",
+  "check_joiner": "28 PASS; FAIL setup fields basis.words/where/when only because basis is nested as basis.cell and basis.generation (content present)",
+  "met": {
+   "HM1": "setup.json rewritten for gen 2 with every template field; basis.cell (Dinis ~18:45Z and ~18:46Z, event asked of cl-1.health.conductor 15:09Z) and basis.generation (event 573b6b9d); recycle 600000; memory sentence word for word",
+   "HM2": "role.md account A lines added",
+   "HM3": "restart.md retired-key step; start-prompt-gen2.md filed",
+   "HM4": "times corrected",
+   "HM5": "retired gen 1 key file says retired (and Site__Health__Metrics 7a5e0fb on a review branch)"
+  },
+  "open_not_blocking": [
+   "HM1a: fill basis.cell.event when cl-1.health.conductor answers; keep top-level basis.words, where, when (or check-joiner learns nested bases)",
+   "HM6 with cl-1.maestro"
+  ],
+  "hashes_at_fe575d4": {
+   "area/role.md": "65460e9396aa",
+   "area/setup.json": "328130d32e87",
+   "area/start-prompt.md": "c8fac6f2f734",
+   "area/restart.md#key": "858bca954746",
+   "area/restart.md#recycle": "91c51d3c08ab",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 8"
  }
 }
