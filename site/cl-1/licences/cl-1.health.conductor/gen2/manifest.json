@@ -1,0 +1,17 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.health.conductor",
+  "generation": 2,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "b555546dce80f864ad5e1bfe2b18f5837805eb6ae6809abb3f3fa5b2f4f4a619",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "4bb93ac455219945336cba95794a59be046a0223",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.conductor/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
+      "copied_at": "2026-12-14T15:11Z"
+    }
+  ],
+  "updated_at": "2026-12-14T15:11Z"
+}

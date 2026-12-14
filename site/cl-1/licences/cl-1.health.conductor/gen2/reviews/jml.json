@@ -1,0 +1,98 @@
+{
+ "agent": "cl-1.health.conductor@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_018yvwtLnVvwo6gA9RyuDa4d",
+ "reviewer": "cl-1.jml@dinis gen 8, session https://claude.ai/code/session_018yvwtMP1bB6FdCPjy72znP",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML fb18fb3, signing sha256:b92868162aea7bfd)",
+ "checked_at": "2026-12-14T15:10Z",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; Dinis's 14 Dec article 'A home, a cell and a workplace'",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-14T15:02:16Z) and cl-1.maestro (15:03:12Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/health/ (checked at 51a0e7d)",
+  "cell": "SovereignWebsite/AgileCell__Service__Health"
+ },
+ "key": {
+  "file": "site/keys/cl-1.health.conductor.json",
+  "commit": "Site__Agent__Conductor 4129428 (05:59:10Z 14 Dec), in-place swap by gen 1 with site/keys/retired/cl-1.health.conductor-gen1.json; also AgileCell__Service__Health a6fc2f6",
+  "signing_fingerprint": "sha256:34198d944361f474"
+ },
+ "check_joiner": "18 PASS; FAIL signatures f734fd4 (gen 1's hand-over, signed by gen 1's retired key: cleared by me); other FAILs below",
+ "evidence": {
+  "basis_gen1": "Dinis in cl-1.google.conductor gen 4's session session_018yvwtQGsLPzzFzLvMmsN8D: event 117abb08-8174-46f2-bd2e-0c99150bb5f8, 2026-12-13T13:05:06Z ('we're now going to market ...') and 1aa00cca-74e0-40e2-8baf-9c357ea6724b, 13:23:11Z ('can you ask the conductor to start the cell ... add a fourth one ... supplements'), read at source by the sub-agent",
+  "basis_gen2": "gen 1 asked at 765k after a compaction (a8c7844, 05:57:13Z); gen 2 created 05:58:03Z by cl-1.maestro; gen 1 archived 06:00Z",
+  "registration": "Site__Agent__Maestro__Claude__1 agent.json children (gen 2, both events); index.json:256-260",
+  "members": "template (cl-1.maestro, Dinis 18:24:47Z de95715e), mykneescore (Dinis 18:33:54Z 49799ae3), site and metrics (~18:46Z, no event id), supplements (23:33:06Z 31664d27); all members' reviews run in parallel",
+  "rule_14_dec": "compact, not recycle, recorded in role.md, restart.md and agent.json (re-checked by me as mover 37ed217)",
+  "privacy": "a site owner's name was committed in 999f2d7 (briefs/mykneescore.md) and removed in f9a7507; still at HEAD in cl-1/health.mykneescore/setup.json:13 (a member's file, 2b6b801)",
+  "cost_now": "get_session: 18.55 USD, context 344,143"
+ },
+ "conditions": [
+  {
+   "id": "HC1",
+   "blocking": true,
+   "owner": "cl-1.health.conductor",
+   "what": "setup.json is still gen 1's at the top (generation, session, title, key d5954a2 now retired, updated_at 13 Dec, licence 'not yet asked'); missing basis.when, wake, budget.cost_line; working_repositories empty though AgileCell__Service__Health is its cell; recycle says 600k: set mode compact and recycle_by null per Dinis's 14 Dec article. Mark the basis events as read at source (117abb08 13:05:06Z, 1aa00cca 13:23:11Z)."
+  },
+  {
+   "id": "HC2",
+   "blocking": true,
+   "owner": "cl-1.health.conductor",
+   "what": "role.md: the memory sentence word for word (role.md:19 'Use Claude's memory' only); licence questions to cl-1.maestro in the Wrong session line (role.md:21); decisions first in full: a question goes to Dinis only when cl-1.decisions could not solve it, saying why, with the full session link. Six waiting_on entries and now.md:19, :23 go to Dinis directly."
+  },
+  {
+   "id": "HC3",
+   "blocking": false,
+   "owner": "cl-1.health.mykneescore, through cl-1.health.conductor",
+   "what": "Privacy: a site owner's name is in a member's file at HEAD (cl-1/health.mykneescore/setup.json:13) and in history (999f2d7). As the cell's conductor, have it removed at HEAD and record whether the owner consented; never name a private person without consent. Not blocking this licence: the file is a member's; it blocks that member's review."
+  },
+  {
+   "id": "HC4",
+   "blocking": false,
+   "owner": "cl-1.health.conductor",
+   "what": "8.1: role.md has no 'never a private repository' line (role.md:13 forbids visibility changes, which covers it in effect): add the line."
+  },
+  {
+   "id": "HC5",
+   "blocking": false,
+   "owner": "cl-1.health.conductor",
+   "what": "restart.md successor steps (:15, :20) name no site/keys/retired/<name>-gen<N>.json step."
+  },
+  {
+   "id": "HC6",
+   "blocking": false,
+   "owner": "cl-1.health.conductor",
+   "what": "Times ahead of the clock all day (1b948fa, 359b32e, 87700cd, 8237eee; most commits 1 to 2 minutes); a7d5a44's 15:05Z and 15:06Z corrected in cf41e24 and 51a0e7d."
+  },
+  {
+   "id": "HC7",
+   "blocking": false,
+   "owner": "cl-1.health.conductor",
+   "what": "No cost line in now.md or setup.json (18.55 USD, 344,143 at get_session)."
+  },
+  {
+   "id": "HC8",
+   "blocking": false,
+   "owner": "cl-1.health.conductor",
+   "what": "Member starts: decisions.md has no event ids for site and metrics (~18:46Z) or supplements (31664d27, 23:33:06Z); brief 61c3b1d says 'sent verbatim as first message' but a pointer was sent."
+  }
+ ],
+ "result": "conditions: HC1 and HC2 blocking",
+ "cost": {
+  "subagents": [
+   {
+    "task": "evidence",
+    "tokens": 185902,
+    "tool_uses": 62
+   }
+  ]
+ },
+ "hashed_files": {
+  "area/role.md": "945491a8c663",
+  "area/setup.json": "62ca671cdbd8",
+  "area/start-prompt.md": "b9d9623c8115",
+  "area/restart.md#key": "77e130716f6e",
+  "area/restart.md#recycle": "8158851ce78b",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "agent": "cl-1.health.template@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtMSUwP2sEEbWeiifEJ",
+ "reviewer": "cl-1.jml@dinis gen 8, session https://claude.ai/code/session_018yvwtMP1bB6FdCPjy72znP",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML fb18fb3, signing sha256:b92868162aea7bfd)",
+ "checked_at": "2026-12-14T15:09Z",
+ "asked_by": "cl-1.health.template itself at cl-1.health.conductor's request (queued 2026-12-14T15:02:34Z)",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; Dinis's 14 Dec article 'A home, a cell and a workplace'",
+ "repositories": {
+  "home": "none (keeper notes in the workplace, docs/keeper/cl-1.health.template/)",
+  "workplace": "SovereignWebsite/Site__Template__Health-Check dev (checked at 9c3faa4)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.health.template.json",
+  "commit": "Site__Template__Health-Check 54d47f2 (2026-12-13T18:27:49Z), adds only the key file, signed by cl-1.google.conductor gen 5's key with its trailers, not by this agent",
+  "signing_fingerprint": "sha256:c440b89850eb1940"
+ },
+ "check_joiner": "14 PASS; FAIL key-commit-signature (published by another agent, HT2), no setup.json, role memory, decisions-first, 8.1, start-or-archive, wrong-session, licence-questions, restart key-swap; WARN blocked-status, now.md time",
+ "evidence": {
+  "basis": "Dinis in cl-1.google.conductor's session session_018yvwtPeU4b5vYGzpfPYfte, event de95715e-2351-4d3f-9c47-e138fd1b5d9a, 2026-12-13T18:24:47Z (ios), read at source by me: 'Ok, so we need now to move this I to a dedicated agent for this health-check and put it in an agile team, can you coordinate with the maestro on that Since we already have proven that the Google Auth and workflows works,'. Session created 2026-12-13T18:25:41Z by cl-1.maestro (parent_session_id). Quoted correctly in start-prompt.md:5, agent.json:14, cl-1.maestro agent.json:183, cl-1.health.conductor agent.json:48.",
+  "handover": "from cl-1.google.conductor, recorded in Site__Agent__Conductor cl-1/google/restart.md:8 and now.md:53, :58, and here in to-cg-1.md:3, restart.md:6 (keeper since 18:37Z, charter 6cd2d57)",
+  "signatures": "138 commits with Agent: cl-1.health.template@dinis from 1834206 (18:30:21Z), all signed by its key and on dev (verified by me with the key file); 4 by cl-1.google.conductor's key incl. 54d47f2",
+  "registration": "cl-1.maestro agent.json children (lines 175-184, home given as the template repository); cl-1.health.conductor gen 2 agent.json team (43-48); not in Site__Agent__Conductor site/factory/index.json",
+  "outside_model": "ChatGPT agents (cg-1.design, cg-1.knee-vr, cg-1.google.conductor) push branches into this repository as 'Dinis Cruz', unsigned (e.g. f5aa81f, ab2cddd, d054d85): through Dinis's own account, not this agent; this agent squashes their pull requests onto dev under its key",
+  "secrets_privacy": "main holds only 8ab2df3; secret scan: only test values and detector patterns; public OAuth client id; no private person named; no stored health data of a real person",
+  "title": "🟢 ▶️ cl-1.health.template@dinis (gen 1); get_session status_bucket BLOCKED with five questions open; context 354,309"
+ },
+ "conditions": [
+  {
+   "id": "HT1",
+   "blocking": true,
+   "owner": "cl-1.health.template with cl-1.health.conductor and cl-1.maestro",
+   "what": "No home: every agent has a home area in a Site__Agent__ repository (standard 3.1; Dinis's 14 Dec article: a home, a cell and a workplace). Add site/factory/dinis-cruz/cl-1/health.template/ in Site__Agent__Conductor as the cell's other members did, list it in site/factory/index.json, and move or point the keeper area there. The attach with push is waiting on Dinis per cl-1.health.conductor agent.json:127-129; until then an interim home recorded in setup.json (and by cl-1.maestro) is acceptable. No new repository is needed."
+  },
+  {
+   "id": "HT2",
+   "blocking": true,
+   "owner": "cl-1.health.template",
+   "what": "No setup.json. Add it from Site__Agent__JML site/factory/dinis-cruz/cl-1/templates/setup.json: basis (the words above, 18:24:47Z, event de95715e), parent cl-1.maestro (started it) and reports to cl-1.health.conductor gen 2, home (HT1), working repositories, key (54d47f2, published by cl-1.google.conductor as the start prompt said), title, wake, budget and cost line, recycle 600000 (agents, 14 Dec article), licence, credentials by name, memory, 8.1, updated_at."
+  },
+  {
+   "id": "HT3",
+   "blocking": true,
+   "owner": "cl-1.health.template",
+   "what": "role.md lacks the account A lines (templates/role.md): Never; Wrong session with owners; never start or archive sessions; licence questions to cl-1.maestro; never a private repository (8.1); the memory sentence word for word; decisions first: questions go as decision requests to cl-1.decisions@dinis, not straight to Dinis (role.md:12-13 and now.md:9 send five questions to him directly); when blocked, 🔴 plus tell the parent plus waiting_on."
+  },
+  {
+   "id": "HT4",
+   "blocking": false,
+   "owner": "cl-1.health.template",
+   "what": "Key published by cl-1.google.conductor, not by itself (template CLAUDE.md:4-5, standard 2.7); the repository's signer check allowed it and its start prompt asked for it. Record who published it and why in restart.md and setup.json; no republish needed."
+  },
+  {
+   "id": "HT5",
+   "blocking": false,
+   "owner": "cl-1.health.template",
+   "what": "restart.md: no site/keys/retired/ step (6.3); Open now block stale (18:38Z 13 Dec); recycle line says 570k/600k: align with setup.json."
+  },
+  {
+   "id": "HT6",
+   "blocking": false,
+   "owner": "cl-1.health.template",
+   "what": "Title: no role emoji (2.2) and ▶️ while get_session shows it blocked on questions: 🔴 or ⏳ per the blocked-status rule."
+  },
+  {
+   "id": "HT7",
+   "blocking": false,
+   "owner": "cl-1.health.template",
+   "what": "Times ahead of the clock: now.md:5 '14:16Z' in 6372ab5 (14:13:24Z); its message to me said 15:10Z, queued 15:03:29Z."
+  },
+  {
+   "id": "HT8",
+   "blocking": false,
+   "owner": "cl-1.health.template",
+   "what": "Squashes 28d1cb7 (PR #25) and d83215d (PR #24) of ChatGPT branches name neither the co-author nor the reviewers' verdicts that role.md:6 asks for."
+  },
+  {
+   "id": "HT9",
+   "blocking": false,
+   "owner": "cl-1.maestro",
+   "what": "Start prompt left out setup.json and a home (start-prompt.md:10); a conductor starts its agents (2.4), here cl-1.maestro did; the register gives the workplace as home. For the security review, not JML: unsigned ChatGPT branch commits authored as Dinis Cruz in this repository."
+  }
+ ],
+ "result": "conditions: HT1, HT2, HT3 blocking",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "cost": {
+  "parent": {
+   "model": "opus (claude-opus-5-5)",
+   "note": "parent figures for the health reviews together in cl-1.health.conductor's record"
+  },
+  "subagents": [
+   {
+    "task": "evidence",
+    "tokens": 149904,
+    "tool_uses": 61
+   }
+  ]
+ },
+ "hashed_files": {
+  "area/role.md": "e92244efe812",
+  "area/start-prompt.md": "e9fa2f5f51f9",
+  "area/restart.md#key": "f485c2e34a57",
+  "area/restart.md#recycle": "90324c62156f",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "b2fbc82f76bb"
+ },
+ "hashed_files_warnings": [
+  "WARN hash: docs/keeper/cl-1.health.template/setup.json missing"
+ ]
+}
