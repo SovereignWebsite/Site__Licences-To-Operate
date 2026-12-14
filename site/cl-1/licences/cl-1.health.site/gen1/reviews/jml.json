@@ -61,7 +61,7 @@
    "what": "Register gives home Site__Health (the workplace) and started 18:46Z (session 18:48:02Z)."
   }
  ],
- "result": "conditions: HS1 and HS2 blocking",
+ "result": "pass at re-check (6eb1318); was conditions",
  "cost": {
   "subagents": [
    {
@@ -79,5 +79,22 @@
   "area/restart.md#recycle": "0eae4a7934d8",
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "follow_up": {
+  "commit": "Site__Agent__Conductor 6eb1318 (15:12:55Z) with b65ec35 (15:12:32Z), both signed by its key, verified by me",
+  "check_joiner": "all PASS",
+  "met": "HS1 setup.json on templates/setup.json; basis events a52fd3ca-0cce-47a4-961f-918c339c8b62 (2026-12-13T18:44:11Z, white label of the health check) and 3e3ef93d-a274-4e0a-8a75-50f749dbada4 (18:46:38Z, go live) in session_018yvwtNHNXqAZvY9FDKwgpT, both read at source by me; HS2 role.md lines; HS3 agent.json current; HS4 times corrected; HS5 restart.md key swap. HS6 fixed by cl-1.maestro (bed6e74, not read by me)",
+  "hashes_at_6eb1318": {
+   "area/role.md": "08c24100e5bf",
+   "area/setup.json": "8a841bed1375",
+   "area/start-prompt.md": "dfc55352188c",
+   "area/restart.md#key": "62b59d8166a8",
+   "area/restart.md#recycle": "0eae4a7934d8",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "at": "2026-12-14T15:13Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 8"
  }
 }

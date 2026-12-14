@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "e60c18c463cc78319b63ac16abfb2706072f36468b053e8660c396846c4f3fe8",
+      "sha256": "69817c8e31888c8bb7111a9f65bebabf414f966e534ef71ab9341990e14e36e0",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "c0871724662969aed7bbf3ba343639515fc6e371",
+      "source_commit": "c56f4608947aa6f49ec1df835983aef5ecbdc78d",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.metrics/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
-      "copied_at": "2026-12-14T15:12Z",
-      "supersedes": "conditions at 96eaa2b; re-check at Site__Agent__Conductor fe575d4: pass; hashes at fe575d4: role.md 65460e9396aa, setup.json 328130d32e87, start-prompt.md c8fac6f2f734, restart.md#key 858bca954746, restart.md#recycle 91c51d3c08ab"
+      "copied_at": "2026-12-14T15:14Z",
+      "supersedes": "pass at c087172; HM1a met at Site__Agent__Conductor 98368fd, basis events read at source"
     }
   ],
-  "updated_at": "2026-12-14T15:12Z"
+  "updated_at": "2026-12-14T15:14Z"
 }

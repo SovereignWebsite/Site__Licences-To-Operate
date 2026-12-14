@@ -99,8 +99,7 @@
    "HM5": "retired gen 1 key file says retired (and Site__Health__Metrics 7a5e0fb on a review branch)"
   },
   "open_not_blocking": [
-   "HM1a: fill basis.cell.event when cl-1.health.conductor answers; keep top-level basis.words, where, when (or check-joiner learns nested bases)",
-   "HM6 with cl-1.maestro"
+   "top-level basis.words, where, when for check-joiner (content is under basis.cell and basis.generation)"
   ],
   "hashes_at_fe575d4": {
    "area/role.md": "65460e9396aa",
@@ -112,6 +111,13 @@
    "home/tools/after-compact.sh": "8a22ff75097e"
   },
   "result": "pass",
-  "reviewer": "cl-1.jml@dinis gen 8"
+  "reviewer": "cl-1.jml@dinis gen 8",
+  "second": {
+   "at": "2026-12-14T15:12Z",
+   "commit": "Site__Agent__Conductor 98368fd (on fe575d4)",
+   "met": "HM1a: basis.cell names events ecbca6b1-20db-41a4-8452-0eab1648db54 (2026-12-13T18:45:05Z, 'The metrics one should be a complete separate website ...') and 3e3ef93d-a274-4e0a-8a75-50f749dbada4 (18:46:38Z, 'Yes, so we're going to go live with this now ...') in session_018yvwtNHNXqAZvY9FDKwgpT; both read at source by me with get_event; the words match",
+   "HM6": "cl-1.maestro says fixed in Site__Agent__Maestro__Claude__1 bed6e74 (not read by me)",
+   "reviewer": "cl-1.jml@dinis gen 8"
+  }
  }
 }

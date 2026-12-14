@@ -68,7 +68,7 @@
    "what": "A real person's supplement regimen (no name or identifiers) is the demo by Dinis's choice; earlier commits 74d8e68, 9b6a114 (dev) and 35d5348, 43678c8 (branch) hold owner context and per-product notes removed in 9b0a439; they stay in public history while Dinis's answer is pending (agent.json:36-41)."
   }
  ],
- "result": "conditions: SU1 and SU2 blocking",
+ "result": "pass at re-check (9b20b31); was conditions",
  "cost": {
   "subagents": [
    {
@@ -86,5 +86,26 @@
   "area/restart.md#recycle": "30f5333f1710",
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "follow_up": {
+  "commit": "Site__Agent__Conductor 9b20b31 (2026-12-14T15:12:36Z; signed by its key, both trailers; verified by me)",
+  "check_joiner": "all PASS",
+  "met": "SU1 role.md on templates/role.md; SU2 setup.json on templates/setup.json (basis.when 23:33:06Z, event 31664d27; home interim in the parent's home); SU3 restart.md 6.3 key swap; SU5 decisions.md event 3f2aec44 for the vault words (01:02:18Z, per the agent, not read by me); SU4 noted",
+  "open_not_blocking": [
+   "setup.json recycle 600000 with mode compaction because Dinis works in this session: the 14 Dec article says agents still recycle at 600k; the no-recycle-where-Dinis-works basis (Site__Agent__Maestro CLAUDE.md line 23, 8 Dec) is for cl-1.maestro to confirm",
+   "SU6, SU7 with cl-1.health.conductor and Dinis"
+  ],
+  "hashes_at_9b20b31": {
+   "area/role.md": "a92fee0676b8",
+   "area/setup.json": "e5a3bdcc4809",
+   "area/start-prompt.md": "6e030403af60",
+   "area/restart.md#key": "46c0bf3670b6",
+   "area/restart.md#recycle": "30f5333f1710",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "at": "2026-12-14T15:13Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 8"
  }
 }

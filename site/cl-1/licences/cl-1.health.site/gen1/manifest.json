@@ -5,13 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "80d54394d6da6c987db8f9646746fdcb903e7418020d2e4ddae72a4fcaeb5992",
+      "sha256": "2ff83d061167f06987f0432fd4bf1d591ac5f5839983eeae8c74c38da7492ecc",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "4bb93ac455219945336cba95794a59be046a0223",
+      "source_commit": "53e69485e5a2acbc4f57b8c5bffdebc9c13a1052",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.site/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
-      "copied_at": "2026-12-14T15:11Z"
+      "copied_at": "2026-12-14T15:14Z",
+      "supersedes": "conditions at 4bb93ac; re-check at Site__Agent__Conductor 6eb1318: pass, hashes in follow_up"
     }
   ],
-  "updated_at": "2026-12-14T15:11Z"
+  "updated_at": "2026-12-14T15:14Z"
 }
