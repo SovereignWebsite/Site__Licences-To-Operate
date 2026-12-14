@@ -1,0 +1,27 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.health.mykneescore",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "64810b19ab1a995a8cea60496440672fe2842b09b227aadfcf979e1ae6e422f4",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "cde9114fb5996504a0a95cb1fe5dddc4c4825bf0",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.mykneescore/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
+      "copied_at": "2026-12-14T15:20Z",
+      "supersedes": "first pass conditions at 6a41bc3 (MK2, MK5 blocking); re-check at Site__Agent__Conductor 623b4a6: both met, result pass; open not blocking MK2 history and footer links (cl-1.health.conductor, Dinis), MK6, MK7"
+    },
+    {
+      "path": "evidence/evidence.md",
+      "sha256": "f7bd222d221164dacd398b5213b900b65206ac0b8f8ce5bf1d71ef459c1ce71d",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "cde9114fb5996504a0a95cb1fe5dddc4c4825bf0",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.mykneescore/evidence/evidence.md",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
+      "copied_at": "2026-12-14T15:20Z"
+    }
+  ],
+  "updated_at": "2026-12-14T15:20Z"
+}
