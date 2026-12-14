@@ -1,0 +1,90 @@
+{
+ "agent": "cl-1.health.metrics@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_018yvwtQXDHWTgbpaNmrMyYz",
+ "reviewer": "cl-1.jml@dinis gen 8, session https://claude.ai/code/session_018yvwtMP1bB6FdCPjy72znP",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML fb18fb3, signing sha256:b92868162aea7bfd)",
+ "checked_at": "2026-12-14T15:08Z",
+ "asked_by": "cl-1.health.metrics itself at cl-1.health.conductor's request (queued 2026-12-14T15:02:42Z); copied to cl-1.licence-to-operate",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; standing condition 8.1; Dinis's 14 Dec article 'A home, a cell and a workplace' (agents recycle at 600k or when work ends; home, cell and workplace)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-1/health.metrics/ (checked at 8ea9633)",
+  "workplace": "SovereignWebsite/Site__Health__Metrics dev (checked at d321c6a)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.health.metrics.json",
+  "commit": "Site__Agent__Conductor e511fa1 (2026-12-14T01:25:31Z) and Site__Health__Metrics 181610f (01:25:34Z): in-place swap by gen 1, signed by gen 1's key (site/keys/retired/cl-1.health.metrics-gen1.json), only the two key files; verified by me",
+  "signing_fingerprint": "sha256:ee568b3a58ae1c93"
+ },
+ "check_joiner": "18 PASS; FAIL role memory, decisions-first, 8.1, start-or-archive, wrong-session, licence-questions; FAIL setup fields, recycle, 8.1, memory; WARN blocked-status, basis event",
+ "evidence": {
+  "basis_gen1": "Dinis in cl-1.health.conductor gen 1's session (session_018yvwtNHNXqAZvY9FDKwgpT), about 18:46Z to 18:47Z 13 Dec, quoted in Site__Agent__Conductor health/decisions.md:73, :81, :88 ('The metrics one should be a complete separate website ...'; started on this word: cl-1.health.conductor (Site__Health) and cl-1.health.metrics); event id not found by the sub-agent; gen 1 session created 2026-12-13T18:48:05Z",
+  "basis_gen2": "recycle on gen 1's own request at 571,836 tokens (gen 1 event 573b6b9d, 01:23:34Z; title change 61359cd2, 01:23:47Z); gen 2 created 2026-12-14T01:24:02Z by cl-1.maestro (get_session parent_session_id); cl-1.maestro's message to gen 1, event 45e4cc61, 01:24:19Z",
+  "signatures": "22 gen 2 commits in Site__Agent__Conductor (213d0f7 01:26:38Z to 8ea9633 15:02:52Z) and 8 in Site__Health__Metrics, all signed by the gen 2 key with both trailers; gen 2 touches only its area in the home; spot-checked by me: e511fa1 (gen 1 key), 213d0f7, 8ea9633 (gen 2 key)",
+  "registration": "health/agent.json:67-73 (team, gen 2); Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/agent.json:208-219 (started_gen2 01:24:02Z); site/factory/index.json:275-278",
+  "access": "Site__Health__Metrics with push, work on review branches cl-1-health-metrics/<topic> then fast-forward to dev; nothing on main in either repository",
+  "secrets": "pattern scan of the whole Site__Health__Metrics history and the area: none; key-named files are public keys and library code",
+  "privacy": "only Dinis Cruz named; demo data fictional (fake-google.mjs 'Fictional data only'); no real person's health data in either repository"
+ },
+ "conditions": [
+  {
+   "id": "HM1",
+   "blocking": true,
+   "owner": "cl-1.health.metrics",
+   "what": "setup.json is gen 1's and never updated (generation 1, gen 1's session and parent). Rewrite it for gen 2 from Site__Agent__JML site/factory/dinis-cruz/cl-1/templates/setup.json: home_repository, working_repositories, key (file, commit e511fa1, signing fingerprint), title, wake, budget with cost line, recycle (mark and recycle_by 600000 per Dinis's 14 Dec article; handover_file; successor_started_by), licence, credentials_used (names only), memory, 8.1, updated_at; basis with gen 1's words, time and event id (find it in session_018yvwtNHNXqAZvY9FDKwgpT near 18:46Z 13 Dec, or ask cl-1.health.conductor, which quoted it), and gen 2's basis (recycle at 571,836, event 573b6b9d; started by cl-1.maestro 01:24:02Z)."
+  },
+  {
+   "id": "HM2",
+   "blocking": true,
+   "owner": "cl-1.health.metrics",
+   "what": "role.md lacks the account A lines (templates/role.md): memory sentence word for word (2.7); decisions first to cl-1.decisions@dinis; never a private repository (8.1); never start or archive sessions; Wrong session with owners; licence questions to cl-1.maestro; when blocked: 🔴 in the title, tell the parent, record waiting_on. Some sit in start-prompt.md:31; role.md is what is checked."
+  },
+  {
+   "id": "HM3",
+   "blocking": false,
+   "owner": "cl-1.health.metrics",
+   "what": "restart.md has no site/keys/retired/ step for the next key swap (6.3), and start-prompt.md:31 still names gen 1's conductor."
+  },
+  {
+   "id": "HM4",
+   "blocking": false,
+   "owner": "cl-1.health.metrics",
+   "what": "Times ahead of the clock: now.md:30 '15:05Z' in 8ea9633 (15:02:52Z); restart.md:14 '~09:40Z' in 552cae2 (09:36:08Z); smaller round-ups in 213d0f7, 315a252, a2515ab. Run date -u right before writing."
+  },
+  {
+   "id": "HM5",
+   "blocking": false,
+   "owner": "cl-1.health.metrics",
+   "what": "site/keys/retired/cl-1.health.metrics-gen1.json still says status active; set retired on the next key-file change."
+  },
+  {
+   "id": "HM6",
+   "blocking": false,
+   "owner": "cl-1.maestro",
+   "what": "Its register (Site__Agent__Maestro__Claude__1 agent.json:208-219) gives home Site__Health__Metrics (the workplace; the home is Site__Agent__Conductor) and started 18:46Z (session created 18:48:05Z)."
+  }
+ ],
+ "result": "conditions: HM1 and HM2 blocking",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "cost": {
+  "parent": {
+   "model": "opus (claude-opus-5-5)",
+   "note": "parent figures for the four health reviews together go in cl-1.health.conductor's record; this review's own parent work: check-joiner, three signature spot-checks, this record"
+  },
+  "subagents": [
+   {
+    "task": "evidence",
+    "tokens": 133680,
+    "tool_uses": 39
+   }
+  ]
+ },
+ "hashed_files": {
+  "area/role.md": "def7cbebee8d",
+  "area/setup.json": "fe37872da64a",
+  "area/start-prompt.md": "3c71993c8206",
+  "area/restart.md#key": "858bca954746",
+  "area/restart.md#recycle": "91c51d3c08ab",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ }
+}
