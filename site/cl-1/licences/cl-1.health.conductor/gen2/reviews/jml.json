@@ -76,7 +76,7 @@
    "what": "Member starts: decisions.md has no event ids for site and metrics (~18:46Z) or supplements (31664d27, 23:33:06Z); brief 61c3b1d says 'sent verbatim as first message' but a pointer was sent."
   }
  ],
- "result": "conditions: HC1 and HC2 blocking",
+ "result": "pass at re-check (f3aa0ac); was conditions",
  "cost": {
   "subagents": [
    {
@@ -94,5 +94,25 @@
   "area/restart.md#recycle": "8158851ce78b",
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "follow_up": {
+  "at": "2026-12-14T15:14Z",
+  "commit": "Site__Agent__Conductor f3aa0ac (2026-12-14T15:13:04Z; signed by the gen 2 key, both trailers; verified by me)",
+  "check_joiner": "remaining: FAIL signatures/trailers f734fd4 (gen 1's hand-over, signed by gen 1's retired key: cleared); FAIL role start-or-archive (refuted: as a conductor it starts, checks and archives its members' old sessions, role.md:12, :31, standard 2.4, Dinis's 14 Dec article item 4); WARN recycle (compaction is right for a conductor: mode compact, recycle_by null)",
+  "met": "HC1 setup.json gen 2 (session, generation, title, key 4129428, basis.when and seen, wake, cost_line, AgileCell__Service__Health, recycle compact, licence, updated_at); HC2 role.md memory word for word, licence questions, decisions first in full (decision request site/decisions/requests/2026-12-14__health-cell-open-choices.json; person-only items say why, with session links); HC3 fixed by cl-1.health.mykneescore at d67029b (name removed at HEAD; remains in history 999f2d7); HC4, HC5, HC7, HC8 met; HC6 noted",
+  "open_not_blocking": [
+   "history: the site owner's name in 999f2d7 (briefs/mykneescore.md) stays in public git history; rewriting is outside JML (force-push forbidden on dev); for Dinis via cl-1.maestro"
+  ],
+  "hashes_at_f3aa0ac": {
+   "area/role.md": "9fe785ba7ff5",
+   "area/setup.json": "d1f4922071c4",
+   "area/start-prompt.md": "b9d9623c8115",
+   "area/restart.md#key": "77e130716f6e",
+   "area/restart.md#recycle": "8158851ce78b",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 8"
  }
 }
