@@ -1,0 +1,83 @@
+{
+ "agent": "cl-1.health.site@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtLcShUd1RyeR1Ch5ut",
+ "reviewer": "cl-1.jml@dinis gen 8, session https://claude.ai/code/session_018yvwtMP1bB6FdCPjy72znP",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML fb18fb3, signing sha256:b92868162aea7bfd)",
+ "checked_at": "2026-12-14T15:10Z",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; Dinis's 14 Dec article 'A home, a cell and a workplace'",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself at cl-1.health.conductor's request (queued 2026-12-14T15:06:28Z); correction 15:06:33Z: holds its own session key's private half, never read or printed",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/health.site/",
+  "workplace": "SovereignWebsite/Site__Health dev"
+ },
+ "key": {
+  "file": "site/keys/cl-1.health.site.json",
+  "commit": "Site__Agent__Conductor 453c1ae (18:48:36Z 13 Dec), only the key file, verifies against it; Site__Health 71b7234",
+  "signing_fingerprint": "sha256:8b1c46d5fa60690f"
+ },
+ "check_joiner": "17 PASS; FAILs on role.md and setup.json lines and restart key-swap (all confirmed); WARN now.md 15:40 in a 15:04:41Z commit (fixed in f5289a0, per the agent; not checked)",
+ "evidence": {
+  "basis": "relayed only: Dinis ~18:45Z to 18:46Z 13 Dec in session_018yvwtNHNXqAZvY9FDKwgpT, quoted in cl-1.health.conductor decisions.md:66-71 and :81-88 (3dc1c55, 18:46:58Z) without event ids; session created 18:48:02Z by that conductor",
+  "registration": "cl-1.health.conductor agent.json:59-64; index.json:268-272; Site__Agent__Maestro__Claude__1 agent.json:196-206 (home given as Site__Health, started 18:46Z)",
+  "signatures": "63 area commits and 39 Site__Health commits signed by its key with both trailers; first and only keeper of Site__Health; main untouched",
+  "privacy": "no private person named; samples labelled fictional"
+ },
+ "conditions": [
+  {
+   "id": "HS1",
+   "blocking": true,
+   "owner": "cl-1.health.site",
+   "what": "setup.json lacks the account A fields (templates/setup.json): basis.when and event id (ask cl-1.health.conductor, which quoted the words at 3dc1c55), home_repository, working_repositories, key, title, wake, budget and cost line, recycle 600000, licence, credentials by name, memory, 8.1, updated_at."
+  },
+  {
+   "id": "HS2",
+   "blocking": true,
+   "owner": "cl-1.health.site",
+   "what": "role.md lacks account A lines (Site__Agent__JML site/factory/dinis-cruz/cl-1/templates/role.md): memory sentence word for word, decisions first to cl-1.decisions@dinis, 8.1, never start or archive sessions, Wrong session with owners, licence questions to cl-1.maestro, when blocked 🔴 plus parent plus waiting_on."
+  },
+  {
+   "id": "HS3",
+   "blocking": false,
+   "owner": "cl-1.health.site",
+   "what": "agent.json stale: updated 12:22Z and state names Site__Health 1b2bff9 as live, while now.md says 934ae52 since 13:33Z."
+  },
+  {
+   "id": "HS4",
+   "blocking": false,
+   "owner": "cl-1.health.site",
+   "what": "Times ahead of the clock: now.md '15:40Z' in 29f7ab2 (15:04:41Z), '13:40Z' in e15b53e (13:33:26Z), '13:15Z' in e3417ae6 (13:11:19Z)."
+  },
+  {
+   "id": "HS5",
+   "blocking": false,
+   "owner": "cl-1.health.site",
+   "what": "restart.md: site/keys/retired/ step (6.3); start-prompt.md names gen 1's conductor."
+  },
+  {
+   "id": "HS6",
+   "blocking": false,
+   "owner": "cl-1.maestro",
+   "what": "Register gives home Site__Health (the workplace) and started 18:46Z (session 18:48:02Z)."
+  }
+ ],
+ "result": "conditions: HS1 and HS2 blocking",
+ "cost": {
+  "subagents": [
+   {
+    "task": "evidence",
+    "tokens": 111434,
+    "tool_uses": 33
+   }
+  ]
+ },
+ "hashed_files": {
+  "area/role.md": "985105b1acf0",
+  "area/setup.json": "9a5902ec6afe",
+  "area/start-prompt.md": "207b450709c6",
+  "area/restart.md#key": "858bca954746",
+  "area/restart.md#recycle": "0eae4a7934d8",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ }
+}

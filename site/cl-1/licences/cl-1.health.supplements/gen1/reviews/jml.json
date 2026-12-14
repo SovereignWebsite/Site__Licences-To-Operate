@@ -1,0 +1,90 @@
+{
+ "agent": "cl-1.health.supplements@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtM24zpDLUJA5ZcCUL7",
+ "reviewer": "cl-1.jml@dinis gen 8, session https://claude.ai/code/session_018yvwtMP1bB6FdCPjy72znP",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML fb18fb3, signing sha256:b92868162aea7bfd)",
+ "checked_at": "2026-12-14T15:10Z",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; Dinis's 14 Dec article 'A home, a cell and a workplace'",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself at cl-1.health.conductor's request (queued 2026-12-14T15:02:49Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/health.supplements/",
+  "workplace": "SovereignWebsite/Site__Health__Supplements dev"
+ },
+ "key": {
+  "file": "site/keys/cl-1.health.supplements.json",
+  "commit": "Site__Agent__Conductor 16a50b0 (23:34:24Z 13 Dec), only the key file, verifies against it; Site__Health__Supplements f26f1b4 byte-identical",
+  "signing_fingerprint": "sha256:88bfb22d4799ef40"
+ },
+ "check_joiner": "18 PASS; FAILs on role.md and setup.json lines and restart key-swap (all confirmed)",
+ "evidence": {
+  "basis": "Dinis in cl-1.health.conductor gen 1's session session_018yvwtNHNXqAZvY9FDKwgpT, event 31664d27-d17b-44a1-b542-1cd98780419d, 2026-12-13T23:33:06Z: 'start the supplements agent ...'; session created 23:33:54Z by that conductor (parent_session_id); cl-1.maestro told 23:33:59Z (event ade10ab6)",
+  "registration": "cl-1.health.conductor agent.json:75-82; Site__Agent__Maestro__Claude__1 agent.json:220-230; site/factory/index.json:281-284",
+  "signatures": "35 area commits and 27 workplace commits signed by its key with both trailers; nothing on main",
+  "start_prompt": "start-prompt.md matches brief 61c3b1d, but the brief's 'sent verbatim as first message' is untrue: the first message was a pointer to the brief (event b830e333)",
+  "vault": "Supplement Stack vault read-only on Dinis's word ~01:04Z 14 Dec per decisions.md:3-12, event id not found; no key in either repository"
+ },
+ "conditions": [
+  {
+   "id": "SU1",
+   "blocking": true,
+   "owner": "cl-1.health.supplements",
+   "what": "role.md lacks account A lines (Site__Agent__JML site/factory/dinis-cruz/cl-1/templates/role.md): memory sentence word for word (2.7), decisions first to cl-1.decisions@dinis, never a private repository (8.1), never start or archive sessions, Wrong session with owners, licence questions to cl-1.maestro, when blocked 🔴 plus parent plus waiting_on."
+  },
+  {
+   "id": "SU2",
+   "blocking": true,
+   "owner": "cl-1.health.supplements",
+   "what": "setup.json lacks the account A fields (templates/setup.json): home_repository, working_repositories, key, title, wake, budget and cost line, recycle 600000 (14 Dec article), licence, credentials by name, memory, 8.1, updated_at; basis.when 2026-12-13T23:33:06Z and event 31664d27, read at source."
+  },
+  {
+   "id": "SU3",
+   "blocking": false,
+   "owner": "cl-1.health.supplements",
+   "what": "restart.md: add the site/keys/retired/ step for a successor (6.3)."
+  },
+  {
+   "id": "SU4",
+   "blocking": false,
+   "owner": "cl-1.health.supplements",
+   "what": "Times ahead of the clock in 5421a76a, fe62bf62, c0843cc2, fae1c22e, fc8e6826, 20d38a42 (1 to 6 minutes). Run date -u right before writing."
+  },
+  {
+   "id": "SU5",
+   "blocking": false,
+   "owner": "cl-1.health.supplements",
+   "what": "decisions.md:3-12: add the event id of Dinis's vault words (~01:04Z 14 Dec)."
+  },
+  {
+   "id": "SU6",
+   "blocking": false,
+   "owner": "cl-1.health.conductor",
+   "what": "Brief 61c3b1d line 3 and start-prompt.md:3 say it was sent verbatim as the first message; it was a pointer. The brief also lacks the 2.7 lines."
+  },
+  {
+   "id": "SU7",
+   "blocking": false,
+   "owner": "cl-1.health.conductor and Dinis (for the security review)",
+   "what": "A real person's supplement regimen (no name or identifiers) is the demo by Dinis's choice; earlier commits 74d8e68, 9b6a114 (dev) and 35d5348, 43678c8 (branch) hold owner context and per-product notes removed in 9b0a439; they stay in public history while Dinis's answer is pending (agent.json:36-41)."
+  }
+ ],
+ "result": "conditions: SU1 and SU2 blocking",
+ "cost": {
+  "subagents": [
+   {
+    "task": "evidence",
+    "tokens": 195723,
+    "tool_uses": 48
+   }
+  ]
+ },
+ "hashed_files": {
+  "area/role.md": "af2b0d7b96e1",
+  "area/setup.json": "752f26859d4a",
+  "area/start-prompt.md": "6e030403af60",
+  "area/restart.md#key": "858bca954746",
+  "area/restart.md#recycle": "30f5333f1710",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ }
+}
