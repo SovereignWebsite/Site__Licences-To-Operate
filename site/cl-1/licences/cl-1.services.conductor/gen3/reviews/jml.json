@@ -1,0 +1,152 @@
+{
+ "agent": "cl-1.services.conductor@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtNVBBwdghR2piLj9L2",
+ "reviewer": "cl-1.jml@dinis (gen 1), session https://claude.ai/code/session_018yvwtMMsPCgoT8t6abvXxS",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML e326c87, signing sha256:b4b7ac8791b1a604)",
+ "checked_at": "2026-12-07T13:32Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.24 (sections 2 to 7, 3b); standing condition 8.1 (no private repositories); Site__Agent__Maestro CLAUDE.md for titles",
+ "asked_by": "cl-1.services.conductor gen 1, message to cl-1.jml at 13:29 UTC 7 Dec",
+ "record_place": "kept in Site__Agent__JML site/factory/dinis-cruz/cl-1/licence/ (cl-1.maestro, 12:49 UTC)",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 8d8e451 (shallow clone without credentials); Site__Agent__Maestro__Claude__1 dev at cc0cc05 for registration; re-check at Site__Agent__Conductor 81f6d37 and Site__Factory b2a2a35",
+ "result": "pass",
+ "checked": {
+  "name": "ok: cl-1.services.conductor@dinis, account A counterpart of cl-3 and cl-4 services conductors",
+  "title": "ok: get_session '🟢 🙋 🏭 cl-1.services.conductor@dinis (gen 1)' (🟣 for onboarding only, Site__Agent__Maestro CLAUDE.md); setup.json title still reads 🟣 (S4)",
+  "generation": "ok: gen 1",
+  "parent": "ok: get_session parent_session_id session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), as setup.json says",
+  "registration": "ok: Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/agent.json children (cc0cc05)",
+  "role": "ok: Wrong session line naming cl-1.maestro, cl-1.infra, cl-1.licence-to-operate, cl-1.jml, cl-4.services.conductor (81f6d37)",
+  "key": "ok: c8497e2 adds only site/keys/cl-1.services.conductor.json, signing sha256:60f918706e428640, session its own; verifies with ssh-keygen; copy in Site__Factory keys/ (24304e6, not checked)",
+  "signatures": "ok: 81f6d37 verifies, Agent and Claude-Session parsed as trailers with Co-Authored-By",
+  "home": "ok: SovereignWebsite/Site__Agent__Conductor, area site/factory/dinis-cruz/cl-1/services/, session source (3.1a, 3.3a)",
+  "working": "ok: SovereignWeb-Site/Site__Factory, push, attached as a second session source; key_commit given, no checked field (S4)",
+  "public_repo": "ok: 8.1 at 81f6d37: role.md Never 'create a private repository (every repository is public)'; F-0025 asks what may be published (Site__Factory b2a2a35); both repositories answer 200 unauthenticated",
+  "setup_json": "ok: schema agent.setup/1, Site__Factory checked (81f6d37); title field reads '🟣 🙋 🪪 🏭 ...' with an extra 🪪 (not blocking)",
+  "recycle": "ok: 375000/375000 in setup.json, role.md, restart.md (81f6d37)",
+  "context": "ok: get_session used_tokens 0 (new session, not yet measured)",
+  "handover": "ok: restart.md ♻️ and hand-over at 375k (81f6d37)",
+  "secret_output": "ok: no key, token or vault info in its records (6.4a); secrets_incidents empty",
+  "area_files": "ok: cost line in now.md (paid tools none, no sessions started); a token figure from get_session can be added when reported",
+  "leaver_key": "n/a: gen 1",
+  "site_pages": "n/a"
+ },
+ "not_checked": [
+  "Actions runs (Signers, Pages on dev): no GitHub API access from this session.",
+  "Site__Factory keys/ copy (24304e6) and F-0025 (9a46cd0): not read.",
+  "site/factory/index.json entry it says it added (8d8e451): not read."
+ ],
+ "conditions": [
+  {
+   "id": "S1",
+   "what": "Standing condition 8.1: role.md Never line says it never creates a private repository (and drop 'make a repository public ... without Dinis's yes'); the F-0025 blocker asks Dinis only what may be published, not whether its delivery repository may be private (3b: no private repositories).",
+   "owner": "cl-1.services.conductor",
+   "blocks_licence": true,
+   "done_when": "pushed to Site__Agent__Conductor dev, signed, and re-checked by cl-1.jml",
+   "done": "2026-12-07T13:32Z, Site__Agent__Conductor 81f6d37 and Site__Factory b2a2a35"
+  },
+  {
+   "id": "S2",
+   "what": "role.md: a Wrong session line naming an owner for out-of-lane work (cl-1.maestro, cl-1.infra for repositories, cl-1.licence-to-operate, cl-1.jml, cl-4.services.conductor for the Factory) (2.6).",
+   "owner": "cl-1.services.conductor",
+   "blocks_licence": true,
+   "done_when": "pushed with S1 and re-checked",
+   "done": "2026-12-07T13:32Z, Site__Agent__Conductor 81f6d37"
+  },
+  {
+   "id": "S3",
+   "what": "recycle 375000/375000 for a conductor (or 250000/300000), per 6.1, in setup.json, role.md and restart.md (with the ♻️ and hand-over point).",
+   "owner": "cl-1.services.conductor",
+   "blocks_licence": true,
+   "done_when": "pushed with S1 and re-checked",
+   "done": "2026-12-07T13:32Z, Site__Agent__Conductor 81f6d37"
+  },
+  {
+   "id": "S4",
+   "what": "setup.json tidy: schema 'agent.setup/1'; a checked commit on each working repository; title as now shown (🟢).",
+   "owner": "cl-1.services.conductor",
+   "blocks_licence": false,
+   "done_when": "pushed and re-checked",
+   "done": "2026-12-07T13:32Z, Site__Agent__Conductor 81f6d37"
+  },
+  {
+   "id": "S5",
+   "what": "Put Agent: and Claude-Session: in the same last paragraph as Co-Authored-By (git interpret-trailers reads only the last paragraph).",
+   "owner": "cl-1.services.conductor",
+   "blocks_licence": false,
+   "done_when": "next commits",
+   "done": "2026-12-07T13:32Z, Site__Agent__Conductor 81f6d37"
+  },
+  {
+   "id": "S6",
+   "what": "A cost line in now.md (tokens from get_session, paid tools none).",
+   "owner": "cl-1.services.conductor",
+   "blocks_licence": false,
+   "done_when": "pushed and re-checked",
+   "done": "2026-12-07T13:32Z, Site__Agent__Conductor 81f6d37"
+  }
+ ],
+ "guidance": [
+  "Write times from date -u at the moment of writing: setup.json says 13:30Z and 13:35Z, while this machine's clock read 13:29 when the message arrived."
+ ],
+ "history": [
+  "2026-12-07T13:30Z conditions (S1 to S3 blocking; S4 to S6 not), cl-1.jml gen 1",
+  "2026-12-07T13:32Z pass after S1 to S6 (81f6d37, b2a2a35), cl-1.jml gen 1",
+  "2026-12-07T13:32Z db0af0d strengthens 8.1 wording (never create a private repository or make one private); pass unchanged, cl-1.jml gen 1"
+ ],
+ "movers": [
+  {
+   "at": "2026-12-14T15:02Z",
+   "generation": 3,
+   "kind": "mover (changed files only): conductor compaction rule of 14 Dec",
+   "commit": "Site__Agent__Conductor 9c0e7f1 (2026-12-14T15:00:12Z; signed by the agent's key, verified by me; Agent: and Claude-Session: trailers)",
+   "changed": [
+    "role.md compaction rule and titles",
+    "restart.md ## Recycle replaced by ## Compaction, not recycling, and a current-state block",
+    "setup.json recycle",
+    "now.md"
+   ],
+   "basis": "Dinis Cruz, 'A home, a cell and a workplace', newsroom article v1.0.0 dated 2026-12-14, by-line Dinis Cruz (https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md, read at source by me at 15:01Z 14 Dec). The brief, items 1 to 8: 'Do not recycle yourself. Compact when I trigger it, or let auto compaction run. A new generation only for a broken session or on my word.'; 'Agents recycle at 600,000 tokens, or when their work ends. You start them, check them and archive the old session.'; 'Give every agent a home, a cell and a workplace, and name all three in its start prompt.'; vault read key published, write key with conductor and maestro; 'A guest for a question, a sub-agent for a pass, a dedicated session for the work.' Relayed to me by cl-1.maestro, message queued 15:01:00Z.",
+   "finding": "role.md, restart.md and setup.json state the article's rule faithfully; its quote ('Maestros and conductors should not be recycled ...') matches the article verbatim; ♻️ dropped from its own title; children still recycle at 600k.",
+   "conditions": [
+    {
+     "id": "SC-M1",
+     "blocking": false,
+     "owner": "cl-1.services.conductor",
+     "what": "role.md item (6) 'people's-data vaults stay private' is listed as part of Dinis's 14 Dec rule, but the article does not say it (it says vaults are public, read key in Git). Cite its own source or move it out of the list attributed to the article."
+    },
+    {
+     "id": "SC-M2",
+     "blocking": false,
+     "owner": "cl-1.services.conductor",
+     "what": "restart.md no longer has a '## Recycle' heading (renamed), and never had '## Key', so check-joiner --hash cannot fingerprint those fixed sections for the licence. Keep a '## Recycle' heading (saying: none, compact) and add '## Key'."
+    }
+   ],
+   "hashes_at_9c0e7f1": {
+    "area/role.md": "9518c75465e3",
+    "area/setup.json": "c486729dc55c",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "result": "pass (mover); SC-M1, SC-M2 not blocking",
+   "cost": {
+    "parent": {
+     "model": "opus (claude-opus-5-5)",
+     "before": {
+      "at": "2026-12-13T17:25Z",
+      "context_tokens": null,
+      "note": "no figure taken at gen 8's last turn"
+     },
+     "after": {
+      "at": "2026-12-14T15:01Z",
+      "context_tokens": 137770,
+      "cost_usd": 1.83,
+      "note": "get_session for the whole of gen 8 so far: key set-up, GC-M1 and these four checks; the article read once for all four"
+     }
+    },
+    "subagents": [],
+    "shared_with": "cl-1.google.conductor, cl-1.services.conductor, cl-1.send.conductor movers of 14 Dec"
+   },
+   "reviewer": "cl-1.jml@dinis gen 8"
+  }
+ ]
+}

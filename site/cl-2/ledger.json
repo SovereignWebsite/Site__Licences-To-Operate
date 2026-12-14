@@ -54,7 +54,12 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.aws.conductor/gen1/",
       "licence": "licences/cl-2.aws.conductor/gen1/licence.json",
-      "state_file": "licences/cl-2.aws.conductor/gen1/state-2026-12-07T1505Z.json"
+      "state_file": "licences/cl-2.aws.conductor/gen1/state-2026-12-07T1505Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-07T14:09Z",
+      "valid_until": "end of this session (gen 1)",
+      "scope": null
     },
     {
       "agent": "cl-2.aws.iam@dinis",
@@ -65,7 +70,12 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.aws.iam/gen1/",
       "licence": "licences/cl-2.aws.iam/gen1/licence.json",
-      "state_file": "licences/cl-2.aws.iam/gen1/state-2026-12-07T1526Z.json"
+      "state_file": "licences/cl-2.aws.iam/gen1/state-2026-12-07T1526Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-07T14:09Z",
+      "valid_until": "end of this session (gen 1)",
+      "scope": null
     },
     {
       "agent": "maestro.b@account-b.dinis (b.maestro)",
@@ -76,7 +86,12 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/b.maestro/gen9/",
       "licence": "licences/b.maestro/gen9/licence.json",
-      "state_file": "licences/b.maestro/gen9/state-2026-12-07T1413Z.json"
+      "state_file": "licences/b.maestro/gen9/state-2026-12-07T1413Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-07T14:11Z",
+      "valid_until": "end of this session (gen 9)",
+      "scope": null
     },
     {
       "agent": "maestro.b@account-b.dinis (b.maestro)",
@@ -87,7 +102,12 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/b.maestro/gen10/",
       "licence": "licences/b.maestro/gen10/licence.json",
-      "state_file": "licences/b.maestro/gen10/state-2026-12-07T1515Z.json"
+      "state_file": "licences/b.maestro/gen10/state-2026-12-07T1515Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-07T14:16Z",
+      "valid_until": "end of this session (gen 10)",
+      "scope": null
     },
     {
       "agent": "cl-2.aws.dev@dinis",
@@ -99,7 +119,12 @@
       "folder": "licences/cl-2.aws.dev/gen1/",
       "licence": "licences/cl-2.aws.dev/gen1/licence.json",
       "reissued_at": "2026-12-07T23:15Z",
-      "note": "re-issued with agent_key (same generation and reviews); previous licence superseded/licence-c07444e.json"
+      "note": "re-issued with agent_key (same generation and reviews); previous licence superseded/licence-c07444e.json",
+      "account": "cl-2",
+      "status": "active",
+      "issued_at": "2026-12-07T23:15Z",
+      "valid_until": "end of this session (gen 1)",
+      "scope": null
     },
     {
       "agent": "cl-2.aws.conductor@dinis",
@@ -110,7 +135,12 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.aws.conductor/gen2/",
       "licence": "licences/cl-2.aws.conductor/gen2/licence.json",
-      "state_file": "licences/cl-2.aws.conductor/gen2/state-2026-12-07T2307Z.json"
+      "state_file": "licences/cl-2.aws.conductor/gen2/state-2026-12-07T2307Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-07T15:12Z",
+      "valid_until": "end of this session (gen 2)",
+      "scope": null
     },
     {
       "agent": "maestro.b@account-b.dinis (b.maestro)",
@@ -120,7 +150,12 @@
       "state_at": "2026-12-07T15:13Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/b.maestro/gen11/",
-      "licence": "licences/b.maestro/gen11/licence.json"
+      "licence": "licences/b.maestro/gen11/licence.json",
+      "account": "cl-2",
+      "status": "active",
+      "issued_at": "2026-12-07T15:13Z",
+      "valid_until": "end of this session (gen 11)",
+      "scope": null
     },
     {
       "agent": "cl-2.aws.iam@dinis",
@@ -130,7 +165,12 @@
       "state_at": "2026-12-07T15:26Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.aws.iam/gen2/",
-      "licence": "licences/cl-2.aws.iam/gen2/licence.json"
+      "licence": "licences/cl-2.aws.iam/gen2/licence.json",
+      "account": "cl-2",
+      "status": "active",
+      "issued_at": "2026-12-07T15:26Z",
+      "valid_until": "end of this session (gen 2)",
+      "scope": null
     },
     {
       "agent": "cl-2.services.padel@dinis",
@@ -140,7 +180,12 @@
       "state_at": "2026-12-07T19:09Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.services.padel/gen1/",
-      "licence": "licences/cl-2.services.padel/gen1/licence.json"
+      "licence": "licences/cl-2.services.padel/gen1/licence.json",
+      "account": "cl-2",
+      "status": "active",
+      "issued_at": "2026-12-07T19:09Z",
+      "valid_until": "end of this session (gen 1)",
+      "scope": null
     },
     {
       "agent": "maestro.b@account-b.dinis (b.maestro)",
@@ -151,7 +196,12 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/b.maestro/gen12/",
       "licence": "licences/b.maestro/gen12/licence.json",
-      "state_file": "licences/b.maestro/gen12/state-2026-12-08T2129Z.json"
+      "state_file": "licences/b.maestro/gen12/state-2026-12-08T2129Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-07T22:29Z",
+      "valid_until": "end of this session (gen 12)",
+      "scope": null
     },
     {
       "agent": "cl-2.aws.conductor@dinis",
@@ -161,7 +211,12 @@
       "state_at": "2026-12-07T23:09Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.aws.conductor/gen3/",
-      "licence": "licences/cl-2.aws.conductor/gen3/licence.json"
+      "licence": "licences/cl-2.aws.conductor/gen3/licence.json",
+      "account": "cl-2",
+      "status": "active",
+      "issued_at": "2026-12-07T23:09Z",
+      "valid_until": "end of this session (gen 3)",
+      "scope": null
     },
     {
       "agent": "cl-2.gcp@dinis",
@@ -171,7 +226,12 @@
       "state_at": "2026-12-07T23:17Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.gcp/gen1/",
-      "licence": "licences/cl-2.gcp/gen1/licence.json"
+      "licence": "licences/cl-2.gcp/gen1/licence.json",
+      "account": "cl-2",
+      "status": "active",
+      "issued_at": "2026-12-07T23:17Z",
+      "valid_until": "end of this session (gen 1)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -183,7 +243,12 @@
       "folder": "licences/cl-2.licence-to-operate/gen4/",
       "licence": "licences/cl-2.licence-to-operate/gen4/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro 81b1dea",
-      "state_file": "licences/cl-2.licence-to-operate/gen4/state-2026-12-08T0035Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen4/state-2026-12-08T0035Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-07T23:24Z",
+      "valid_until": "end of this session (gen 4)",
+      "scope": null
     },
     {
       "agent": "cl-2.crm.blackhat-eu@dinis",
@@ -194,7 +259,12 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.crm.blackhat-eu/gen2/",
       "licence": "licences/cl-2.crm.blackhat-eu/gen2/licence.json",
-      "state_file": "licences/cl-2.crm.blackhat-eu/gen2/state-2026-12-08T0050Z.json"
+      "state_file": "licences/cl-2.crm.blackhat-eu/gen2/state-2026-12-08T0050Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-08T00:01Z",
+      "valid_until": "end of this session (gen 2)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -206,7 +276,12 @@
       "folder": "licences/cl-2.licence-to-operate/gen5/",
       "licence": "licences/cl-2.licence-to-operate/gen5/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro a9ebbe3",
-      "state_file": "licences/cl-2.licence-to-operate/gen5/state-2026-12-08T0105Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen5/state-2026-12-08T0105Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-08T00:41Z",
+      "valid_until": "end of this session (gen 5)",
+      "scope": null
     },
     {
       "agent": "cl-2.crm.blackhat-eu@dinis",
@@ -216,7 +291,12 @@
       "state_at": "2026-12-08T00:53Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.crm.blackhat-eu/gen3/",
-      "licence": "licences/cl-2.crm.blackhat-eu/gen3/licence.json"
+      "licence": "licences/cl-2.crm.blackhat-eu/gen3/licence.json",
+      "account": "cl-2",
+      "status": "active",
+      "issued_at": "2026-12-08T00:53Z",
+      "valid_until": "end of this session (gen 3)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -228,7 +308,12 @@
       "folder": "licences/cl-2.licence-to-operate/gen6/",
       "licence": "licences/cl-2.licence-to-operate/gen6/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro b3d0aae",
-      "state_file": "licences/cl-2.licence-to-operate/gen6/state-2026-12-08T0130Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen6/state-2026-12-08T0130Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-08T01:04Z",
+      "valid_until": "end of this session (gen 6)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -240,7 +325,12 @@
       "folder": "licences/cl-2.licence-to-operate/gen7/",
       "licence": "licences/cl-2.licence-to-operate/gen7/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro 2d6c556",
-      "state_file": "licences/cl-2.licence-to-operate/gen7/state-2026-12-08T0302Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen7/state-2026-12-08T0302Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-08T01:32Z",
+      "valid_until": "end of this session (gen 7)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -252,7 +342,12 @@
       "folder": "licences/cl-2.licence-to-operate/gen8/",
       "licence": "licences/cl-2.licence-to-operate/gen8/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro d5273f7",
-      "state_file": "licences/cl-2.licence-to-operate/gen8/state-2026-12-08T2113Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen8/state-2026-12-08T2113Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-08T03:04Z",
+      "valid_until": "end of this session (gen 8)",
+      "scope": null
     },
     {
       "agent": "cl-2.abp@dinis",
@@ -262,7 +357,12 @@
       "state_at": "2026-12-08T04:20Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/cl-2.abp/gen5/",
-      "licence": "licences/cl-2.abp/gen5/licence.json"
+      "licence": "licences/cl-2.abp/gen5/licence.json",
+      "account": "cl-2",
+      "status": "active",
+      "issued_at": "2026-12-08T04:20Z",
+      "valid_until": "end of this session (gen 5)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -274,7 +374,12 @@
       "folder": "licences/cl-2.licence-to-operate/gen9/",
       "licence": "licences/cl-2.licence-to-operate/gen9/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro d06ed28",
-      "state_file": "licences/cl-2.licence-to-operate/gen9/state-2026-12-08T2154Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen9/state-2026-12-08T2154Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-08T21:15Z",
+      "valid_until": "end of this session (gen 9)",
+      "scope": null
     },
     {
       "agent": "maestro.b@account-b.dinis",
@@ -285,7 +390,12 @@
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/b.maestro/gen13/",
       "licence": "licences/b.maestro/gen13/licence.json",
-      "state_file": "licences/b.maestro/gen13/state-2026-12-08T2303Z.json"
+      "state_file": "licences/b.maestro/gen13/state-2026-12-08T2303Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-08T21:28Z",
+      "valid_until": "end of this session (gen 13)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -297,7 +407,12 @@
       "folder": "licences/cl-2.licence-to-operate/gen10/",
       "licence": "licences/cl-2.licence-to-operate/gen10/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro fece014",
-      "state_file": "licences/cl-2.licence-to-operate/gen10/state-2026-12-08T2244Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen10/state-2026-12-08T2244Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-08T21:57Z",
+      "valid_until": "end of this session (gen 10)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -309,7 +424,12 @@
       "folder": "licences/cl-2.licence-to-operate/gen11/",
       "licence": "licences/cl-2.licence-to-operate/gen11/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro 7a86ca3",
-      "state_file": "licences/cl-2.licence-to-operate/gen11/state-2026-12-09T0008Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen11/state-2026-12-09T0008Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-08T22:46Z",
+      "valid_until": "end of this session (gen 11)",
+      "scope": null
     },
     {
       "agent": "maestro.b@account-b.dinis",
@@ -319,7 +439,12 @@
       "state_at": "2026-12-08T23:05Z",
       "by": "cl-2.licence-to-operate@dinis",
       "folder": "licences/b.maestro/gen14/",
-      "licence": "licences/b.maestro/gen14/licence.json"
+      "licence": "licences/b.maestro/gen14/licence.json",
+      "account": "cl-2",
+      "status": "active",
+      "issued_at": "2026-12-08T23:05Z",
+      "valid_until": "end of this session (gen 14)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -331,7 +456,12 @@
       "folder": "licences/cl-2.licence-to-operate/gen12/",
       "licence": "licences/cl-2.licence-to-operate/gen12/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro 9a741aa",
-      "state_file": "licences/cl-2.licence-to-operate/gen12/state-2026-12-09T0919Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen12/state-2026-12-09T0919Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-09T00:10Z",
+      "valid_until": "end of this session (gen 12)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -343,7 +473,12 @@
       "folder": "licences/cl-2.licence-to-operate/gen13/",
       "licence": "licences/cl-2.licence-to-operate/gen13/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro 34c7205",
-      "state_file": "licences/cl-2.licence-to-operate/gen13/state-2026-12-09T1431Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen13/state-2026-12-09T1431Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-09T09:21Z",
+      "valid_until": "end of this session (gen 13)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -355,18 +490,29 @@
       "folder": "licences/cl-2.licence-to-operate/gen14/",
       "licence": "licences/cl-2.licence-to-operate/gen14/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro 28a06f2",
-      "state_file": "licences/cl-2.licence-to-operate/gen14/state-2026-12-09T1507Z.json"
+      "state_file": "licences/cl-2.licence-to-operate/gen14/state-2026-12-09T1507Z.json",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-09T14:33Z",
+      "valid_until": "end of this session (gen 14)",
+      "scope": null
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
       "generation": 15,
       "session": "https://claude.ai/code/session_01Kw9UwFBLuizC7pzNqgKtao",
-      "state": "issued",
-      "state_at": "2026-12-09T15:09Z",
+      "state": "expired",
+      "state_at": "2026-12-09T15:33Z",
       "by": "b.maestro gen 14 (bootstrap rule: the issuer does not license itself)",
       "folder": "licences/cl-2.licence-to-operate/gen15/",
       "licence": "licences/cl-2.licence-to-operate/gen15/licence.json",
-      "source": "SovereignWebsite/Site__Agent__Maestro deec963"
+      "source": "SovereignWebsite/Site__Agent__Maestro deec963",
+      "account": "cl-2",
+      "status": "expired",
+      "issued_at": "2026-12-09T15:09Z",
+      "valid_until": "end of this session (gen 15)",
+      "scope": null,
+      "state_file": "licences/cl-2.licence-to-operate/gen15/state-2026-12-09T1533Z.json"
     },
     {
       "agent": "cl-2.licence-to-operate@dinis",
@@ -378,7 +524,21 @@
       "folder": "licences/cl-2.licence-to-operate/gen16/",
       "licence": "licences/cl-2.licence-to-operate/gen16/licence.json",
       "source": "SovereignWebsite/Site__Agent__Maestro fae0ad6",
-      "standing_condition": "R1 (Dinis's lane yes in this session) open: no other licence issued while R1 is open"
+      "standing_condition": "R1 (Dinis's lane yes in this session) open: no other licence issued while R1 is open",
+      "account": "cl-2",
+      "status": "active",
+      "issued_at": "2026-12-09T15:41Z",
+      "valid_until": "end of this session (gen 16; it compacts rather than recycles)",
+      "scope": {
+        "repositories": [
+          "SovereignWebsite/Site__Agent__Licence-to-Operate",
+          "SovereignWebsite/Site__Agent__Maestro",
+          "SovereignWebsite/Site__Licences-To-Operate"
+        ],
+        "cells": [],
+        "environment": null,
+        "note": "from setup.json home and working repositories; cells and environment not recorded in setup.json"
+      }
     }
   ],
   "standing_notes": [
@@ -390,9 +550,15 @@
       "owner": "b.maestro and Dinis"
     }
   ],
+  "ci_shape": {
+    "basis": "Dinis Cruz, 10 Dec 2026 15:31:20 UTC, cl-8.maestro gen 14's session (event d0ddd94b), relayed by b.maestro gen 14 on 14 Dec; shape from Site__Agent__JML 22da8b2 licence-check.mjs",
+    "fields": "account, status (active|expired|suspended|revoked), issued_at, valid_until, scope {repositories, cells, environment}",
+    "scope_gap": "29 entries have scope null: the licences name no repositories or cells; each agent's own setup.json has them and I will not invent them; to fill when the stop lifts (ask each agent or read its setup)",
+    "status_note": "'issued' maps to 'active'; the draft CI accepts active|revoked|superseded only: 'expired' and 'suspended' will fail the check, as intended"
+  },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "301bbf3",
+    "commit": "65c5087",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json"
   }
 }

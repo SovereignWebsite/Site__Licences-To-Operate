@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "8e1ee2a7ab452bd11db3448b408af188fd2431eed06d7ebcebae0c0e20c2fa30",
+      "sha256": "00d5ddc91b3069634e604ae86b6db57dfd31cabe27a29e2855347d945926f2ba",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "a221ca223751aeff06f7eceee5a270f2d99dbfab",
+      "source_commit": "413000a0f72257209e9fa138d3ecbdeaa2226306",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.google.conductor/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
-      "copied_at": "2026-12-13T17:25Z",
-      "supersedes": "mover pass at 6eb2d5e (Site__Agent__Conductor 4df40ab); GC-M1 met at 7e778ad (role.md, setup.json); hashes at 7e778ad: area/role.md ce0e49701c90, area/setup.json 44eaccddc617, the other five unchanged from 4df40ab; carried from gen 1 (../gen1/)"
+      "copied_at": "2026-12-14T15:04Z",
+      "supersedes": "gen 5 movers: 6eb2d5e and a221ca2 (Recycle every two days, GC-M1); 413000a: conductor compaction rule of 14 Dec at Site__Agent__Conductor e4d57ca, pass; hashes role.md 3686d1cbcca6, setup.json 662e1287a717, restart.md#recycle 0756b3073323; carried from gen 1 (../gen1/)"
     }
   ],
-  "updated_at": "2026-12-13T17:25Z"
+  "updated_at": "2026-12-14T15:04Z"
 }

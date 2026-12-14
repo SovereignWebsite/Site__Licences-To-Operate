@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "b7b9bc99cc661e3e499664d7314081aae55406867af45fb1239ce4ba5084340e",
+      "sha256": "57d29c2fd7f603862388712ed2043559587a89e30b6a9d7da6aeb5d4a0805f18",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "aa2fd0079c4a24ac71e1d24919250026dd0f2b76",
+      "source_commit": "413000a0f72257209e9fa138d3ecbdeaa2226306",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.send.conductor/jml.json",
-      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:f7d2c5510ac9ba49)",
-      "copied_at": "2026-12-10T20:31Z",
-      "supersedes": "conditions at 191314d (here 6c0a0f7); re-check at Site__Agent__Conductor 55370fe: S1, S3 met, result pass; open not blocking S2, S4 to S6 (cl-1.maestro)"
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
+      "copied_at": "2026-12-14T15:04Z",
+      "supersedes": "pass at aa2fd00; mover 413000a: conductor compaction rule of 14 Dec at Site__Agent__Conductor 437e00d, pass; SN-M1 to SN-M3 not blocking (restart.md heading gap)"
     }
   ],
-  "updated_at": "2026-12-10T20:31Z"
+  "updated_at": "2026-12-14T15:04Z"
 }

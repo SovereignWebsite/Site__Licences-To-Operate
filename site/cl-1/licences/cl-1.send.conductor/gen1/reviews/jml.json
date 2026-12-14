@@ -103,5 +103,69 @@
   "checked_at": "2026-12-10T20:31Z",
   "commit": "Site__Agent__Conductor 55370fe (verifies against site/keys/cl-1.send.conductor.json, Agent: trailer)",
   "result": "pass; S1 met (working repositories record commits read: SGraph-AI__App__Send 522192c, SGit-AI__Website__Send 063bef9, SGit-AI__Website__Send__API 1c9056b; public_repositories (8.1) and memory statements; licence {file, commit, state}; start_prompt points to its first turn, not filed, which is S4 for cl-1.maestro; basis when 2026-12-10T20:22:38Z, event 96e96c5a; model field dropped); S3 met (cost line from get_session). Open, not blocking: S2 times, S4 to S6 (cl-1.maestro)."
- }
+ },
+ "movers": [
+  {
+   "at": "2026-12-14T15:02Z",
+   "generation": 1,
+   "kind": "mover (changed files only): conductor compaction rule of 14 Dec",
+   "commit": "Site__Agent__Conductor 437e00d (2026-12-14T15:00:29Z; signed by the agent's key, verified by me; Agent: and Claude-Session: trailers)",
+   "changed": [
+    "role.md compaction rule, home/cell/workplace, vaults, cheapest mode",
+    "restart.md ## Recycle replaced by After a compaction, A new generation, Hand-over notes kept current",
+    "setup.json recycle",
+    "cell-start-prompt.md",
+    "messages.md (new)",
+    "now.md"
+   ],
+   "basis": "Dinis Cruz, 'A home, a cell and a workplace', newsroom article v1.0.0 dated 2026-12-14, by-line Dinis Cruz (https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md, read at source by me at 15:01Z 14 Dec). The brief, items 1 to 8: 'Do not recycle yourself. Compact when I trigger it, or let auto compaction run. A new generation only for a broken session or on my word.'; 'Agents recycle at 600,000 tokens, or when their work ends. You start them, check them and archive the old session.'; 'Give every agent a home, a cell and a workplace, and name all three in its start prompt.'; vault read key published, write key with conductor and maestro; 'A guest for a question, a sub-agent for a pass, a dedicated session for the work.' Relayed to me by cl-1.maestro, message queued 15:01:00Z.",
+   "finding": "role.md, restart.md and setup.json state the article's rule faithfully (compact, not recycle; new generation only for a broken session or on Dinis's word; agents recycle at 600k; home, cell and workplace named in start prompts; vault keys; cheapest mode). messages.md added as the article's 'messages committed'.",
+   "conditions": [
+    {
+     "id": "SN-M1",
+     "blocking": false,
+     "owner": "cl-1.send.conductor",
+     "what": "Times ahead of the clock: restart.md 'Gen 1, 14 Dec 2026 15:05Z' and setup.json updated_at '2026-12-14T15:05Z' are in a commit made at 15:00:29Z. Write date -u at the moment."
+    },
+    {
+     "id": "SN-M2",
+     "blocking": false,
+     "owner": "cl-1.send.conductor",
+     "what": "role.md 'People's-data vaults stay private, their keys only sealed' sits under the 14 Dec rule; the article does not say it. Cite its source."
+    },
+    {
+     "id": "SN-M3",
+     "blocking": false,
+     "owner": "cl-1.send.conductor",
+     "what": "restart.md has no '## Recycle' or '## Key' heading, so check-joiner --hash cannot fingerprint those fixed sections for the licence. Keep a '## Recycle' heading (none, compact) and add '## Key'."
+    }
+   ],
+   "hashes_at_437e00d": {
+    "area/role.md": "d95f68e3e87a",
+    "area/setup.json": "53620a9b83d5",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "result": "pass (mover); SN-M1 to SN-M3 not blocking",
+   "cost": {
+    "parent": {
+     "model": "opus (claude-opus-5-5)",
+     "before": {
+      "at": "2026-12-13T17:25Z",
+      "context_tokens": null,
+      "note": "no figure taken at gen 8's last turn"
+     },
+     "after": {
+      "at": "2026-12-14T15:01Z",
+      "context_tokens": 137770,
+      "cost_usd": 1.83,
+      "note": "get_session for the whole of gen 8 so far: key set-up, GC-M1 and these four checks; the article read once for all four"
+     }
+    },
+    "subagents": [],
+    "shared_with": "cl-1.google.conductor, cl-1.services.conductor, cl-1.send.conductor movers of 14 Dec"
+   },
+   "reviewer": "cl-1.jml@dinis gen 8"
+  }
+ ]
 }

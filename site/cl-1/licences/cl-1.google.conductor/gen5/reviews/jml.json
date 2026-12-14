@@ -238,6 +238,51 @@
     "subagents": []
    },
    "reviewer": "cl-1.jml@dinis gen 7"
+  },
+  {
+   "at": "2026-12-14T15:02Z",
+   "generation": 5,
+   "kind": "mover (changed files only): conductor compaction rule of 14 Dec",
+   "commit": "Site__Agent__Conductor e4d57ca (2026-12-14T15:00:34Z; signed by the agent's key, verified by me; Agent: and Claude-Session: trailers)",
+   "changed": [
+    "role.md Recycle line",
+    "restart.md ## Recycle (hashed section)",
+    "setup.json recycle",
+    "agent.json",
+    "now.md"
+   ],
+   "basis": "Dinis Cruz, 'A home, a cell and a workplace', newsroom article v1.0.0 dated 2026-12-14, by-line Dinis Cruz (https://newsroom.sgit.ai/articles/a-home-a-cell-and-a-workplace.md, read at source by me at 15:01Z 14 Dec). The brief, items 1 to 8: 'Do not recycle yourself. Compact when I trigger it, or let auto compaction run. A new generation only for a broken session or on my word.'; 'Agents recycle at 600,000 tokens, or when their work ends. You start them, check them and archive the old session.'; 'Give every agent a home, a cell and a workplace, and name all three in its start prompt.'; vault read key published, write key with conductor and maestro; 'A guest for a question, a sub-agent for a pass, a dedicated session for the work.' Relayed to me by cl-1.maestro, message queued 15:01:00Z.",
+   "finding": "role.md, restart.md ## Recycle and setup.json state the article's rule faithfully (compact, never recycle; a new generation only for a broken session or on Dinis's word; agents it starts recycle at 600k; home, cell and workplace in start prompts; vault keys; cheapest mode) and replace the two-day rule (dd91a11b) and the 600k rule (fcfe734a). Quotes checked against the article. The ## Key section is unchanged.",
+   "conditions": [],
+   "hashes_at_e4d57ca": {
+    "area/role.md": "3686d1cbcca6",
+    "area/setup.json": "662e1287a717",
+    "area/start-prompt.md": "7c7be86be0df",
+    "area/restart.md#key": "042d3614904a",
+    "area/restart.md#recycle": "0756b3073323",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "result": "pass (mover)",
+   "cost": {
+    "parent": {
+     "model": "opus (claude-opus-5-5)",
+     "before": {
+      "at": "2026-12-13T17:25Z",
+      "context_tokens": null,
+      "note": "no figure taken at gen 8's last turn"
+     },
+     "after": {
+      "at": "2026-12-14T15:01Z",
+      "context_tokens": 137770,
+      "cost_usd": 1.83,
+      "note": "get_session for the whole of gen 8 so far: key set-up, GC-M1 and these four checks; the article read once for all four"
+     }
+    },
+    "subagents": [],
+    "shared_with": "cl-1.google.conductor, cl-1.services.conductor, cl-1.send.conductor movers of 14 Dec"
+   },
+   "reviewer": "cl-1.jml@dinis gen 8"
   }
  ]
 }

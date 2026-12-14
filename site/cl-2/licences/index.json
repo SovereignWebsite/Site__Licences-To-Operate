@@ -1674,7 +1674,8 @@
         "reviews/abp.json",
         "reviews/accountant.json",
         "reviews/jml.json",
-        "reviews/security.json"
+        "reviews/security.json",
+        "state-2026-12-09T1533Z.json"
       ],
       "decided": false,
       "licensed": true
@@ -2132,7 +2133,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "301bbf3",
+    "commit": "65c5087",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json"
   }
 }

@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.services.conductor",
+  "generation": 3,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "7ab6c07f0fc90dcf973b3712ac3dd4e9c54966fbf83e75ab654032864faf207c",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "413000a0f72257209e9fa138d3ecbdeaa2226306",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.services.conductor/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
+      "copied_at": "2026-12-14T15:04Z",
+      "supersedes": "carried from gen 1 (../gen1/); gen 3 mover 413000a: conductor compaction rule of 14 Dec at Site__Agent__Conductor 9c0e7f1, pass; SC-M1, SC-M2 not blocking (restart.md has no ## Recycle or ## Key headings)"
+    }
+  ],
+  "updated_at": "2026-12-14T15:04Z"
+}
