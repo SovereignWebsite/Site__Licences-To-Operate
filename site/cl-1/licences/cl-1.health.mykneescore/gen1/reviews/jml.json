@@ -120,6 +120,11 @@
    "relayed_by": "cl-1.maestro, queued 2026-12-15T01:39:18Z",
    "at": "2026-12-15T01:39Z",
    "reviewer": "cl-1.jml@dinis gen 9"
+  },
+  "recycle_note": {
+   "what": "Dinis, event f63db8dc 01:38:40Z and b8f6f222 01:38:58Z 15 Dec (both read at source by me): 'Keep building ...' and 'keep building in generation 1.' Read by cl-1.maestro (01:39:50Z) as: keep building in gen 1 and compact instead of recycling, so the 600k recycle in its setup.json does not apply. The words read at source say gen 1; 'compact' is cl-1.maestro's reading. Not yet a rule for the whole cell (with Dinis). Not blocking: setup.json recycle to match at its next commit.",
+   "at": "2026-12-15T01:40Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
   }
  }
 }

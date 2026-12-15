@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "8f4b3cc7f4aa430f24e5ffd684e00a4062e83d8724fc7fc3663d83bc93d37c76",
+      "sha256": "772eeaccbcba69dc1fc3aff7afec150e2b16008b297994f1e7971fb3c6f8eadb",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "53e69485e5a2acbc4f57b8c5bffdebc9c13a1052",
+      "source_commit": "1bedd1bdf0beedb2e07d1117ae4c1f87a9383ee9",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.supplements/jml.json",
-      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
-      "copied_at": "2026-12-14T15:14Z",
-      "supersedes": "conditions at 4bb93ac; re-check at Site__Agent__Conductor 9b20b31: pass, hashes in follow_up"
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
+      "copied_at": "2026-12-15T01:40Z",
+      "supersedes": "update 1bedd1b: follow_up.recycle_note: Dinis told it to keep building in gen 1; per cl-1.maestro it compacts instead of recycling at 600k (not a cell rule yet); pass stands"
     }
   ],
-  "updated_at": "2026-12-14T15:14Z"
+  "updated_at": "2026-12-15T01:40Z"
 }
