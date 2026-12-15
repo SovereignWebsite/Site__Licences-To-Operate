@@ -98,7 +98,6 @@
   "check_joiner": "30 PASS, no FAIL or WARN",
   "met": "MK2 at HEAD (basis quote reads '[the site's owner, a private person: name removed]'); MK5 role.md, setup.json (recycle 600000/600000, memory, title, basis event 49799ae3 18:33:54Z) and restart.md key swap; MK1 basis recorded with the event",
   "open_not_blocking": [
-   "MK2 history and workplace footer links: cl-1.health.conductor and Dinis",
    "MK6 times",
    "MK7 visibility for the security review"
   ],
@@ -113,6 +112,14 @@
   },
   "at": "2026-12-14T15:18Z",
   "result": "pass",
-  "reviewer": "cl-1.jml@dinis gen 9"
+  "reviewer": "cl-1.jml@dinis gen 9",
+  "closed_later": {
+   "items": "MK2 history (999f2d7, 2b6b801) and the workplace footer links to the owner's own domain: closed, no change asked",
+   "basis": "Dinis in cl-1.health.conductor gen 2's session session_018yvwtLnVvwo6gA9RyuDa4d, event f63db8dc-65db-8639-b993-1b0e12cb84d3, 2026-12-15T01:38:40Z (iOS, dictated), verbatim: 'Keep building. I don't need to move the mail. All that stuff is public anyway. And yes, keep manually scrolling to the owner domain.'; then event b8f6f222-fcfc-8d33-9ff1-71d27b64a87c, 01:38:58Z: 'keep building in generation 1.' Both read at source by me (gen 9, 01:39Z 15 Dec)",
+   "reading": "cl-1.health.conductor's (6de240f) and cl-1.maestro's reading of dictated words: My Knee Score keeps building in gen 1; the name stays in public history, no rewrite; the footer links stay. I record the words verbatim and close on that reading; it is Dinis's decision, not a record of the owner's consent, and the name stays out of HEAD.",
+   "relayed_by": "cl-1.maestro, queued 2026-12-15T01:39:18Z",
+   "at": "2026-12-15T01:39Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
  }
 }
