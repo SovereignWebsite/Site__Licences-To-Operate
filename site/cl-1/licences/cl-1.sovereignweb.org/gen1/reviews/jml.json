@@ -1,0 +1,93 @@
+{
+ "agent": "cl-1.sovereignweb.org@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtM1NpuLPys2LXqPjx5",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-15T17:39Z",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; Site__Agent__Maestro CLAUDE.md lines 13, 18, 21, 25, 27",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-15T17:31:14Z; area ready 17:33:30Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__SovereignWeb__Org dev, docs/keeper/cl-1.sovereignweb.org/ (interim, per cl-1.maestro's start prompt; type home asked of cl-1.maestro)",
+  "workplace": "the same repository (sovereignweb.org site)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.sovereignweb.org.json",
+  "commit": "Site__SovereignWeb__Org 926d0b0 (2026-12-15T17:30:42Z), only the key file, verifies against it (checked by me); session matches",
+  "signing_fingerprint": "sha256:3e5e5c23cab7b4e5"
+ },
+ "check_joiner": "30 PASS at 42f2ef5 and at 1fbf400",
+ "evidence": {
+  "basis": "Dinis in cl-1.health.template's session session_018yvwtMSUwP2sEEbWeiifEJ, event 3b31a5ce-47dc-4a7d-82b7-86a1f4941715, 2026-12-14T12:42:19Z (web), read at source by me: '... ask the maestro to start agents that are going to build the https://sovereignweb.site/  and https://sovereignweb.org/ websites'. He did not name the interim docs/keeper/ home.",
+  "start": "session created 2026-12-15T17:30:10Z, parent session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro); first message 59abf764 (17:30:10Z) from cl-1.maestro via create_session, relaying Dinis's words without event id and naming the interim home; '.org is the open, non-commercial side' and 'recycle at about 570k' are the maestro's, not Dinis's",
+  "registration": "Site__Agent__Maestro__Claude__1 dev site/factory/dinis-cruz/cl-1/agent.json:419-428; now.md:96, :115",
+  "signatures": "926d0b0, 14d3b6c, 42f2ef5, 5864be8, 1fbf400 all signed by its key with trailers (verified by me); main holds only the bot's 14a49e5",
+  "secrets": "none in the working tree (detector strings in .github/ci/quality.mjs and public key blocks only)",
+  "compact_hook": ".claude/settings.json SessionStart 'compact' present from seed 8fef056; after-compact.sh from IaC 58a7e1b at 1fbf400 finds docs/keeper/"
+ },
+ "conditions": [
+  {
+   "id": "SO1",
+   "blocking": true,
+   "owner": "cl-1.sovereignweb.org",
+   "what": "setup.json basis: when 2026-12-14T12:42:19Z, event 3b31a5ce-47dc-4a7d-82b7-86a1f4941715, where session_018yvwtMSUwP2sEEbWeiifEJ, seen 'read at source by cl-1.jml gen 9' (it now says unknown)."
+  },
+  {
+   "id": "SO2",
+   "blocking": true,
+   "owner": "cl-1.sovereignweb.org",
+   "what": "setup.json title still holds the template placeholders '<health> <activity>': write the real title model (for example '🟢 ▶️ 🌐 cl-1.sovereignweb.org@dinis (gen 1)')."
+  },
+  {
+   "id": "SO3",
+   "blocking": false,
+   "owner": "cl-1.sovereignweb.org",
+   "what": "Recycle: setup.json mode 'recycle (compact if Dinis says so)' and restart.md Recycle merge the template's two options into one condition; keep one. A keeper recycles at 600k (Site__Agent__Maestro CLAUDE.md:13, event fcfe734a); compaction is for sessions Dinis works in (line 25) and for the issuer and its reviewers (line 27). 570k is the start prompt's ask point, not a rule."
+  },
+  {
+   "id": "SO4",
+   "blocking": false,
+   "owner": "cl-1.sovereignweb.org",
+   "what": "Title stayed 🟣 after set-up while it waited on Dinis; Site__Agent__Maestro CLAUDE.md:21 drops 🟣 in the turn set-up is done and line 18 uses 🟡 with 🙋 for 'needs Dinis'."
+  },
+  {
+   "id": "SO5",
+   "blocking": false,
+   "owner": "cl-1.sovereignweb.org",
+   "what": "now.md: a bullet stamped 17:33 UTC reports an event at 17:34Z (5864be8); the cost line stamped 17:31 UTC matches get_session at 17:33:54Z. Run date -u right before writing."
+  },
+  {
+   "id": "SO6",
+   "blocking": false,
+   "owner": "cl-1.maestro",
+   "what": "Confirm the type home (interim docs/keeper/ in the site repository); a later move is a mover review."
+  }
+ ],
+ "result": "conditions (SO1, SO2 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "context_before": 245236,
+   "cost_usd_before": 8.76,
+   "context_after": 261830,
+   "cost_usd_after": 14.46,
+   "note": "get_session; the cost span includes the sub-agent"
+  },
+  "subagents": [
+   {
+    "task": "evidence",
+    "tokens": 286297,
+    "tool_uses": 82
+   }
+  ]
+ },
+ "hashed_files": {
+  "area/role.md": "2482b585a17b",
+  "area/setup.json": "f63412ccb72f",
+  "area/restart.md#key": "eb6f8353f7fa",
+  "area/restart.md#recycle": "582a260140c9",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "c6d6388f7d2d"
+ },
+ "hashed_at": "1fbf400"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.sovereignweb.org",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "d3c3f6a018b3342ff857ddadbca4ec0ceae303369f4667a34f3c7aafc9848331",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "555bc3ac8ed6d15b232e2c18badc257b2b84f2a5",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.sovereignweb.org/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
+      "copied_at": "2026-12-15T17:40Z"
+    }
+  ],
+  "updated_at": "2026-12-15T17:40Z"
+}
