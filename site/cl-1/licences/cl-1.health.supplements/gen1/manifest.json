@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "772eeaccbcba69dc1fc3aff7afec150e2b16008b297994f1e7971fb3c6f8eadb",
+      "sha256": "6c7315967637d79bb675b17dddc45ebee315cee56e3ead4a6ae2ea0720170f57",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "1bedd1bdf0beedb2e07d1117ae4c1f87a9383ee9",
+      "source_commit": "fd770a8ec157dc968cbc591d485f46152282ea71",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.supplements/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
-      "copied_at": "2026-12-15T01:40Z",
-      "supersedes": "update 1bedd1b: follow_up.recycle_note: Dinis told it to keep building in gen 1; per cl-1.maestro it compacts instead of recycling at 600k (not a cell rule yet); pass stands"
+      "copied_at": "2026-12-15T01:41Z",
+      "supersedes": "pass at 53e6948 (9b20b31) and 1bedd1b; mover fd770a8: changed files 9b20b31 to area head 822f1b1 (10 commits incl. 7804feb), pass; hashes at 822f1b1: role.md 9e6e92ca8345, setup.json ae446af5f4ec, restart.md#recycle 30f5333f1710, restart.md#key 46c0bf3670b6, start-prompt.md 6e030403af60; SU-M1 (role.md vs setup.json recycle wording), SU-M2 not blocking"
     }
   ],
-  "updated_at": "2026-12-15T01:40Z"
+  "updated_at": "2026-12-15T01:41Z"
 }
