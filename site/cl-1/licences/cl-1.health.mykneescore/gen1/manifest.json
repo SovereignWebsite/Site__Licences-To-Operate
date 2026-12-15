@@ -5,23 +5,23 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "b9043f05da1a7aadc1c851f719fa57f16d323b9d1c33abf65b030495e405c204",
+      "sha256": "7caa46c716239afea3ffc2baeeef909ab2450ba36ce8ebab5795659da6c85b5e",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "1bedd1bdf0beedb2e07d1117ae4c1f87a9383ee9",
+      "source_commit": "7ccace9b4aeb585314fe71737f33778c30b230fa",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.mykneescore/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
-      "copied_at": "2026-12-15T01:40Z",
-      "supersedes": "update 1bedd1b: follow_up.recycle_note: Dinis told it to keep building in gen 1; per cl-1.maestro it compacts instead of recycling at 600k (not a cell rule yet); pass stands"
+      "copied_at": "2026-12-15T17:15Z",
+      "supersedes": "results unchanged; 7ccace9: recycle_note.cell_rule: every health cell member compacts, a new generation only for a broken session (cl-1.health.conductor's decision on Dinis's ~17:12Z answer, Site__Agent__Conductor decisions.md 5e8b193)"
     },
     {
       "path": "evidence/evidence.md",
       "sha256": "f7bd222d221164dacd398b5213b900b65206ac0b8f8ce5bf1d71ef459c1ce71d",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "1bedd1bdf0beedb2e07d1117ae4c1f87a9383ee9",
+      "source_commit": "7ccace9b4aeb585314fe71737f33778c30b230fa",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.mykneescore/evidence/evidence.md",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
-      "copied_at": "2026-12-15T01:40Z"
+      "copied_at": "2026-12-15T17:15Z"
     }
   ],
-  "updated_at": "2026-12-15T01:40Z"
+  "updated_at": "2026-12-15T17:15Z"
 }

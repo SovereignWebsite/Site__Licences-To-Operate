@@ -110,7 +110,8 @@
   "recycle_note": {
    "what": "Dinis, event a864937b 01:14:53Z 15 Dec (relayed by cl-1.maestro 01:39:50Z; not read at source by me): keep building in generation 1 and compact instead of recycling, so the 600k recycle in its setup.json does not apply. Not yet a rule for the whole cell (with Dinis). Not blocking: setup.json recycle to match at its next commit.",
    "at": "2026-12-15T01:40Z",
-   "reviewer": "cl-1.jml@dinis gen 9"
+   "reviewer": "cl-1.jml@dinis gen 9",
+   "cell_rule": "Superseded 2026-12-15T17:14Z: cell rule. Dinis ~17:12Z 15 Dec in cl-1.health.conductor gen 2's session ('Yes, keep building or compact them. You know, I'm easy, right? So see what's the best way to do that.'; quoted in Site__Agent__Conductor decisions.md 5e8b193, 17:13:12Z, signed by the conductor; event not read at source by me) left it to the conductor, which decided: every member of the health cell keeps building in its current session and compacts; a new generation only for a broken session. Relayed by cl-1.maestro 17:14:02Z. Not blocking."
   }
  },
  "movers": [

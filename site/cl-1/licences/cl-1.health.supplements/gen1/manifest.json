@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "0026bc25dea613c2bac15871a6036b81500fff48c006ff8a8a9f8e08b4836b8a",
+      "sha256": "61076c19ed4e82ee35db33e05dd41aa76b3dc4329f99c9169bf4fb054e0d56e8",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "1f6aab9330a690745d66915c1de56297566d87db",
+      "source_commit": "7ccace9b4aeb585314fe71737f33778c30b230fa",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.supplements/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
-      "copied_at": "2026-12-15T01:43Z",
-      "supersedes": "pass at 317d172 (e4e2a08); 1f6aab9: area 133f308 corrected the cited source for the compact rule; licence hashes now at 133f308: role.md accd51485e24, setup.json 51abfbfea5de, restart.md#recycle 30f5333f1710, restart.md#key 46c0bf3670b6, start-prompt.md 6e030403af60"
+      "copied_at": "2026-12-15T17:15Z",
+      "supersedes": "results unchanged; 7ccace9: recycle_note.cell_rule: every health cell member compacts, a new generation only for a broken session (cl-1.health.conductor's decision on Dinis's ~17:12Z answer, Site__Agent__Conductor decisions.md 5e8b193)"
     }
   ],
-  "updated_at": "2026-12-15T01:43Z"
+  "updated_at": "2026-12-15T17:15Z"
 }
