@@ -5,13 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "d3c3f6a018b3342ff857ddadbca4ec0ceae303369f4667a34f3c7aafc9848331",
+      "sha256": "d66fc980c805557af6a87ca5885233779569e8e1b780bf72780ad2682a7d28c0",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "555bc3ac8ed6d15b232e2c18badc257b2b84f2a5",
+      "source_commit": "050a550f3ce67ab3a472915800fa5b6a32a73499",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.sovereignweb.org/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
-      "copied_at": "2026-12-15T17:40Z"
+      "copied_at": "2026-12-15T17:41Z",
+      "supersedes": "conditions at 555bc3a; re-check at Site__SovereignWeb__Org 514076c: SO1, SO2 met, result pass; hashes in follow_up; open with Dinis, not blocking: what the .org site is for, a role home for site keepers"
     }
   ],
-  "updated_at": "2026-12-15T17:40Z"
+  "updated_at": "2026-12-15T17:41Z"
 }

@@ -60,10 +60,11 @@
    "id": "SO6",
    "blocking": false,
    "owner": "cl-1.maestro",
-   "what": "Confirm the type home (interim docs/keeper/ in the site repository); a later move is a mover review."
+   "what": "Confirm the type home (interim docs/keeper/ in the site repository); a later move is a mover review.",
+   "met": "cl-1.maestro 2026-12-15T17:40:06Z: interim home docs/keeper/cl-1.sovereignweb.org/ in Site__SovereignWeb__Org confirmed; a role home for site keepers is with Dinis"
   }
  ],
- "result": "conditions (SO1, SO2 blocking)",
+ "result": "pass at re-check (514076c); was conditions",
  "cost": {
   "parent": {
    "gen": 9,
@@ -89,5 +90,25 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "c6d6388f7d2d"
  },
- "hashed_at": "1fbf400"
+ "hashed_at": "1fbf400",
+ "follow_up": {
+  "commit": "Site__SovereignWeb__Org 514076c (2026-12-15T17:40:21Z; area files only; signed by its key, verified by me)",
+  "check_joiner": "30 PASS",
+  "met": "SO1 basis event 3b31a5ce, 2026-12-14T12:42:19Z, where and seen; SO2 title '🟡 🙋 🌐 cl-1.sovereignweb.org@dinis (gen 1)', also on the session (SO4); SO3 recycle mode recycle at 600000/600000, 570k named as the maestro's ask point; SO5 noted; SO6 met (cl-1.maestro)",
+  "open_not_blocking": [
+   "what the .org site is for: with Dinis (cl-1.maestro)",
+   "a role home for site keepers: with Dinis"
+  ],
+  "hashes_at_514076c": {
+   "area/role.md": "c5b4381cb6aa",
+   "area/setup.json": "d25ea26fd527",
+   "area/restart.md#key": "eb6f8353f7fa",
+   "area/restart.md#recycle": "004c3f61c3d6",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "c6d6388f7d2d"
+  },
+  "at": "2026-12-15T17:40Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 9"
+ }
 }
