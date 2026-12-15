@@ -150,7 +150,7 @@
     "commit": "Site__Agent__Conductor e4e2a08 (2026-12-15T01:41:55Z; role.md and setup.json only; signed by its key, both trailers; verified by me)",
     "check_joiner": "29 PASS; WARN times setup.json (false positive, cited 11 Dec time)",
     "met": "SU-M1 role.md Recycle now mode compact with sources; SU-M2 setup.json recycle.mark and recycle_by 600000 beside mode compact",
-    "note": "role.md cites the conductor's decisions.md 4628377 as 'for the whole cell'; cl-1.maestro (01:39:50Z) says it is not yet a rule for the whole cell, the question being with Dinis. Not blocking; for cl-1.health.conductor and cl-1.maestro.",
+    "note": "Resolved at 133f308: role.md and setup.json no longer call the compact rule 'for the whole cell'; they cite Dinis a864937b and the conductor's 65a93bf (narrowed to supplements and mykneescore pending Dinis).",
     "hashes_at_e4e2a08": {
      "area/role.md": "3b3917bff27e",
      "area/setup.json": "bd8e1b9fc8a4",
@@ -162,7 +162,23 @@
     },
     "result": "pass",
     "at": "2026-12-15T01:42Z",
-    "reviewer": "cl-1.jml@dinis gen 9"
+    "reviewer": "cl-1.jml@dinis gen 9",
+    "later": {
+     "commit": "Site__Agent__Conductor 133f308 (2026-12-15T01:42:46Z; role.md and setup.json only; signature verified by me)",
+     "check_joiner": "29 PASS",
+     "hashes_at_133f308": {
+      "area/role.md": "accd51485e24",
+      "area/setup.json": "51abfbfea5de",
+      "area/start-prompt.md": "6e030403af60",
+      "area/restart.md#key": "46c0bf3670b6",
+      "area/restart.md#recycle": "30f5333f1710",
+      "home/.claude/settings.json": "adf32eda2493",
+      "home/tools/after-compact.sh": "8a22ff75097e"
+     },
+     "result": "pass",
+     "at": "2026-12-15T01:43Z",
+     "reviewer": "cl-1.jml@dinis gen 9"
+    }
    }
   }
  ]
