@@ -50,7 +50,7 @@
    "what": "Workplace not yet made: when it is, set checked and push_works to commit ids and send the commit."
   }
  ],
- "result": "conditions (RE1 blocking)",
+ "result": "pass at re-check (1dee0be and 64a2213); was conditions",
  "cost": {
   "parent": {
    "gen": 9,
@@ -66,5 +66,24 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "424dc7e"
+ "hashed_at": "424dc7e",
+ "follow_up": {
+  "commit": "Site__Agent__Conductor 1dee0be and 64a2213 (signed by its key, verified by me)",
+  "check_joiner": "30 PASS; WARN workplace not yet made (RE4 open)",
+  "met": "RE1 title '🟢 ✍️ cl-1.services.riskmandate.editor@dinis (gen 1)'; RE2 basis.seen; RE3 credential names; times corrected in 64a2213",
+  "hashes_at_head": {
+   "area/role.md": "7adf002ee02f",
+   "area/setup.json": "3d10fd3ff886",
+   "area/restart.md#key": "b6563d2181fd",
+   "area/restart.md#recycle": "a97eabd11cb7",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "at": "2026-12-17T11:36Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 9",
+  "open_not_blocking": [
+   "RE4 workplace commit ids when it exists"
+  ]
+ }
 }

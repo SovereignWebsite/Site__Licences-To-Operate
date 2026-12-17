@@ -45,7 +45,7 @@
    "what": "credentials_used.present_not_used: check OPENROUTER_API_KEY, GH_TOKEN and GITHUB_TOKEN by name too (the last two carry the session's GitHub access)."
   }
  ],
- "result": "conditions (RO1 blocking)",
+ "result": "pass at re-check (f4b71d6); was conditions",
  "cost": {
   "parent": {
    "gen": 9,
@@ -61,5 +61,21 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "047c554"
+ "hashed_at": "047c554",
+ "follow_up": {
+  "commit": "Site__Agent__Conductor f4b71d6 (signed by its key, verified by me)",
+  "check_joiner": "30 PASS, no WARN",
+  "met": "RO1 title '🟣 📣 cl-1.services.riskmandate.outreach@dinis (gen 1)'; RO2 basis.seen; RO3 credential names (GH_TOKEN and GITHUB_TOKEN used; others present, not used)",
+  "hashes_at_head": {
+   "area/role.md": "9b094ff580ed",
+   "area/setup.json": "5696e660c395",
+   "area/restart.md#key": "2ddc5ef520cc",
+   "area/restart.md#recycle": "eb07e432fc4f",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "at": "2026-12-17T11:36Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 9"
+ }
 }
