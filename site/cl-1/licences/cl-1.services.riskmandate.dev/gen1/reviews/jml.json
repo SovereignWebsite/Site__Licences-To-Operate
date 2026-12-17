@@ -56,7 +56,7 @@
    "what": "Workplace not yet created: when it is, set checked and push_works to commit ids and send the commit (a mover check of the workplace only)."
   }
  ],
- "result": "conditions (RD1 blocking)",
+ "result": "pass at re-check (01547e7); was conditions",
  "cost": {
   "parent": {
    "gen": 9,
@@ -72,5 +72,26 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "f82fb82"
+ "hashed_at": "f82fb82",
+ "follow_up": {
+  "commit": "Site__Agent__Conductor 4a5e763, 48eb42c, 4e70aba, 01547e7 (2026-12-17T11:35:50Z to 11:37:05Z; signed by its key, verified by me)",
+  "check_joiner": "30 PASS; WARN workplace not yet created (RD5 open)",
+  "met": "RD1 real title (pattern moved to title_pattern); RD2 basis.seen; RD3 nine environment variable names listed; RD4 full session link (4e70aba); agent.json and now.md emptied by a script bug in 8808509, restored in 48eb42c (checked non-empty)",
+  "open_not_blocking": [
+   "RD5 workplace commit ids when it exists",
+   "title carries 🟣 while working: 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md:21)",
+   "GH_TOKEN and GITHUB_TOKEN listed as not used, though git and gh use them"
+  ],
+  "hashes_at_head": {
+   "area/role.md": "48ae4d16e898",
+   "area/setup.json": "a24de6ba4220",
+   "area/restart.md#key": "b6563d2181fd",
+   "area/restart.md#recycle": "a97eabd11cb7",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "at": "2026-12-17T11:38Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 9"
+ }
 }
