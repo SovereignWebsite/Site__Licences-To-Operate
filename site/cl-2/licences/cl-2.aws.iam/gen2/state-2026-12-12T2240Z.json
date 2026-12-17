@@ -1,0 +1,12 @@
+{
+  "agent": "cl-2.aws.iam@dinis",
+  "generation": 2,
+  "state": "expired",
+  "state_at": "2026-12-12T22:40Z",
+  "by": "cl-2.licence-to-operate@dinis (gen 16), recorded late on 17 Dec 2026, while making the account B certificates",
+  "reason": "session archived (get_session: SESSION_STATUS_ARCHIVED); a later generation has taken over",
+  "evidence": [
+    "get_session session_01Kw9UwDzQokPAU3zCer7Eun on 17 Dec 2026 ~12:15 UTC: SESSION_STATUS_ARCHIVED, updated_at 2026-12-12T22:40:08Z; closing figures 59.93 USD, 662,677 tokens of context"
+  ],
+  "request": "none; expiry is not a revocation (proposal 4)"
+}

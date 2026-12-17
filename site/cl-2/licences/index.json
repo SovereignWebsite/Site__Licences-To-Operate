@@ -33,7 +33,8 @@
         "reviews/accountant.json",
         "reviews/jml.json",
         "reviews/security.json",
-        "reviews/superseded/accountant-d1af003.json"
+        "reviews/superseded/accountant-d1af003.json",
+        "state-2026-12-07T2226Z.json"
       ],
       "decided": true,
       "licensed": true
@@ -201,7 +202,8 @@
         "reviews/superseded/jml-21b237b.json",
         "reviews/superseded/jml-66b4e14.json",
         "reviews/superseded/jml-d13d30e.json",
-        "reviews/superseded/security-6900e02.json"
+        "reviews/superseded/security-6900e02.json",
+        "state-2026-12-09T1510Z.json"
       ],
       "decided": true,
       "licensed": true
@@ -431,7 +433,8 @@
         "reviews/security.json",
         "reviews/superseded/accountant-b9e4aee.json",
         "reviews/superseded/jml-61320c7.json",
-        "reviews/superseded/security-1ddcef2.json"
+        "reviews/superseded/security-1ddcef2.json",
+        "state-2026-12-12T2241Z.json"
       ],
       "decided": true,
       "licensed": true
@@ -495,7 +498,8 @@
         "reviews/jml.json",
         "reviews/security.json",
         "reviews/superseded/accountant-84edc66.json",
-        "reviews/superseded/jml-bf1fb57.json"
+        "reviews/superseded/jml-bf1fb57.json",
+        "state-2026-12-12T2240Z.json"
       ],
       "decided": true,
       "licensed": true
@@ -602,7 +606,8 @@
         "reviews/security.json",
         "reviews/superseded/accountant-bcd7501.json",
         "reviews/superseded/jml-0f8cc70.json",
-        "reviews/superseded/security-702a240.json"
+        "reviews/superseded/security-702a240.json",
+        "state-2026-12-09T1615Z.json"
       ],
       "decided": true,
       "licensed": true
@@ -1395,7 +1400,8 @@
         "reviews/security.json",
         "reviews/superseded/abp-5143aae.json",
         "reviews/superseded/accountant-36507d2.json",
-        "reviews/superseded/security-f7d409e.json"
+        "reviews/superseded/security-f7d409e.json",
+        "state-2026-12-08T0104Z.json"
       ],
       "decided": true,
       "licensed": true
@@ -2107,7 +2113,8 @@
         "reviews/superseded/accountant-2f62a0a.json",
         "reviews/superseded/jml-385f7a8.json",
         "reviews/superseded/security-73a5fc6.json",
-        "reviews/superseded/security-f0fe58a.json"
+        "reviews/superseded/security-f0fe58a.json",
+        "state-2026-12-08T0158Z.json"
       ],
       "decided": true,
       "licensed": true
@@ -2133,7 +2140,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "c4acf69",
+    "commit": "134ea9e",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json"
   }
 }
