@@ -78,7 +78,6 @@
   "check_joiner": "30 PASS; WARN workplace not yet created (RD5 open)",
   "met": "RD1 real title (pattern moved to title_pattern); RD2 basis.seen; RD3 nine environment variable names listed; RD4 full session link (4e70aba); agent.json and now.md emptied by a script bug in 8808509, restored in 48eb42c (checked non-empty)",
   "open_not_blocking": [
-   "RD5 workplace commit ids when it exists",
    "title carries 🟣 while working: 🟣 is for onboarding only (Site__Agent__Maestro CLAUDE.md:21)",
    "GH_TOKEN and GITHUB_TOKEN listed as not used, though git and gh use them"
   ],
@@ -92,6 +91,20 @@
   },
   "at": "2026-12-17T11:38Z",
   "result": "pass",
-  "reviewer": "cl-1.jml@dinis gen 9"
+  "reviewer": "cl-1.jml@dinis gen 9",
+  "later": {
+   "what": "RD5 met: workplace exists (checked 21ed4d5); key copy 3909fd4 (11:46:13Z) byte-identical to 7b662ac; 3909fd4 and 48cf953 signed by its key (verified by me); recorded in Site__Agent__Conductor 27a97de (signed, 30 PASS, no WARN)",
+   "hashes_at_27a97de": {
+    "area/role.md": "3b5465fe969a",
+    "area/setup.json": "4182056c7b03",
+    "area/restart.md#key": "b6563d2181fd",
+    "area/restart.md#recycle": "a97eabd11cb7",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "at": "2026-12-17T11:48Z",
+   "result": "pass",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
  }
 }

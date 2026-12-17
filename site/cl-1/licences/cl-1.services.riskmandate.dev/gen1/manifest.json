@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "c564cb4c32eaea734bee717fc104c94ec6b6ee033f69f1910c62b41acb652c34",
+      "sha256": "279fdf32aa6eef67fb983b5a145aa70c9f24b785f5a597531379db83dbd1977b",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "3f4232b457d8064baf3a6e08565b24ff9fd12c32",
+      "source_commit": "3f604a7af9c6e4c1f498a00ad0c0852cbd319854",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.services.riskmandate.dev/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
-      "copied_at": "2026-12-17T11:38Z",
-      "supersedes": "conditions at adb18fe; re-check at Site__Agent__Conductor 01547e7: RD1 met, pass; hashes in follow_up"
+      "copied_at": "2026-12-17T11:49Z",
+      "supersedes": "pass at 3f4232b; 3f604a7: RD5 met at Site__Agent__Conductor 27a97de; new hashes role.md 3b5465fe969a, setup.json 4182056c7b03"
     }
   ],
-  "updated_at": "2026-12-17T11:38Z"
+  "updated_at": "2026-12-17T11:49Z"
 }
