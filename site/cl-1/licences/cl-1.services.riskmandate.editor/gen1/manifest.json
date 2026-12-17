@@ -1,0 +1,17 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.services.riskmandate.editor",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "0b22d9b17657147a5b4d4ee94a6a90aeff5c7848aab23571445f8c89e91ff94d",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "df5777c705cba50931849ef80cb22d1c0c60c8a1",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.services.riskmandate.editor/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
+      "copied_at": "2026-12-17T11:34Z"
+    }
+  ],
+  "updated_at": "2026-12-17T11:34Z"
+}

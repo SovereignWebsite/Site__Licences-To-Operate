@@ -1,0 +1,70 @@
+{
+ "agent": "cl-1.services.riskmandate.editor@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtM1UJ46D76cN3rsheA",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-17T11:34Z",
+ "method": "narrow review, inline, no sub-agent; basis read at source for cl-1.services.riskmandate.dev (Site__Agent__JML adb18fe), reused",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-17T11:34:02Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services.riskmandate.editor/ (interim)",
+  "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.services.riskmandate.editor.json",
+  "commit": "Site__Agent__Conductor 46f608d (2026-12-17T11:30:12Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:f0eef339a7ce17a4"
+ },
+ "check_joiner": "30 PASS at 424dc7e; WARN workplace 'not yet made'",
+ "evidence": {
+  "basis": "Dinis, event 1e9e8217-2834-877e-84ed-e11a5b163c97, 2026-12-17T11:27:34Z, in cl-1.maestro gen 2's session; read at source by me for the F-0044 cell (licence/cl-1.services.riskmandate.dev/jml.json); names an editor",
+  "start": "session created 2026-12-17T11:29:44Z, parent session_018yvwtMVndVa5ndMCZCKThH (cl-1.services.conductor gen 3), per get_session",
+  "registration": "cl-1.services.conductor setup.json:132, :157",
+  "signatures": "46f608d, 3dcff52, 424dc7e: signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "RE1",
+   "blocking": true,
+   "owner": "cl-1.services.riskmandate.editor",
+   "what": "setup.json title still holds the template placeholders '<health> <activity>': write the real title."
+  },
+  {
+   "id": "RE2",
+   "blocking": false,
+   "owner": "cl-1.services.riskmandate.editor",
+   "what": "setup.json basis.seen: read at source by cl-1.jml gen 9 (event 1e9e8217, 11:27:34Z)."
+  },
+  {
+   "id": "RE3",
+   "blocking": false,
+   "owner": "cl-1.services.riskmandate.editor",
+   "what": "credentials_used.present_not_used names connectors and proxy credentials only: check environment variables by name (never values), for example OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN, and list all present."
+  },
+  {
+   "id": "RE4",
+   "blocking": false,
+   "owner": "cl-1.services.riskmandate.editor",
+   "what": "Workplace not yet made: when it is, set checked and push_works to commit ids and send the commit."
+  }
+ ],
+ "result": "conditions (RE1 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 6k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "6be80a5b5ed8",
+  "area/setup.json": "e304be67ed6c",
+  "area/restart.md#key": "b6563d2181fd",
+  "area/restart.md#recycle": "a97eabd11cb7",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "424dc7e"
+}

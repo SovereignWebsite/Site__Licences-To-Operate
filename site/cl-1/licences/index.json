@@ -456,6 +456,17 @@
       "licensed": false
     },
     {
+      "agent": "cl-1.services.riskmandate.editor",
+      "generation": "gen1",
+      "folder": "/cl-1/licences/cl-1.services.riskmandate.editor/gen1/",
+      "files": [
+        "manifest.json",
+        "reviews/jml.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
       "agent": "cl-1.sovereignweb.org",
       "generation": "gen1",
       "folder": "/cl-1/licences/cl-1.sovereignweb.org/gen1/",
@@ -469,7 +480,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "cd99a40",
+    "commit": "2060403",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
