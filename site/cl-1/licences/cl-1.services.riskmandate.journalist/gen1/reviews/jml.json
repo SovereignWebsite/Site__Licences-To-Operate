@@ -1,0 +1,59 @@
+{
+ "agent": "cl-1.services.riskmandate.journalist@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtPHzXMdiHXh9fvrLGd",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-17T11:37Z",
+ "method": "narrow review, inline, no sub-agent; basis read at source for the F-0044 cell (licence/cl-1.services.riskmandate.dev/jml.json), reused",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-17T11:36:48Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services.riskmandate.journalist/ (interim)",
+  "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet made; drafts in its area meanwhile)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.services.riskmandate.journalist.json",
+  "commit": "Site__Agent__Conductor f55edf5 (2026-12-17T11:30:25Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:a06c148eefd082a2"
+ },
+ "check_joiner": "30 PASS at 7bc9777, no WARN",
+ "evidence": {
+  "basis": "Dinis, event 1e9e8217-2834-877e-84ed-e11a5b163c97, 2026-12-17T11:27:34Z, in cl-1.maestro gen 2's session; read at source by me; names a journalist",
+  "start": "session created 2026-12-17T11:29:41Z, parent session_018yvwtMVndVa5ndMCZCKThH (cl-1.services.conductor gen 3), per get_session",
+  "registration": "cl-1.services.conductor setup.json:127",
+  "signatures": "f55edf5, 1e07ff1, e30b0ba, 059828e, 7bc9777: signed by its key, verified by me",
+  "credentials": "all environment variable names listed, plus proxy credentials, connectors, CLIs and harness names (names only)"
+ },
+ "conditions": [
+  {
+   "id": "RJ1",
+   "blocking": false,
+   "owner": "cl-1.services.riskmandate.journalist",
+   "what": "setup.json basis.seen: read at source by cl-1.jml gen 9 (event 1e9e8217, 11:27:34Z)."
+  },
+  {
+   "id": "RJ2",
+   "blocking": false,
+   "owner": "cl-1.services.riskmandate.journalist",
+   "what": "Title: at 11:37Z the session waits on six answers from Dinis but its title is 🟢; for 'needs Dinis' use 🟡 with 🙋 (Site__Agent__Maestro CLAUDE.md:18)."
+  }
+ ],
+ "result": "pass",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 5k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "88a438efa197",
+  "area/setup.json": "3faa3e56e47b",
+  "area/restart.md#key": "b6563d2181fd",
+  "area/restart.md#recycle": "c7e9293c2441",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "7bc9777"
+}
