@@ -1,0 +1,76 @@
+{
+ "agent": "cl-1.services.riskmandate.dev@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtR5FMofMawEsdjNZEL",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-17T11:33Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-17T11:32:38Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services.riskmandate.dev/ (interim)",
+  "workplace": "SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (not yet created; asked of cl-1.infra, waits on Dinis)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.services.riskmandate.dev.json",
+  "commit": "Site__Agent__Conductor 7b662ac (2026-12-17T11:30:30Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:20fcf14a897d052e"
+ },
+ "check_joiner": "30 PASS at 8808509; WARN role decisions-first (no 'full session link'); WARN workplace 'not yet created'",
+ "evidence": {
+  "basis": "Dinis in cl-1.maestro gen 2's session session_018yvwtQ8JszmVNHVrwRPTPC, event 1e9e8217-2834-877e-84ed-e11a5b163c97, 2026-12-17T11:27:34Z (iOS), read at source by me: '... creation of a demo and presentation for RiskMandate in practice, we will need a journalist, editor, outreach, dev and designer ... can you start the delivery and agents (and cell if needed ) now'. Serves all five F-0044 siblings.",
+  "start": "session created 2026-12-17T11:29:51Z, parent session_018yvwtMVndVa5ndMCZCKThH (cl-1.services.conductor gen 3), per get_session",
+  "registration": "cl-1.services.conductor setup.json:142, :159 (start prompt services/start-prompts/cl-1.services.riskmandate.dev-gen1.md)",
+  "signatures": "7b662ac, 8808509, f82fb82: signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "RD1",
+   "blocking": true,
+   "owner": "cl-1.services.riskmandate.dev",
+   "what": "setup.json title still holds the template placeholders '<health> <activity>': write the real title."
+  },
+  {
+   "id": "RD2",
+   "blocking": false,
+   "owner": "cl-1.services.riskmandate.dev",
+   "what": "setup.json basis.seen: read at source by cl-1.jml gen 9 (event 1e9e8217, 11:27:34Z)."
+  },
+  {
+   "id": "RD3",
+   "blocking": false,
+   "owner": "cl-1.services.riskmandate.dev",
+   "what": "credentials_used.present_not_used: check by name (never values) for AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN and list all present."
+  },
+  {
+   "id": "RD4",
+   "blocking": false,
+   "owner": "cl-1.services.riskmandate.dev",
+   "what": "role.md decisions first: say that a question reaching Dinis carries the full session link (check-joiner WARN)."
+  },
+  {
+   "id": "RD5",
+   "blocking": false,
+   "owner": "cl-1.services.riskmandate.dev",
+   "what": "Workplace not yet created: when it is, set checked and push_works to commit ids and send the commit (a mover check of the workplace only)."
+  }
+ ],
+ "result": "conditions (RD1 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 8k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "46e9813f8f6e",
+  "area/setup.json": "a434a33eb09c",
+  "area/restart.md#key": "b6563d2181fd",
+  "area/restart.md#recycle": "a97eabd11cb7",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "f82fb82"
+}
