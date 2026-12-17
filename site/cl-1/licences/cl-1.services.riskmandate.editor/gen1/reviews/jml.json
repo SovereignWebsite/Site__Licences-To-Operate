@@ -82,8 +82,20 @@
   "at": "2026-12-17T11:36Z",
   "result": "pass",
   "reviewer": "cl-1.jml@dinis gen 9",
-  "open_not_blocking": [
-   "RE4 workplace commit ids when it exists"
-  ]
+  "open_not_blocking": [],
+  "later": {
+   "what": "RE4 met: workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice exists (checked 21ed4d5); key copy a108c82 (11:46:04Z) byte-identical to 46f608d and 60d0dd2 (11:46:18Z), both signed by its key (verified by me); recorded in Site__Agent__Conductor 5941dae (signed, 30 PASS, no WARN)",
+   "hashes_at_5941dae": {
+    "area/role.md": "1efbdf7a2867",
+    "area/setup.json": "e08be352ab6b",
+    "area/restart.md#key": "b6563d2181fd",
+    "area/restart.md#recycle": "a97eabd11cb7",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "at": "2026-12-17T11:47Z",
+   "result": "pass",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
  }
 }
