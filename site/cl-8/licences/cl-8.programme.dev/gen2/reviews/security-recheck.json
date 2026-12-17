@@ -1,0 +1,16 @@
+{
+  "agent": "cl-8.programme.dev@dinis",
+  "generation": 2,
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-16T15:54Z",
+  "checked_commit": "Site__Agent__Dev dev c64b20a; vouch 9efacc8",
+  "recheck_of": "cl-8.programme.dev-gen2.json (5bc82e9)",
+  "result": "pass",
+  "met": [
+    "1 setup.json review_lane records access (Site__Health* and Site__Template__Health-Check by clone only, no push, merge or signing, no keeper code run), the record path, and Dinis's words 6bd4a846 and 6afa560c with the maestro's ruling.",
+    "2 gen 1's vouch for gen 2's key (9efacc8) verified against gen 1's key: valid; cited in setup.json."
+  ],
+  "note": "c64b20a verified against gen 2's key: valid. Site__Template__Observability review is held until Dinis answers (named in setup.json)."
+}

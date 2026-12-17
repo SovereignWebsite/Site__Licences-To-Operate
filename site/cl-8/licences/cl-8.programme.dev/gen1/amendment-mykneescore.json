@@ -1,0 +1,24 @@
+{
+  "agent": "cl-8.programme.dev",
+  "generation": 1,
+  "kind": "lane_amendment_request",
+  "lane": "reviewer for SovereignWebsite/Site__Health__MyKneeScore (cl-8.security: Semgrep scan and signed attestation per commit range, in place of cl-1.security.semgrep; cl-8.programme.dev: code review)",
+  "dinis_words_checked_at_source": {
+    "event": "6bd4a846-f566-4602-a5e2-5db266a6474c",
+    "session": "session_015gaHdbQM2tYFmsFhLeHuJA (cl-8.maestro gen 15)",
+    "at": "2026-12-16T02:12:43Z",
+    "client": "web",
+    "words": "yes, use programme.dev and security as reviewers for My Knee Score"
+  },
+  "open": "Into scope when the licence is issued, after: cl-8.jml re-check of the widened lane; Accountant view of cost; for programme.dev, cl-8.security's view. cl-8.security's own condition (Dinis's word in its own session before it signs) is its call.",
+  "recorded_at": "2026-12-16T02:22Z",
+  "widening_all_health_sites": {
+    "event": "6afa560c-f7ed-4048-9cd9-34e026942254",
+    "session": "session_015gaHdaLJvJANmZJqrkDf5m (cl-8.health.conductor gen 1)",
+    "at": "2026-12-16T02:46:00Z",
+    "client": "web",
+    "words": "yes, use programme.dev and security as reviewers for all health sites",
+    "note": "read at source; given in the health conductor's session, which is neither the agent's own nor the account maestro's (the 12 Dec rule), so recorded as evidence; counts once Dinis repeats it in cl-8.maestro's session or the agent's own, or says that his words in a conductor's session count. JML and Accountant re-check the wider lane (all health sites).",
+    "jml": "pass, Site__Agent__JML ddfdd96 (verified): code review of every SovereignWebsite/Site__Health* and Site__Template__Health-Check, read by clone only; J1 (non-blocking) name the repositories"
+  }
+}

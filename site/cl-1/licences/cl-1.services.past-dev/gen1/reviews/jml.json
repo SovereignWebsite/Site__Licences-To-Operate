@@ -1,0 +1,70 @@
+{
+ "agent": "cl-1.services.past-dev@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtMbdrDBNpqeHcHXaLR",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-17T11:31Z",
+ "method": "narrow review, inline, no sub-agent (cl-1.maestro 15 Dec: keep reviews narrow)",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-17T11:30:37Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/services.past-dev/ (interim)",
+  "workplace": "SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev dev (public; main holds only the bot's 656da6c)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.services.past-dev.json",
+  "commit": "Site__Agent__Conductor 2f2fc36 (2026-12-17T11:28:24Z), only the key file, verifies against it; session matches; workplace copy 7c69eab (11:28:55Z) byte-identical and signed by it (all checked by me)",
+  "signing_fingerprint": "sha256:e2ed8cb7acc0e531"
+ },
+ "check_joiner": "30 PASS at 3a09318",
+ "evidence": {
+  "basis": "Dinis in cl-1.maestro gen 2's session session_018yvwtQ8JszmVNHVrwRPTPC, event 2147159c-6119-8391-a23d-0957ba7022eb, 2026-12-17T11:21:17Z (iOS), read at source by me: 'Yes you need to create a delivery repo', answering the maestro's question bce5ce21 (16 Dec 19:45:02Z) on starting the past.dev delivery through cl-1.services.conductor (question not read by me)",
+  "start": "session created 2026-12-17T11:27:42Z, parent session_018yvwtMVndVa5ndMCZCKThH (cl-1.services.conductor gen 3), per get_session; start prompt services/start-prompts/cl-1.services.past-dev-gen1.md (b91827a)",
+  "registration": "cl-1.services.conductor setup.json:122 and restart.md:28",
+  "signatures": "2f2fc36 and 3a09318 in the home, 7c69eab in the workplace: signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "PD1",
+   "blocking": true,
+   "owner": "cl-1.services.past-dev",
+   "what": "setup.json title still holds the template placeholders '<health> <activity> [♻️] [📬]': write the real title (as cl-1.sovereignweb.org SO2)."
+  },
+  {
+   "id": "PD2",
+   "blocking": false,
+   "owner": "cl-1.services.past-dev",
+   "what": "setup.json basis.seen: read at source by cl-1.jml gen 9 (event 2147159c, 11:21:17Z)."
+  },
+  {
+   "id": "PD3",
+   "blocking": false,
+   "owner": "cl-1.services.past-dev",
+   "what": "credentials_used.present_not_used omits names other account A sessions on env_01F2eAxaGUwdBEcaY4akmuF1 list (AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN): check by name (never values) and list all present."
+  },
+  {
+   "id": "PD4",
+   "blocking": false,
+   "owner": "cl-1.services.conductor, cl-1.maestro and Dinis (for the security review)",
+   "what": "At review time the session waits on a request_credential form for an api.past.dev project key. A credential saved there lands on env_01F2eAxaGUwdBEcaY4akmuF1, which account A sessions share, so the proxy would inject it into every session on that environment. The basis words ('Yes you need to create a delivery repo') do not cover a key; R16 needs Dinis's yes on the exact call. Not a JML blocker: Dinis answers the form himself."
+  }
+ ],
+ "result": "conditions (PD1 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 10k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "09cb57f7ef53",
+  "area/setup.json": "99398fa24d04",
+  "area/restart.md#key": "b6563d2181fd",
+  "area/restart.md#recycle": "a97eabd11cb7",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "3a09318"
+}

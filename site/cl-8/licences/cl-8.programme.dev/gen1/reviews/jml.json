@@ -66,5 +66,28 @@
   "checked_at": "2026-12-11T14:57Z",
   "checked_commit": "Site__Agent__Dev dev 5f84434",
   "result": "pass"
- }
+ },
+ "amendments": [
+  {
+   "kind": "mover: lane widened (second lane, code reviewer for My Knee Score)",
+   "checked_at": "2026-12-16T02:15Z",
+   "checked_commit": "SovereignWebsite/Site__Agent__Dev dev db2bc27 (role.md, setup.json repositories.review and review_lane, reviews/Site__Health__MyKneeScore/README.md); signature verifies against site/keys/cl-8.programme.dev.json",
+   "basis_read_at_source": "Dinis Cruz, 2026-12-16T02:12:43Z, cl-8.maestro gen 15's session session_015gaHdbQM2tYFmsFhLeHuJA, event 6bd4a846-f566-4602-a5e2-5db266a6474c (web client): \"yes, use programme.dev and security as reviewers for My Knee Score\"",
+   "result": "pass",
+   "ledger_scope_add": {
+    "repositories": [
+     "SovereignWebsite/Site__Health__MyKneeScore (read by clone only; no push, no merge, no signing)"
+    ],
+    "cells": [
+     "the My Knee Score cell (cl-8.omkneehealth.conductor; keeper cl-8.omkneehealth.mykneescore), as code reviewer"
+    ],
+    "records": "Site__Agent__Dev cl-8/programme-dev/reviews/Site__Health__MyKneeScore/ (its home area, already in scope)"
+   },
+   "notes": [
+    "Its own word: no reviews start until Dinis sets a cap for the lane; the cost check is cl-8.accountant's and the issuer's, not JML's.",
+    "The issuer also wants cl-8.security's view on this lane; that is not a JML condition."
+   ],
+   "conditions": []
+  }
+ ]
 }

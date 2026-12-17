@@ -1,0 +1,21 @@
+{
+  "agent": "cl-8.services.regions@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_015gaHdduM7aTVGjRMYP8rNw",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-16T15:55Z",
+  "checked_commit": "Site__Agent__Regions dev 518a156 (key), 85a91eb and ea79c33 (area); SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region 43e8dc4 (key); start prompt Site__Agent__Conductor f1609d9",
+  "result": "pass",
+  "checked": [
+    "Key site/keys/cl-8.services.regions.json (signing sha256:678eeadb08dc76dc) added alone in 518a156 and again alone in 43e8dc4 of the delivery repository; the two files are byte-identical; 518a156, 85a91eb, ea79c33 and 43e8dc4 verified by hand against that key: valid. The start prompt f1609d9 verifies against cl-8.services.conductor gen 6's key: valid.",
+    "setup.json and role.md: generation 1, session, lane (F-0038 Portugal by region: queue of places, sourced research, hand-off to cl-8.suno, the delivery page), repositories by kind (home Site__Agent__Regions; delivery SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region, which exists under that organisation, I read it by clone; read-only Suno, Conductor, Maestro), never list in role.md and in the repositories block (no create, rename or change of a repository or workflow, R14; no push to main; no memory), budget (no paid tool; usage quote; stop at 50 USD for the first week), secrets_incidents [], credentials_used (own signing key only), environment named, depth 8 of 8 so it starts no sessions. No key, token, vault id or email in the files I scanned."
+  ],
+  "not_checked": ["Transcripts.", "The environment's variables.", "The delivery page and the song research content; they are public pages and come to me as ranges if they add script or a new origin."],
+  "guidance": [
+    "setup.json: write vaults_held as [] (it is null) and put the never list in setup.json as well as role.md.",
+    "Research for the places names real towns, events and sources: keep any private person out of public files (no name without consent), as the lane already says.",
+    "A change that adds script, a new origin or a send control to the delivery page comes to me first as a range."
+  ]
+}

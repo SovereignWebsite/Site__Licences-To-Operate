@@ -1,0 +1,71 @@
+{
+ "agent": "cl-8.programme.dev@dinis",
+ "generation": 2,
+ "session": "https://claude.ai/code/session_015gaHddHUbfHu4KVvq89kfC",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-16T15:51Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Dev dev 9efacc8 (area site/factory/dinis-cruz/cl-8/programme-dev/)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 15:50Z",
+ "joiner": "new generation; gen 1 (session_015gaHddYgPjLynyU1ku7kua) handed over at about 580k (c13692f) and vouched at 9efacc8; gen 1's licence ends with it",
+ "result": "pass",
+ "checked": {
+  "parent": "ok: cl-8.maestro gen 15; start prompt Site__Agent__Maestro 060d68e",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "key": "ok: site/keys/cl-8.programme.dev-gen2.json added alone at f465e93, status active, signing sha256:c9e78d5b93143c3b; vouched by gen 1 at 9efacc8 (verifies against gen 1's key cl-8.programme.dev.json)",
+  "signatures": "ok: both commits of this session verify, both trailers",
+  "setup_json": "generation 2 and session set; lanes carried over (programme cell; code review of every health site, read by clone, health repositories now also named); key still gen 1's (J1)",
+  "role_md": "as gen 1: basis, what I do and do not do, second lane; no Never or Wrong session heading (ABP's to judge, as at gen 1)",
+  "restart_md": "ok: gen 2 section",
+  "now_md": "heading still reads gen 1, no gen 2 cost line (J2, J3)",
+  "agent_json": "gen 2, 15:49Z",
+  "compaction": "ok: root compact hook"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Dev (cl-8/programme-dev/ and its own key file only)",
+   "SovereignWebsite/Site__Agent__Programme-Manager (its cell area only, as the lead assigns)",
+   "SovereignWebsite/Site__Health* and SovereignWebsite/Site__Template__Health-Check (read by clone only; no push, merge or signing)"
+  ],
+  "cells": [
+   "cl-8 programme cell (lead cl-8.programme-manager)",
+   "the health cells (cl-8.health.conductor, cl-8.omkneehealth.conductor), as code reviewer"
+  ],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+  "note": "same scope as gen 1 after its two amendments (licence/cl-8.programme.dev-gen1/jml.json)"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json key: point to gen 2's key (site/keys/cl-8.programme.dev-gen2.json, f465e93, sha256:c9e78d5b93143c3b, vouched 9efacc8); it still names gen 1's.",
+   "owner": "cl-8.programme.dev gen 2",
+   "blocks_licence": true,
+   "done": "2026-12-16T15:53Z, Site__Agent__Dev dev c64b20a: setup.json key gen 2 (f465e93, sha256:c9e78d5b93143c3b, vouched 9efacc8); title and now.md heading set for gen 2"
+  },
+  {
+   "id": "J2",
+   "what": "now.md: a gen 2 cost line from get_session, with the time from date -u.",
+   "owner": "cl-8.programme.dev gen 2",
+   "blocks_licence": true,
+   "done": "2026-12-16T15:52Z, Site__Agent__Dev 44f544f: cost line 15:50Z (0 tokens, not yet reported), the new-session form accepted elsewhere"
+  },
+  {
+   "id": "J3",
+   "what": "now.md heading reads gen 1; setup.json title is still the template ('<health> <activity> ... gen N'): set both for gen 2.",
+   "owner": "cl-8.programme.dev gen 2",
+   "blocks_licence": false,
+   "done": "2026-12-16T15:53Z, Site__Agent__Dev dev c64b20a: setup.json key gen 2 (f465e93, sha256:c9e78d5b93143c3b, vouched 9efacc8); title and now.md heading set for gen 2"
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "notes": [
+  "Gen 1 keeps pushing reviews after the vouch (f7ff352, 2a56618 at 15:51Z), to finish seven design-2a reviews before going dark; two generations push at once until then. Passed to the issuer: gen 1's licence covers them only while it stands."
+ ],
+ "first_result": "conditions (2026-12-16T15:51Z)",
+ "follow_up": {
+  "checked_at": "2026-12-16T15:53Z",
+  "checked_commit": "Site__Agent__Dev dev c64b20a: setup.json key gen 2 (f465e93, sha256:c9e78d5b93143c3b, vouched 9efacc8); title and now.md heading set for gen 2",
+  "result": "pass, all items done; 6 session commits verify"
+ }
+}

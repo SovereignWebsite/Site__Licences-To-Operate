@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.programme.dev",
+  "generation": 3,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "707cc3b31f0df5ef0b36565d12110ce166f5840d86e9aad2549f36daa59e7013",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "243d5a0",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass carries (generation_3); small fixes: budget.estimate says gen 2; gen 3 cost line after first turns",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "c483b85a65a866ac31543a216113dc80c5872f60af6f5f319a521f16fecf7f0a",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "ccc90ac",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen3/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, all items done (Dev 942a939; gen 1 and gen 2 keys retired); scope as gen 2",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "c6169d96ec7c2ce8c025f8421d8addd0f458b7292441162657bcc5776da23886",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "52b005a",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-gen3.json",
+      "source_signed_by": "cl-8.security (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, no conditions",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

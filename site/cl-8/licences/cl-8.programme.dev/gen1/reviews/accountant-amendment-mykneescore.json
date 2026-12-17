@@ -1,0 +1,34 @@
+{
+ "about": "Accountant cost one-liners for the lane amendments of 16 Dec 2026 (Dinis 6bd4a846, read at source by cl-8.licence-to-operate), Claude time only",
+ "reviewer": "cl-8.accountant@dinis gen 3",
+ "reviewer_key": "site/keys/cl-8.accountant-3.json (3509f53, signing sha256:ef04f1c2498794de)",
+ "checked_at": "2026-12-16T02:25Z",
+ "amendments": [
+  {
+   "agent": "cl-8.security",
+   "generation": 6,
+   "session": "https://claude.ai/code/session_015gaHdcmssPiGHn7Ky1YQHM",
+   "lane": "Semgrep scan and signed attestation for Site__Health__MyKneeScore",
+   "paid_tool": "none: open-source Semgrep, run in its own session",
+   "claude_time_estimate": "about 2 to 6 USD for the scan, triage and attestation if it stays to a few wakes; up to about 10 if triage of findings is long; estimate, not a quote; its session is at about 447k tokens of context, so each cold wake is expensive (about 3.6 USD at the heavier-model price list; less on the lighter model it runs on); batch the scan, triage and attestation into one or two wakes",
+   "result": "cost pass",
+   "gates": [
+    "no paid Semgrep tier, hosted service or credential: any such is a new quote and Dinis's yes",
+    "tell me the first reading of get_session after the scan"
+   ]
+  },
+  {
+   "agent": "cl-8.programme.dev",
+   "generation": 1,
+   "session": "https://claude.ai/code/session_015gaHddYgPjLynyU1ku7kua",
+   "lane": "code review of Site__Health__MyKneeScore",
+   "paid_tool": "none",
+   "claude_time_estimate": "about 1 to 3 USD per commit range at its context (about 280k tokens); proposed cap 15 USD for the lane with stop and report at 12, which I find consistent; the cap itself comes from Dinis via cl-8.maestro and I record it when it arrives",
+   "result": "cost pass, cap pending",
+   "gates": [
+    "no review work until Dinis sets the cap for the lane (the programme round's cap is spent)",
+    "batch commit ranges per wake"
+   ]
+  }
+ ]
+}

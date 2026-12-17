@@ -1,0 +1,10 @@
+{
+  "agent": "cl-8.programme.dev@dinis",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-16T02:18Z",
+  "subject": "widened lane: code review of Site__Health__MyKneeScore, read by clone only, no push, merge or signing (JML pass d1a6373)",
+  "result": "pass",
+  "view": "Fine as stated. A reviewer who reads by clone and sends findings to the keeper adds no write path. Keep it to that: no push, merge or signing in that repository; findings go to the keeper's session, not into public files if they describe a live weakness; the site holds a visitor questionnaire and an observability pipeline, so the reviewer never reads or asks for a vault key, read key or the sealed keeper set, and never runs the site's code with real data. Dinis's words are at source (6bd4a846)."
+}

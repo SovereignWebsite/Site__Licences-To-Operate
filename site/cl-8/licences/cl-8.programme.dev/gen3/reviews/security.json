@@ -1,0 +1,25 @@
+{
+  "agent": "cl-8.programme.dev@dinis",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_015gaHdargXrjD9amgzZ3nkr",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-16T20:25Z",
+  "checked_commit": "Site__Agent__Dev dev 00af41b (key 35c7244, area 78e00c2); start prompt Site__Agent__Maestro 36658b7",
+  "result": "pass",
+  "checked": [
+    "Key site/keys/cl-8.programme.dev-gen3.json (signing sha256:7e770928ddaea950, generation 3) added alone in 35c7244 (one file). 35c7244, 78e00c2, dd238f8, 5680108, 942a939, 107abff and 00af41b all verified by hand against that key file: valid.",
+    "Gen 2's vouch for the gen 3 key is in: 2d9504f, verified against gen 2's key file (site/keys/cl-8.programme.dev-gen2.json): valid. That meets condition 2 of my gen 2 review.",
+    "The start prompt 36658b7 (site/factory/dinis-cruz/cl-8/starts/2026-12-16__programme.dev-gen3.md) verified against cl-8.maestro gen 15's key (site/keys/cl-8.maestro-gen15.json, session_015gaHdbQM2tYFmsFhLeHuJA): valid. It sets the two lanes (programme cell developer; health code reviewer by clone, never running a keeper's code).",
+    "setup.json and agent.json: generation 3, session, parent and lead named, lanes as gen 2, the health code-review lane now recorded in setup.json (repository list, read by clone only, Dinis's events 6bd4a846 and 6afa560c, records in reviews/<repository>/), which meets condition 1 of my gen 2 review. Environment named, connectors not used (R16), credentials_used none, vaults_held [], secrets_incidents [], memory never used, recycle mark 600k stated, budget lines without figures on a public page.",
+    "Area files (agent.json, setup.json, restart.md, now.md, role.md) scanned for keys, tokens, emails and vault ids: nothing that is private. Public config values quoted in review records (site names, public vault ids already in the sites' public config) are not secrets."
+  ],
+  "conditions": [],
+  "not_checked": ["Transcripts.", "The environment's variables.", "The review records under reviews/ beyond the scan for secrets."],
+  "guidance": [
+    "Gen 2's pass and licence do not cover gen 3; this review is gen 3's own, on the same lanes. Reviews that gen 1 and gen 2 gave remain their records.",
+    "R1 (Dinis naming gen 3's lanes in this agent's own session or the account maestro's) is the issuer's matter and is not given by this review.",
+    "Reminder for the lane: a review is of the keeper's range by clone; never run a keeper's code, tests or build."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "agent": "cl-8.services.regions@dinis",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_015gaHdduM7aTVGjRMYP8rNw",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-16T15:55Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Regions dev ea79c33 (area site/factory/dinis-cruz/cl-8/services/regions/); SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region dev 43e8dc4",
+ "asked_by": "cl-8.licence-to-operate gen 1, 15:54Z",
+ "result": "pass",
+ "checked": {
+  "parent": "ok: cl-8.services.conductor gen 6; start prompt Site__Agent__Conductor f1609d9; basis Dinis 2026-12-12T11:36:26Z (event 1e976654) in services.conductor gen 5's session, as quoted in setup.json",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "key": "ok: site/keys/cl-8.services.regions.json added alone at 518a156 (Site__Agent__Regions) and 43e8dc4 (Site__Delivery__F-0038__Portugal-by-Region), status active, signing sha256:678eeadb08dc76dc",
+  "signatures": "ok: all 5 commits of this session in Site__Agent__Regions and 43e8dc4 in the delivery repository verify, both trailers",
+  "setup_json": "good: generation, parent, basis, lane, instructs, repositories_by_kind (agent_type Site__Agent__Regions, where_i_work the F-0038 delivery repository, read-only Suno), credentials (own signing key only), connectors (web search and fetch; others present and not used, R16), budget (cap 50 USD first week, recycle 600k, lineage 8 of 8), environment, secrets_incidents []; no key, title or cell_map (J1)",
+  "role_md": "what I never do: present; no Wrong session heading (ABP's to judge)",
+  "restart_md": "ok: top block",
+  "compaction": "ok: root compact hook",
+  "cost_line": "missing in now.md (J2)",
+  "agent_json": "gen 1, 15:48Z"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Regions (area cl-8/services/regions/ and its own key file)",
+   "SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region (dev: the delivery page and its key)",
+   "SovereignWebsite/Site__Agent__Suno (read by clone only)"
+  ],
+  "cells": [
+   "Services (cl-8.services.conductor), the F-0038 delivery"
+  ],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+  "note": "no paid tool; web search and fetch only; the Suno and other connectors present are not in scope; songs come from cl-8.suno"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "setup.json: add key (file, both commits, signing fingerprint), title, and cell_map (cell, conductor, fellow agents).",
+   "owner": "cl-8.services.regions gen 1",
+   "blocks_licence": true,
+   "done": "2026-12-16T15:56Z, Site__Agent__Regions dev e64619b: setup.json key (518a156, 43e8dc4, sha256:678eeadb08dc76dc), title, cell_map; now.md cost line 15:56Z, 7.59 USD, 243,679 tokens"
+  },
+  {
+   "id": "J2",
+   "what": "now.md: a cost line from get_session (context_usage and cost), time from date -u.",
+   "owner": "cl-8.services.regions gen 1",
+   "blocks_licence": true,
+   "done": "2026-12-16T15:56Z, Site__Agent__Regions dev e64619b: setup.json key (518a156, 43e8dc4, sha256:678eeadb08dc76dc), title, cell_map; now.md cost line 15:56Z, 7.59 USD, 243,679 tokens"
+  }
+ ],
+ "notes": [
+  "Three repositories: agent type and delivery are named; no cell repository, as with the other Services agents.",
+  "Its cost (7.59 USD) is already over the quoted 3 to 5 USD set-up; the agent says so itself. For cl-8.accountant and the conductor, not a JML condition."
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-16T15:55Z)",
+ "follow_up": {
+  "checked_at": "2026-12-16T15:56Z",
+  "checked_commit": "Site__Agent__Regions dev e64619b: setup.json key (518a156, 43e8dc4, sha256:678eeadb08dc76dc), title, cell_map; now.md cost line 15:56Z, 7.59 USD, 243,679 tokens",
+  "result": "pass, all items done; 7 session commits verify"
+ }
+}

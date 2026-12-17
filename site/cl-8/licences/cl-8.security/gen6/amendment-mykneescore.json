@@ -1,0 +1,25 @@
+{
+  "agent": "cl-8.security",
+  "generation": 6,
+  "kind": "lane_amendment_request",
+  "lane": "reviewer for SovereignWebsite/Site__Health__MyKneeScore (cl-8.security: Semgrep scan and signed attestation per commit range, in place of cl-1.security.semgrep; cl-8.programme.dev: code review)",
+  "dinis_words_checked_at_source": {
+    "event": "6bd4a846-f566-4602-a5e2-5db266a6474c",
+    "session": "session_015gaHdbQM2tYFmsFhLeHuJA (cl-8.maestro gen 15)",
+    "at": "2026-12-16T02:12:43Z",
+    "client": "web",
+    "words": "yes, use programme.dev and security as reviewers for My Knee Score"
+  },
+  "open": "cl-8.security is itself an unlicensed candidate (its own reviews by cl-3 twins and ABP pending); the amendment goes into its scope when issued. Its own condition (Dinis word in its session) is its call.",
+  "recorded_at": "2026-12-16T02:22Z",
+  "jml": "pass, Site__Agent__JML 4fdf424 (verified): scope adds Site__Health__MyKneeScore and Site__Platform__Semgrep read by clone only (no push, merge or commit signing); signed attestations only, own key cl-8.security-6, namespace semgrep-attestation, kept in its home area; Semgrep open source, no credential",
+  "accountant": "cost pass, Site__Agent__Accountant ff6e938: about 2 to 6 USD (to ~10); no paid Semgrep tier or hosted service without a quote and Dinis yes",
+  "widening_all_health_sites": {
+    "event": "6afa560c-f7ed-4048-9cd9-34e026942254",
+    "session": "session_015gaHdaLJvJANmZJqrkDf5m (cl-8.health.conductor gen 1)",
+    "at": "2026-12-16T02:46:00Z",
+    "client": "web",
+    "words": "yes, use programme.dev and security as reviewers for all health sites",
+    "note": "read at source; given in the health conductor's session, which is neither the agent's own nor the account maestro's (the 12 Dec rule), so recorded as evidence; counts once Dinis repeats it in cl-8.maestro's session or the agent's own, or says that his words in a conductor's session count. JML and Accountant re-check the wider lane (all health sites)."
+  }
+}

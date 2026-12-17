@@ -1,0 +1,21 @@
+{
+  "agent": "cl-8.programme.dev@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_015gaHddHUbfHu4KVvq89kfC",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-16T15:51Z",
+  "checked_commit": "Site__Agent__Dev dev f465e93 (key), 813924d (area); start prompt Site__Agent__Maestro 060d68e",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.programme.dev-gen2.json (signing sha256:c9e78d5b93143c3b, generation 2) added alone in f465e93; f465e93 and 813924d verified by hand against it: valid. The start prompt 060d68e verified against cl-8.maestro gen 15's key: valid.",
+    "setup.json and agent.json: generation 2, session, lane (build the programme pages and the feedback lane; tasks from cl-8.programme-manager or Dinis in this session), environment named (Default; connectors present and not used, R16), credentials_used none, vaults_held [], secrets_incidents []. No key, token, vault id or email in the files I scanned."
+  ],
+  "conditions": [
+    "1. Record the code-review lane for the health sites in setup.json (lane_additions or lane): reviews of Site__Health* repositories by clone only, no push, merge or signing there, the reviews kept in Site__Agent__Dev reviews/<repository>/, with Dinis's words (events 6bd4a846 in cl-8.maestro's session and 6afa560c in cl-8.health.conductor's session, which the maestro ruled stand for the work). The area files name only the programme pages today.",
+    "2. Gen 1's vouch for the gen 2 key is not in yet (area state says 'gen 1 to vouch'). Ask it and cite the commit in setup.json before gen 1 is archived."
+  ],
+  "not_checked": ["Transcripts.", "The environment's variables."],
+  "guidance": ["Gen 1's pass and licence do not cover gen 2; this review is gen 2's own. Reviews of health ranges that gen 1 gave remain gen 1's records."]
+}

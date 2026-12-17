@@ -51,13 +51,19 @@
     "cl-8.personal-assistant (gen 1)",
     "cl-8.programme.synthetic (gen 1)",
     "cl-8.programme.ux (gen 1; when its key is up)",
-    "cl-8.programme.dev (gen 1; when its key is up)",
+    "cl-8.programme.dev gen 3 (succeeds gen 2, never licensed)",
     "cl-8.cloudflare.conductor gen 1 (was cl-8.cloudflare gen 1; role change 12 Dec 03:05Z, same key)",
     "cl-8.programme.designer gen 1",
     "cl-8.cloudflare.fetch gen 1",
     "cl-8.cloudflare.broker gen 1",
     "cl-8.cloudflare.geo gen 1",
-    "cl-8.services.conductor gen 6"
+    "cl-8.services.conductor gen 6",
+    "cl-8.health.conductor gen 1 (awaiting its request)",
+    "cl-8.omkneehealth.conductor gen 1 (awaiting its request)",
+    "cl-8.health.<site> keepers x11 (awaiting their requests)",
+    "cl-8.omkneehealth.mykneescore gen 1 (awaiting its request)",
+    "cl-8.omkneehealth.observability gen 1 (awaiting its request)",
+    "cl-8.services.regions gen 1"
   ],
   "reviewers": {
     "jml": "cl-8.jml gen 4 (session_015gaHddDPY7Hj8NUaJLXp8Y; key Site__Agent__JML 80283fd)",
@@ -114,7 +120,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "21222e8",
+    "commit": "8ac7bb7",
     "path": "site/factory/dinis-cruz/cl-8/licence-to-operate/ledger.json"
   }
 }

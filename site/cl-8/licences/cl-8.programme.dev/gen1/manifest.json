@@ -24,16 +24,6 @@
       "copied_at": "2026-12-11T14:58Z"
     },
     {
-      "path": "reviews/jml.json",
-      "sha256": "349f2f202460ba864a129cacfaa5f97e29170d7b9ab5586323bfc0a7e028b27c",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "acce0c5",
-      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen1/jml.json",
-      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
-      "result": "pass",
-      "copied_at": "2026-12-11T14:58Z"
-    },
-    {
       "path": "reviews/security-connect-page-draft.json",
       "sha256": "225b266242f6b5098dddf9acd889b3b850f149fd7bbeeea091c64a2756574683",
       "source_repo": "SovereignWebsite/Site__Agent__Security",
@@ -51,6 +41,36 @@
       "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-connect-page-draft-recheck2.json",
       "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
       "result": "pass on work draft v3 (Site__Agent__Dev 5b77e9e); not deployed; final built files and hashes go to Security before any send control goes live (checked_at corrected in bdbf4bd)",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "d1aa64a02a711a3727fc926fed0262762be7939b28ebeb498be29057ecb394cd",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "d1a6373",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen1/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass incl. MyKneeScore amendment (basis Site__Agent__Dev db2bc27); scope adds Site__Health__MyKneeScore read by clone only (no push, merge or signing), My Knee Score cell as code reviewer",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant-amendment-mykneescore.json",
+      "sha256": "40b255c4ffbd0b4c225097ec4c330a11fbb4ab967dbcb22521c674416db425dc",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "ff6e938",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/lane-amendments-2026-12-16.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "cost pass for MyKneeScore code review, about 1 to 3 USD a commit range; cap 15 USD for the lane (stop and report at 12) pending from Dinis via cl-8.maestro; no review work until he sets it",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-amendment-mykneescore.json",
+      "sha256": "13f6bc5adbde592155e7b904787789770af54b016eb9c11eb43c8cb45cfab685",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "5a81e89",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-mykneescore-lane.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass for MyKneeScore code review by clone only; never reads or asks for vault, read key or sealed keeper set; never runs the site's code with real data; live-weakness findings go to the keeper's session only",
       "copied_at": "2026-12-11T14:58Z"
     }
   ],

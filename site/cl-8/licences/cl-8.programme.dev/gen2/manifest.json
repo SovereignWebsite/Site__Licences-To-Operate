@@ -1,0 +1,48 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.programme.dev",
+  "generation": 2,
+  "files": [
+    {
+      "path": "reviews/security.json",
+      "sha256": "1d97ec388d0d45e806ef6789d9029c5e75a51d074ee0351b400c5f1eb4645f06",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "5bc82e9",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-gen2.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions: (1) record the health-site code-review lane in setup.json (by clone only, no push, merge or signing); (2) gen 1's vouch for the gen 2 key missing",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "f459b29dad6641c18c40741c2cf00a448922d1c3bcdc56945993a0cc4d238330",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "d582c45",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (generation_2) with notes; ruling: ff6e938 'no review work until a cap' superseded by cl-8.decisions 33200ad (no cap, report every 15 USD), basis Dinis d242a146 and 6afa560c as read by other agents; paid third-party runs still need a quote and Dinis yes; same for cl-8.security's Semgrep",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "edbcd2514f717839fb37ed4c3cf8ff8ac1aeb62a881196e51c3af3d2ab54d77d",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "d1803b8",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen2/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, all items done",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security-recheck.json",
+      "sha256": "626661f5c1764e8c9ceb35f208fdccf04bc73c0ec619aadb530107a3db8dca35",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "0d9cf21",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-gen2-recheck.json",
+      "source_signed_by": "cl-8.security gen 6 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass (re-check): health code-review lane in setup.json; gen 1 vouch 9efacc8 verified",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

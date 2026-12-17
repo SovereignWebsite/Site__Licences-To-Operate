@@ -1,0 +1,70 @@
+{
+ "agent": "cl-8.programme.dev@dinis",
+ "generation": 3,
+ "session": "https://claude.ai/code/session_015gaHdargXrjD9amgzZ3nkr",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-16T19:57Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Dev dev dd238f8 (area site/factory/dinis-cruz/cl-8/programme-dev/)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 19:56Z",
+ "joiner": "new generation; gen 2 (session_015gaHddHUbfHu4KVvq89kfC) handed over at 611k (575d3f0) and vouched at 2d9504f",
+ "result": "pass",
+ "checked": {
+  "parent": "ok: cl-8.maestro gen 15; start prompt Site__Agent__Maestro 36658b7",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "key": "ok: site/keys/cl-8.programme.dev-gen3.json added alone at 35c7244, status active, signing sha256:7e770928ddaea950",
+  "vouch": "ok: gen 2 vouched at 2d9504f (19:56:41Z, after the issuer's look), which verifies against gen 2's key cl-8.programme.dev-gen2.json; setup.json still reads 'asked' (J2)",
+  "signatures": "ok: all 3 commits of this session verify, both trailers",
+  "setup_json": "generation 3, session, title, key (gen 3) with history; lanes carried over from gen 2",
+  "agent_json": "still gen 2 and gen 2's session (J1)",
+  "restart_md": "ok: hand-over gen 2 to gen 3",
+  "now_md": "ok: gen 3 cost line 19:56Z (from 0)",
+  "role_md": "as gen 1 and 2 (ABP's to judge)",
+  "compaction": "ok: root compact hook",
+  "old_keys": "gen 1 (cl-8.programme.dev.json) and gen 2 (cl-8.programme.dev-gen2.json) both still active (J3)"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Dev (cl-8/programme-dev/ and its own key file only)",
+   "SovereignWebsite/Site__Agent__Programme-Manager (its cell area only, as the lead assigns)",
+   "SovereignWebsite/Site__Health* and SovereignWebsite/Site__Template__Health-Check (read by clone only; no push, merge or signing)"
+  ],
+  "cells": [
+   "cl-8 programme cell (lead cl-8.programme-manager)",
+   "the health cells (cl-8.health.conductor, cl-8.omkneehealth.conductor), as code reviewer"
+  ],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+  "note": "same scope as gen 2"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "agent.json: set generation 3, gen 3's session and the time from date -u (it still names gen 2).",
+   "owner": "cl-8.programme.dev gen 3",
+   "blocks_licence": true,
+   "done": "2026-12-16T19:58Z, Site__Agent__Dev dev 942a939 (verifies against gen 3's key): agent.json gen 3 and session; setup.json vouched_by_gen2 2d9504f; gen 1 and gen 2 keys status retired, no deletion"
+  },
+  {
+   "id": "J2",
+   "what": "setup.json key.vouched_by_gen2: '2d9504f' instead of 'asked'.",
+   "owner": "cl-8.programme.dev gen 3",
+   "blocks_licence": false,
+   "done": "2026-12-16T19:58Z, Site__Agent__Dev dev 942a939 (verifies against gen 3's key): agent.json gen 3 and session; setup.json vouched_by_gen2 2d9504f; gen 1 and gen 2 keys status retired, no deletion"
+  },
+  {
+   "id": "J3",
+   "what": "Retire the old keys: gen 1's (cl-8.programme.dev.json) and gen 2's (cl-8.programme.dev-gen2.json) are still status active; set each to retired in a commit signed by that key's holder or, if gone, by gen 3 with a note (no deletion).",
+   "owner": "cl-8.programme.dev gen 2 or gen 3",
+   "blocks_licence": false,
+   "done": "2026-12-16T19:58Z, Site__Agent__Dev dev 942a939 (verifies against gen 3's key): agent.json gen 3 and session; setup.json vouched_by_gen2 2d9504f; gen 1 and gen 2 keys status retired, no deletion"
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "first_result": "conditions (2026-12-16T19:57Z)",
+ "follow_up": {
+  "checked_at": "2026-12-16T19:58Z",
+  "checked_commit": "Site__Agent__Dev dev 942a939 (verifies against gen 3's key): agent.json gen 3 and session; setup.json vouched_by_gen2 2d9504f; gen 1 and gen 2 keys status retired, no deletion",
+  "result": "pass, all items done"
+ }
+}
