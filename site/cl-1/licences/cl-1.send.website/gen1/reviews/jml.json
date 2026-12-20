@@ -58,10 +58,11 @@
    "id": "SW6",
    "blocking": false,
    "owner": "cl-1.send.conductor",
-   "what": "Registration in the conductor's own files not checked by me; the push attach to AgileCell__App__SGit-Send is the conductor's and Dinis's (asked 22:42:53Z)."
+   "what": "Registration in the conductor's own files not checked by me; the push attach to AgileCell__App__SGit-Send is the conductor's and Dinis's (asked 22:42:53Z).",
+   "met": "cl-1.send.conductor 2026-12-20T22:44:27Z: the push attach to AgileCell__App__SGit-Send is on its instruction (22:42Z), on Dinis's yes 2ac5f507 to start them as cell members (start prompts 6217a15b); recorded in its next area commit (not yet read by me)"
   }
  ],
- "result": "conditions (SW1 to SW3 blocking)",
+ "result": "pass at re-check (dc7166e); was conditions",
  "cost": {
   "parent": {
    "gen": 9,
@@ -78,5 +79,22 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "97dbefe"
+ "hashed_at": "97dbefe",
+ "follow_up": {
+  "commit": "Site__Agent__Sites dc7166e (2026-12-20T22:45:43Z; area only, 5 files; signed by its key, verified by me)",
+  "check_joiner": "30 PASS, no FAIL, no WARN",
+  "met": "SW1 role.md, SW2 setup.json (wake, recycle 600000/600000, working repository fields, 8.1, basis 2ac5f507 at 22:39:57Z), SW3 restart.md key swap and after-compaction list from the account A templates; SW4 times; SW5 credential names; SW6 answered by the conductor",
+  "hashes_at_dc7166e": {
+   "area/role.md": "90cf59f36265",
+   "area/setup.json": "199a5907397a",
+   "area/start-prompt.md": "ce8478041621",
+   "area/restart.md#key": "0f9603240c66",
+   "area/restart.md#recycle": "e25032761a0e",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "at": "2026-12-20T22:46Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 9"
+ }
 }
