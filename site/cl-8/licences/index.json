@@ -514,6 +514,20 @@
       "licensed": false
     },
     {
+      "agent": "cl-8.programme.dev",
+      "generation": "gen4",
+      "folder": "/cl-8/licences/cl-8.programme.dev/gen4/",
+      "files": [
+        "evidence-fork.json",
+        "manifest.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": false,
+      "licensed": false
+    },
+    {
       "agent": "cl-8.programme.synthetic",
       "generation": "gen1",
       "folder": "/cl-8/licences/cl-8.programme.synthetic/gen1/",
@@ -641,7 +655,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "c4acf69",
+    "commit": "bb4f90f",
     "path": "site/factory/dinis-cruz/cl-8/licence-to-operate/ledger.json"
   }
 }

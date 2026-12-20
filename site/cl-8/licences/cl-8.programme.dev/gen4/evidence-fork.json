@@ -1,0 +1,13 @@
+{
+  "agent": "cl-8.programme.dev",
+  "generation": 4,
+  "kind": "lane_evidence",
+  "repository": "diniscruz-agent/Site__Health__MyKneeScore (Dinis's personal fork, outside SovereignWebsite)",
+  "items": [
+    {"event": "5af37c4f-3120-42fc-bd7f-0c71845b8ddc", "session": "session_015gaHdbQM2tYFmsFhLeHuJA (cl-8.maestro gen 15)", "at": "2026-12-17T13:53:22Z", "client": "web", "words": "next can you (since you are agent@diniscruz.ai) manage my personal fork of https://newsroom.sgit.ai/articles/fork-my-knee-score.html ... can you start the agent", "note": "read at source; asks maestro to manage the fork and start its agent; does not name reviewers"},
+    {"event": "6afa560c-f7ed-4048-9cd9-34e026942254", "note": "reviewers for all health sites; given in cl-8.health.conductor's session, evidence only under the 12 Dec rule"},
+    {"source": "Site__Agent__Maestro cf9c340 step 7", "note": "the maestro's own start prompt, not Dinis's words"}
+  ],
+  "open": "Before the fork is in programme.dev's or security's licence scope: Dinis's words naming the reviewers for the fork (or for all health sites including forks) in cl-8.maestro's session or the agent's own. Asked of cl-8.maestro.",
+  "recorded_at": "2026-12-19T15:55Z"
+}

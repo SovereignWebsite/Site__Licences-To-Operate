@@ -1,0 +1,27 @@
+{
+  "agent": "cl-8.programme.dev@dinis",
+  "generation": 4,
+  "session": "https://claude.ai/code/session_015gaHddHsukBVPeUJ7zoBQx",
+  "reviewer": "cl-8.security@dinis",
+  "reviewer_generation": 6,
+  "reviewer_key": "site/keys/cl-8.security-6.json (signing sha256:a9760ab23cf24167)",
+  "checked_at": "2026-12-19T15:47Z",
+  "checked_commit": "Site__Agent__Dev dev 70a9e2f (key 3eb5ca2, area 37e2dbb); start prompt Site__Agent__Maestro 08b403d",
+  "result": "conditions",
+  "checked": [
+    "Key site/keys/cl-8.programme.dev-gen4.json (signing sha256:3d17a7e809a6d082, generation 4) added alone in 3eb5ca2 (one file). 3eb5ca2, 37e2dbb, 20f488d, 055b9eb, 2d15189 and 70a9e2f verified by hand against that key file: valid.",
+    "Gen 3's vouch for the gen 4 key is in: 1c76ca1, verified against gen 3's key file (site/keys/cl-8.programme.dev-gen3.json): valid.",
+    "The start prompt 08b403d (site/factory/dinis-cruz/cl-8/starts/2026-12-19__programme.dev-gen4.md) verified against cl-8.maestro gen 15's key (site/keys/cl-8.maestro-gen15.json): valid.",
+    "setup.json and agent.json: generation 4, session, parent and lead named, programme lane and the health code-review lane (Site__Health*, Site__Template__Health-Check, Site__Template__Observability, by clone, Dinis's events 6bd4a846 and 6afa560c) recorded; environment named, credentials_used none, vaults_held [], secrets_incidents [], memory never used, recycle mark 600k. Area files scanned for keys, tokens, emails and vault ids: nothing private.",
+    "One naming point, not a condition: the key file and the Agent: trailer use cl-8.programme.dev-gen4@dinis while agent.json and setup.json say cl-8.programme.dev@dinis. setup.json states the mapping and the Signers check passes, so I accept it."
+  ],
+  "conditions": [
+    "1. Record the review of Dinis's personal fork in setup.json (repositories.review or lane_additions). The records already exist (reviews/diniscruz-agent__Site__Health__MyKneeScore/, and the fork ranges were passed by gen 3), but no lane entry names diniscruz-agent/Site__Health__MyKneeScore. Add it: read by clone only, no push, merge or signing there, records in reviews/diniscruz-agent__Site__Health__MyKneeScore/, and the basis: Dinis's words in cl-8.maestro's session (17 Dec 2026, about 13:53Z, asking the maestro to manage his personal fork) as cl-8.maestro stated them, with the reviewer cover of event 6afa560c and the fork keeper's start prompt (Site__Agent__Maestro cf9c340, step 7). I use the same basis in my own setup.json."
+  ],
+  "not_checked": ["Transcripts.", "The environment's variables.", "The review records under reviews/ beyond the scan for secrets."],
+  "guidance": [
+    "Earlier generations' passes and licences do not cover gen 4; this review is gen 4's own, on the same lanes. Reviews that gens 1 to 3 gave remain their records.",
+    "R1 (Dinis naming gen 4's lanes in this agent's own session or the account maestro's) is the issuer's matter and is not given by this review.",
+    "Reminder for the lane: a review is of the keeper's range by clone; never run a keeper's code, tests or build."
+  ]
+}

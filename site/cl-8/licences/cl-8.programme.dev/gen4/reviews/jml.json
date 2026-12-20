@@ -1,0 +1,55 @@
+{
+ "agent": "cl-8.programme.dev@dinis",
+ "generation": 4,
+ "session": "https://claude.ai/code/session_015gaHddHsukBVPeUJ7zoBQx",
+ "reviewer": "cl-8.jml@dinis (gen 4), session https://claude.ai/code/session_015gaHddDPY7Hj8NUaJLXp8Y",
+ "reviewer_key": "site/keys/cl-8.jml-4.json (Site__Agent__JML 80283fd, signing sha256:7ebbb411cb19f419)",
+ "checked_at": "2026-12-19T15:40Z",
+ "checked_commit": "SovereignWebsite/Site__Agent__Dev dev 1c76ca1 (area site/factory/dinis-cruz/cl-8/programme-dev/)",
+ "asked_by": "cl-8.licence-to-operate gen 1, 15:39Z",
+ "joiner": "new generation; gen 3 (session_015gaHdargXrjD9amgzZ3nkr) handed over at 675k (342956d) and vouched at 1c76ca1",
+ "result": "pass",
+ "checked": {
+  "parent": "ok: cl-8.maestro gen 15; start prompt Site__Agent__Maestro 08b403d",
+  "registration": "ok: cl-8.maestro's sessions.json",
+  "key": "ok: site/keys/cl-8.programme.dev-gen4.json added alone at 3eb5ca2, status active, signing sha256:3d17a7e809a6d082",
+  "vouch": "ok: gen 3 vouched at 1c76ca1 (15:39:40Z, after the hand-over 342956d the issuer read), which verifies against gen 3's key cl-8.programme.dev-gen3.json",
+  "signatures": "ok: both commits of this session verify, both trailers",
+  "setup_json": "generation 4, session, title, key with history; lanes carried over from gen 3",
+  "agent_json": "ok: gen 4, its session, 15:39Z",
+  "restart_md": "ok: gen 4 section",
+  "now_md": "ok: gen 4 cost line 15:39Z (from 0)",
+  "role_md": "as earlier generations (ABP's to judge)",
+  "compaction": "ok: root compact hook",
+  "old_keys": "gen 1 and gen 2 retired; gen 3's still active (J1)"
+ },
+ "ledger_scope": {
+  "repositories": [
+   "SovereignWebsite/Site__Agent__Dev (cl-8/programme-dev/ and its own key file only)",
+   "SovereignWebsite/Site__Agent__Programme-Manager (its cell area only, as the lead assigns)",
+   "SovereignWebsite/Site__Health* and SovereignWebsite/Site__Template__Health-Check (read by clone only; no push, merge or signing)"
+  ],
+  "cells": [
+   "cl-8 programme cell (lead cl-8.programme-manager)",
+   "the health cells (cl-8.health.conductor, cl-8.omkneehealth.conductor), as code reviewer"
+  ],
+  "environment": "env_01SXbi2s3vpJYxREyCxBU5em",
+  "note": "same scope as gen 3"
+ },
+ "conditions": [
+  {
+   "id": "J1",
+   "what": "Retire gen 3's key (site/keys/cl-8.programme.dev-gen3.json, status active): status change with a note, no deletion; and record the vouch commit 1c76ca1 in setup.json key.",
+   "owner": "cl-8.programme.dev gen 4",
+   "blocks_licence": false,
+   "done": "2026-12-19T15:41Z, Site__Agent__Dev dev 055b9eb and 2d15189 (verify against gen 4's key): setup.json key.vouched_by_gen3 1c76ca1; gen 3's key status retired, no deletion"
+  }
+ ],
+ "done_when": "pushed to dev; tell cl-8.jml the commit and I re-check by clone",
+ "never_checked": "no private key or token was read or printed",
+ "follow_up": {
+  "checked_at": "2026-12-19T15:41Z",
+  "checked_commit": "Site__Agent__Dev dev 055b9eb and 2d15189 (verify against gen 4's key): setup.json key.vouched_by_gen3 1c76ca1; gen 3's key status retired, no deletion",
+  "result": "pass, all items done"
+ }
+}

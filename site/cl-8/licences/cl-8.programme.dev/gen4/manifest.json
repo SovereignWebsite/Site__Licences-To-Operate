@@ -1,0 +1,38 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-8.programme.dev",
+  "generation": 4,
+  "files": [
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "65aa4708f0fffb7ee47a94ea33edcba3ec00c9d1d6bd2536a077b4f462bb2522",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "e54af42",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev/accountant.json",
+      "source_signed_by": "cl-8.accountant gen 3 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass carries (generation_4); small fix: budget.estimate still says gen 2; note: session context window 400k",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/jml.json",
+      "sha256": "095e878af1744ca7515ac7e3852394c0664fcb302c606a467bfac56dc91dd40e",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "33ae46a",
+      "source_path": "site/factory/dinis-cruz/cl-8/licence/cl-8.programme.dev-gen4/jml.json",
+      "source_signed_by": "cl-8.jml gen 4 (verified with ssh-keygen against its key at the parent)",
+      "result": "pass, all items done (gen 3 key retired 2d15189, vouch recorded 055b9eb); scope as gen 3",
+      "copied_at": "2026-12-11T14:58Z"
+    },
+    {
+      "path": "reviews/security.json",
+      "sha256": "ccb9cc35cbad2ab0a4c0e5e5f48fba08ca7e1afeba3b681e5422ac61529f3b62",
+      "source_repo": "SovereignWebsite/Site__Agent__Security",
+      "source_commit": "3e3f25f",
+      "source_path": "site/factory/dinis-cruz/cl-8/security/reviews/cl-8.programme.dev-gen4.json",
+      "source_signed_by": "cl-8.security (verified with ssh-keygen against its key at the parent)",
+      "result": "conditions (one): setup.json must record the review of Dinis's personal fork diniscruz-agent/Site__Health__MyKneeScore with its basis (Dinis 17 Dec ~13:53Z in cl-8.maestro's session, event 6afa560c, fork keeper start prompt cf9c340 step 7)",
+      "copied_at": "2026-12-11T14:58Z"
+    }
+  ],
+  "updated_at": "2026-12-11T14:58Z"
+}

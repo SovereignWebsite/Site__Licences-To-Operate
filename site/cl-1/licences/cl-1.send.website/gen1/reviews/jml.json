@@ -1,0 +1,82 @@
+{
+ "agent": "cl-1.send.website@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-20T22:43Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; account A templates (site/factory/dinis-cruz/cl-1/templates/); 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-20T22:42:54Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Sites dev, site/factory/dinis-cruz/cl-1/send.website/",
+  "workplace": "SGit-AI/SGit-AI__Website__Send (read); cell SovereignWebsite/AgileCell__App__SGit-Send (push, to be attached); SovereignWebsite/Issues__Send"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.website.json",
+  "commit": "Site__Agent__Sites 9ca2725 (2026-12-20T22:41:43Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:bd3dce69d33a74c8"
+ },
+ "check_joiner": "17 PASS at 97dbefe; 13 FAIL (role lines, setup fields, recycle numbers, working repository fields, 8.1, restart key swap) and 6 WARN",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.conductor gen 1's session session_018yvwtN5qVuGEcxh5KuyA1R, event 2ac5f507-d3fb-8f25-a8a7-d678ada33779, 2026-12-20T22:39:57Z (iOS, dictated), read at source by me: 'Yes, start CL1 send dev and CL1 sell website on this account.' ('sell' read as 'send')",
+  "start": "session created 2026-12-20T22:41:11Z, parent session_018yvwtN5qVuGEcxh5KuyA1R (cl-1.send.conductor gen 1), per get_session",
+  "signatures": "9ca2725 and 97dbefe: signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "SW1",
+   "blocking": true,
+   "owner": "cl-1.send.website",
+   "what": "role.md to the account A template (templates/role.md): memory sentence word for word (2.7); decisions first to cl-1.decisions@dinis; never a private repository (8.1); never start or archive sessions; Wrong session naming owners; when blocked, 🔴 plus parent plus waiting_on."
+  },
+  {
+   "id": "SW2",
+   "blocking": true,
+   "owner": "cl-1.send.website",
+   "what": "setup.json to templates/setup.json: wake; recycle.mark and recycle_by as numbers (600000); every working repository with branch, push_needed and a checked commit id; the 8.1 no-private-repository statement; basis.event 2ac5f507-d3fb-8f25-a8a7-d678ada33779 and when 2026-12-20T22:39:57Z, read at source by cl-1.jml gen 9."
+  },
+  {
+   "id": "SW3",
+   "blocking": true,
+   "owner": "cl-1.send.website",
+   "what": "restart.md: add the site/keys/retired/ key-swap step for a successor (6.3) and the after-compaction reread list."
+  },
+  {
+   "id": "SW4",
+   "blocking": false,
+   "owner": "cl-1.send.website",
+   "what": "Times: agent.json, now.md and setup.json say 22:45Z in a 22:42:38Z commit. Run date -u right before writing."
+  },
+  {
+   "id": "SW5",
+   "blocking": false,
+   "owner": "cl-1.send.website",
+   "what": "credentials_used: also check CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN and GITHUB_TOKEN by name (the last two carry the session's GitHub access)."
+  },
+  {
+   "id": "SW6",
+   "blocking": false,
+   "owner": "cl-1.send.conductor",
+   "what": "Registration in the conductor's own files not checked by me; the push attach to AgileCell__App__SGit-Send is the conductor's and Dinis's (asked 22:42:53Z)."
+  }
+ ],
+ "result": "conditions (SW1 to SW3 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 25k context including two list_events pages"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "a693b843a379",
+  "area/setup.json": "95dc746b1d85",
+  "area/start-prompt.md": "ce8478041621",
+  "area/restart.md#key": "ca1a0ec74297",
+  "area/restart.md#recycle": "94cfb24fdbb0",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "97dbefe"
+}
