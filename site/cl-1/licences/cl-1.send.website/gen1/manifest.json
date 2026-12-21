@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "db0217bf534cc7655ce77f7d687c16ec9add3d6b632a6162dc50189be99a748e",
+      "sha256": "9005aa018584453cae9628d3cbf56e7abee90ae01b1e9af3fec89889665c7310",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "b368ff1a9b6793ea942470942ae77415f016f8c7",
+      "source_commit": "70862e877ec45226e2b6b7c23533d6a12bf3692e",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.send.website/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
-      "copied_at": "2026-12-20T22:46Z",
-      "supersedes": "conditions at 77544fb/3d398fe; re-check at Site__Agent__Sites dc7166e: SW1 to SW3 met, pass; hashes in follow_up"
+      "copied_at": "2026-12-21T13:53Z",
+      "supersedes": "pass at b368ff1 (dc7166e); mover 70862e8 at Site__Agent__Sites 323ea3f: Issues__Send widened to push on Dinis's ~13:51Z words as relayed by its conductor (not read at source per the record's message); pass; setup.json 79f56319964c, others unchanged"
     }
   ],
-  "updated_at": "2026-12-20T22:46Z"
+  "updated_at": "2026-12-21T13:53Z"
 }

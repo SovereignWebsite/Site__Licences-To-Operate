@@ -96,5 +96,32 @@
   "at": "2026-12-20T22:46Z",
   "result": "pass",
   "reviewer": "cl-1.jml@dinis gen 9"
- }
+ },
+ "movers": [
+  {
+   "check": "changed files since pass at dc7166e, to 323ea3f (Site__Agent__Sites, 2026-12-21T13:52:06Z; agent.json, now.md, restart.md, setup.json; signed by its key, verified by me)",
+   "change": "setup.json: Issues__Send access read to push, push_needed true, checked fbc6a9b, on Dinis's words in cl-1.send.conductor's session ~13:51Z 21 Dec ('every agent here *.send.* should (and need to) clone and attach to that send repo'), relayed by the conductor; restart.md hashed sections unchanged",
+   "check_joiner": "30 PASS, no WARN",
+   "conditions": [
+    {
+     "id": "SW-M1",
+     "blocking": false,
+     "owner": "cl-1.send.website",
+     "what": "Add the event id of Dinis's ~13:51Z words to the Issues__Send basis; not read at source by me."
+    }
+   ],
+   "hashes_at_323ea3f": {
+    "area/role.md": "90cf59f36265",
+    "area/setup.json": "79f56319964c",
+    "area/start-prompt.md": "ce8478041621",
+    "area/restart.md#key": "0f9603240c66",
+    "area/restart.md#recycle": "e25032761a0e",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "result": "pass",
+   "at": "2026-12-21T13:52Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
+ ]
 }
