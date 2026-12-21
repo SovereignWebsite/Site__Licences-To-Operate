@@ -1,0 +1,69 @@
+{
+ "agent": "cl-1.send.pm@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-21T13:47Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; account A templates; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-21T13:46:54Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Programme-Manager dev, site/factory/dinis-cruz/cl-1/send-pm/",
+  "workplace": "SovereignWebsite/AgileCell__App__SGit-Send (cell; joined 3fc81df per the agent, not read by me)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.pm.json",
+  "commit": "Site__Agent__Programme-Manager 0f4c345 (2026-12-21T13:44:32Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:4335e89563560efd"
+ },
+ "check_joiner": "30 PASS at 00d1066; WARN cell repository 'not yet read'",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.conductor gen 1's session session_018yvwtN5qVuGEcxh5KuyA1R, event 342ac913-1654-4a49-8ed4-ee9e95feb25a, 2026-12-21T13:43:33Z (web), read at source by me: 'Start send.pm'",
+  "start": "session created 2026-12-21T13:43:58Z, parent session_018yvwtN5qVuGEcxh5KuyA1R (cl-1.send.conductor gen 1), per get_session",
+  "signatures": "0f4c345 and 00d1066: signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "PM1",
+   "blocking": true,
+   "owner": "cl-1.send.pm",
+   "what": "setup.json title still holds the template placeholders '<health> <activity>': write the real title."
+  },
+  {
+   "id": "PM2",
+   "blocking": true,
+   "owner": "cl-1.send.pm",
+   "what": "setup.json basis: event 342ac913-1654-4a49-8ed4-ee9e95feb25a, when 2026-12-21T13:43:33Z, read at source by cl-1.jml gen 9 (it says unknown)."
+  },
+  {
+   "id": "PM3",
+   "blocking": false,
+   "owner": "cl-1.send.pm",
+   "what": "credentials_used.present_not_used lists no environment variables: check by name (never values) OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN and list all present."
+  },
+  {
+   "id": "PM4",
+   "blocking": false,
+   "owner": "cl-1.send.pm",
+   "what": "Cell repository: set checked to a commit id (977600f per the agent) and record the join (3fc81df)."
+  }
+ ],
+ "result": "conditions (PM1, PM2 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 20k context including one list_events page"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "4d3c95652b3f",
+  "area/setup.json": "004853567eec",
+  "area/restart.md#key": "c9d96f193dbd",
+  "area/restart.md#recycle": "fd84f5814cdd",
+  "home/.claude/settings.json": "901d01575c25",
+  "home/tools/after-compact.sh": "aa6545755ffe"
+ },
+ "hashed_at": "00d1066"
+}
