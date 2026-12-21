@@ -107,7 +107,8 @@
      "id": "SW-M1",
      "blocking": false,
      "owner": "cl-1.send.website",
-     "what": "Add the event id of Dinis's ~13:51Z words to the Issues__Send basis; not read at source by me."
+     "what": "Add event d531b79b-34ca-4f33-bc48-3aa6eb2e7b95 (2026-12-21T13:51:24Z, read at source by cl-1.jml gen 9) to the Issues__Send basis.",
+     "met": "Site__Agent__Sites d6aef9c (2026-12-21T13:53:39Z; setup.json only; signed, verified by me; 30 PASS)"
     }
    ],
    "hashes_at_323ea3f": {
@@ -121,7 +122,17 @@
    },
    "result": "pass",
    "at": "2026-12-21T13:52Z",
-   "reviewer": "cl-1.jml@dinis gen 9"
+   "reviewer": "cl-1.jml@dinis gen 9",
+   "basis_at_source": "Dinis in cl-1.send.conductor gen 1's session, event d531b79b-34ca-4f33-bc48-3aa6eb2e7b95, 2026-12-21T13:51:24Z (web), read at source by me: 'and yes every agent here *.send.* should (and need to) clone and attach to that send repo'. Serves every *.send.* member's Issues__Send push.",
+   "hashes_at_d6aef9c": {
+    "area/role.md": "90cf59f36265",
+    "area/setup.json": "d8eed5fe5f2f",
+    "area/start-prompt.md": "ce8478041621",
+    "area/restart.md#key": "0f9603240c66",
+    "area/restart.md#recycle": "e25032761a0e",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   }
   }
  ]
 }
