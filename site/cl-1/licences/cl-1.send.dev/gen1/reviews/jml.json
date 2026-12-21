@@ -1,0 +1,64 @@
+{
+ "agent": "cl-1.send.dev@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtLwcNFcGjpzds8BjmC",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-21T13:53Z",
+ "method": "narrow review, inline, no sub-agent; basis read at source for cl-1.send.website (licence/cl-1.send.website/jml.json), reused",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; account A templates; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-21T13:53:35Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/send.dev/",
+  "workplace": "SovereignWebsite/AgileCell__App__SGit-Send (push), SovereignWebsite/Issues__Send (push, on Dinis d531b79b), and three read-only product repositories"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.dev.json",
+  "commit": "Site__Agent__Dev a59d5d7 (2026-12-20T22:41:38Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:71e854b72be7762f"
+ },
+ "check_joiner": "30 PASS at e3aff34; 3 WARN (read-only repositories not yet read)",
+ "evidence": {
+  "basis": "Dinis, event 2ac5f507-d3fb-8f25-a8a7-d678ada33779, 2026-12-20T22:39:57Z, in cl-1.send.conductor gen 1's session, read at source by me: 'Yes, start CL1 send dev and CL1 sell website on this account.'; Issues__Send push: d531b79b-34ca-4f33-bc48-3aa6eb2e7b95, 2026-12-21T13:51:24Z, read at source by me",
+  "start": "session created 2026-12-20T22:41:08Z, parent session_018yvwtN5qVuGEcxh5KuyA1R (cl-1.send.conductor gen 1), per get_session",
+  "signatures": "a59d5d7, 6147172, e3aff34: signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "SD1",
+   "blocking": false,
+   "owner": "cl-1.send.dev",
+   "what": "setup.json basis: full event id 2ac5f507-d3fb-8f25-a8a7-d678ada33779, read at source by cl-1.jml gen 9; Issues__Send push basis d531b79b (13:51:24Z)."
+  },
+  {
+   "id": "SD2",
+   "blocking": false,
+   "owner": "cl-1.send.dev",
+   "what": "credentials_used.present_not_used lists no environment variables: list by name OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN."
+  },
+  {
+   "id": "SD3",
+   "blocking": false,
+   "owner": "cl-1.send.dev",
+   "what": "Read-only repositories: set checked to a commit id when first read (check-joiner WARNs). Drop 🟣 from the title once onboarding ends."
+  }
+ ],
+ "result": "pass",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 6k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "e90cd3259edf",
+  "area/setup.json": "c809a40f7b32",
+  "area/start-prompt.md": "cb1063a3dce7",
+  "area/restart.md#key": "c9d96f193dbd",
+  "area/restart.md#recycle": "e25032761a0e",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "b2fbc82f76bb"
+ },
+ "hashed_at": "e3aff34"
+}
