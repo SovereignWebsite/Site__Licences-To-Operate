@@ -22,13 +22,14 @@
     "S3",
     "A1 (no model name; 'as get_session reports it', accepted by cl-1.maestro as no product name)",
     "A2",
-    "A3"
+    "A3",
+    "JML re-check pass (Site__Agent__JML 7c3b5c7)",
+    "Its own push to SGit-AI__Website__Send and __API: Dinis 'Yes, connect both', event 56420c7e, 2026-12-22T16:52:31Z in its session, read at source by me"
   ],
   "open": [
     "S2 least access: a Send-only environment, Dinis's decision (cl-1.maestro, 18:56Z); the agent cannot close it",
-    "Its own push to two SGit-AI repositories is recorded on Dinis's 'Yes, connect both' in its session: event id asked, not yet read at source by me; maintainer bound on Issues__Send differs from members' and goes in the loop block",
-    "Loop block (proposals/2026-12-20__send-loop-licence.md) unsigned: cl-1.maestro signs nothing until Dinis sets coordinator, lease, usage ceiling and max parallel; the Issues__Send bound is to be reworded to Issues__Send #175 (plan comment, hourly update, free after an hour) and agents' role.md aligned after",
-    "JML re-check: role.md and setup.json changed since the JML pass (LtO hash changed); asked of cl-1.jml"
+    "Maintainer bound on Issues__Send goes in the loop block (drafted 7a78826)",
+    "Loop block (proposals/2026-12-20__send-loop-licence.md) unsigned: cl-1.maestro signs nothing until Dinis sets coordinator, lease, usage ceiling and max parallel; the Issues__Send bound is to be reworded to Issues__Send #175 (plan comment, hourly update, free after an hour) and agents' role.md aligned after"
   ],
   "decision": "none yet: licence not complete; no unattended claims (S5) until the loop block is signed"
 }

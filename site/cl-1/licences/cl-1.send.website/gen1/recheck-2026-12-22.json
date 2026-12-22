@@ -24,13 +24,13 @@
     "S5",
     "A1",
     "A2",
-    "A3"
+    "A3",
+    "JML re-check pass (Site__Agent__JML 7c3b5c7)"
   ],
   "open": [
     "S4 least access: Send-only environment, Dinis's decision",
     "Attach with push to SGit-AI__Website__Send: NOT approved; waits for Dinis's yes in this agent's own session",
-    "Loop block (proposals/2026-12-20__send-loop-licence.md) unsigned: cl-1.maestro signs nothing until Dinis sets coordinator, lease, usage ceiling and max parallel; the Issues__Send bound is to be reworded to Issues__Send #175 (plan comment, hourly update, free after an hour) and agents' role.md aligned after",
-    "JML re-check: role.md and setup.json changed since the JML pass (LtO hash changed); asked of cl-1.jml"
+    "Loop block (proposals/2026-12-20__send-loop-licence.md) unsigned: cl-1.maestro signs nothing until Dinis sets coordinator, lease, usage ceiling and max parallel; the Issues__Send bound is to be reworded to Issues__Send #175 (plan comment, hourly update, free after an hour) and agents' role.md aligned after"
   ],
   "decision": "none yet: licence not complete; no unattended claims (S5) until the loop block is signed"
 }
