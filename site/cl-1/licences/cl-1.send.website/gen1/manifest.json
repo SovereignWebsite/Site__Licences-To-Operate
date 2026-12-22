@@ -5,13 +5,13 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "3fd011f196c080c53e80fc64d18231bbef9a0622694499d25173ef6b7f1688d6",
+      "sha256": "c58ab9dce7b70d51e33b661ddcbf9ccfcdd6c872d4feb84a56b9f97a87aa97bd",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "1c7af4159aa6e2b245400ad7e7712134a0fd289d",
+      "source_commit": "7c3b5c761c82b1e7ff55da8f87cf521f7e0e039a",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.send.website/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
-      "copied_at": "2026-12-21T13:55Z",
-      "supersedes": "mover 70862e8 (323ea3f); 1c7af41: SW-M1 met at Site__Agent__Sites d6aef9c (setup.json only), setup.json d8eed5fe5f2f, others as at 323ea3f"
+      "copied_at": "2026-12-22T19:04Z",
+      "supersedes": "JML re-check after account C conditions"
     },
     {
       "path": "reviews/abp.json",
@@ -32,5 +32,5 @@
       "copied_at": "2026-12-22T18:52Z"
     }
   ],
-  "updated_at": "2026-12-22T18:52Z"
+  "updated_at": "2026-12-22T19:04Z"
 }

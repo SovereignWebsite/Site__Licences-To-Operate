@@ -166,6 +166,38 @@
     "shared_with": "cl-1.google.conductor, cl-1.services.conductor, cl-1.send.conductor movers of 14 Dec"
    },
    "reviewer": "cl-1.jml@dinis gen 8"
+  },
+  {
+   "check": "changed files since mover pass at 437e00d, to 3f8bb234 and key file 5194d6f5 (Site__Agent__Conductor, 2026-12-22T18:57:34Z); every area commit in between signed by its key 603d367c, verified by me",
+   "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-22T19:01:24Z): re-check after account C conditions",
+   "key": "5194d6f5 adds id, generation 1 and supersedes null to site/keys/cl-1.send.conductor.json; ssh line and fingerprints unchanged (diff read by me)",
+   "change": "role.md: Issues__Send rule (d531b79b), lanes confirmed by Dinis de6ded86 (18:48:01Z 22 Dec), people's-data vaults (12 Dec 11:02:08Z), recycle wording; setup.json: push to SGit-AI/SGit-AI__Website__Send and SGit-AI__Website__Send__API on Dinis's 'Yes, connect both' (22 Dec, in its session; not read at source by me), each push to dev needing his go-ahead",
+   "check_joiner": "25 PASS; FAIL role 8.1, role start-or-archive, setup recycle.handover_file and successor_started_by; the same FAILs were present at 437e00d (re-run by me), so not new; a conductor compacts and starts agents",
+   "conditions": [
+    {
+     "id": "SC-M3",
+     "blocking": false,
+     "owner": "cl-1.send.conductor",
+     "what": "Give the event id of Dinis's 'Yes, connect both' (push to two SGit-AI repositories, 22 Dec) so it can be read at source; until then recorded as relayed."
+    },
+    {
+     "id": "SC-M4",
+     "blocking": false,
+     "owner": "cl-1.send.conductor",
+     "what": "Long-standing template gaps (present at 437e00d): role.md never-a-private-repository line (8.1); setup.json recycle.handover_file and successor_started_by."
+    }
+   ],
+   "hashes_at_3f8bb234": {
+    "area/role.md": "6f66cc6a802a",
+    "area/setup.json": "be328f865f2b",
+    "area/restart.md#key": "6652329c9161",
+    "area/restart.md#recycle": "cff0cb921038",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "result": "pass (mover); SC-M3, SC-M4 not blocking",
+   "at": "2026-12-22T19:03Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
   }
  ]
 }

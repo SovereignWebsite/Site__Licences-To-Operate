@@ -60,5 +60,33 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "b2fbc82f76bb"
  },
- "hashed_at": "e3aff34"
+ "hashed_at": "e3aff34",
+ "movers": [
+  {
+   "check": "changed files since pass at e3aff34, to 08ca590 (Site__Agent__Dev; 591c69a, 518cf50, 08ca590, all signed by its key, verified by me)",
+   "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-22T19:01:24Z): re-check after account C conditions",
+   "change": "role.md: title pattern line (account C S7); setup.json: SD1 full basis id, working repositories expanded, one read-only repository checked (edc06d7); answers to account C conditions",
+   "check_joiner": "29 PASS; WARN two read-only repositories not yet read; WARN now.md 18:58 UTC in an 18:54:26Z commit",
+   "conditions": [
+    {
+     "id": "SD-M1",
+     "blocking": false,
+     "owner": "cl-1.send.dev",
+     "what": "now.md time ahead of its commit (18:58 in 18:54:26Z). Run date -u right before writing."
+    }
+   ],
+   "hashes_at_08ca590": {
+    "area/role.md": "cdcca9b299b1",
+    "area/setup.json": "b1262be4ff10",
+    "area/start-prompt.md": "cb1063a3dce7",
+    "area/restart.md#key": "c9d96f193dbd",
+    "area/restart.md#recycle": "e25032761a0e",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "b2fbc82f76bb"
+   },
+   "result": "pass",
+   "at": "2026-12-22T19:03Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
+ ]
 }

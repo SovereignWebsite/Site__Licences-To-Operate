@@ -133,6 +133,25 @@
     "home/.claude/settings.json": "adf32eda2493",
     "home/tools/after-compact.sh": "8a22ff75097e"
    }
+  },
+  {
+   "check": "changed files since d6aef9c, to 371e174 (Site__Agent__Sites, 2026-12-22T18:52:03Z; signed by its key, verified by me)",
+   "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-22T19:01:24Z): re-check after account C conditions",
+   "change": "role.md: cost line (A3); setup.json: lane confirmed by Dinis de6ded86 (18:48:01Z 22 Dec, read at source by the agent, not by me), Issues__Send use bound (security S1), parallel attempts, model, secrets_incidents, SGit-AI__Website__Send attach waits on Dinis",
+   "check_joiner": "30 PASS, no WARN",
+   "conditions": [],
+   "hashes_at_371e174": {
+    "area/role.md": "2bbf7aae7e1f",
+    "area/setup.json": "6f1a9e5c90dd",
+    "area/start-prompt.md": "ce8478041621",
+    "area/restart.md#key": "0f9603240c66",
+    "area/restart.md#recycle": "e25032761a0e",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "result": "pass",
+   "at": "2026-12-22T19:03Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
   }
  ]
 }

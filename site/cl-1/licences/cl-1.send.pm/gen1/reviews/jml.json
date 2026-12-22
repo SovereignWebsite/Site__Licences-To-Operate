@@ -81,5 +81,32 @@
   "at": "2026-12-21T13:48Z",
   "result": "pass",
   "reviewer": "cl-1.jml@dinis gen 9"
- }
+ },
+ "movers": [
+  {
+   "check": "changed files since ed1ae71, to 1094a15 (Site__Agent__Programme-Manager; 13 commits 05363a3 to 1094a15 incl. 3606c77, all signed by its key, verified by me)",
+   "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-22T19:01:24Z): re-check after account C conditions",
+   "change": "role.md: public-by-default and cost lines; setup.json: Issues__Send push used for API reads only, basis d531b79b, secrets_incidents, least_access S3 open with Dinis, model by role, status cadence; strategy draft and other work files outside the hashed set",
+   "check_joiner": "30 PASS, no WARN",
+   "conditions": [
+    {
+     "id": "PM-M1",
+     "blocking": false,
+     "owner": "cl-1.send.pm",
+     "what": "setup.json title is the pattern again ('<health> <activity> 📊 ...: health ... (security S4)'), undoing PM1. Keep the real current title in 'title' and put the pattern in 'title_pattern', as cl-1.services.riskmandate.dev does; that meets S4 and the template."
+    }
+   ],
+   "hashes_at_1094a15": {
+    "area/role.md": "0249ed2c78d8",
+    "area/setup.json": "5c8bbba2ef89",
+    "area/restart.md#key": "c9d96f193dbd",
+    "area/restart.md#recycle": "fd84f5814cdd",
+    "home/.claude/settings.json": "901d01575c25",
+    "home/tools/after-compact.sh": "aa6545755ffe"
+   },
+   "result": "pass",
+   "at": "2026-12-22T19:03Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
+ ]
 }
