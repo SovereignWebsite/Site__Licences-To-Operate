@@ -19,7 +19,7 @@
  },
  "check_joiner": "30 PASS at 56eb2f2; WARN cell repository not read yet",
  "evidence": {
-  "basis": "relayed: Dinis in cl-1.send.conductor's session, 22 Dec, 'Yes, you can start it, but remember that the first step is to create the pages on the website'; event id not given; not read at source by me (that transcript is too heavy to page; uuid asked of the conductor)",
+  "basis": "Dinis in cl-1.send.conductor gen 1's session session_018yvwtN5qVuGEcxh5KuyA1R, event 6f3a338a-04ab-4d9e-8ed8-e7fe24cea9ea, 2026-12-22T18:58:04Z (web, by voice), read at source by me: 'Yes, you can start it, but remember that the first step is to create the pages on the website ... even when I do the outreach, I really should be just pointing to a page on our website ...'",
   "start": "session created 2026-12-22T19:09:05Z, parent session_018yvwtN5qVuGEcxh5KuyA1R (cl-1.send.conductor gen 1), per get_session",
   "signatures": "67f9dfc and 56eb2f2: signed by its key, verified by me",
   "outreach_limits": "role.md:10 Never write to, invite or tag anybody outside, by any channel; post anything anywhere (checked by me)"
@@ -35,7 +35,7 @@
    "id": "SA2",
    "blocking": true,
    "owner": "cl-1.send.ambassador and cl-1.send.conductor",
-   "what": "setup.json basis: event uuid and time of Dinis's 'Yes, you can start it ...' (asked of the conductor); cl-1.jml reads it at source."
+   "what": "setup.json basis: event 6f3a338a-04ab-4d9e-8ed8-e7fe24cea9ea, when 2026-12-22T18:58:04Z, read at source by cl-1.jml gen 9."
   },
   {
    "id": "SA3",
@@ -50,7 +50,7 @@
    "what": "Cell repository: set checked to a commit id once read; Issues__Send per Dinis d531b79b (every *.send.* agent)."
   }
  ],
- "result": "conditions (SA1, SA2 blocking)",
+ "result": "pass at re-check (d9e208d); was conditions",
  "cost": {
   "parent": {
    "gen": 9,
@@ -66,5 +66,21 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "56eb2f2"
+ "hashed_at": "56eb2f2",
+ "follow_up": {
+  "commit": "Site__Agent__Outreach 82ff044 (19:16:24Z) and d9e208d (19:21:15Z), signed by its key, verified by me",
+  "check_joiner": "30 PASS, no WARN",
+  "met": "SA1 title '🟢 ⏳ 📣 cl-1.send.ambassador@dinis (gen 1)', pattern in title_pattern; SA2 basis 6f3a338a at 18:58:04Z; SA3 environment variable names; SA4 cell read at e154137 (per the agent)",
+  "hashes_at_d9e208d": {
+   "area/role.md": "dec611f198b6",
+   "area/setup.json": "04c769616c81",
+   "area/restart.md#key": "da1b0f1ef90c",
+   "area/restart.md#recycle": "0919b71d63f7",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "at": "2026-12-22T19:21Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 9"
+ }
 }
