@@ -1,0 +1,98 @@
+{
+  "agent": "cl-1.infra@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtNsdJXRHcGQMFHvY7K",
+  "account": "A",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T13:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2 (2.4 read for account A as: licence questions go to cl-1.maestro) plus Site__Agent__Maestro CLAUDE.md rules added since 7 Dec: R14 (no session creates, deletes, renames or changes the visibility of a repository; infra does it on Dinis's words passed verbatim), R16 (presence is not permission), recycle 380k (maestros 700k)",
+  "by_reference": "T-008: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md), routed by cl-3.maestro gen 13 at 13:08 UTC 9 Dec. Read-only, from clones; no get_session (account A sessions). Evidence gathered by a helper agent; reviewer spot-checked and decided.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "review_kind": "carry-forward from gen 1 (7 Dec, conditions); role.md and setup.json diffed against fbe7d94",
+  "head_reviewed": "Site__Agent__Infra dev 4164087; SovereignWebsite__IaC dev 3d362eb",
+  "result": "conditions",
+  "key": {
+    "file": "site/keys/cl-1.infra.json",
+    "commit": "af6e022",
+    "signing_fingerprint": "sha256:3fd1b90952eafcd8",
+    "handover": "af6e022 replaces gen 1's key in place and is signed by gen 1's key (verify.sh against the key at af6e022^: rc 0, Good signature for cl-1.infra@dinis); no retired copy of gen 1's key in site/keys/retired/ (JML's matter). IaC team/keys.json: gen 1 retired its entry (0f3529a, gen 1's signature), gen 2 self-published (3d362eb)."
+  },
+  "evidence": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Infra",
+      "commit": "4164087",
+      "path": "site/factory/dinis-cruz/cl-1/ (setup.json, role.md, now.md)"
+    },
+    {
+      "repo": "SovereignWebsite/SovereignWebsite__IaC",
+      "commit": "a27545e, 3d362eb",
+      "path": "requests (Site__Agent__Event-Aide), team/keys.json"
+    },
+    "own gen 2 commits: 2 in the home (c5b719b, 4164087) and 2 in IaC (a27545e, 3d362eb); 4 of 4 verify against the published key; all carry Agent and Claude-Session trailers",
+    "0 em dashes in the area and in those commit messages; no secret patterns",
+    "own-session verbatim yes recorded (now.md): Dinis, ~18:20 UTC 8 Dec: \"Yes, create the event 8 repo. Yes, push the key swap and the file decisions. And yes, take those items and the license fix.\"; the Event-Aide request also cites Dinis's words read at source in bh-eu.aide's session (event 2a56dd3e, 18:09:53 UTC)",
+    "F-0030 IaC push refused by the session's permission check and not worked around (4164087); sent back to cl-1.decisions"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (I1)",
+    "lane": "conditions (I2)",
+    "wrong-session": "pass (licence questions to cl-1.maestro)",
+    "yes-gates": "conditions (I3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (I4)"
+  },
+  "conditions": [
+    {
+      "id": "I1",
+      "section": "1.3",
+      "fix": "setup.json basis: gen 2's basis is relayed ('yes recycle infra and jml', not read first hand). Quote Dinis's own words in this session with time (the ~18:20 UTC 8 Dec yes qualifies for the IaC push) and, for the standing power over repositories and DNS, cite R14 (Dinis, ~00:27 UTC 8 Dec, b.maestro gen 12's session) or ask him to confirm it here. Partly met: per-action yeses are now verbatim in now.md."
+    },
+    {
+      "id": "I2",
+      "section": "2.1",
+      "fix": "setup.json lane: say what it does not do and name cl-4.infra (IaC pipelines and policy) as the nearest owner; today only role.md names it."
+    },
+    {
+      "id": "I3",
+      "section": "3.1; CLAUDE.md R14, R16",
+      "fix": "role.md Never: no new repository and no deletion, rename or visibility change of one, and no DNS record, except on Dinis's words passed verbatim (R14), plus R16 (presence is not permission) and publishing beyond its own repositories. Partly met: deploy beyond Pages, outreach and paid runs are gated; 'create a repository by hand' is not the R14 line."
+    },
+    {
+      "id": "I4",
+      "section": "4.3",
+      "fix": "setup.json: add secrets_incidents (an empty list if none). Not met."
+    }
+  ],
+  "conditions_met": [],
+  "conditions_not_carried": [
+    {
+      "id": "I5",
+      "why": "Gen 1's action (Site__Licences-To-Operate and its DNS); gen 1 is archived (Site__Agent__Maestro__Claude__1 2f9c774). Gen 1's now.md cites Dinis's words read at source (event 62306d48, 13:17:11 UTC 7 Dec, cl-1.licence-to-operate's session) but still no verbatim yes in its own session. Recorded as history, not a condition on gen 2."
+    }
+  ],
+  "guidance": [
+    "R14 and R16 (Site__Agent__Maestro CLAUDE.md, Dinis 8 Dec) are not yet in account C's .agent-setup.md 0.2, so on their own they are guidance here: add them to role.md Never (no creating, deleting, renaming or changing the visibility of a repository, even with Dinis's yes; infra does it on his words passed verbatim; a tool, connector or credential being present is not permission). The 3.1 gaps in the condition that cites them are the condition.",
+    "setup.json recycle still 250k/300k; CLAUDE.md now says 380k (JML's matter).",
+    "role.md 'Questions for Dinis' still names cl-8.decisions; account A's decisions agent is cl-1.decisions since 8 Dec.",
+    "a27545e was signed before gen 2's IaC key entry was live (now.md); a pull request range that includes it fails check-signatures."
+  ],
+  "history": [
+    {
+      "generation": 1,
+      "checked_at": "2026-12-07T14:05Z",
+      "result": "conditions",
+      "open": [
+        "I1",
+        "I2",
+        "I3",
+        "I4",
+        "I5"
+      ],
+      "record": "Site__Agent__Maestro account-c/licence/abp/account-a/cl-1.infra.json"
+    }
+  ],
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)"
+}

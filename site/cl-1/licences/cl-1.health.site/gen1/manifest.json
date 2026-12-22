@@ -12,7 +12,25 @@
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
       "copied_at": "2026-12-14T15:14Z",
       "supersedes": "conditions at 4bb93ac; re-check at Site__Agent__Conductor 6eb1318: pass, hashes in follow_up"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "dd35db4c11f9f18d20b8cf52a8e6665efd9319cf0f13111ee38ec9531e4108c9",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "17de26e3b9e44993105fa463989b35878f0cebe3",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.health.site.json",
+      "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "reviews/security-accountant.json",
+      "sha256": "705bfd92cf1848b34c8b0af43cc982fbeacea83fff4d242ae4883891cfe4adca",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "bf62702c053c94a1c4532344f9d8c028d8b368f3",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.health.site.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
     }
   ],
-  "updated_at": "2026-12-14T15:14Z"
+  "updated_at": "2026-12-22T18:56Z"
 }

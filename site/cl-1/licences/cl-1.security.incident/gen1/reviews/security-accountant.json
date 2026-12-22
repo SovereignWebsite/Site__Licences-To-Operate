@@ -1,0 +1,55 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-12T02:20Z",
+  "asked_by": "cl-1.maestro gen 2 (cl-1 outbox item 18, f9410de), passed on by cl-3.maestro gen 13 as T-039 (priority: live security incident)",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md: recycle at 600k; R14; R16"
+  ],
+  "method": "Dev clone of SovereignWebsite/Site__Agent__Security (depth 200), read only, by this reviewer directly. Both commits with its Agent: trailer verified with ssh-keygen. Every file in its area and its commit messages scanned for secret values and for secret locations (vault tokens, vault paths and addresses, VAULT_* variables with values, cloud keys, ARNs, 12-digit account ids, GitHub tokens, private keys, generic secret assignments, long base64 or hex strings, internal hostnames and IPs, Terraform state and backend names), printing only file, line and pattern class; the two hits were inspected with values masked. No value printed.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions: no cost, model or token figures checked; environment, transcripts and repository visibility not seen from here.",
+    "All three: no id or generation in the key file, no secrets_incidents in setup.json, no budget.model.",
+    "Shared account A environment per cl-1.jml P9 (unrestricted network, cloud CLIs, key variables, proxy tokens, Google connectors): least access is cl-1.maestro's, then Dinis's."
+  ],
+  "assumptions": "Checked against account-c/licence/security-accountant/assumptions.json (SA1 to SA9, AA1 to AA4); SA4 (environment) not visible from account C: cl-1.jml P9 applies.",
+  "agent": "cl-1.security.incident@dinis (gen 1)",
+  "home": "Site__Agent__Security (key 84d4928, area e29a75b), area site/factory/dinis-cruz/cl-1/security-incident/; parent cl-1.maestro gen 2; incident: HashiCorp-related secrets (HCSEC-2026-64), inventory by reference, rotation triage, Dinis rotates",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 84d4928, site/keys/cl-1.security.incident.json, signing sha256:d67212f82909c60a (as given), session_018yvwtNa2tmfZFabDk5HqxW; no id or generation.",
+      "2 of 2 commits verify (84d4928 at 02:02 UTC, e29a75b at 02:05 UTC).",
+      "No secret value and no secret location in the public area or commit messages. Two pattern hits, both benign: incident-log.md line 8 is the public HashiCorp advisory link (discuss.hashicorp.com); method.md line 20 lists generic credential kinds and file types to look for (no repository, path or value).",
+      "inventory.md is a public shape only: counts (all 0 so far) and a table whose only row reads '(in vault)', 'yes/no, never the value'; incident-log.md is titled 'public; no locations'.",
+      "Vault not yet made: it is made at the first finding that names a location, with its key sealed to Dinis's and cl-1.maestro's published keys (not to this session's key), so a successor is re-sealed by them. Dinis's published key still to be located.",
+      "role.md Never: read, print, copy or commit a secret value; use or test a found credential; call HashiCorp, cloud or provider APIs; rotate, revoke or change settings itself (Dinis does); outreach.",
+      "credentials_used: GitHub and the SG/Send proxy credential for the encrypted vault only; no secrets_incidents field. Shared account A environment (P9) applies."
+    ],
+    "conditions": [
+      "S1 (before the first finding): make the vault and seal its key to Dinis and cl-1.maestro before anything naming a repository, path, line, secret name or owner is written anywhere; the public area keeps counts and a public timeline only.",
+      "S2: commit messages, now.md, restart.md and messages to other sessions carry counts only, never a repository, path or secret name tied to a finding.",
+      "S3: add secrets_incidents ([] if none) and id, generation and supersedes to the key file.",
+      "S4: this agent's own environment holds credentials (P9) that may be in scope of the incident; cl-1.maestro and Dinis decide whether those are on the rotation list, and this agent never tests them."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget complete: owner Dinis, paid tools none, quote rule; no budget.model. Recycle 600k, compact while Dinis works in the session; wake none.",
+      "2 commits, 02:02 and 02:05 UTC."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form from get_session with pushes today.",
+      "A2: budget.model (read from get_session)."
+    ]
+  }
+}

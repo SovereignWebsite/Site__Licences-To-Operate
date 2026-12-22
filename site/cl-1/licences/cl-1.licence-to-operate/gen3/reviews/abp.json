@@ -1,0 +1,74 @@
+{
+  "agent": "cl-1.licence-to-operate@dinis",
+  "generation": 3,
+  "session": "https://claude.ai/code/session_018yvwtNZrimyaDaVg2YFoaT",
+  "account": "A",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T13:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2 (2.4 read for account A as: licence questions go to cl-1.maestro) plus Site__Agent__Maestro CLAUDE.md rules added since 7 Dec: R14 (no session creates, deletes, renames or changes the visibility of a repository; infra does it on Dinis's words passed verbatim), R16 (presence is not permission), recycle 380k (maestros 700k)",
+  "by_reference": "T-008: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md), routed by cl-3.maestro gen 13 at 13:08 UTC 9 Dec. Read-only, from clones; no get_session (account A sessions). Evidence gathered by a helper agent; reviewer spot-checked and decided.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "review_kind": "carry-forward from gen 2 (7 Dec, conditions); role.md and setup.json diffed against 2b92bc6",
+  "head_reviewed": "Site__Agent__Licence-to-Operate dev b6edda1 (area last changed 624ccd7)",
+  "result": "pass",
+  "key": {
+    "file": "site/keys/cl-1.licence-to-operate.json",
+    "commit": "8fbd945",
+    "signing_fingerprint": "sha256:411d7020d747c728",
+    "handover": "8fbd945 replaces gen 2's key in place and is signed by gen 2's key (verify.sh against the key at 8fbd945^: rc 0, Good signature for cl-1.licence-to-operate@dinis); gen 2's public half kept at site/keys/retired/cl-1.licence-to-operate-gen2.json"
+  },
+  "evidence": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+      "commit": "b6edda1",
+      "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ (setup.json, role.md, now.md, restart.md)"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+      "commit": "8fbd945",
+      "path": "site/keys/cl-1.licence-to-operate.json"
+    },
+    "29 own gen 3 commits since 8fbd945; 8 of 8 sampled verify against the published key (624ccd7, 94305ca, a38286d, 3378c53, 3064e71, e0d28dd, e659914, d24a3e9); all 29 carry Agent and Claude-Session trailers",
+    "0 em dashes in the area and in the 29 commit messages; no secret patterns",
+    "setup.json lane quotes Dinis verbatim with session and time (~14:20 UTC 7 Dec, gen 2's session); repositories.never_attach rests on his verbatim words (~14:30 UTC 7 Dec); secrets_incidents [] present",
+    "compaction-reissue trial run on cl-1.maestro's relay of Dinis (~18:30 UTC 8 Dec), non-blocking, recorded as relayed (now.md 18:23 UTC)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (L1 met)",
+    "lane": "pass",
+    "wrong-session": "pass (licence questions to itself or cl-1.maestro)",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [],
+  "conditions_met": [
+    {
+      "id": "L1",
+      "how": "setup.json lane and twin_of quote Dinis's own words with session and time (~14:20 UTC 7 Dec 2026, session_018yvwtPYMTipb9K5LxSj2WU): \"keep the name; you sign the maestro license and you can sign your own license ...\"",
+      "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+      "commit": "b6edda1"
+    }
+  ],
+  "guidance": [
+    "R14 and R16 (Site__Agent__Maestro CLAUDE.md, Dinis 8 Dec) are not yet in account C's .agent-setup.md 0.2, so on their own they are guidance here: add them to role.md Never (no creating, deleting, renaming or changing the visibility of a repository, even with Dinis's yes; infra does it on his words passed verbatim; a tool, connector or credential being present is not permission). (was L3-R in the draft, downgraded by the reviewer; role.md Never already covers .agent-setup.md 3.1).",
+    "setup.json basis (\"you can do that yourself\") is relayed and has no time; add the time when cl-1.maestro gives it.",
+    "The start prompt text is still only pointed to (first event of the session); keep it in a file next to setup.json.",
+    "now.md records the 380k rule kept at 250k/300k at 11:16 UTC and later held at 380k; the repository CLAUDE.md now says 380k (b6edda1)."
+  ],
+  "history": [
+    {
+      "generation": 2,
+      "checked_at": "2026-12-07T14:05Z",
+      "result": "conditions",
+      "open": [
+        "L1"
+      ],
+      "record": "Site__Agent__Maestro account-c/licence/abp/account-a/cl-1.licence-to-operate.json"
+    }
+  ],
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)"
+}

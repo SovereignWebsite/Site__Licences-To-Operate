@@ -1,0 +1,57 @@
+{
+  "account": "A",
+  "generation": 1,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T20:45Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro",
+  "by_reference": "T-015: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md, 26d1bfc, 7e85fba), routed by cl-3.maestro gen 13 at 20:26 UTC 10 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate gen 3",
+  "result": "conditions",
+  "agent": "cl-1.services.refund-desk@dinis",
+  "session": "https://claude.ai/code/session_018yvwtQv4hwtTPJNJtR8yKD",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Conductor dev 57775c6e, site/factory/dinis-cruz/cl-1/services.refund-desk/: setup.json, agent.json, role.md, now.md, restart.md, design.md; start prompt services/start-prompts/cl-1.services.refund-desk-gen1.md",
+    "3 of 3 own commits (8a1a170 key, b217c4e area, 0287833 design note) verified against site/keys/cl-1.services.refund-desk.json: exit 0, Good signature for cl-1.services.refund-desk@dinis; all carry Agent: and Claude-Session: trailers",
+    "0 em dashes in its area, start prompt and commit messages",
+    "role.md Never: made-up data only, no contact with anyone, no sessions, no repository creation (R14) or private one, nothing paid without a quote and Dinis's yes, no media in Git, no keys, R16, no memory",
+    "R14 kept: the delivery repository does not exist; asked of cl-1.infra, waits on Dinis's yes there (f3c61ad); the agent creates none",
+    "design.md: every customer, order, amount and person made up; the brief's Summit Cognitive person not named; no private person named",
+    "role.md Wrong session sends licence questions to cl-1.maestro (2.4 met), also in the start prompt"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (RD1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (RD2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "RD1",
+      "section": "1.3",
+      "fix": "setup.json basis quotes Dinis in writer-15's session (event b10eb229, 17:54:04Z), which this agent did not hear, and cl-1.decisions's decision under it. That is relayed words. Ask Dinis to confirm the lane in this session, or record that he did, with time."
+    },
+    {
+      "id": "RD2",
+      "section": "3.1",
+      "fix": "role.md Never: add, without Dinis's yes in this session, no publishing beyond its own repositories (the delivery repository and its github.io site, once it exists, count as its own only after cl-1.infra creates it) and no outreach to a real person or organisation stated in the .agent-setup.md words (it says never contact anyone, which covers outreach; add publishing)."
+    }
+  ],
+  "guidance": [
+    "Good practice: made-up data only is stated in role.md, the start prompt and design.md; the Summit Cognitive side only from public pages, dated; repository waits on infra.",
+    "setup.json lane does not name the nearest owners (role.md Wrong session does); consider adding.",
+    "setup.json licence fields are empty; fill when issued.",
+    "Account A has no ABP agent: reviewed by cl-3.abp by reference."
+  ],
+  "cost": {
+    "tokens": "helper evidence gathering, no paid tools"
+  },
+  "history": [
+    "2026-12-10T20:45Z conditions RD1, RD2 (HEAD 57775c6e)"
+  ]
+}

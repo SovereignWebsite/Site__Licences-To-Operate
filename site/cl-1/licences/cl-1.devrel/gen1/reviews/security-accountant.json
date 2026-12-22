@@ -1,0 +1,71 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-11T18:45Z",
+  "asked_by": "cl-1.maestro gen 2 (cl-1 outbox item 11, df59aa4), passed on by cl-3.maestro gen 13 as T-034",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md: recycle at 600k; R14; R16"
+  ],
+  "method": "Dev clone of Site__Agent__Conductor (at 6dc426c), read only, by this reviewer directly. All 5 commits with its Agent: trailer verified with ssh-keygen; secret, email and phone patterns over its diffs; setup.json, role.md, restart.md and now.md read.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions: no cost, model or token figures checked; environment, transcripts and repository visibility not seen from here.",
+    "All three: no id or generation in the key file, no secrets_incidents in setup.json, no budget.model.",
+    "Shared account A environment per cl-1.jml P9 (unrestricted network, cloud CLIs, key variables, proxy tokens, Google connectors): least access is cl-1.maestro's, then Dinis's."
+  ],
+  "assumptions": "Checked against account-c/licence/security-accountant/assumptions.json (SA1 to SA9, AA1 to AA4); SA4 (environment) not visible from account C: cl-1.jml P9 applies.",
+  "agent": "cl-1.devrel@dinis (gen 1)",
+  "home": "Site__Agent__Conductor, area site/factory/dinis-cruz/cl-1/devrel/; parent cl-1.maestro gen 2; reads SGit-AI/SGit-AI__CLI and others; its own DevRel repository waits on Dinis (R14 via infra)",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 39c1478, site/keys/cl-1.devrel.json, signing sha256:03e4dd840dbcb989 (as given), session_018yvwtNfHttat7nehVHyve6; no id, generation or supersedes.",
+      "5 of 5 commits verify (39c1478, 0400b0f, 22dd53a, 070de2b, 6dc426c); none under its session signed by another key.",
+      "No secret patterns, 0 email addresses, 0 phone numbers (4 number hits are dates) in its diffs; only Dinis named. No workflows.",
+      "role.md Never: post on GitHub issues, social media or anywhere outside, or contact people or outside agents, without Dinis's yes in its session; never commit a vault key; no private person named without consent; sgit output that can carry a key not run unfiltered (6.4a).",
+      "Proposals vault (id in restart.md) pushed with the proxy's SG/Send credential on Dinis's words (18:18 UTC, recorded verbatim in its dinis/ folder). Its key lives only in the session scratchpad; not sealed to cl-1.maestro; restart.md says if the clone is gone, ask Dinis for a new vault. Publishing the vault's read key is asked of Dinis, not done.",
+      "credentials_used: GitHub (session git and gh) and the SG/Send proxy credential as above. No secrets_incidents field."
+    ],
+    "conditions": [
+      "S1: add id, generation and supersedes to the key file.",
+      "S2: add secrets_incidents ([] if none).",
+      "S3: seal the proposals vault key to cl-1.maestro and list it in a cl-1 held.json with a checked open (or record that the vault is disposable, on Dinis's word).",
+      "S4: community work: people's names, handles and contact details (contributors, users, maintainers) never in Git or on its page unless public in their own repositories and relevant; anything more goes in a vault; outreach only with Dinis's yes, as role.md says.",
+      "S5: publish the vault read key only after Dinis's yes, and only once nothing in the vault is private.",
+      "S6 (to cl-1.maestro, with Dinis): least access on the shared environment (P9)."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget complete: owner Dinis, paid tools none, quote rule before anything paid, a new session or outreach, cost line in now.md; no budget.model.",
+      "Recycle 600k, compact mode while Dinis works in the session, compact hook named; wake none.",
+      "Cost line 'to read from get_session at next update'; 5 commits today (18:05 to 18:31 UTC), two of them check fixes (22dd53a, 070de2b)."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form with figures and pushes today.",
+      "A2: budget.model (read from get_session).",
+      "A3: fold small fixes into work commits."
+    ]
+  },
+  "recheck": {
+    "at": "2026-12-11T21:30Z",
+    "asked_by": "cl-3.maestro gen 13 (T-035 b), after cl-1.licence-to-operate's mover check (Site__Agent__JML 2d61392)",
+    "evidence": [
+      "Moved home to Site__Agent__DevRel: key republished unchanged at 1a58c9e (signing sha256:03e4dd840dbcb989), area at 0f870e6; both commits verify.",
+      "S3: sealed/psxmqxas.vault-key.to-cl-1.maestro.enc is a sealed envelope signed by devrel's own key (sender fingerprint in the envelope matches); not opened. cl-1.maestro records holding it, verified, at Site__Agent__Maestro__Claude__1 9b0ea84 (its setup.json lists it).",
+      "S5: setup.json says the read-only key is already published in proposals.json and on the area page 'on Dinis's yes in this session (11 Dec 2026)'. His words are not recorded verbatim (the dinis/ folder holds only the 18:18 UTC brief), and account A sessions are not readable from account C, so the yes was not read at source."
+    ],
+    "result": {
+      "S3": "met",
+      "S5": "open: the key is published; record Dinis's words verbatim with time and session event in dinis/, and confirm the vault holds nothing private (proposals only)"
+    }
+  }
+}

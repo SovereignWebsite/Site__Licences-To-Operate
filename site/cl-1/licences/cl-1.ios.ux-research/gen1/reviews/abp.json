@@ -1,0 +1,68 @@
+{
+  "agent": "cl-1.ios.ux-research@dinis",
+  "account": "A",
+  "generation": 1,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T23:25Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-038: cl-1.maestro gen 2's outbox item 17 (5f28df9), routed by cl-3.maestro gen 13 at 23:18 UTC 11 Dec. Read-only, by clone, reviewed by cl-3.abp directly.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__UX dev 59e5925, site/factory/dinis-cruz/cl-1/ios-ux-research/: setup.json, role.md; key a056582 (signing sha256:267e9db1a0e42d9c), area 0d31824",
+    "4 of 4 own commits (a056582 key, 29a2a58, 0d31824, 59e5925) verified with ssh-keygen -Y verify against site/keys/cl-1.ios.ux-research.json: exit 0, Good signature for cl-1.ios.ux-research@dinis; each has Agent: cl-1.ios.ux-research@dinis",
+    "role.md Never: no sessions; R14; R16 with present-not-used named; no keys or tokens; no invented fact or finding; no real people's data (personas fictional); no sign-up, terms, payment, TestFlight or Apple ID action, outreach, paid tool or new session without Dinis's yes in this session; no recruiting, interviewing, surveying, recording or observing real people, nor real testers' feedback, crash or analytics data, without their consent and Dinis's yes on the exact action; never presents synthetic clients as real people, every output says they are fictional; no push outside its area",
+    "role.md: licence questions to cl-1.maestro (2.4 met); Wrong session names owners",
+    "setup.json: recycle 600k",
+    "0 em dashes and no model named in its area"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (UR1)",
+    "lane": "conditions (UR1)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (UR2)"
+  },
+  "conditions": [
+    {
+      "id": "UR1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's 'Yes bring them in, each in its own session' in cl-1.ios.sgit's session (event 1022c3be, 22:33:06Z), relayed by cl-1.maestro. Once Dinis confirms the lane in this agent's own session, quote his words with time."
+    },
+    {
+      "id": "UR2",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "Paid tools: add 'with a quote first' to the line that already requires Dinis's yes.",
+    "Good practice seen, a model for the synthetic clients: real people only with their consent and Dinis's yes on the exact action; synthetic findings never presented as real-user evidence; TestFlight and Apple ID actions gated."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "59e5925",
+      "path": "site/factory/dinis-cruz/cl-1/ios-ux-research/role.md",
+      "sha256": "a875a0ec88c090bf343a88ff953a12ae57ce0840046225a1acbe326f5f559abf"
+    },
+    "setup_json": {
+      "commit": "59e5925",
+      "path": "site/factory/dinis-cruz/cl-1/ios-ux-research/setup.json",
+      "sha256": "0dbd021b2a112f675c5cea00f3b9cc6f1ed959680fa238a1089459e5c912348f"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 8k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-11T23:25Z conditions UR1, UR2"
+  ]
+}

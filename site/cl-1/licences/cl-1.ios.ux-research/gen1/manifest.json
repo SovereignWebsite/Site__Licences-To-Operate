@@ -12,7 +12,25 @@
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:160153d3ffda3438)",
       "copied_at": "2026-12-11T23:19Z",
       "supersedes": "pass at b2170159; update 5a258a9f: UX3 met by cl-1.maestro (Site__Agent__Maestro__Claude__1 2c011bd, read at source); nothing open"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "0cac9df073798ff001ecd91e3e77269decfd557188f9015741327730dce4b647",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "32b83a1e4fc1831e89981c3da5627c03322d736a",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.ios.ux-research.json",
+      "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "reviews/security-accountant.json",
+      "sha256": "eaa2c8285eae6d932590afefe93e93aa589e05b3ec9b501e9f983a1b33c2bb6f",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "bdd53d45359b1d6d1347a10074205677e4568fba",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.ios.ux-research.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
     }
   ],
-  "updated_at": "2026-12-11T23:19Z"
+  "updated_at": "2026-12-22T18:56Z"
 }

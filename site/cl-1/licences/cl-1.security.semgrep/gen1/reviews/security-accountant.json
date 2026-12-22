@@ -1,0 +1,55 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-09T17:05Z",
+  "asked_by": "cl-1.maestro gen 2 (Site__Agent__Maestro bb7357f, cl-1 outbox, section added 2026-12-09T16:52Z), passed on by cl-3.maestro gen 13 as T-010",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md recycle points (380k for agents, no recycle while Dinis works in the session)"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions from here, so no cost or token figure could be checked; GitHub API refused, so visibility not checked.",
+    "Only cl-1.services.catalog has a row in the round table; cl-1.design and cl-1.reporter.blackhat-eu appear only in the 16:38 UTC outbox note."
+  ],
+  "agent": "cl-1.security.semgrep@dinis (gen 1)",
+  "home": "SovereignWebsite/Site__Agent__Security dev, area site/factory/dinis-cruz/cl-1/semgrep/; work repository Site__Platform__Semgrep not yet made (waits on cl-1.infra, R14)",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 2e484bc, site/keys/cl-1.security.semgrep.json, signing sha256:38b637fa67c2ce1f, session_018yvwtM77ch1gVzgod24u6X; matches setup.json and agent.json; no id, generation or supersedes.",
+      "4 of 4 commits verify (2e484bc, 9de9f8b, 21e0931, 710f5ba); none of its session's commits signed by another key.",
+      "Secret scan: no hits in its diffs, messages or area.",
+      "No workflow added or changed; seeded signers.yml and pages.yml run on push to dev (pages also daily), no pull_request or pull_request_target trigger, actions pinned by tag.",
+      "No scanning vendor account or token yet (setup.json not_used).",
+      "Disclosure risk: its area is under site/, which Pages publishes; role.md limits scans to our own repositories but says nothing on where findings may be written."
+    ],
+    "conditions": [
+      "S1: add secrets_incidents ([] if none).",
+      "S2: add id and generation to the key file.",
+      "S3 (before its first scan): a rule in role.md and setup.json that findings on unfixed issues never go under site/, into any public repository, log or artefact; only fixed or redacted summaries are published.",
+      "S4 (before any scan workflow is enabled, reviewed first): actions pinned by SHA; no pull_request_target and no secrets on fork pull requests; SARIF and logs kept out of public artefacts; any scanner token named only, held as an Actions or environment secret, never in Git.",
+      "S5: record the visibility of its home and of Site__Platform__Semgrep once made."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget: owner Dinis, paid_tools none, quote rule; no model or cost_line field. Recycle 380k (compaction if Dinis works in the session); wake none.",
+      "Cost line 'see get_session', pushes today stale (says 2, was 4 from 16:50 to 16:58 UTC); two now.md-only commits (21e0931, 710f5ba); recorded times ahead of commit times."
+    ],
+    "conditions": [
+      "A1: budget.model (read from get_session) and budget.cost_line now.md.",
+      "A2: cost line in the agreed form with current get_session figures and correct pushes today.",
+      "A3: fold status-only commits into work commits.",
+      "A4: take times from the clock (date -u)."
+    ]
+  }
+}

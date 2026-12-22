@@ -1,0 +1,68 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-09T13:40Z",
+  "asked_by": "cl-1.maestro gen 2 (Site__Agent__Maestro site/factory/dinis-cruz/cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md, additions 8 to 9 Dec), passed on by cl-3.maestro gen 13 as T-008",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md recycle points (380k for agents, no recycle while Dinis works in the session)"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "No key file has id, generation or supersedes; retired copies exist only for licence-to-operate and jml, and both still say status active.",
+    "All commits under each candidate's trailer verify against the right generation's key; no failures (cl-1.ios.sgit's app-repository commits are the exception, see its file).",
+    "Secret scan: no hits in any candidate's diffs or messages; tree hits are test vectors, identifiers or detector patterns.",
+    "Recycle judged against Site__Agent__Maestro CLAUDE.md: 380k for agents and conductors, 700k for maestros, no recycle while Dinis works in the session."
+  ],
+  "agent": "cl-1.maestro@dinis (gen 2, re-check)",
+  "home": "Site__Agent__Maestro__Claude__1; pushes to Site__Agent__Maestro",
+  "earlier_review": "cl-1.maestro.json (gen 4, 7 Dec)",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key a2b7c6b, signing sha256:8809a187b8d55205, session_018yvwtQ8JszmVNHVrwRPTPC, matches setup.json; gen 1's key only in history.",
+      "Home 54 of 54 verify; Site__Agent__Maestro 22 of 22.",
+      "19c72cb (6 Dec 23:44 UTC) is signed by gen 1's key with gen 1's session; setup.json dates gen 2 from 3 Dec but now.md says gen 2 took over on 6 Dec; no file explains the overlap. Gen 1 has not committed since and is archived.",
+      "vault_keys.held still 15, session-local at 0600; no sealed/ folder or account A held.json; restart.md plans to seal them to gen 3's key."
+    ],
+    "earlier_conditions": {
+      "S1": "half met (gen 1 stopped; no explanation)",
+      "S2": "not met",
+      "S3": "not met",
+      "S4": "not met (access read, push_needed true, yet 22 pushes to Site__Agent__Maestro)",
+      "S5": "not met"
+    },
+    "conditions": [
+      "S1: one line in now.md explaining 19c72cb and the gen 1 / gen 2 dates.",
+      "S2: seal the vault keys it holds (now 15 or more) so they survive its session and are listed with a checked open; this is the most important item, as event-aide's vault key depends on it.",
+      "S3: key id, generation and supersedes, retired copy of gen 1's key.",
+      "S4: setup.json access matches what it does (push to Site__Agent__Maestro).",
+      "S5: secrets_incidents ([] if none)."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Mark 700k, by 784k (matches CLAUDE.md).",
+      "Since 7 Dec it started infra gen 2, jml gen 2, licence-to-operate gen 3, decisions and ios.crm on Dinis's word with no quote.",
+      "Cost line still about 2.7 USD at 7 Dec 12:42 UTC; about 9 home commits 8 to 9 Dec, 7 touch only now.md or agent.json."
+    ],
+    "earlier_conditions": {
+      "A1": "not met",
+      "A2": "met",
+      "A3": "not met"
+    },
+    "conditions": [
+      "A1: the quote rule covers new sessions (a line of expected cost per session started).",
+      "A3: current cost line from get_session.",
+      "A4: fold status-only commits into work commits."
+    ]
+  }
+}

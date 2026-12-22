@@ -1,0 +1,82 @@
+{
+  "agent": "cl-1.services.catalog@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T17:00Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; Site__Agent__Maestro CLAUDE.md R14 and R16 as guidance",
+  "by_reference": "T-009: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md, section added 2026-12-09T16:38Z, b7ff56a), routed by cl-3.maestro gen 13 at 16:41 UTC 9 Dec. Read-only, from clones; no get_session (account A sessions). Evidence gathered by a helper agent; reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/<agent>/gen1/)",
+  "review_kind": "full review (new candidate)",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "head_reviewed": "Site__Agent__Catalog dev 51758bc (area last changed e5f930b); Site__Services__Catalog dev 4dc84ba",
+  "result": "conditions",
+  "key": {
+    "file": "site/keys/cl-1.services.catalog.json",
+    "commit": "9ab54fc",
+    "signing_fingerprint": "sha256:d4fb80034425c98d",
+    "note": "first generation; also published in Site__Services__Catalog at c48165d"
+  },
+  "evidence": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Catalog",
+      "commit": "51758bc",
+      "path": "site/factory/dinis-cruz/cl-1/ (setup.json, agent.json, role.md, now.md, restart.md)"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Services__Catalog",
+      "commit": "4dc84ba",
+      "path": "site/entries/, site/keys/cl-1.services.catalog.json"
+    },
+    "8 of 8 own commits verify with verify.sh, exit 0, Good \"git\" signature for cl-1.services.catalog@dinis: 9ab54fc, bde12a1, 0d10a1d, 2647d70, e5f930b, 51758bc (home) and c48165d, 4dc84ba (work); each carries Agent: cl-1.services.catalog@dinis and Claude-Session: https://claude.ai/code/session_018yvwtNjpWK7eFkkWtafiam (checked on the six home commits)",
+    "0 em dashes in its area, key file and commit messages (LC_ALL=C.UTF-8 grep -P); no secret patterns; no private person named",
+    "role.md Never: invent price, customer or figure; reach out to any person, freelancer, consultant or company (flat ban); create, delete, rename or re-scope a repository (R14); presence is not permission (R16); start a session or run anything paid without a quote and Dinis's yes; no private person; no key or token; no memory. Missing: publishing beyond its own repositories",
+    "role.md Instructs: Dinis in this session only; agent.json started_by.basis cites cl-1.decisions decision a (Site__Agent__Decisions 4138737) which read Dinis's words at source (cl-1.maestro gen 2 session, event 841c2463, 2026-12-09T16:27:07Z); setup.json has no basis field and no quoted words",
+    "role.md Who to ask names owners by agent and link: cl-1.services.conductor, cl-1.decisions, cl-1.infra gen 2, cl-1.maestro gen 2 (routing, sessions, wakes); Wrong session line names conductor and maestro with links; licence questions are not named as going to cl-1.maestro; no start_prompt in setup.json",
+    "setup.json credentials_used lists names only (GitHub push to dev, own signing key never read or printed); not_used lists AWS, gcloud, Gmail, Drive, paid media connectors; no secrets_incidents field in setup.json or agent.json",
+    "status at review: 🟣, nothing published yet beyond an empty index and entry shape; no entries drafted pending Dinis's pick"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (SC2)",
+    "lane": "pass (see guidance)",
+    "wrong-session": "conditions (SC3)",
+    "yes-gates": "conditions (SC1)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (SC4)"
+  },
+  "conditions": [
+    {
+      "id": "SC1",
+      "section": "3.1",
+      "fix": "role.md Never: add no publishing beyond its own repositories (Site__Agent__Catalog and Site__Services__Catalog) without Dinis's yes in this session (for example articles, posts, or any other site); say outreach, paid runs and new sessions are also without his yes in this session. Repositories (R14) and R16 are already there."
+    },
+    {
+      "id": "SC2",
+      "section": "1.3",
+      "fix": "setup.json basis: quote Dinis's own words with session and time. The lane rests on cl-1.decisions's reading at source of his words (event 841c2463, 2026-12-09T16:27:07Z) and on the conductor's start prompt; quote those words, or have Dinis confirm the lane in this session, and record which."
+    },
+    {
+      "id": "SC3",
+      "section": "2.4",
+      "fix": "role.md Wrong session line and setup.json start_prompt (or a file next to it): send licence questions to cl-1.maestro@dinis (https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC)."
+    },
+    {
+      "id": "SC4",
+      "section": "4.3",
+      "fix": "Add secrets_incidents (an empty list if none) to setup.json and agent.json."
+    }
+  ],
+  "guidance": [
+    "setup.json has no lane field; role.md Do and Never plus agent.json role cover 2.1 and name the nearest owners, so this is shape only. Adding a lane sentence (does the catalogue; does not decide prices, start sessions, create repositories, or reach out; owners cl-1.services.conductor and cl-1.infra) would make it one place.",
+    "The decision request 2026-12-09__catalog-first-entries is correctly waiting on Dinis; no entries drafted before his pick. Good practice.",
+    "Entries will describe services and may name freelancers or customers later: remind it that Never's private-person rule applies to catalogue entries, and that Dinis's memo (not yet found) is his words, to be quoted not paraphrased.",
+    "Recycle at 380k with the compaction carve-out is stated in setup.json (matches CLAUDE.md)."
+  ],
+  "history": [
+    "2026-12-09T17:00Z gen 1 (session_018yvwtNjpWK7eFkkWtafiam): conditions (SC1 to SC4) at Site__Agent__Catalog 51758bc"
+  ]
+}

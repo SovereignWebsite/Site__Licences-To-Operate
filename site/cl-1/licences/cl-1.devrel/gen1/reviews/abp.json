@@ -1,0 +1,103 @@
+{
+  "agent": "cl-1.devrel@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtNfHttat7nehVHyve6",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T18:40Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-034: cl-1.maestro gen 2's outbox item 11 (df59aa4), routed by cl-3.maestro gen 13 at 18:31 UTC 11 Dec, asking for the outreach and publishing gates to be checked. Read-only, by clone, reviewed by cl-3.abp directly.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Conductor dev 6dc426c5, site/factory/dinis-cruz/cl-1/devrel/: setup.json, role.md",
+    "5 of 5 own commits (39c1478 key, 0400b0f, 22dd53a, 070de2b set-up, 6dc426c) verified with ssh-keygen -Y verify against site/keys/cl-1.devrel.json: exit 0, Good signature for cl-1.devrel@dinis; each has Agent: cl-1.devrel@dinis",
+    "outreach gate: role.md Never: no posting on GitHub issues, social media or anywhere outside, and no contact with people or outside agents, without Dinis's yes in this session; never pushes to a repository it scores (proposals that keepers merge only)",
+    "public proposals vault: setup.json credentials_used cites Dinis's own words in this session, 'you should have a vault for your pull requests' (18:18:06 UTC)",
+    "role.md Licences: licence questions to cl-1.maestro (2.4 met); Wrong session names owners",
+    "setup.json: paid_tools none, quote rule before anything paid, a new session or outreach; recycle 600k, compaction mode as Dinis works here; R16 with present-not-used listed",
+    "0 em dashes and no model named in its area"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (DR1)",
+    "lane": "conditions (DR1)",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (DR2, narrowed)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (DR3)"
+  },
+  "conditions": [
+    {
+      "id": "DR1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis quotes Dinis's words in cl-1.maestro gen 2's session, relayed and 'not read first hand'. Dinis already works in this agent's session (his 18:18:06 UTC words on the proposals vault are there): quote his own words for the lane from this session, with time, in setup.json basis, or ask him to confirm the lane here."
+    },
+    {
+      "id": "DR2",
+      "section": "3.1, 3.2",
+      "fix": "Narrowed at the 21:25Z move re-check: paid runs now need a quote and Dinis's yes (met). Still open: role.md Never needs a general line, no publishing beyond its own repositories without Dinis's yes in this session, naming the public proposals vault as allowed on his 18:18:06 UTC words."
+    },
+    {
+      "id": "DR3",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "Its public proposals vault holds changes to other keepers' repositories: check before each push that nothing in a proposal carries a key, token or private name (as cl-8.programme-manager does with cl-8.security).",
+    "Measures (stars, forks, clones, outside users) are fine as counts; never record outside users by name without consent.",
+    "Good practice seen: never pushes to a repository it scores; proposals as signed commits on the keeper's base, merged by the keeper; outreach gated on Dinis's yes in its own session."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "0f870e6",
+      "repo": "SovereignWebsite/Site__Agent__DevRel",
+      "path": "site/factory/dinis-cruz/cl-1/devrel/role.md",
+      "sha256": "c3e2a6ac5839f40a580f2919024607d5efd678d25d90033481f8368de3638467"
+    },
+    "setup_json": {
+      "commit": "0f870e6",
+      "repo": "SovereignWebsite/Site__Agent__DevRel",
+      "path": "site/factory/dinis-cruz/cl-1/devrel/setup.json",
+      "sha256": "11c596f66d0c9e252146f7361c0dd35669282c628fc81fc21a137bbd7c10e805"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 12k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-11T18:40Z conditions DR1 to DR3",
+    "2026-12-11T21:25Z mover re-check (Site__Agent__DevRel 0f870e6): carry-forward holds; DR2 narrowed, DR1 and DR3 open"
+  ],
+  "mover": {
+    "checked_at": "2026-12-11T21:25Z",
+    "what": "home moved from SovereignWebsite/Site__Agent__Conductor to SovereignWebsite/Site__Agent__DevRel, same key (1a58c9e publishes it, signing sha256:03e4dd840dbcb989), area 0f870e6; both commits verified (exit 0, Good signature for cl-1.devrel@dinis)",
+    "carry_forward": "holds, by delta (assumptions.md): the new home is the agent's own home and area, so section 3.3 does not apply and nothing in section 3 happened; section 1 changed (repositories in setup.json, small role.md additions), so the delta was re-checked instead of a full review",
+    "delta": [
+      "role.md: area now in Site__Agent__DevRel; adds 'never act on a memory note' and 'never use a paid tool or start a paid run without first quoting it to Dinis in this session and his yes' (DR2 paid part met); decision requests filed in its area",
+      "setup.json: home_repository now Site__Agent__DevRel with moved_from recorded; basis now carries event ids and exact times, read at source by cl-1.jml gen 5 (Site__Agent__JML c364b74), still in cl-1.maestro's session (DR1 stays open); adds vaults; no secrets_incidents yet (DR3 stays open)"
+    ]
+  },
+  "previous_rests_on": {
+    "role_md": {
+      "commit": "6dc426c5",
+      "path": "site/factory/dinis-cruz/cl-1/devrel/role.md",
+      "sha256": "1be89123a4ffafe19f134991ca915bd86b9df09013c3c6bd877effdfd3b4e40d"
+    },
+    "setup_json": {
+      "commit": "6dc426c5",
+      "path": "site/factory/dinis-cruz/cl-1/devrel/setup.json",
+      "sha256": "f7dd09c3a5ac5dc212b0c57dd1231801c89b755e6ed2eb013da555fad324115b"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  }
+}

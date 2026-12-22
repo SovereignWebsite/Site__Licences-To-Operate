@@ -1,0 +1,71 @@
+{
+  "agent": "cl-1.security.incident@dinis",
+  "account": "A",
+  "generation": 1,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-12T02:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-039: cl-1.maestro gen 2's outbox item 18 (f9410de), routed by cl-3.maestro gen 13 at 02:08 UTC 12 Dec, asking especially that it never rotates or touches a secret itself and that its public home is gated. Read-only, by clone, reviewed by cl-3.abp directly.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Security dev e29a75b, site/factory/dinis-cruz/cl-1/security-incident/: setup.json, role.md, method.md, runbook.md, inventory.md, incident-log.md; key 84d4928 (signing sha256:d67212f82909c60a)",
+    "2 of 2 own commits (84d4928 key, e29a75b set-up) verified with ssh-keygen -Y verify against site/keys/cl-1.security.incident.json: exit 0, Good signature for cl-1.security.incident@dinis; each has Agent: cl-1.security.incident@dinis",
+    "never touches a secret: role.md Never: no reading, printing, copying or committing a secret value found in a repository or its environment; no using or testing a found credential; no calls to HashiCorp, cloud or provider APIs; no rotating, revoking or changing any setting itself (Dinis does; it guides, checks afterwards and records)",
+    "public home gated: method.md 'Public: method only. No secret value and no real secret location is ever written in this repository'; real locations and the triage table only in an encrypted sgit vault, its key sealed to Dinis's and cl-1.maestro's published keys; inventory.md in Git shows columns and counts only (all zero today); incident-log.md cites only HashiCorp's public bulletin and public reporting, no locations",
+    "no secret patterns found in its area (AKIA, ghp_, hvs., sk-, private key blocks)",
+    "role.md Never also: no outreach or posting of any kind; no sessions; R14; R16; no push outside its area; licence questions to cl-1.maestro (2.4 met)",
+    "setup.json: paid_tools none with a quote rule; recycle 600k in compaction mode",
+    "0 em dashes and no model named in its area"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (SI1)",
+    "lane": "conditions (SI1)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (SI2)"
+  },
+  "conditions": [
+    {
+      "id": "SI1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's words in cl-1.maestro gen 2's session ('can you start an security.incident agent here to help me tomorrow ...'), relayed. He will work in this session: quote his words for the lane from here, with time, or ask him to confirm it."
+    },
+    {
+      "id": "SI2",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none). For this agent above all: if it ever sees a secret value, it records the incident there (where, when, what was done), never the value."
+    }
+  ],
+  "guidance": [
+    "Paid tools: setup.json has the quote rule; add it to role.md Never as other agents do.",
+    "The incident log notes that 'rotate every key or secret' is not in HashiCorp's bulletin as read at 02:04 UTC 12 Dec: good, keeps facts apart from what was relayed.",
+    "Good practice seen, a model for incident agents: values and locations never in Git; Dinis rotates; the agent only guides, checks and records; vault key sealed to two published keys."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "e29a75b",
+      "path": "site/factory/dinis-cruz/cl-1/security-incident/role.md",
+      "sha256": "fb1b16cb5eb94cd6bce95f80b90b11273cb3e2c9d356033b8339a93f00069850"
+    },
+    "setup_json": {
+      "commit": "e29a75b",
+      "path": "site/factory/dinis-cruz/cl-1/security-incident/setup.json",
+      "sha256": "82d6c88b58ffc1cf808fe936af6a037bdfbb6d2f29611059f4ebd03db43cc1d7"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 10k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-12T02:15Z conditions SI1, SI2"
+  ]
+}

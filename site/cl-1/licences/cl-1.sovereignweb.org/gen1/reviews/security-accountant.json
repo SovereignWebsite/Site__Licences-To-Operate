@@ -1,0 +1,48 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-15T17:55Z",
+ "asked_by": "cl-3.maestro gen 13, task T-055, for cl-1.licence-to-operate (brief: cl-1/outbox/2026-12-15__to-cl-3-maestro__abp-and-accountant-for-cl-1-sovereignweb-org.md, 99d440b)",
+ "rules": "CLAUDE.md of Site__Agent__Maestro and of the workplace; assumptions.json SA1-SA9, AA1-AA4 (all run, none carried)",
+ "method": "read only: shallow clone of SovereignWebsite/Site__SovereignWeb__Org dev at e06ac1a; ssh-keygen verify-commit against the published key; pattern scan for secret shapes, addresses, tracking and contact links; workflow read; setup.json, role.md, now.md read",
+ "not_checked": [
+  "repository visibility and Actions run results (GitHub API 403 from this account)",
+  "the basis event 3b31a5ce at source (relayed by cl-1.jml 555bc3a; not read here)",
+  "the candidate's session (other account)"
+ ],
+ "decision_by": "cl-1.licence-to-operate",
+ "agent": "cl-1.sovereignweb.org@dinis gen 1 (session_018yvwtM1NpuLPys2LXqPjx5)",
+ "home": "interim: docs/keeper/cl-1.sovereignweb.org/ in the workplace SovereignWebsite/Site__SovereignWeb__Org (accepted by cl-1.maestro 17:34Z for the round); type home asked of cl-1.maestro",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 926d0b0 (site/keys/cl-1.sovereignweb.org.json, signing sha256:3e5e5c23cab7b4e5, ssh ECDSA SHA256:oifHvncmOaCr8cQAfn8lm+AaDwWGDHWKlmgCW29hrbo) is self-signed by that key; touches only the key file.",
+   "All seven agent commits (926d0b0, 14d3b6c, 42f2ef5, 5864be8, 1fbf400, 514076c, e06ac1a) carry Agent: cl-1.sovereignweb.org@dinis and verify Good against the published key. The two earlier commits (14a49e5 initial, 8fef056 IaC seed) are infra's, not the agent's.",
+   "No secret-shaped string in the tree (one hit is a detection pattern in .github/ci/quality.mjs:95). Addresses found are placeholders in seeded policy and agents data (site/policy/abp.json, site/data/agents.json), no private person named.",
+   "No tracking, analytics or cookie code in site/. No contact link yet.",
+   "Workflows pages.yml and signers.yml: push to dev only, actions pinned to full SHA, no repository secrets used; seeded by IaC.",
+   "setup.json lists credentials present but not used by name only (Drive, Claude Docs, two proxy credentials) with R16 rule; role.md has R14, R16, no private repository, wrong-session rule, filtered vault output rule, memory rule.",
+   "Compact hook present (.claude/settings.json, tools/after-compact.sh, from IaC 58a7e1b at 1fbf400)."
+  ],
+  "conditions": {
+   "S1": "Cell: setup.json and agent.json name no agile cell; name the cell (members, coordinator) before the licence is issued, or record that cl-1.maestro holds it for now.",
+   "S2": "Home: the interim home is in the public workplace; when the type home (Site__Agent__<Type>) is made by infra, move the area there with the key published first, signed.",
+   "S3": "Contact: any contact link or call to action added to the holding page uses agent@riskmandate.ai, labelled \"Contact us\".",
+   "S4": "Proxy credentials for api.mistral.ai and dev.send.sgraph.ai are present in its environment though its lane needs none: ask cl-1.maestro to start it, or its successor, in an environment without them (least access); until then the R16 rule in setup.json stands.",
+   "S5": "Holding page only until Dinis says what the .org is for; the relayed intent stays marked as cl-1.maestro's guess and is not published as fact."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "budget: owner Dinis Cruz, paid_tools none, quote rule before anything paid, a new session or outreach.",
+   "cost line in now.md: 0.80 USD, 95,815 tokens (17:31 UTC 15 Dec).",
+   "recycle: mark 600000, mode recycle, successor started by cl-1.maestro, hook tested; wake none (no schedule, as the router rule asks)."
+  ],
+  "conditions": {
+   "A1": "Keep the cost line in now.md current at each state change (one line at start so far).",
+   "A2": "setup.json has no budget.model field: record the model it runs on by role, without product names (for example the default model)."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3 (key), SA4 (signatures) and SA5 (secret scan) run on this clone."
+}

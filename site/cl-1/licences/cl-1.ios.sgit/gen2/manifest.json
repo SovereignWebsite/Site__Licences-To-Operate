@@ -17,7 +17,25 @@
       "path": "compaction-2026-12-09T0907Z.json",
       "written_by": "cl-1.licence-to-operate (compaction trial record)",
       "copied_at": "2026-12-09T09:56Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "d703298d4ecc780c8a64b8bb9777880cce7e2844db717834851be602f66d5cb0",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "29c50ec7d33491c4dcafc0c5e43d3b2c44f19b12",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.ios.sgit.json",
+      "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "reviews/security-accountant.json",
+      "sha256": "b4b824b21f61dcac70af985f2b9d679d3df5b5f95ae1f3f93ee97ec152668b9f",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "ece58303e472cfda136bab275f68393b4fadb34a",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.ios.sgit.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
     }
   ],
-  "updated_at": "2026-12-09T09:58Z"
+  "updated_at": "2026-12-22T18:56Z"
 }

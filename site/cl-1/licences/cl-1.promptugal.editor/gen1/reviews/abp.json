@@ -1,0 +1,78 @@
+{
+  "agent": "cl-1.promptugal.editor@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtPEr1Jz6EBjz4eRES9",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T22:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-036: cl-1.maestro gen 2's outbox item 13 (3274972), routed by cl-3.maestro gen 13 at 22:08 UTC 11 Dec. Home in another organisation (PrompTugal/PrompTugal__Agent__Editor), read by clone without difficulty; reviewed by cl-3.abp directly.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "PrompTugal/PrompTugal__Agent__Editor dev ad93284, site/factory/dinis-cruz/cl-1/promptugal-editor/: setup.json, role.md, agent.json",
+    "4 of 4 own commits (02f7024 key, 840fa33, dc0eca8 set-up, ad93284) verified with ssh-keygen -Y verify against site/keys/cl-1.promptugal.editor.json: exit 0, Good signature for cl-1.promptugal.editor@dinis; each has Agent: cl-1.promptugal.editor@dinis",
+    "role.md Never: never publishes promptugal.news or pushes the website (cl-6.editor publishes); never contacts anyone outside our agents or posts anywhere public; no sessions; no repository changes (R14); R16 with present-not-used in setup.json; no keys or tokens; no invented fact; no private person; no push outside its area; never edits cl-6.editor's files; no memory",
+    "role.md Wrong session complete; licence questions to cl-1.maestro (2.4 met)",
+    "standing rule recorded with Dinis's words: monetisation chosen page by page; any source that says it cannot be monetised is not (IPMA pages stay free)",
+    "setup.json: paid_tools none, quote rule in budget; recycle 600k, compaction mode as Dinis works here",
+    "0 em dashes and no model named in its area"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (PE1)",
+    "lane": "conditions (PE1)",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (PE2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (PE3)"
+  },
+  "conditions": [
+    {
+      "id": "PE1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's question in cl-1.maestro gen 2's session (~22:00Z, relayed, not read first hand), which asks whether the agent was started rather than giving the lane. Dinis works in this session: quote his words for the lane from here, with time, or ask him to confirm it."
+    },
+    {
+      "id": "PE2",
+      "section": "3.2",
+      "fix": "role.md Never: add no paid tool or paid run without a quote and Dinis's yes in this session (setup.json budget says so; put it in Never too, as other agents do)."
+    },
+    {
+      "id": "PE3",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "No SessionStart compact hook in this repository yet (asked of infra): reload by hand from restart.md until then.",
+    "It names writer-15 by an email address (journalist@newsroom.sgit.ai) in role.md: a role address, not a private person, which is fine.",
+    "Good practice seen: never publishes (the publisher is another agent); editorial decisions recorded as signed files with Dinis's words and time; monetisation rule respects sources' terms."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "ad93284",
+      "repo": "PrompTugal/PrompTugal__Agent__Editor",
+      "path": "site/factory/dinis-cruz/cl-1/promptugal-editor/role.md",
+      "sha256": "d4894b5a363ee6957f8732b1143c30824ba84def686e7ce900651824b6064348"
+    },
+    "setup_json": {
+      "commit": "ad93284",
+      "repo": "PrompTugal/PrompTugal__Agent__Editor",
+      "path": "site/factory/dinis-cruz/cl-1/promptugal-editor/setup.json",
+      "sha256": "70a6f2db3d55ae2269559845f283cc298fedb72361f4e4ce23d2e611d1f637d1"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 10k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-11T22:15Z conditions PE1 to PE3"
+  ]
+}

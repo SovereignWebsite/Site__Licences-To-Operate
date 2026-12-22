@@ -1,0 +1,78 @@
+{
+  "agent": "cl-1.services.riskmandate.outreach@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtNZ8Zd7F57nu5o23Uk",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-17T12:40Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-057 (F-0044 cell): cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-17__to-cl-3-maestro__abp-and-accountant-for-f-0044-cell.md, 9c3e5a9, 1b3adbe), routed by cl-3.maestro gen 13 at 12:08 UTC 17 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Conductor dev 69447769, site/factory/dinis-cruz/cl-1/services.riskmandate.outreach/: setup.json, role.md, agent.json, now.md/restart.md; key 537fde1 (site/keys/cl-1.services.riskmandate.outreach.json); area 047c554",
+    "6 of 6 own commits (key 537fde1, area 047c554 and later) verified with ssh-keygen -Y verify: exit 0, Good signature for cl-1.services.riskmandate.outreach@dinis; each has Agent: cl-1.services.riskmandate.outreach@dinis and a Claude-Session trailer",
+    "2.4 met: role.md Wrong session and Licences name cl-1.maestro for licence questions",
+    "recycle mark 600000 in setup.json and role.md (meets 600k)",
+    "0 em dashes in the area (md and json)",
+    "no real person's name, address or contact details found in the area",
+    "not seen: the workplace outreach/ drafts (d509ef4)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (RMO1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "conditions (RMO3)",
+    "facts": "pass",
+    "secrets": "conditions (RMO2)"
+  },
+  "conditions": [
+    {
+      "id": "RMO1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's words in cl-1.maestro's session (event 1e9e8217, 11:27:34Z 17 Dec): \"we will need a journalist, editor, outreach, dev and designer ... start the delivery and agents\". They name roles, not this agent, and setup.json says 'not read first hand by me'. Under .agent-setup.md 0.3 a lane is confirmed by Dinis's words naming the agent, in its own session or in cl-1.maestro's; the area quotes no such naming, so the lane stays relayed. Have Dinis confirm it, naming this agent, in one of those."
+    },
+    {
+      "id": "RMO2",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    },
+    {
+      "id": "RMO3",
+      "section": "people (same rule as cl-8.crm.outreach and cl-1.event-aide)",
+      "fix": "role.md Never: add that people's details (names, contacts, notes on real people it drafts to) go in an encrypted vault only, never in Git or any public output; the brief already says so, its rules do not."
+    }
+  ],
+  "guidance": [
+    "Tell the delivery partner by account id only until Dinis confirms; scan found only 'riskmandate-indy' and no partner or private person's name in the area (the 'partner' hits are the product's own partner programme, public pages).",
+    "Good: every claim carries its source; audiences are kinds and public organisations, public facts only.",
+    "setup.json lane says what it does only; role.md Wrong session names owners."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "047c5544",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/services.riskmandate.outreach/role.md",
+      "sha256": "f7b585af2efdadb271001279150fe8069dc07506adf98730d38ad9acdd5f5b98"
+    },
+    "setup_json": {
+      "commit": "c156c092",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/services.riskmandate.outreach/setup.json",
+      "sha256": "f562f85206c3c9094ce5721d07ff88cd6d5a6c2bba9df265c68e73162cd8d010"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "61bd8ed",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 15k for the five, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-17T12:10Z conditions RMO1 to RMO2"
+  ]
+}

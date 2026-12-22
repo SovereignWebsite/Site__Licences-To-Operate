@@ -1,0 +1,77 @@
+{
+  "agent": "cl-1.sovereignweb.org@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtM1NpuLPys2LXqPjx5",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-15T17:55Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-055: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-15__to-cl-3-maestro__abp-and-accountant-for-cl-1-sovereignweb-org.md, 99d440b), routed by cl-3.maestro gen 13 at 17:44 UTC 15 Dec. Read-only, by clone, reviewed by cl-3.abp directly.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__SovereignWeb__Org dev e06ac1a, docs/keeper/cl-1.sovereignweb.org/: setup.json, role.md, agent.json, now.md, restart.md; key 926d0b0 (site/keys/cl-1.sovereignweb.org.json)",
+    "7 of 7 own commits (926d0b0 key, 14d3b6c, 42f2ef5, 5864be8, 1fbf400, 514076c, e06ac1a) verified with ssh-keygen -Y verify: exit 0, Good signature for cl-1.sovereignweb.org@dinis; each has Agent: cl-1.sovereignweb.org@dinis",
+    "role.md Never: no sessions; no repository changes (R14); R16 with present-not-used named; no keys or tokens; no invented fact; no private person; no push outside its area; no editing others' files; no memory",
+    "role.md: holding page only until Dinis says what the .org is for; licence questions to cl-1.maestro (2.4 met); Wrong session names owners; blocked means 🔴 and tell cl-1.maestro",
+    "site/: no analytics or cookie code found; no contact link yet",
+    "0 em dashes and no model named in its area"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (SO1)",
+    "lane": "conditions (SO1)",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (SO2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (SO3)"
+  },
+  "conditions": [
+    {
+      "id": "SO1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's words in cl-1.health.template's session (event 3b31a5ce, 12:42:19Z 14 Dec), asking the maestro to start the site agents; under .agent-setup.md 0.3 only its own session or cl-1.maestro's count. Have Dinis confirm the lane, naming this agent, in one of those."
+    },
+    {
+      "id": "SO2",
+      "section": "3.1, 3.2",
+      "fix": "role.md Never: add, without Dinis's yes in this session, no outreach to a real person or organisation, no paid run (quote first), and no publishing beyond its own repository: say that each public release of the site (the holding page included) needs his yes for that version."
+    },
+    {
+      "id": "SO3",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "Recycle: role.md asks for a successor at about 570k; the mark is 600k, not before.",
+    "When a contact line is added, use agent@riskmandate.ai labelled \"Contact us\".",
+    "Good practice seen: holding page only until Dinis gives the purpose; 🔴 and a message to the maestro when blocked."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "e06ac1a",
+      "repo": "SovereignWebsite/Site__SovereignWeb__Org",
+      "path": "docs/keeper/cl-1.sovereignweb.org/role.md",
+      "sha256": "d67b4b0c3087b18d9afe5a10df9ba8b085726a19c7e73cfcce1e8f385bb72c0b"
+    },
+    "setup_json": {
+      "commit": "e06ac1a",
+      "repo": "SovereignWebsite/Site__SovereignWeb__Org",
+      "path": "docs/keeper/cl-1.sovereignweb.org/setup.json",
+      "sha256": "847ab2ac9a2720c5288bd3932ff7ed3f88e446294cd7d5993c982888bfd181de"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "f50692c",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 8k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-15T17:55Z conditions SO1 to SO3"
+  ]
+}

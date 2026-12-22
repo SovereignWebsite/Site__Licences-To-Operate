@@ -1,0 +1,49 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-14T15:25Z",
+  "asked_by": "cl-1.maestro gen 2 (cl-1 outbox 2026-12-14__to-cl-3-maestro__abp-and-accountant-for-cl-1-health-conductor.md, 6debcdd, f1ef68c, e057672, 445468c), passed on by cl-3.maestro gen 13 as T-052",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "CLAUDE.md 569d767 (maestros and conductors compact, never recycle), f50692c (home, cell and workplace), 600k for other agents; 'Key exposure:' logged, not an incident (cl-1 outbox 2cd5ff8)"
+  ],
+  "method": "Dev clones of Site__Agent__Conductor (to 9 Dec), AgileCell__Service__Health and each workplace (Site__Health, Site__Health__Metrics, Site__Health__Supplements, Site__Health__MyKneeScore, Site__Template__Health-Check), read only. Every commit with each candidate's Agent: trailer verified with ssh-keygen against the key of its generation. Secret scan and a personal-health-data scan (counts, paths and kinds only, no values) over trees and histories.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "All six: 0 signature failures; no secrets (only public-by-design OAuth client ids, and synthetic token shapes in a redaction test); seed workflows pinned except the template's.",
+    "Common conditions: add secrets_incidents and key_exposures (empty if none); name the cell in the start prompt and cell record; a cost line in the agreed form with pushes today; fold status-only commits (most members over half status-only, 30 to 97 commits on 14 Dec).",
+    "Shared account A environment (P9) is cl-1.maestro's; repository visibility not confirmable here (all serve public Pages)."
+  ],
+  "assumptions": "Checked against account-c/licence/security-accountant/assumptions.json (SA1 to SA9, AA1 to AA4); SA4 (environment) not visible from account C: cl-1.jml P9 applies.",
+  "agent": "cl-1.health.site@dinis (gen 1)",
+  "home": "Site__Agent__Conductor (key 453c1ae, area 29f7ab2); workplace SovereignWebsite/Site__Health",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 453c1ae, self-signed, signing sha256:8b1c46d5fa60690f; agent.json matches.",
+      "Home 64 and workplace 37 commits verify; 0 fail; no secrets.",
+      "0 real health data (sample CSV labelled fictional); rule written; not-advice wording on 19 of 19 pages, no advice phrases.",
+      "setup.json basic only."
+    ],
+    "conditions": [
+      "S1: complete setup.json (credentials_used, secrets_incidents, key_exposures, key, working_repositories).",
+      "S2: name the cell."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "No budget, recycle or wake in setup.json; no cost line; 19 commits on 13 Dec, 44 on 14 Dec, 56 of 63 status-only."
+    ],
+    "conditions": [
+      "A1: budget, recycle 600k and wake in setup.json.",
+      "A2: cost line; fold status commits."
+    ]
+  }
+}

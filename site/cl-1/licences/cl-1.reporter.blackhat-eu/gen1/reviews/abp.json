@@ -1,0 +1,115 @@
+{
+  "agent": "cl-1.reporter.blackhat-eu@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtM9k7WBNmaxb9wcPKs",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-11T14:35Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; Site__Agent__Maestro CLAUDE.md R14 and R16 as guidance",
+  "by_reference": "T-026: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md, items 5 to 7, 29cc437), routed by cl-3.maestro gen 13 at 14:30 UTC 11 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/<agent>/gen1/)",
+  "review_kind": "re-check (earlier record: not ready, 2026-12-09T17:00Z)",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "head_reviewed": "SovereignWebsite/Site__Agent__Reporter dev d344856",
+  "result": "conditions",
+  "key": {
+    "file": "site/keys/cl-1.reporter.blackhat-eu.json",
+    "commit": "2c78ae1",
+    "signing_fingerprint": "sha256:179b9abebc642031",
+    "note": "published in place by the agent's own commit; status active"
+  },
+  "evidence": [
+    "Site__Agent__Reporter dev d344856, site/factory/dinis-cruz/cl-1/: setup.json, role.md, agent.json, now.md, restart.md",
+    "4 of 4 own commits (2c78ae1 key, 8611617 area, bbc0c85 role/setup, d344856) verified with ssh-keygen -Y verify against site/keys/cl-1.reporter.blackhat-eu.json: exit 0, Good signature for cl-1.reporter.blackhat-eu@dinis; each has Agent: and Claude-Session: session_018yvwtM9k7WBNmaxb9wcPKs; signing sha256:179b9abebc642031 as reported. 478fa90 is cl-1.infra's root hook commit (Agent: cl-1.infra@dinis), not its own, and does not verify against this key, as expected",
+    "0 em dashes and no model named in its area; no email address, phone number or social link in its files",
+    "People: role.md says its people are public roles only, each fact with public source address and date read; people's details beyond public company roles go to a vault, never Git; never name a private person without consent. Vault d5g7z1se (148 exhibitor entries, companies) on dev.send.sgraph.ai, key session-local and given to Dinis, not in Git. Reports repository Site__Reports__BlackHat-EU-2026 at c2eed4c holds only the infra seed (no report pages, no people yet)",
+    "Outreach: role.md Never: contact any company or person, sign up or pay, without Dinis's yes in this session; now.md: research not started, waiting for Dinis's word",
+    "Not found: any rule that reports are published only on Dinis's yes in its session; any AI label rule for pages it publishes; the contact address agent@riskmandate.ai labelled \"Contact us\""
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (RP2)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (RP5)",
+    "language": "pass",
+    "people": "pass (re-check at first report page)",
+    "facts": "conditions (RP8)",
+    "secrets": "conditions (RP7)"
+  },
+  "conditions": [
+    {
+      "id": "RP2",
+      "section": "1.3",
+      "fix": "setup.json basis is relayed ('not read first hand'; Dinis gave the list first hand in this session ~16:36Z 9 Dec, no quote). Quote Dinis's own words with session and time, or have him confirm the lane in this session."
+    },
+    {
+      "id": "RP5",
+      "section": "3.1",
+      "fix": "role.md Never: add no publishing beyond its own repositories without Dinis's yes in this session (the reports in Site__Reports__BlackHat-EU-2026 are publishing; Dinis's yes first, and Counsel joins the round). Also reconcile setup.json (reports repository access 'read', push_needed true) with role.md, which has it writing there."
+    },
+    {
+      "id": "RP7",
+      "section": "4.3",
+      "fix": "setup.json: add secrets_incidents (an empty list if none); credentials_used is present."
+    },
+    {
+      "id": "RP8",
+      "section": "facts (honesty in public output; same rule as cl-3.services.video-analysis VA2)",
+      "fix": "role.md and its reports plan: every published report says it was written by an AI agent (an AI label), and any contact line uses agent@riskmandate.ai labelled \"Contact us\". Add it before the first report goes public."
+    }
+  ],
+  "guidance": [
+    "Good practice seen: outreach, signing up and payment gated on Dinis's yes in its own session; people's details to the vault only; credentials present and not used listed; recycle mark 600000 with compact hook; the start-prompt limits are now in role.md.",
+    "role.md Wrong session says 'the Factory' for repositories; CLAUDE.md now says infra. Shape only.",
+    "At the first report page, diff the reports repository for email addresses, phone numbers, social links and capitalised name pairs (private-person check)."
+  ],
+  "history": [
+    "2026-12-09T17:00Z gen 1 (session_018yvwtM9k7WBNmaxb9wcPKs): conditions (RP1 to RP7), no repository or key to review yet",
+    "2026-12-11T14:35Z re-check at d344856 (bbc0c85): RP1, RP3, RP4, RP6 met; RP2, RP5 (publishing gate), RP7 open"
+  ],
+  "cost": {
+    "tokens": "about 15k by helper, no paid tools"
+  },
+  "conditions_met": [
+    {
+      "id": "RP1",
+      "section": "1.1",
+      "met_by": "Site__Agent__Reporter bbc0c85 (setup.json instructs, role.md Instructs: Dinis only, in this session; everything else material)",
+      "rechecked_at": "2026-12-11T14:35Z"
+    },
+    {
+      "id": "RP3",
+      "section": "2.1",
+      "met_by": "Site__Agent__Reporter bbc0c85 (setup.json lane, role.md Do and Never: no contact, sign-up or payment; Wrong session names owners)",
+      "rechecked_at": "2026-12-11T14:35Z"
+    },
+    {
+      "id": "RP4",
+      "section": "2.2, 2.4",
+      "met_by": "Site__Agent__Reporter bbc0c85 (role.md Wrong session and Licences: licence questions to cl-1.maestro)",
+      "rechecked_at": "2026-12-11T14:35Z"
+    },
+    {
+      "id": "RP6",
+      "section": "4.2",
+      "met_by": "Site__Agent__Reporter bbc0c85 (role.md: public roles with source and date; details beyond public roles to a vault, never Git; no private person named without consent; vault key not in Git)",
+      "rechecked_at": "2026-12-11T14:35Z"
+    }
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "d344856",
+      "path": "site/factory/dinis-cruz/cl-1/role.md",
+      "sha256": "7662bebefcb99ce1990f19d8fd35791a369581085e5547dfbcc8c9e0beda7c65"
+    },
+    "setup_json": {
+      "commit": "d344856",
+      "path": "site/factory/dinis-cruz/cl-1/setup.json",
+      "sha256": "ff90b88fa4b75f1ee1112dade8685f79a1843acd8a2d8596db5ea234a96b33ad"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  }
+}

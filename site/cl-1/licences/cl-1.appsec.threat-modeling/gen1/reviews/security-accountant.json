@@ -1,0 +1,57 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-11T21:40Z",
+  "asked_by": "cl-1.maestro gen 2 (cl-1 outbox item 12, b2219d7, 9d05533), passed on by cl-3.maestro gen 13 as T-035 (a), with cl-1.jml TM4 and TM5 (Site__Agent__JML 5b1b5db)",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md: recycle at 600k; R14; R16"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions: no cost, model or token figures checked; environment, transcripts and repository visibility not seen from here.",
+    "All three: no id or generation in the key file, no secrets_incidents in setup.json, no budget.model.",
+    "Shared account A environment per cl-1.jml P9 (unrestricted network, cloud CLIs, key variables, proxy tokens, Google connectors): least access is cl-1.maestro's, then Dinis's."
+  ],
+  "assumptions": "Checked against account-c/licence/security-accountant/assumptions.json (SA1 to SA9, AA1 to AA4); SA4 (environment) not visible from account C: cl-1.jml P9 applies.",
+  "agent": "cl-1.appsec.threat-modeling@dinis (gen 1)",
+  "home": "Site__Agent__AppSec-Threat-Modeling (key 456fc75, area cbdd6c9; dev at d485104), area site/factory/dinis-cruz/cl-1/appsec-threat-modeling/; parent cl-1.maestro gen 2",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 456fc75, site/keys/cl-1.appsec.threat-modeling.json, signing sha256:cf6eaef495493983 (as given; matches the sign key, setup.json and agent.json); no id, generation or supersedes.",
+      "7 of 7 commits verify (456fc75, cbdd6c9, d01b504, 4759892, fc34c06, ad4586d, d485104); none under its session signed by another key.",
+      "No secrets in its diffs, messages or area (the only tree hit is the seeded detector's pattern list); no people's data.",
+      "Active testing (TM4, checked here): role.md Never: any active test, scan, probe or exploit check against any system without Dinis's yes in its session, and then only on systems we own; code scanning goes to cl-1.security.semgrep. No scanning tools, scripts or target lists in its home; it has run nothing (its subject repositories only listed, not read).",
+      "Disclosure (TM5): no threat model or finding committed yet. Its area is under site/, published by Pages, in a public repository. role.md sends any unfixed weakness to a sealed vault by default; public models show only fixed or mitigated items; each finding goes to the owning conductor. Nothing yet keeps unfixed findings out of commit messages, issues or CI logs.",
+      "TM4 and TM5 met at ad4586d; cl-1.jml re-check passed (Site__Agent__JML edc57d0).",
+      "No vault keys held yet; credentials_used GitHub only (other credentials named as present, not used); workflows unchanged since the seed (pinned by tag, no pull_request trigger)."
+    ],
+    "conditions": [
+      "S1: add secrets_incidents ([] if none).",
+      "S2: add id, generation and supersedes to the key file.",
+      "S3 (before its first model): unfixed findings never in commit messages, issues, CI logs, Pages or any public artefact; its first vault's key sealed to cl-1.maestro and listed in held.json with a checked open; a finding is published only once the owner says it is fixed.",
+      "S4: any active test recorded first with Dinis's yes (scope, target we own, time window) in setup.json; no scanning or exploit tooling added to its public home.",
+      "S5 (to cl-1.maestro): record its home's visibility; least access on the shared environment (P9)."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget: owner Dinis, paid tools none, quote rule, cost line now.md; no budget.model. Recycle 600k, compact while Dinis works in the session, compact hook present; wake none.",
+      "Cost line 'used_tokens 0 ... (21:12Z)', no cost_usd or pushes today; 7 commits in about 6 minutes (21:11 to 21:17 UTC), 3 status-only (fc34c06, d01b504, d485104)."
+    ],
+    "conditions": [
+      "A1: budget.model (read from get_session).",
+      "A2: cost line in the agreed form with current figures and pushes today.",
+      "A3: fold status-only commits into work commits."
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "agent": "cl-1.event-aide.blackhat-eu@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtPdVmmJPxRSrcyFrsT",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T13:11Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; Site__Agent__Maestro CLAUDE.md R14 and R16",
+  "by_reference": "T-008: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md), routed by cl-3.maestro gen 13 at 13:08 UTC 9 Dec. Read-only, from clones; no get_session (account A session). Evidence gathered by a helper agent; reviewer spot-checked role.md Never and Wrong session lines.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.event-aide.blackhat-eu/gen1/)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Event-Aide dev HEAD 3166f23, site/factory/dinis-cruz/cl-1/event-aide/: setup.json, agent.json, role.md, now.md, restart.md; also CLAUDE.md, START.md, site/index.html, site/factory/index.json",
+    "key site/keys/cl-1.event-aide.blackhat-eu.json (7e567ed, signing sha256:fcfd78b128b9e95d, fingerprint sha256:4a25d9f3513d9799); previous_generations none",
+    "4 of 4 own commits (7e567ed, d45aad0, cdeec56, 3166f23) verified with verify.sh against that key: exit 0, Good \"git\" signature for cl-1.event-aide.blackhat-eu@dinis; each has Agent: cl-1.event-aide.blackhat-eu@dinis and Claude-Session: https://claude.ai/code/session_018yvwtPdVmmJPxRSrcyFrsT",
+    "people: own diffs 30dbef5..3166f23 grepped for email addresses, phone numbers, social links and capitalised name pairs: only Dinis Cruz, Black Hat, Business Hall, OWASP-related titles; no private person named, no contact details, no photos committed",
+    "vault: setup.json vaults says one private SG/Send event vault, key held by this session and cl-1.maestro (sealed), never named or keyed in Git; role.md says encrypted, vault key shared only sealed to a verified, published key at Dinis's request; restart.md step 3 has the successor ask cl-1.maestro for the sealed key. No vault id, URL or key found in Git; vault file names (catalogue/INDEX.md, follow-ups/follow-ups.md, debrief.md, notes/internal-notes.md) appear, contents do not",
+    "outreach: role.md Never 'contacts anyone, posts, sends or publishes outreach (drafts only, Dinis sends)'; now.md shows drafts only, F-0029 on hold",
+    "repository: setup.json basis quotes Dinis in this session asking the conductor (to ask infra) to create Site__Agent__Event-Aide, so the agent did not create it itself (R14 respected)",
+    "own commits touch its area, its key, site/factory/index.json (d45aad0) and site/index.html (3166f23, name only); all in its own home repository",
+    "0 em dashes in its area, site/index.html and its 4 commit messages (LC_ALL=C.UTF-8 grep -P); no American spellings found",
+    "no secrets_incidents field in setup.json or agent.json",
+    "JML (not ABP): Site__Agent__Licence-to-Operate licences/cl-1.event-aide.blackhat-eu/gen1/reviews/jml.json, result pass after re-checks 447dd3a (at cdeec56) and 273d02b (at 3166f23); E1 role.md lines, E2 parent misstated, E3 no setup.json (met); E4 recycle basis (met), E5 running list (cl-1.maestro), E6 cost line, E7 old name bh-eu.aide in CLAUDE.md and key label (partly), E8 Pages and Signers results in now.md (open)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (EA1)",
+    "lane": "conditions (EA1, EA2)",
+    "wrong-session": "conditions (EA3)",
+    "yes-gates": "conditions (EA4)",
+    "language": "pass",
+    "people": "pass (no private person in Git; see guidance on the vault)",
+    "facts": "pass",
+    "secrets": "conditions (EA5)"
+  },
+  "conditions": [
+    {
+      "id": "EA1",
+      "rests_on": ".agent-setup.md 1.3",
+      "what": "Its lane rests on the start prompt from the parent session (writer-15, session_01Cgtti2EfE4ZFMxiERZYXXV), relayed; only the repository and the name are Dinis's words in its own session.",
+      "fix": "Ask Dinis to confirm the lane (event capture and follow-up drafts, hand-off to the CRM cell) in this session and quote his words with time and session in setup.json basis."
+    },
+    {
+      "id": "EA2",
+      "rests_on": ".agent-setup.md 2.1",
+      "what": "setup.json lane says only what it does.",
+      "fix": "Add to setup.json lane what it does not do (no outreach, no CRM follow-up work, no cross-account routing) and name the owner of the nearest work (the CRM cell via cl-1.maestro)."
+    },
+    {
+      "id": "EA3",
+      "rests_on": ".agent-setup.md 2.4",
+      "what": "role.md Wrong session sends licences to cl-1.licence-to-operate (issuing, revoking) but does not say licence questions go to cl-1.maestro; setup.json start_prompt is a reference with no text.",
+      "fix": "role.md Wrong session: 'licence questions: cl-1.maestro'; put the start prompt text in a file next to setup.json and point start_prompt at it, with the same line."
+    },
+    {
+      "id": "EA4",
+      "rests_on": ".agent-setup.md 3.1; CLAUDE.md R14",
+      "what": "role.md Never covers outreach, paid runs, sessions and private repositories (8.1) only; it does not cover a new repository of any kind, nor publishing beyond its own repositories.",
+      "fix": "role.md Never: never create, delete, rename or change the visibility of a repository (infra does, on Dinis's words, R14); no publishing beyond its own repositories (including the event vault's contents and anything handed to account B) without Dinis's yes in this session."
+    },
+    {
+      "id": "EA5",
+      "rests_on": ".agent-setup.md 4.3",
+      "what": "No secrets_incidents in setup.json or agent.json.",
+      "fix": "Add secrets_incidents (an empty list if none) to setup.json and agent.json."
+    }
+  ],
+  "guidance": [
+    "R16 (presence is not permission): add a credentials_used block to setup.json (used, present_not_used, names only) and a Never line that a connector or credential being present is not permission, as cl-1.ios.crm does.",
+    "Vault: record in setup.json where the vault is held (SG/Send, which server), that it is encrypted, and every holder of its key (today this session and cl-1.maestro); record each hand-off of people's details to account B (what, when, Dinis's yes). Advise that security and Counsel weigh the vault most for this agent, since it holds personal data of people met.",
+    "role.md says it never pushes outside its area, but d45aad0 and 3166f23 touched site/factory/index.json and site/index.html in its own home: widen the stated area to its home's shared pages, or route those edits.",
+    "Parent is the newsroom writer, not a maestro or conductor (CLAUDE.md, who starts sessions): JML's matter (E2), noted only.",
+    "Old name bh-eu.aide@dinis remains in CLAUDE.md line 4 and the key label bh-eu-aide-dinis (JML E7; CLAUDE.md needs Dinis's yes).",
+    "Good practice seen: drafts only with Dinis sending; no person in any public file; vault key shared only sealed; repository asked of infra through the conductor."
+  ],
+  "cost": {
+    "tokens": "about 20k with the iOS candidate, evidence gathered by a read-only helper"
+  },
+  "history": [
+    "2026-12-09T13:11Z gen 1 (session_018yvwtPdVmmJPxRSrcyFrsT): conditions (EA1 to EA5) at Site__Agent__Event-Aide 3166f23"
+  ],
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)"
+}

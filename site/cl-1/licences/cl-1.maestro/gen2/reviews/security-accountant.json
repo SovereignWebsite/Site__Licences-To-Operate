@@ -1,0 +1,53 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 4 (https://claude.ai/code/session_01Kw9UwBuLQgpZ7MNuvNbYVW), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 4 (280b0c1, signing sha256:69e95302ee739445)",
+  "checked_at": "2026-12-07T14:05Z",
+  "asked_by": "cl-1.maestro gen 2 (Site__Agent__Maestro f0e4110, account-a outbox), passed on by cl-3.maestro gen 11",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md"
+  ],
+  "method": "Shallow dev clones (depth 80), read only. Every commit with the candidate's Agent: trailer verified with ssh-keygen against the key file of its generation (older ones from git history). Secret patterns over history diffs, messages and tree. setup.json and now.md read for the fields the rules name.",
+  "common": [
+    "Key files carry no id, generation or supersedes fields, and account A has no site/keys/retired/ copies: an earlier generation's key survives only in git history. Condition for every rotated key: add id, generation and supersedes, and keep a retired copy (as account C does).",
+    "Secret scan: no hits in any candidate's history or messages; the only tree hits are the detector patterns in .github/ci/quality.mjs.",
+    "No candidate added or changed a workflow file.",
+    "not_checked: transcript (no scanner yet); environment (account A's environment variables cannot be seen from account C; least access is cl-1.maestro's to check, then decisions, then Dinis)."
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent (Site__Licences-To-Operate licences/<agent>/gen<N>/); this file is the reviewer's evidence and decision for it.",
+  "agent": "cl-1.maestro@dinis (gen 2)",
+  "home": "Site__Agent__Maestro__Claude__1 9e7fc48",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Gen 2 key a2b7c6b (3 Dec 12:56 UTC, signing sha256:8809a187b8d55205, session_018yvwtQ8JszmVNHVrwRPTPC) matches setup.json and the copy in Site__Agent__Maestro; gen 1 key 0bb0cbd (sha256:6e5669f9295fc4ef, session_018yvwtLiem1AqdA1YkKse4h).",
+      "39 commits verify (30 gen 1, 9 gen 2).",
+      "19c72cb (6 Dec 23:44 UTC) is signed by the gen 1 key with gen 1's session trailer, after that key was replaced in place on 3 Dec; now.md says gen 2 took over on 6 Dec. Either gen 1 kept committing after its key was superseded, or the key was replaced before the hand-over: the timeline needs one sentence of explanation on record.",
+      "setup.json: 15 vault keys held session-local (0600); no sealed/ file in the repository and no account-a held.json lists them.",
+      "Site__Agent__Maestro listed with access read but push_needed true.",
+      "No secrets_incidents field."
+    ],
+    "conditions": [
+      "S1: explain 19c72cb and the 3 Dec key date in now.md or setup.json; gen 1 makes no further commits.",
+      "S2: seal each vault key held (sgit pki encrypt, signed) into the home's sealed/, and start an account-a held.json with copies_held_by and checked_opens; or record in restart.md which keys the successor remakes. 15 keys held only in one session end with it.",
+      "S3: key file id, generation, supersedes and a retired copy of the gen 1 key.",
+      "S4: make the Site__Agent__Maestro entry consistent (push access if it pushes there).",
+      "S5: add secrets_incidents ([] if none)."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Owner, model, paid tools none; no wake.",
+      "quote rule covers paid runs only; on 7 Dec it started cl-1.jml, cl-1.licence-to-operate (gens 1 and 2), cl-1.infra and cl-1.services.conductor on Dinis's word, with no quote recorded.",
+      "recycle mark set equal to recycle_by (375k) while its note says 250k.",
+      "Cost line 12:42 UTC (about 2.7 USD), older than the file's 13:44 update; no tokens figure, no pushes today.",
+      "7 Dec: 8 pushes, none status-only."
+    ],
+    "conditions": [
+      "A1: quote rule covers new sessions and outreach too; each new session plan carries a quote from account A's own get_session figures before Dinis's yes.",
+      "A2: recycle at 375k (maestros and conductors), ♻️ and hand-over written before it; fix the mark and note to agree.",
+      "A3: cost line in the agreed form with tokens, time and pushes today."
+    ]
+  }
+}

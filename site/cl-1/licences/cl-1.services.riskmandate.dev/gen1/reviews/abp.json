@@ -1,0 +1,74 @@
+{
+  "agent": "cl-1.services.riskmandate.dev@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtR5FMofMawEsdjNZEL",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-17T12:40Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-057 (F-0044 cell): cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-17__to-cl-3-maestro__abp-and-accountant-for-f-0044-cell.md, 9c3e5a9, 1b3adbe), routed by cl-3.maestro gen 13 at 12:08 UTC 17 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Conductor dev 69447769, site/factory/dinis-cruz/cl-1/services.riskmandate.dev/: setup.json, role.md, agent.json, now.md/restart.md; key 7b662ac (site/keys/cl-1.services.riskmandate.dev.json); area 8808509",
+    "6 of 6 own commits (key 7b662ac, area 8808509 and later) verified with ssh-keygen -Y verify: exit 0, Good signature for cl-1.services.riskmandate.dev@dinis; each has Agent: cl-1.services.riskmandate.dev@dinis and a Claude-Session trailer",
+    "2.4 met: role.md Wrong session and Licences name cl-1.maestro for licence questions",
+    "recycle mark 600000 in setup.json and role.md (meets 600k)",
+    "0 em dashes in the area (md and json)",
+    "0 real person or partner name found in the area; partner appears only as riskmandate-indy",
+    "not seen: the workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (RMD1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (RMD2)"
+  },
+  "conditions": [
+    {
+      "id": "RMD1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's words in cl-1.maestro's session (event 1e9e8217, 11:27:34Z 17 Dec): \"we will need a journalist, editor, outreach, dev and designer ... start the delivery and agents\". They name roles, not this agent, and setup.json says 'not read first hand by me'. Under .agent-setup.md 0.3 a lane is confirmed by Dinis's words naming the agent, in its own session or in cl-1.maestro's; the area quotes no such naming, so the lane stays relayed. Have Dinis confirm it, naming this agent, in one of those."
+    },
+    {
+      "id": "RMD2",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "Tell the delivery partner by account id only until Dinis confirms; scan found only 'riskmandate-indy' and no partner or private person's name in the area (the 'partner' hits are the product's own partner programme, public pages).",
+    "Never covers contact outside, paid tools, sessions, any repository, naming a private person, the partner and invented facts (a total ban). 'Push outside my area' sits oddly with pushing the demo to the workplace; name the workplace as part of the area, and say each public release of the demo needs Dinis's yes.",
+    "setup.json lane says what it does only; role.md Wrong session names owners.",
+    "Demo is fictional data only, no network calls (role.md)."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "223befbe",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/services.riskmandate.dev/role.md",
+      "sha256": "131ee653bf9e810e77cfa983cbdf3eaf07c35b09402d06de98a94498d05f4273"
+    },
+    "setup_json": {
+      "commit": "27a97dea",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/services.riskmandate.dev/setup.json",
+      "sha256": "fc32f2d7e3e8d10501e5ce4906e35f25ccb5427a1518862e7854971dfc09afb6"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "61bd8ed",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 15k for the five, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-17T12:10Z conditions RMD1 to RMD2"
+  ]
+}

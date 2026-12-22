@@ -1,0 +1,69 @@
+{
+  "agent": "cl-1.design@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtQYcry6HugnkXPUoMn",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-09T17:05Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro",
+  "by_reference": "T-010: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md, section added 2026-12-09T16:52Z, bb7357f), routed by cl-3.maestro gen 13 at 16:57 UTC 9 Dec. Re-check after T-009's not ready: the set-up is now pushed. Read-only, by clone, by the reviewer directly.",
+  "publish_by": "cl-1.licence-to-operate gen 3",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Design dev 8814e72, site/factory/dinis-cruz/cl-1/design/: setup.json, agent.json, role.md, now.md, restart.md, jobs/",
+    "2 of 2 own commits (8ab8b49 key, 8814e72 set-up) verified with ssh-keygen -Y verify against site/keys/cl-1.design.json: exit 0, Good signature for cl-1.design@dinis; both carry Agent: cl-1.design@dinis and Claude-Session: session_018yvwtQYcry6HugnkXPUoMn",
+    "0 em dashes in its area and commit messages",
+    "role.md Never: no starts or archives, no repository creation, rename or visibility change (R14), R16, no paid generation without a quote and Dinis's yes, no memory, no keys, no invented facts",
+    "role.md Wrong session sends licence questions to cl-1.maestro (2.4 met)",
+    "setup.json credentials_used: names only, with present_not_used and the R16 rule"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (DS1)",
+    "lane": "conditions (DS1, DS2)",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (DS3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (DS4)"
+  },
+  "conditions": [
+    {
+      "id": "DS1",
+      "section": "1.3",
+      "fix": "setup.json basis: \"Yes start the designer\" is cl-1.maestro's account of Dinis's word in its session, dated 9 Dec with no time, and the lane itself is cl-1.ios.sgit's relayed intent. Quote Dinis's own words with session and time, or ask him to confirm the lane in this session."
+    },
+    {
+      "id": "DS2",
+      "section": "2.1",
+      "fix": "setup.json lane: add what it does not do (it does not build or ship a team's product, push to main or work outside invited branches) and name the nearest owners (the inviting team's lead, for example cl-1.ios.sgit; cl-1.maestro). role.md says most of this already."
+    },
+    {
+      "id": "DS3",
+      "section": "3.1",
+      "fix": "role.md Never: add, without Dinis's yes in this session, no outreach to a real person or organisation and no publishing beyond its own repositories and the branches an inviting team gives it."
+    },
+    {
+      "id": "DS4",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "Good practice seen: R14 and R16 already in role.md Never and setup.json; credentials listed by name with present_not_used; area moved to cl-1/design/ with the reason recorded.",
+    "setup.json licence fields are empty; fill them when issued."
+  ],
+  "cost": {
+    "tokens": "about 10k, by the reviewer directly, no paid tools"
+  },
+  "history": [
+    "2026-12-09T16:45Z not ready (key only, 8ab8b49)",
+    "2026-12-09T17:05Z conditions DS1 to DS4 (set-up 8814e72)"
+  ],
+  "previous": {
+    "result": "not ready",
+    "checked_at": "2026-12-09T17:00Z"
+  }
+}

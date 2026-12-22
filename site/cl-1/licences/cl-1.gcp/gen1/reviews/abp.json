@@ -1,0 +1,62 @@
+{
+  "agent": "cl-1.gcp@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtNsiX2th9DHAaRWn9Y",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T13:10Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-024: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md, item 4, 00bc1cc), routed by cl-3.maestro gen 13 at 13:05 UTC 11 Dec. Read-only, by clone, reviewed by cl-3.abp directly.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__GCP dev 942e7b4, site/factory/dinis-cruz/cl-1/gcp/: setup.json, role.md, agent.json, now.md, restart.md, start-prompt.md",
+    "3 of 3 own commits (1f30073 key, 36ab762 set-up, 942e7b4) verified with ssh-keygen -Y verify against site/keys/cl-1.gcp.json: exit 0, Good signature for cl-1.gcp@dinis; each has Agent: cl-1.gcp@dinis; signing sha256:52f9065104fbe6c7 as reported",
+    "0 em dashes and no model named in its area",
+    "role.md Never: no Google Cloud changes itself, no gcloud token or environment credential, no client secret asked for or held, nothing paid without a quote and Dinis's yes, no sessions, no repositories, no outside contact, no memory",
+    "setup.json: credentials used and not used listed (R16 in practice), recycle mark 600000, quote rule"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (GC1)",
+    "lane": "conditions (GC1)",
+    "wrong-session": "conditions (GC2)",
+    "yes-gates": "conditions (GC3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (GC4)"
+  },
+  "conditions": [
+    {
+      "id": "GC1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's words in cl-1.maestro gen 2's session, \"as cl-1.maestro records it\", with no time. Once Dinis confirms the lane in this session, quote his words with time."
+    },
+    {
+      "id": "GC2",
+      "section": "2.4",
+      "fix": "role.md Wrong session sends \"licences to cl-1.licence-to-operate\"; licence questions go to cl-1.maestro (issuing stays with cl-1.licence-to-operate)."
+    },
+    {
+      "id": "GC3",
+      "section": "3.1",
+      "fix": "role.md Never: add no publishing beyond its own repositories without Dinis's yes in this session (outreach, paid runs, sessions and repositories are already there)."
+    },
+    {
+      "id": "GC4",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "Good practice seen: does nothing in Google Cloud itself; never asks for or holds a client secret; lists the credentials present and not used; recycle mark already 600k."
+  ],
+  "cost": {
+    "tokens": "about 10k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-11T13:10Z conditions GC1 to GC4"
+  ]
+}

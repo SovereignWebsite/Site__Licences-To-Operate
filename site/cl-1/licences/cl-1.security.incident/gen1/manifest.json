@@ -12,7 +12,25 @@
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:160153d3ffda3438)",
       "copied_at": "2026-12-12T02:11Z",
       "supersedes": "pass at 0f233cb; update dd0adf0a: Site__Agent__Security 6ab37cc read (scope narrowed, cl-1.maestro withdrew the organisation-wide sweep), still pass; SI7 met by cl-1.maestro (Maestro__Claude__1 272ec5c, read at source); nothing open"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "9cb9ef5ca878fb5e239b7c698e0aa6cd1f74fa7cbb17e794416fc2f3147a4ac6",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "65d411486326a3b273ce6234e705dc4dd3f63fb0",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.security.incident.json",
+      "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "reviews/security-accountant.json",
+      "sha256": "6b9f82c7419f0bf4dbe49aaa50765517511ac917520791c04df2000cf83ef54b",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "84a54b5b51331f42cff600c961549fb29fd04b6a",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.security.incident.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
     }
   ],
-  "updated_at": "2026-12-12T02:11Z"
+  "updated_at": "2026-12-22T18:56Z"
 }

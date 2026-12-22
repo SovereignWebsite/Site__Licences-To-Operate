@@ -21,7 +21,25 @@
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.health.mykneescore/evidence/evidence.md",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
       "copied_at": "2026-12-15T17:15Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "e64ef1941e0f7d928cd01fcbe4a2e165c49c8fe416473455cd12d37ab7f71ff7",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "9009cd9f82f23c4c46f069091fe25b7d407106b5",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.health.mykneescore.json",
+      "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "reviews/security-accountant.json",
+      "sha256": "c02afbf02c4cdbe517a31a367bdf04167dab099edbe1c9bf44147e409aeb41b5",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "bf62702c053c94a1c4532344f9d8c028d8b368f3",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.health.mykneescore.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
     }
   ],
-  "updated_at": "2026-12-15T17:15Z"
+  "updated_at": "2026-12-22T18:56Z"
 }

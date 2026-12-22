@@ -1,0 +1,66 @@
+{
+  "agent": "cl-1.ios.crm@dinis",
+  "previous_names": [
+    "cl-1.crm.ios@dinis (until 2026-12-09 09:49 UTC)"
+  ],
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtQBEF4tvf3EULWrZhc",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T13:11Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; Site__Agent__Maestro CLAUDE.md R14 and R16",
+  "by_reference": "T-008: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md), routed by cl-3.maestro gen 13 at 13:08 UTC 9 Dec. Read-only, from clones; no get_session (account A session). Evidence gathered by a helper agent; reviewer spot-checked role.md Never and Wrong session lines.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/cl-1.ios.crm/gen1/)",
+  "result": "conditions",
+  "evidence": [
+    "Site__Agent__Dev-iOS dev HEAD b57f4f3 (last change to its area 3576007), site/factory/dinis-cruz/cl-1/ios-crm/: setup.json, agent.json, role.md, now.md, restart.md, vault-lane/. The area was at account-a/ios-crm/ in 71200a0 and moved to cl-1/ios-crm/ in 42e0b64; no files left under account-a/ but README.md",
+    "key: both commits are right. 0988136 publishes site/keys/cl-1.crm.ios.json (first name); 044ecd0 publishes site/keys/cl-1.ios.crm.json after the rename. The ssh field is identical in 0988136:site/keys/cl-1.crm.ios.json, HEAD:site/keys/cl-1.ios.crm.json and HEAD:site/keys/retired/cl-1.crm.ios.json (signing sha256:851c3ec0310447a8, fingerprint sha256:1ed95617888b752f). At HEAD the old file is under site/keys/retired/ with status retired (42e0b64), so JML C7 is met there",
+    "9 of 9 own commits verified with verify.sh, exit 0: 0988136, 2f8da5f, c053be5 against cl-1.crm.ios.json at 0988136 (Good \"git\" signature for cl-1.crm.ios@dinis); 044ecd0, 71200a0, a797625, 42e0b64, 511beb3, 3576007 against cl-1.ios.crm.json at HEAD (Good \"git\" signature for cl-1.ios.crm@dinis). Agent trailer is cl-1.crm.ios@dinis on the first three and cl-1.ios.crm@dinis after; Claude-Session is https://claude.ai/code/session_018yvwtQBEF4tvf3EULWrZhc on all nine",
+    "own commits touch only its keys, its area and site/factory/index.json in its home",
+    "basis: start relayed from cl-1.maestro, then Dinis in this session ~09:40 UTC ('Hi welcome to the team ...', 'Go'); rename quoted with time (09:49 UTC); now.md 10:10 UTC records Dinis in this session directing the work (keep work/crm, merge, take to dev, review)",
+    "credentials: setup.json credentials_used lists names and references only (GitHub session source, own signing key 'never read or printed', send_message; present_not_used: proxy-injected hosts api.mistral.ai and dev.send.sgraph.ai, Drive and Docs connectors); no values. Area grepped for key, token, password and PAT patterns: none",
+    "role.md Wrong session: 'Routing, my wake, a successor, licence questions: cl-1.maestro@dinis' with session link; owners named for SGit Vaults code (cl-1.ios.sgit), account B CRM code (cl-2.crm.ios via vault lane or Dinis), web CRM (via cl-1.maestro)",
+    "0 em dashes in its area and its 9 commit messages (LC_ALL=C.UTF-8 grep -P); no American spellings found; no private person or email address in its area",
+    "no secrets_incidents field in setup.json or agent.json; no start_prompt field in setup.json"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass (start relayed, then Dinis in its own session; rename quoted)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (IC1)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (IC2)"
+  },
+  "conditions": [
+    {
+      "id": "IC1",
+      "rests_on": ".agent-setup.md 3.1; CLAUDE.md R14",
+      "what": "role.md Never covers sessions, private repositories and pushes to dev or main of the iOS repository, but not a new repository of any kind, outreach to a real person or organisation, a paid run, or publishing beyond its own repositories.",
+      "fix": "role.md Never: never create, delete, rename or change the visibility of a repository (infra does, on Dinis's words, R14); no outreach to a real person or organisation, no paid run (quote first, as setup.json budget says), and no publishing beyond its home and work/crm* (articles, vault-lane replies outside the lane) without Dinis's yes in this session."
+    },
+    {
+      "id": "IC2",
+      "rests_on": ".agent-setup.md 4.3",
+      "what": "No secrets_incidents in setup.json or agent.json.",
+      "fix": "Add secrets_incidents (an empty list if none) to setup.json and agent.json."
+    }
+  ],
+  "guidance": [
+    "No start_prompt recorded in setup.json; role.md already sends licence questions to cl-1.maestro (2.4 met), so this is shape only (was IC3 in the helper's draft, downgraded by the reviewer).",
+    "R16 is reflected in shape (credentials_used.used and present_not_used, names only); add one Never line saying a connector, tool or credential being present is not permission, to make it explicit.",
+    "basis: the lane words in this session are 'welcome to the team' and 'Go'; quote Dinis's 10:10 UTC words (keep work/crm, merge, take to dev, review) in setup.json basis as the clearest confirmation of the lane.",
+    "The vault lane id 1geidrz3 is named in Git (role.md, now.md, restart.md, vault-lane/); it is not a key and the key travels sealed, but say in setup.json who holds its key.",
+    "JML C6 (cl-2 trailers on applied commits in the iOS repository) is recorded as unfixable without a force-push; JML's matter.",
+    "Good practice seen: key provenance checked against published copies; patches verified byte for byte before git am; vault keys only sealed; dev only with Dinis's yes."
+  ],
+  "cost": {
+    "tokens": "about 20k with the Event Aide candidate, evidence gathered by a read-only helper"
+  },
+  "history": [
+    "2026-12-09T13:11Z gen 1 (session_018yvwtQBEF4tvf3EULWrZhc): conditions (IC1 to IC3) at Site__Agent__Dev-iOS b57f4f3 (area 3576007)"
+  ],
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)"
+}

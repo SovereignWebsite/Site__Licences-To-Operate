@@ -1,0 +1,88 @@
+{
+  "agent": "cl-1.health.metrics@dinis",
+  "account": "A",
+  "generation": 2,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-14T15:30Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; 1.3 lane confirmed by Dinis in the agent's own session or in cl-1.maestro's session naming the agent; recycle rule from CLAUDE.md f50692c (conductors and maestros compact, never recycle)",
+  "by_reference": "T-052: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-14__to-cl-3-maestro__abp-and-accountant-for-cl-1-health-conductor.md, 6debcdd, f1ef68c, e057672), routed by cl-3.maestro gen 13 at 15:05 and 15:08 UTC 14 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "head_reviewed": "8ea96333",
+  "evidence": [
+    "Site__Agent__Conductor dev 8ea96333, area site/factory/dinis-cruz/cl-1/health.metrics/ (setup.json bfac64fc, role.md 342c2e1e, agent.json, restart.md); key swap e511fa1, area commit 45b9a47; keeper of SovereignWebsite/Site__Health__Metrics dev d321c6a",
+    "Key swap e511fa1 verified against gen 1's published key (e511fa1^): exit 0, Good signature for cl-1.health.metrics@dinis; gen 2's key signing sha256:ee568b3a58ae1c93 is vouched by it",
+    "6 of 6 gen 2 commits (8ea9633, 45b9a47, fd89261, 1cb6fcc, 3bbd6b4, 8c61ebc) verified against the published key at e511fa1: exit 0, Good signature for cl-1.health.metrics@dinis; each has Agent: cl-1.health.metrics@dinis; 5 of 5 sampled Site__Health__Metrics commits by this session (d321c6a, 6382b10, 2a042ae, 4b2b467 and others) carry the same trailers",
+    "role.md Never: no edit of the template, no AI, no server, cookies, analytics or tracking, no doctor links or sharing, no real health data in repository, tests or demo, no private key, no memory, no model names, no invented fact",
+    "Health: Site__Health__Metrics says 'information, not medical advice' on its home, records, privacy, terms and policy pages; measures.json holds four measures (weight, resting heart rate, sleep, steps) with validation limits only, no health claims or reference ranges; data is the person's own, in their own Drive; 0 em dashes in the area, the site and commit messages"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (HM1)",
+    "lane": "pass (guidance only)",
+    "wrong-session": "conditions (HM2, HM3)",
+    "yes-gates": "conditions (HM4)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (HM5)",
+    "health": "pass"
+  },
+  "conditions": [
+    {
+      "id": "HM1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is gen 1's: Dinis's words at about 18:47Z in cl-1.health.conductor's session, relayed, 'not read at source by me'. Once Dinis confirms the lane in this session or in cl-1.maestro's session naming cl-1.health.metrics, quote his words with session and time."
+    },
+    {
+      "id": "HM2",
+      "section": "2.2",
+      "fix": "role.md has no Wrong session line. Add one naming the owner for each neighbouring lane (template: cl-1.health.template; Google Cloud: cl-1.gcp; repositories and DNS: cl-1.infra; the cell: cl-1.health.conductor; sessions and other accounts: cl-1.maestro) and offering to pass Dinis's words on verbatim."
+    },
+    {
+      "id": "HM3",
+      "section": "2.4",
+      "fix": "role.md Wrong session line and the start prompt: send licence questions to cl-1.maestro (2.4)."
+    },
+    {
+      "id": "HM4",
+      "section": "3.1",
+      "fix": "role.md Never: add (or confirm a total ban on) outreach to a real person or organisation, paid runs ('with a quote first' to Dinis), new sessions, new repositories of any kind, and publishing beyond its own repositories, each without Dinis's yes in this session."
+    },
+    {
+      "id": "HM5",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none) (4.3)."
+    }
+  ],
+  "guidance": [
+    "setup.json is gen 1's (session, parent session, key); update to gen 2. It also has no recycle line: add 600k (not before) and who starts the successor.",
+    "restart and agent.json waiting_on say 'recycle at about 570k': below the 600k mark in CLAUDE.md. Gen 1 recycled at about 571k. Guidance only; align to 600k.",
+    "Health: role.md Do could say 'information, not medical advice' and that every health claim is sourced; the site already carries the note.",
+    "lane does not say what it does not do or name owners; role.md Never partly covers it."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "342c2e1e",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/health.metrics/role.md",
+      "sha256": "56cf6f2b8db373b20f4b91b668b6cc3da08331ac36047dc1d355f44a4e2e025d"
+    },
+    "setup_json": {
+      "commit": "bfac64fc",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/health.metrics/setup.json",
+      "sha256": "31df84e0226c98801b66db3eb737684463d78eb869fcb0478c7f7223298472f6"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "f50692c",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "helper review, read-only, no paid tools"
+  },
+  "history": [
+    "2026-12-14T15:10Z conditions HM1 to HM5"
+  ]
+}

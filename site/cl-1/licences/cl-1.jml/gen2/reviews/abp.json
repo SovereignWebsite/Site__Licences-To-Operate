@@ -1,0 +1,96 @@
+{
+  "agent": "cl-1.jml@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtM4RPoEmfk2Dibykmm",
+  "account": "A",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T13:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2 (2.4 read for account A as: licence questions go to cl-1.maestro) plus Site__Agent__Maestro CLAUDE.md rules added since 7 Dec: R14 (no session creates, deletes, renames or changes the visibility of a repository; infra does it on Dinis's words passed verbatim), R16 (presence is not permission), recycle 380k (maestros 700k)",
+  "by_reference": "T-008: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md), routed by cl-3.maestro gen 13 at 13:08 UTC 9 Dec. Read-only, from clones; no get_session (account A sessions). Evidence gathered by a helper agent; reviewer spot-checked and decided.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "review_kind": "carry-forward from gen 1 (7 Dec, conditions); role.md and setup.json diffed against af898a1",
+  "head_reviewed": "Site__Agent__JML dev 6839bfc (cl-1 area last changed 4046951)",
+  "result": "conditions",
+  "key": {
+    "file": "site/keys/cl-1.jml.json",
+    "commit": "24833ff",
+    "signing_fingerprint": "sha256:f7d2c5510ac9ba49",
+    "handover": "24833ff replaces gen 1's key in place and is signed by gen 1's key (verify.sh against the key at 24833ff^: rc 0, Good signature for cl-1.jml@dinis); gen 1's public half kept at site/keys/retired/cl-1.jml-gen1.json"
+  },
+  "evidence": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__JML",
+      "commit": "4046951",
+      "path": "site/factory/dinis-cruz/cl-1/ (setup.json, role.md, now.md, restart.md, checks-account-a.md)"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__JML",
+      "commit": "24833ff",
+      "path": "site/keys/cl-1.jml.json"
+    },
+    "19 own gen 2 commits since 24833ff; 8 of 8 sampled verify (4046951, 1fb2343, bf47feb, e35b49b, 03a9a93, 273d02b, 447dd3a, 45fdf38); all 19 carry Agent and Claude-Session trailers",
+    "0 em dashes in the area and in the 19 commit messages; no secret patterns",
+    "role.md diff since af898a1: only the decisions-first paragraph added; setup.json basis 'yes recycle infra and jml' marked 'relayed in my start prompt; not read first hand'",
+    "no yes-gated action seen; compaction trial joined on cl-1.maestro's relay (e638a50), recorded as relayed"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (J1)",
+    "lane": "conditions (J2)",
+    "wrong-session": "conditions (J3)",
+    "yes-gates": "conditions (J4)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (J5)"
+  },
+  "conditions": [
+    {
+      "id": "J1",
+      "section": "1.3",
+      "fix": "The lane still rests on relayed words (gen 2's basis 'yes recycle infra and jml', not read first hand): ask Dinis to confirm the lane in this session, or read his words at source, and quote them with session and time in setup.json basis."
+    },
+    {
+      "id": "J2",
+      "section": "2.1",
+      "fix": "setup.json lane: say what it does not do and name the nearest owner (cl-1.licence-to-operate for licences, cl-1.maestro for sessions). Not met."
+    },
+    {
+      "id": "J3",
+      "section": "2.4",
+      "fix": "role.md Wrong session: send licence questions to cl-1.maestro (it now names cl-1.licence-to-operate for issuing or revoking only)."
+    },
+    {
+      "id": "J4",
+      "section": "3.1; CLAUDE.md R14, R16",
+      "fix": "role.md Never: add no new repository of any kind (and, per R14, no deleting, renaming or changing a repository's visibility: infra does it on Dinis's words passed verbatim) and R16 (presence is not permission). Partly met: outreach, paid runs, sessions and pushes outside its area are there; the quote rule is in setup.json budget."
+    },
+    {
+      "id": "J5",
+      "section": "4.3",
+      "fix": "setup.json: add secrets_incidents (an empty list if none). Not met."
+    }
+  ],
+  "conditions_met": [],
+  "guidance": [
+    "R14 and R16 (Site__Agent__Maestro CLAUDE.md, Dinis 8 Dec) are not yet in account C's .agent-setup.md 0.2, so on their own they are guidance here: add them to role.md Never (no creating, deleting, renaming or changing the visibility of a repository, even with Dinis's yes; infra does it on his words passed verbatim; a tool, connector or credential being present is not permission). The 3.1 gaps in the condition that cites them are the condition.",
+    "Keep the start prompt text in a file next to setup.json (start_prompt only points to the first message).",
+    "Its outbox compact-hook patch waits on cl-8.jml; it relies on the reread list in setup.json meanwhile."
+  ],
+  "history": [
+    {
+      "generation": 1,
+      "checked_at": "2026-12-07T14:05Z",
+      "result": "conditions",
+      "open": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5"
+      ],
+      "record": "Site__Agent__Maestro account-c/licence/abp/account-a/cl-1.jml.json"
+    }
+  ],
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)"
+}

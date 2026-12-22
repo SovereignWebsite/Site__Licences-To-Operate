@@ -1,0 +1,64 @@
+{
+  "account": "A",
+  "generation": 1,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T20:45Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro",
+  "by_reference": "T-015: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md, 26d1bfc, 7e85fba), routed by cl-3.maestro gen 13 at 20:26 UTC 10 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate gen 3",
+  "result": "conditions",
+  "agent": "cl-1.newsroom.crm@dinis",
+  "session": "https://claude.ai/code/session_018yvwtQajcXERQVQUDVmbwM",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__CRM dev 4f76138, site/factory/dinis-cruz/cl-1/newsroom-crm/: setup.json, agent.json, role.md, now.md, restart.md, workflow.md, sealed/",
+    "4 of 4 own commits (c17fedc key, 780e37b area, 6471657 vaults, 4f76138 workflow) verified against site/keys/cl-1.newsroom.crm.json: exit 0, Good signature for cl-1.newsroom.crm@dinis; all carry Agent: and Claude-Session: trailers",
+    "0 em dashes in its area and commit messages",
+    "People: grep of the area finds no person's name or personal address in Git; the only address is the agent journalist@newsroom.sgit.ai. Both vaults hold schema only, no people (now.md 20:23 UTC). Role.md Never keeps names, addresses and drafts out of Git (counts only)",
+    "Vault keys: held only in the session container (~/.sw-secret/vaults), never printed; the only sealed file in Git (sealed/newsroom-picks.read...enc) is an encrypted base64 blob for writer-15's read key, picks vault only (no names or addresses); writer-15 does not get newsroom.crm. Full keys have no durable holder yet (agent.json waiting_on)",
+    "Outreach: role.md Never: no send, contact or Gmail drafts without Dinis's yes in this session; an agent never sends, Dinis does. workflow.md: Dinis approves per item and sends; nothing decided until he says yes",
+    "Consent: workflow.md has append-only consent events, unsubscribed final and removed from picks, double opt-in (pending until the reader confirms), no open tracking, two consent links in every issue, consent checked before an item reaches Dinis",
+    "role.md Wrong session sends licence questions to cl-1.maestro (2.4 met)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (NC1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (NC2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (NC3)"
+  },
+  "conditions": [
+    {
+      "id": "NC1",
+      "section": "1.3",
+      "fix": "setup.json and agent.json basis: \"yes start newsroom.crm\" is relayed in the start prompt, and the second quote is Dinis in writer-15's session, relayed. Ask Dinis to confirm the lane in this session, or record his own words here with session and time."
+    },
+    {
+      "id": "NC2",
+      "section": "3.1",
+      "fix": "role.md Never: add no publishing beyond its own repositories without Dinis's yes in this session, and no outreach to a real person or organisation in general (it covers sending and Gmail drafts; the issues are published first at /articles/newsletter/ on the newsroom site, so say who may publish and that it needs his yes)."
+    },
+    {
+      "id": "NC3",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none). Also record who holds the full vault keys: they exist only in this container until sealed to Dinis, so a recycle or session end loses them; name the holder, or Dinis's word on it."
+    }
+  ],
+  "guidance": [
+    "Consent: flow 1 records consent personal-only for people Dinis adds ('added by Dinis') before they have agreed to anything. Fine only if the lawful basis is his own relationship with them and the email carries a one-click unsubscribe; ask security/counsel before the first send. Unsubscribe handling is manual (Dinis forwards replies); the two consent links have no named endpoint yet.",
+    "Commit 4f76138 carries a Co-Authored-By trailer naming a model; CLAUDE.md says no model names in commit messages.",
+    "setup.json lane does not say what it does not do (role.md does).",
+    "setup.json has no start_prompt field.",
+    "Account C security-accountant review is separate and still needed before a licence, as the maestro said."
+  ],
+  "cost": {
+    "tokens": "helper evidence gathering, no paid tools"
+  },
+  "history": [
+    "2026-12-10T20:45Z conditions NC1 to NC3 (HEAD 4f76138)"
+  ]
+}

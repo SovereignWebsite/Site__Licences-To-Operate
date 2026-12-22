@@ -1,0 +1,73 @@
+{
+  "agent": "cl-1.decisions@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+  "account": "A",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T13:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2 (2.4 read for account A as: licence questions go to cl-1.maestro) plus Site__Agent__Maestro CLAUDE.md rules added since 7 Dec: R14 (no session creates, deletes, renames or changes the visibility of a repository; infra does it on Dinis's words passed verbatim), R16 (presence is not permission), recycle 380k (maestros 700k)",
+  "by_reference": "T-008: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md), routed by cl-3.maestro gen 13 at 13:08 UTC 9 Dec. Read-only, from clones; no get_session (account A sessions). Evidence gathered by a helper agent; reviewer spot-checked and decided.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "review_kind": "full review (new candidate)",
+  "head_reviewed": "Site__Agent__Decisions dev 92aedc6 (cl-1 area last changed 15ce9fb)",
+  "result": "conditions",
+  "key": {
+    "file": "site/keys/cl-1.decisions.json",
+    "commit": "b6e6113",
+    "signing_fingerprint": "sha256:bce3d50729e32cdb",
+    "note": "first generation; b6e6113 adds the key file alone and verifies against it"
+  },
+  "evidence": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Decisions",
+      "commit": "15ce9fb",
+      "path": "site/factory/dinis-cruz/cl-1/ (setup.json, role.md, now.md, restart.md); site/requests/cl-1.*/"
+    },
+    "6 own commits (b6e6113, f86f6fe, 95201b0, 3698422, 6ad48de, 15ce9fb); 6 of 6 verify; all carry Agent and Claude-Session trailers",
+    "0 em dashes in the area, site/requests and commit messages; no secret patterns",
+    "role.md: Do, Never (no deciding beyond records and standing words, no signing as Dinis, no sessions, R14, no memory) and Wrong session naming owners, licence questions to cl-1.maestro",
+    "setup.json basis 'yes, start C1 decisions, because you always need to have one' marked 'relayed in my start prompt; not read first hand', time not read at source"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (DA1)",
+    "lane": "conditions (DA2)",
+    "wrong-session": "pass (licence questions to cl-1.maestro)",
+    "yes-gates": "conditions (DA3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (DA4)"
+  },
+  "conditions": [
+    {
+      "id": "DA1",
+      "section": "1.3",
+      "fix": "The lane (settling account A questions from records and Dinis's standing words) rests on relayed words: ask Dinis to confirm it in this session, or read his words at source (cl-1.maestro gen 2's session), and quote them with session and time in setup.json basis."
+    },
+    {
+      "id": "DA2",
+      "section": "2.1",
+      "fix": "setup.json lane: say what it does not do (no decision in Dinis's name beyond records and standing words; no starts, archives or repositories) and name the nearest owners (cl-1.maestro, cl-1.infra)."
+    },
+    {
+      "id": "DA3",
+      "section": "3.1; CLAUDE.md R16",
+      "fix": "role.md Never: add, without Dinis's yes in this session, no outreach to a real person or organisation, no paid run, no publishing beyond its own repositories; and R16 (presence is not permission). Sessions and repositories (R14) are already there; the quote rule is in setup.json budget."
+    },
+    {
+      "id": "DA4",
+      "section": "4.3",
+      "fix": "setup.json: add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "conditions_met": [],
+  "guidance": [
+    "R14 and R16 (Site__Agent__Maestro CLAUDE.md, Dinis 8 Dec) are not yet in account C's .agent-setup.md 0.2, so on their own they are guidance here: add them to role.md Never (no creating, deleting, renaming or changing the visibility of a repository, even with Dinis's yes; infra does it on his words passed verbatim; a tool, connector or credential being present is not permission). The 3.1 gaps in the condition that cites them are the condition.",
+    "Keep the start prompt text in a file next to setup.json.",
+    "This review did not audit the 14 answers in site/requests/cl-1.*/ against Dinis's standing words; a sample check is worth doing at renewal, since answers there let other agents act (for example the Pages workflows in cl-4's delivery repositories).",
+    "JML D3 (start prompt gaps) stays with cl-1.maestro."
+  ],
+  "history": [],
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)"
+}

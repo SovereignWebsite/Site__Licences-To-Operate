@@ -1,0 +1,26 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.jml",
+  "generation": 2,
+  "files": [
+    {
+      "path": "reviews/abp.json",
+      "sha256": "ff13f67b9903b076307afa30511c958b5d0d8950370767052cbb9418ef182619",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "29c50ec7d33491c4dcafc0c5e43d3b2c44f19b12",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.jml.json",
+      "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "reviews/security-accountant.json",
+      "sha256": "b5c9d4afd18c8820ad7554ce917251d441f918559898ae5fc1a85cc030047ab6",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "ece58303e472cfda136bab275f68393b4fadb34a",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.jml_gen2.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
+    }
+  ],
+  "updated_at": "2026-12-22T18:56Z"
+}

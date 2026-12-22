@@ -1,0 +1,77 @@
+{
+  "agent": "cl-1.google.conductor@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtLyoKnJyQtptKW6Nnv",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T14:35Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-026: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md, items 5 to 7, 29cc437), routed by cl-3.maestro gen 13 at 14:30 UTC 11 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate",
+  "review_kind": "full review (new candidate)",
+  "head_reviewed": "SovereignWebsite/Site__Agent__Conductor dev 56531d0c",
+  "result": "conditions",
+  "cost": {
+    "tokens": "about 15k by helper, no paid tools"
+  },
+  "evidence": [
+    "Site__Agent__Conductor dev 56531d0c, site/factory/dinis-cruz/cl-1/google/: setup.json, role.md, agent.json, now.md, restart.md, charter.md, map.md, backlog.md, start-prompt.md",
+    "6 of 6 own commits to its area (81f4abaa, 14ec44f4, 5ea2ac40, 869d4fd9, 2f2035d6, 56531d0c) verified with ssh-keygen -Y verify against site/keys/cl-1.google.conductor.json: exit 0, Good signature for cl-1.google.conductor@dinis; each has Agent: cl-1.google.conductor@dinis and Claude-Session: session_018yvwtLyoKnJyQtptKW6Nnv; signing sha256:1e24fa7794f47a91 as reported",
+    "0 em dashes and no model named in its area; no email address or phone number in its files (OAuth client IDs in map.md are public identifiers; no client secret)",
+    "role.md Never: no sessions started or archived, no private repository, no repository changes (R14), no connector used because present (R16, listed by name), no Google Cloud or Workspace change, no private key, token or client secret, no outreach or paid tools without Dinis's yes here; Wrong session names cl-1.google.tools, cl-1.gcp, cl-1.infra, cl-1.maestro, cl-1.jml; licence questions to cl-1.maestro",
+    "setup.json: credentials used and present-not-used listed, quote rule, recycle mark 600000 with compact hook, home push works 9433419; the working repository AgileCell__Platform__Google does not exist yet (needs cl-1.infra on Dinis's word)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (GO1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (GO2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (GO3)"
+  },
+  "conditions": [
+    {
+      "id": "GO1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is the maestro's relay of \"yes start the google conductor and tools agents\" ('exact second not read first hand'). Once Dinis confirms the lane in this session, quote his words with session and time."
+    },
+    {
+      "id": "GO2",
+      "section": "3.1",
+      "fix": "role.md Never: add no publishing beyond its own repositories without Dinis's yes in this session (outreach, paid runs, sessions and repositories are already covered; the cell repository and any Google site content are publishing once made)."
+    },
+    {
+      "id": "GO3",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "conditions_met": [],
+  "guidance": [
+    "Good practice seen: it makes no Google Cloud or Workspace change, holds no client secret, lists credentials present and not used, and sends decisions to cl-1.decisions first.",
+    "setup.json lane says what it does but not what it does not; role.md carries the Never list and the owners, so this is shape only.",
+    "Its team list grows (cl-1.google.dev, cl-1.security.semgrep join in 2f2035d6, 56531d0c): it says it only proposes agents and cl-1.maestro starts them; check that stays true at the next review."
+  ],
+  "history": [
+    "2026-12-11T14:35Z conditions GO1 to GO3"
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "56531d0c",
+      "path": "site/factory/dinis-cruz/cl-1/google/role.md",
+      "sha256": "af9d079066c66d975c9cd1b77b7b6bb6779e348d450fdccccae999e1b94253ad"
+    },
+    "setup_json": {
+      "commit": "56531d0c",
+      "path": "site/factory/dinis-cruz/cl-1/google/setup.json",
+      "sha256": "ed2d047a6eb59c46f451ee7a26b76d7b3e1571d398306c8b4b92bbf5be0a743d"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  }
+}

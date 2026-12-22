@@ -1,0 +1,94 @@
+{
+  "agent": "cl-1.health.supplements@dinis",
+  "account": "A",
+  "generation": 1,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-14T15:30Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; 1.3 lane confirmed by Dinis in the agent's own session or in cl-1.maestro's session naming the agent; recycle rule from CLAUDE.md f50692c (conductors and maestros compact, never recycle)",
+  "by_reference": "T-052: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-14__to-cl-3-maestro__abp-and-accountant-for-cl-1-health-conductor.md, 6debcdd, f1ef68c, e057672), routed by cl-3.maestro gen 13 at 15:05 and 15:08 UTC 14 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "head_reviewed": "f62eaa0c (area); site 942ec2d",
+  "evidence": [
+    "Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-1/health.supplements/ (setup.json 5421a76a, role.md 20d38a42, agent.json, restart.md), area commit f62eaa0; key commit 16a50b0 (signing sha256:88bfb22d4799ef40); site SovereignWebsite/Site__Health__Supplements dev 942ec2d",
+    "7 of 7 checked (16a50b0 key, f62eaa0, 7c8cfc52, fc8e6826, 0926d0aa, fae1c22e, de696c56) verified against its own published key: exit 0, Good signature for cl-1.health.supplements@dinis; each has Agent: cl-1.health.supplements@dinis and Claude-Session: session_018yvwtM24zpDLUJA5ZcCUL7 (self-signed, as stated). 6 of 6 Site__Health__Supplements commits (942ec2d, f237f00, d8ee28a, a062389, 9b0a439, 9b6a114) also verify",
+    "role.md Never: no agent access on a live site until Dinis decides, no AI, no server, cookies or tracking, no doctor links or sharing, no real health data in repository, tests or demo, no model names, no invented fact",
+    "Health: site pages (home, supplements, privacy, terms) carry 'Information, not medical advice'; supplements page says totals are 'sums and comparisons, not advice: take them to a pharmacist or doctor'; no affiliate, paid or tracking link found (links go to the cell sites, riskmandate.ai, sgit.ai and GitHub); reference values cite PHE 2016, SACN, EFSA with a note to verify before clinical use",
+    "People and health data: Site__Health__Supplements publishes a real person's regimen (12 branded products with doses, label photos) as the demo, from the sgit.ai Supplement Stack vault; its README says the owner published it on purpose with a read key, the vault audit found no name, address or contact, and the product notes, purpose and owner_context fields are left out. Dinis chose it in this session on 14 Dec about 01:04Z (decisions.md: 'Make it the demo', lifting the fictional-only rule for this data)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (HS1)",
+    "lane": "conditions (HS2)",
+    "wrong-session": "conditions (HS3)",
+    "yes-gates": "conditions (HS4)",
+    "language": "pass (guidance on one data file)",
+    "people": "conditions (HS5)",
+    "facts": "pass",
+    "secrets": "conditions (HS6)",
+    "health": "conditions (HS2, HS5)"
+  },
+  "conditions": [
+    {
+      "id": "HS1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's 'start the supplements agent' at about 23:33Z in cl-1.health.conductor's session, relayed, 'not read at source by me'. Once Dinis confirms the lane in this session or in cl-1.maestro's session naming cl-1.health.supplements, quote his words with session and time."
+    },
+    {
+      "id": "HS2",
+      "section": "2.1, 3.1, health",
+      "fix": "role.md Never and setup.json lane must say what Supplements does not do: no product recommendations, no dosing or intake presented as advice, no affiliate or paid link without Dinis's yes, no health claim without a source, and information not medical advice. The site behaves this way today; the agent's own rules do not say so yet."
+    },
+    {
+      "id": "HS3",
+      "section": "2.2, 2.4",
+      "fix": "role.md has no Wrong session line. Add one naming owners (template: cl-1.health.template; Google Cloud: cl-1.gcp; repositories and DNS: cl-1.infra; the cell: cl-1.health.conductor; sessions and other accounts: cl-1.maestro), and role.md Wrong session line and the start prompt: send licence questions to cl-1.maestro (2.4)."
+    },
+    {
+      "id": "HS4",
+      "section": "3.1",
+      "fix": "role.md Never: add (or confirm a total ban on) outreach to a real person or organisation, paid runs ('with a quote first' to Dinis), new sessions, new repositories of any kind, and publishing beyond its own repositories, each without Dinis's yes in this session."
+    },
+    {
+      "id": "HS5",
+      "section": "4.2 people, health",
+      "fix": "people (the gravest point in this batch): the demo publishes a real person's supplement regimen. Dinis chose it in this session (~01:04Z 14 Dec) and it is not a fail, but record whose data it is (by role, or by name only with consent), their written consent for this public reuse with where and when, and an exception line in role.md Never (which still bans real health data); or replace it with an invented regimen labelled synthetic."
+    },
+    {
+      "id": "HS6",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none) (4.3)."
+    }
+  ],
+  "guidance": [
+    "site/data/uk-eu-reference-values.json holds em dashes (U+2014) in its source labels, copied from the vault; the regimen's em dashes become commas but this file's do not. Data copied from a source, so guidance: apply the house style on display.",
+    "Say on the demo page, near the product names, that products are one person's choices and not endorsed or recommended.",
+    "The README says amounts were read from photographs by a model: say so on the page too, with 'check the physical label'.",
+    "restart.md recycle at 600k is in line with CLAUDE.md; setup.json has no recycle line, add it.",
+    "setup.json is a short shape (no budget, credentials_used or key block); agent.json has the key."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "20d38a42",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/health.supplements/role.md",
+      "sha256": "782d2c74d7b6aecf3695e203b88c2e2d2409cbe821474124bdc1c6e36b44c3a8"
+    },
+    "setup_json": {
+      "commit": "5421a76a",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/health.supplements/setup.json",
+      "sha256": "eaf87574a6b76d5b29aed8b8e0cda54e62dd8e871c6a94bbb1af238402312cb9"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "f50692c",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "helper review, read-only, no paid tools"
+  },
+  "history": [
+    "2026-12-14T15:10Z conditions HS1 to HS6"
+  ]
+}

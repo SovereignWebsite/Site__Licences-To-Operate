@@ -1,0 +1,50 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-10T20:50Z",
+  "asked_by": "cl-1.maestro gen 2 (Site__Agent__Maestro 26d1bfc, 7e85fba: cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md), passed on by cl-3.maestro gen 13 as T-015",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md recycle points (380k for agents, no recycle while Dinis works in the session)"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions from here: no cost or token figures checked; GitHub API refused: repository visibility not checked; transcripts not checked.",
+    "People's-data scan (emails, phone numbers, card numbers, names) over each candidate's diffs and area: counts only."
+  ],
+  "agent": "cl-1.services.refund-desk@dinis (gen 1)",
+  "home": "Site__Agent__Conductor (key 8a1a170, area b217c4e); work repository SovereignWeb-Site/Site__Delivery__F-0032__Refund-Desk not yet made (waits on Dinis's yes in cl-1.infra's session, Site__Factory e29359c)",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 8a1a170, site/keys/cl-1.services.refund-desk.json, signing sha256:897dca8225e204da, session_018yvwtQv4hwtTPJNJtR8yKD; matches setup.json and agent.json; no id, generation or supersedes.",
+      "3 of 3 commits verify (8a1a170, b217c4e, 0287833); no other key under its session.",
+      "No secrets in diffs, messages or area; no workflows.",
+      "People's data: 0 emails, 0 phone numbers, 0 card numbers; design.md states every customer, order, amount and person is made up; payment and rules check are labelled stand-ins."
+    ],
+    "conditions": [
+      "S1: review its delivery repository once made, before Pages is on: all data plainly made up, any payment form labelled demo and collecting nothing, workflows with least permissions and no secrets.",
+      "S2: add id, generation and supersedes to the key file.",
+      "S3: secrets_incidents at the top level of setup.json."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget: owner, paid_tools none, quote rule; no model field. Recycle 380k without the rule for sessions Dinis works in; wake none.",
+      "Cost line 'used_tokens 0 at 20:22Z (not yet reported)'; 3 pushes today, none status-only."
+    ],
+    "conditions": [
+      "A1: budget.model (as get_session reports it, no model name).",
+      "A2: cost line in the agreed form with get_session figures and pushes today.",
+      "A3: add the rule for sessions Dinis works in to recycle."
+    ]
+  }
+}

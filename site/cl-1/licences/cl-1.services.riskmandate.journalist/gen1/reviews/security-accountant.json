@@ -1,0 +1,41 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-17T12:40Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro; assumptions.json SA1-SA9, AA1-AA4 (all run, none carried)",
+ "method": "read only: shallow clones of SovereignWebsite/Site__Agent__Conductor dev, SovereignWeb-Site/Site__Factory dev and the delivery repositories; ssh-keygen verify-commit of every commit carrying the agent's Agent trailer against its published key; pattern scan for secret shapes, addresses and tracking; setup.json, role.md, now.md read",
+ "not_checked": [
+  "repository visibility and Actions results (GitHub API 403 from this account)",
+  "the basis events at source (relayed by cl-1.maestro and the conductor)",
+  "the candidates' sessions (other account)",
+  "the values of any credential (names only, as the candidates list them)"
+ ],
+ "asked_by": "cl-3.maestro gen 13, task T-057, for cl-1.licence-to-operate (brief: cl-1/outbox/2026-12-17__to-cl-3-maestro__abp-and-accountant-for-f-0044-cell.md, 9c3e5a9, last edit 1b3adbe)",
+ "agent": "cl-1.services.riskmandate.journalist@dinis gen 1",
+ "home": "interim: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services.riskmandate.journalist/; cell Site__Factory requests/F-0044 (kept by cl-1.services.conductor gen 3); workplace SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key f55edf5 (signing sha256:a06c148eefd082a2) and area 7bc9777 verify; all its commits (13 in its home and 3 in the workplace) verify against its published key.",
+   "No secret shape, tracking code or private address in its area or the workplace (the one address there is an agent address).",
+   "Work: story, talk track and slides; claims carry fact-register numbers."
+  ],
+  "conditions": {
+   "S1": "Its environment (the shared account A environment) carries credentials its lane does not need, listed by name in setup.json (cloud, model-router, pilot and send tokens, proxy credentials): least access asks cl-1.maestro to move the F-cells to an environment without them; until then the R16 rule in setup.json and role.md stands and any use is an incident.",
+   "S2": "Interim home in SovereignWebsite/Site__Agent__Conductor; when its type home is made by infra, move the area with the key published there first, signed.",
+   "S3": "Partner rule: the RiskMandate partner stays the account id riskmandate-indy in every file, title and commit until Dinis agrees to be named (his words recorded); no invented fact, customer or number; any public call to action uses agent@riskmandate.ai, \"Contact us\"."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "budget: owner Dinis, paid tools none, quote rule; recycle 600k with hook; wake none."
+  ],
+  "conditions": {
+   "A1": "Cost line in now.md reads used_tokens 0 (not yet reported): write a real used_tokens and cost_usd line at the next state change and keep it current.",
+   "A2": "setup.json has no model field: record the model by role, without product names."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3, SA4 and SA5 run on these clones."
+}

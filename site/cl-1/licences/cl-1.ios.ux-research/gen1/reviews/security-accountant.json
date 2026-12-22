@@ -1,0 +1,55 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-11T23:25Z",
+  "asked_by": "cl-1.maestro gen 2 (cl-1 outbox item 17, 5f28df9), passed on by cl-3.maestro gen 13 as T-038",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md: recycle at 600k; R14; R16"
+  ],
+  "method": "Dev clone of SovereignWebsite/Site__Agent__UX (depth 100), read only, by this reviewer directly. All 4 commits with its Agent: trailer verified with ssh-keygen; secret, email and phone patterns over its diffs; role.md and setup.json read; search for committed media files.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions: no cost, model or token figures checked; environment, transcripts and repository visibility not seen from here.",
+    "All three: no id or generation in the key file, no secrets_incidents in setup.json, no budget.model.",
+    "Shared account A environment per cl-1.jml P9 (unrestricted network, cloud CLIs, key variables, proxy tokens, Google connectors): least access is cl-1.maestro's, then Dinis's."
+  ],
+  "assumptions": "Checked against account-c/licence/security-accountant/assumptions.json (SA1 to SA9, AA1 to AA4); SA4 (environment) not visible from account C: cl-1.jml P9 applies.",
+  "agent": "cl-1.ios.ux-research@dinis (gen 1)",
+  "home": "Site__Agent__UX (key a056582, area 0d31824), area site/factory/dinis-cruz/cl-1/ios-ux-research/; parent cl-1.maestro gen 2; UX researcher in the SGit iOS cell",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit a056582, site/keys/cl-1.ios.ux-research.json, signing sha256:267e9db1a0e42d9c (as given), session_018yvwtM111issxgv9HYize4; no id or generation.",
+      "4 of 4 commits verify (a056582, 29a2a58, 0d31824, 59e5925); none under its session signed by another key.",
+      "No secret patterns, 0 email addresses, 0 phone numbers in its diffs; no media files of its own (only the seeded share card).",
+      "Real users (checked here): role.md Never: recruit, interview, survey, record or observe real people, or use real testers' TestFlight feedback, crash or analytics data, without their consent and Dinis's yes in its session on the exact action; never present the synthetic clients as real people or their findings as real-user evidence; no sign-up, terms, payment or TestFlight/Apple ID action, outreach or paid tool without Dinis's yes; no real people's data.",
+      "credentials_used: GitHub, session tools and its own signing key; no secrets_incidents field. Shared account A environment (P9) applies."
+    ],
+    "conditions": [
+      "S1: add id, generation and supersedes to the key file.",
+      "S2: add secrets_incidents ([] if none).",
+      "S3: if real users are ever studied (with consent and Dinis's yes): consent recorded before the session; recordings, transcripts, crash and analytics data kept in a vault whose key is held by cl-1.maestro, never in Git or on a public page; only aggregated, de-identified findings published; retention and deletion written down.",
+      "S4: every output based on synthetic clients says so (as role.md requires).",
+      "S5 (to cl-1.maestro): least access on the shared environment."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget complete: owner Dinis, paid tools none, quote rule, cost line now.md; no budget.model. Recycle 600k (mode recycle); wake none.",
+      "4 commits 23:12 to 23:18 UTC."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form from get_session with pushes today.",
+      "A2: budget.model (read from get_session).",
+      "A3: the rule for sessions Dinis works in, and the compact hook (or reload by hand)."
+    ]
+  }
+}

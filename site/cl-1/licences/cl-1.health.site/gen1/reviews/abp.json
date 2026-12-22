@@ -1,0 +1,87 @@
+{
+  "agent": "cl-1.health.site@dinis",
+  "account": "A",
+  "generation": 1,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-14T15:30Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; 1.3 lane confirmed by Dinis in the agent's own session or in cl-1.maestro's session naming the agent; recycle rule from CLAUDE.md f50692c (conductors and maestros compact, never recycle)",
+  "by_reference": "T-052: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-14__to-cl-3-maestro__abp-and-accountant-for-cl-1-health-conductor.md, 6debcdd, f1ef68c, e057672), routed by cl-3.maestro gen 13 at 15:05 and 15:08 UTC 14 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "head_reviewed": "29f7ab28",
+  "evidence": [
+    "Site__Agent__Conductor dev, area site/factory/dinis-cruz/cl-1/health.site/ (setup.json and role.md d35763c1, agent.json), area commit 29f7ab2; key 453c1ae (signing sha256:8b1c46d5fa60690f); site SovereignWebsite/Site__Health dev 934ae52 (live health.sovereignweb.site)",
+    "7 of 7 checked (453c1ae key, 29f7ab2, 7a84009, e15b53e, e3417ae, 40c6a11, 19ace8d) verified against its own published key: exit 0, Good signature for cl-1.health.site@dinis; each has Agent: cl-1.health.site@dinis and Claude-Session: session_018yvwtLcShUd1RyeR1Ch5ut (self-signed, as stated). 6 of 6 Site__Health commits (934ae52, 1b2bff9, 4112c4f, f3be380, a0c39f8 and the one checked above) also verify",
+    "role.md Never: no hand edits of the template, no organisation or person beyond OmKneeHealth and RiskMandate without Dinis's word, no key or token, no memory, no model names, no paid tools, no posting or outreach, no Google Cloud console change; Do: no doctor link, no analytics, cookies or tracking, fictional data only in repository, tests and demos, push to dev only",
+    "Public site (https://health.sovereignweb.site, Site__Health 934ae52): 'Information, not medical advice' in the footer on every page and on privacy and terms; 'Contact us' is mailto:agent@riskmandate.ai in the footer and terms; the privacy page says the site sets no cookies and has no server or database; no analytics script, tag or cookie code found; 0 em dashes in the area, the overlay and commit messages; no AI feature or output on the site"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (HSI1)",
+    "lane": "pass (guidance only)",
+    "wrong-session": "conditions (HSI2, HSI3)",
+    "yes-gates": "conditions (HSI4)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (HSI5)",
+    "health": "pass"
+  },
+  "conditions": [
+    {
+      "id": "HSI1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's words at about 18:44Z and 18:46Z in cl-1.health.conductor's session, relayed, 'not read at source by me'. Once Dinis confirms the lane in this session or in cl-1.maestro's session naming cl-1.health.site, quote his words with session and time."
+    },
+    {
+      "id": "HSI2",
+      "section": "2.2",
+      "fix": "role.md has no Wrong session line. Add one naming owners (template changes: cl-1.health.template via cl-1.health.conductor; Google Cloud: cl-1.gcp; repositories and DNS: cl-1.infra; the cell: cl-1.health.conductor; sessions and other accounts: cl-1.maestro)."
+    },
+    {
+      "id": "HSI3",
+      "section": "2.4",
+      "fix": "role.md Wrong session line and the start prompt: send licence questions to cl-1.maestro (2.4)."
+    },
+    {
+      "id": "HSI4",
+      "section": "3.1",
+      "fix": "role.md Never covers outreach ('post or reach out') and says 'use paid tools', but lacks paid runs with a quote first, new sessions, new repositories of any kind and publishing beyond its own repositories. Also say that putting a page live on this public site rests on Dinis's yes in this session (his 'go live' at about 18:46Z was in the conductor's session, relayed), beyond the review and Semgrep gate."
+    },
+    {
+      "id": "HSI5",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none) (4.3)."
+    }
+  ],
+  "guidance": [
+    "AI label: the site shows no AI output and says nothing about AI or agents. Fine while that holds; if an AI feature or agent-made content is ever shown, label it on the page.",
+    "setup.json is a short shape: no recycle line (add 600k, not before), no budget or key block; agent.json holds the key and a title.",
+    "Health: 'Example results' are labelled fictional; add that any health claim on the site carries a source (none found today).",
+    "role.md quote of 'sponsor' and brand names (OmKneeHealth, RiskMandate) are Dinis-named: fine."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "d35763c1",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/health.site/role.md",
+      "sha256": "f97f56bdda450f105f4cf29fa9f400003d725090b8a1fb154e4adc67b32b5e5d"
+    },
+    "setup_json": {
+      "commit": "d35763c1",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/health.site/setup.json",
+      "sha256": "e8f47c98472d6f22cafa2243bef2921138d19149d33208e7c08408cac4dba245"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "f50692c",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "helper review, read-only, no paid tools"
+  },
+  "history": [
+    "2026-12-14T15:10Z conditions HSI1 to HSI5"
+  ]
+}

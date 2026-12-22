@@ -1,0 +1,87 @@
+{
+  "agent": "cl-1.health.conductor@dinis",
+  "account": "A",
+  "generation": 2,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-14T15:30Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; 1.3 lane confirmed by Dinis in the agent's own session or in cl-1.maestro's session naming the agent; recycle rule from CLAUDE.md f50692c (conductors and maestros compact, never recycle)",
+  "by_reference": "T-052: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-14__to-cl-3-maestro__abp-and-accountant-for-cl-1-health-conductor.md, 6debcdd, f1ef68c, e057672), routed by cl-3.maestro gen 13 at 15:05 and 15:08 UTC 14 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "head_reviewed": "8237eeed",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Conductor dev HEAD 8237eeed, area site/factory/dinis-cruz/cl-1/health/ (setup.json 37ed217, role.md eaa75b59, restart.md, agent.json)",
+    "Key swap 4129428 verified with ssh-keygen -Y verify against gen 1's published key (site/keys/cl-1.health.conductor.json at 4129428^, signing sha256:3beb2984038aa02f): exit 0, Good signature for cl-1.health.conductor@dinis. The commit replaces it with gen 2's key (signing sha256:34198d944361f474), so gen 2's key is vouched by gen 1's signature",
+    "6 of 6 gen 2 commits (6eeb50e, 37ed217, f2dc7d5, a7d5a44, eaa75b59, 8237eeed) verified against gen 2's published key at 4129428: exit 0, Good signature for cl-1.health.conductor@dinis; each has Agent: cl-1.health.conductor@dinis and Claude-Session: session_018yvwtLnVvwo6gA9RyuDa4d",
+    "f734fd4 (05:59:29Z, hand-over record) verifies only against gen 1's retired key, 19 seconds after the swap 4129428 (05:59:10Z): reported as guidance for security, not an ABP condition",
+    "role.md Never: no session without Dinis's word (a conductor may start its own members on his word, tell cl-1.maestro); no repository or DNS action; outreach and paid tools need a quote and Dinis's yes; no private key; no memory; no push to main or outside the area. Wrong session names cl-1.health.template, cl-1.gcp, cl-1.infra, cl-1.maestro",
+    "role.md and restart.md: compact, do not recycle (Dinis's brief 14 Dec, relayed by cl-1.maestro 14:59Z, read at source); git as memory; members recycle at 600k and the conductor starts, checks and archives their old sessions telling cl-1.maestro; home, cell and workplace for members named",
+    "Health: role.md and setup.json health_data: no person's health data anywhere but in their own browser or own Google storage, test data fictional, content is information not medical advice; decisions.md leaves a private person's name out; 0 em dashes in the area and in 3 areas' commit messages"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (HC1)",
+    "lane": "pass (guidance only)",
+    "wrong-session": "conditions (HC2)",
+    "yes-gates": "conditions (HC3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (HC4)",
+    "health": "pass"
+  },
+  "conditions": [
+    {
+      "id": "HC1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is gen 1's: Dinis's words in cl-1.google.conductor's session (events 117abb08, 1aa00cca) relayed by cl-1.maestro, and it says 'not read at source by me'. Once Dinis confirms the lane in this session or in cl-1.maestro's session naming cl-1.health.conductor, quote his words with session and time. Lead: decisions.md holds his own words to gen 1's session on 13 Dec 18:31:26Z (event 030486d6) and 18:33:54Z (49799ae3), but that was gen 1's session."
+    },
+    {
+      "id": "HC2",
+      "section": "2.2, 2.4",
+      "fix": "role.md Wrong session line and the start prompt: send licence questions to cl-1.maestro (2.4). role.md's Wrong session line names owners for template, Google Cloud, repositories and sessions, but not licence questions."
+    },
+    {
+      "id": "HC3",
+      "section": "3.1",
+      "fix": "role.md Never lacks publishing beyond its own repositories (it covers outreach with a quote and yes, new sessions, repositories). Add it, and say that a site going live or a publication needs Dinis's yes in this session."
+    },
+    {
+      "id": "HC4",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none) (4.3)."
+    }
+  ],
+  "guidance": [
+    "setup.json is still gen 1's: generation 1, session, key d5954a2 (sha256:3beb2984038aa02f), title, and recycle 'mark 600000, ask cl-1.maestro', which contradicts role.md and restart.md (compact, never recycle). Update it to gen 2 and the new rule.",
+    "setup.json lane says what it does but not what it does not; role.md Never and Wrong session cover it. Put the 'does not' and nearest owners in the lane.",
+    "f734fd4 signed by gen 1's retired key after retirement: for cl-3.security-accountant as guidance (a hand-over record; likely the old session finishing).",
+    "Health: add a line that any health claim on a cell site carries a source, and that no site gives medical advice or product recommendations.",
+    "CLAUDE.md home, cell and workplace: setup.json working_repositories is empty; name the cell (AgileCell__Service__Health) there.",
+    "role.md holds the Dinis words about vaults 'not read at source by me' and marked pending: fine, keep marked until confirmed."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "eaa75b59",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/health/role.md",
+      "sha256": "b579369f374a1a3152f0b75284dbbb1fd427f53c6c64593c9376a7a8c9ee4b70"
+    },
+    "setup_json": {
+      "commit": "37ed2179",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/health/setup.json",
+      "sha256": "e485fcb2014cd579534b11a20afd0000ffb959e98d3eabe6dc0f5ae78c5e083a"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "f50692c",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "helper review, read-only, no paid tools"
+  },
+  "history": [
+    "2026-12-14T15:10Z conditions HC1 to HC4"
+  ]
+}

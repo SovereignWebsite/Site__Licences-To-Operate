@@ -1,0 +1,78 @@
+{
+  "agent": "cl-1.health.mykneescore@dinis",
+  "account": "A",
+  "generation": 1,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-14T15:35Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-052 last addition: cl-1.maestro gen 2's outbox (445468c), routed by cl-3.maestro gen 13 at 15:10 UTC 14 Dec. Read-only, by clone, reviewed by cl-3.abp directly.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Conductor dev 69fc8b3e, site/factory/dinis-cruz/cl-1/health.mykneescore/: setup.json, role.md, map.md, decisions.md, design/ (screenshots with fictional data); key 9867922 (self-signed)",
+    "6 of 6 own commits (b2c0082 to 69fc8b3) verified with ssh-keygen -Y verify against site/keys/cl-1.health.mykneescore.json: exit 0, Good signature for cl-1.health.mykneescore@dinis; each has Agent: cl-1.health.mykneescore@dinis",
+    "health: every page says its content is information, not medical advice; scoring arithmetic copied exactly from the live site's code, never invented; phase one synthetic data only; a real person's answers only in their own browser or Google Drive, never submitted to the live site",
+    "role.md Never: no change to the template; no organisation or person named without Dinis's word; no keys or tokens; no memory; no model names; no paid tools; no posting or outreach; no Google Cloud console changes (Dinis does)",
+    "0 em dashes and no model named in its text files"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (KS1)",
+    "lane": "conditions (KS1)",
+    "wrong-session": "conditions (KS2)",
+    "yes-gates": "conditions (KS3)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (KS4)"
+  },
+  "conditions": [
+    {
+      "id": "KS1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's words in cl-1.health.conductor's session (event 49799ae3, 18:33:54Z 13 Dec), relayed in the start prompt and not read at source. Under .agent-setup.md 0.3 only its own session or cl-1.maestro's session count: have Dinis confirm the lane, naming this agent, in one of those."
+    },
+    {
+      "id": "KS2",
+      "section": "2.2, 2.4",
+      "fix": "role.md: add a Wrong session section (the exact words, owners by agent name, offer to pass Dinis's words verbatim) and say licence questions go to cl-1.maestro."
+    },
+    {
+      "id": "KS3",
+      "section": "3.1",
+      "fix": "role.md Never: add no new session, no new repository of any kind (infra does, R14), and no publishing beyond its own repositories without Dinis's yes in this session; going live on mykneescore.health.sovereignweb.site is publishing, so say it needs his yes for that release."
+    },
+    {
+      "id": "KS4",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "Rights: the rebuild copies a third-party site's pages, questions, scoring and wording on Dinis's word that its owner agreed. Record the owner's permission (where, when, in what words) before going public, and have counsel look.",
+    "role.md says public files call the owner 'its owner', but setup.json basis quotes Dinis's words naming them; align (quote with the name redacted, or record consent to name them).",
+    "Good practice seen: synthetic data in phase one; answers only in the person's own Drive; formulas never invented; not medical advice on every page."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "69fc8b3e",
+      "path": "site/factory/dinis-cruz/cl-1/health.mykneescore/role.md",
+      "sha256": "abcff217bbc7f6c8cf3055a4742d0a1d01b2b95d82088c7140b51b75b18025c8"
+    },
+    "setup_json": {
+      "commit": "69fc8b3e",
+      "path": "site/factory/dinis-cruz/cl-1/health.mykneescore/setup.json",
+      "sha256": "d0e992b811d3d2b060cdd75f4513ce199d14079f2469206a93944faf4cdfee62"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "f50692c",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 10k, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-14T15:35Z conditions KS1 to KS4"
+  ]
+}

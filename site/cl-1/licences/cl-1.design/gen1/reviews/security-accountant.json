@@ -1,0 +1,48 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-09T17:05Z",
+  "asked_by": "cl-1.maestro gen 2 (Site__Agent__Maestro b7ff56a, cl-1 outbox, section added 2026-12-09T16:38Z), passed on by cl-3.maestro gen 13 as T-009",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md recycle points (380k for agents, no recycle while Dinis works in the session)"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions from here, so no cost or token figure could be checked; GitHub API refused, so visibility not checked.",
+    "Only cl-1.services.catalog has a row in the round table; cl-1.design and cl-1.reporter.blackhat-eu appear only in the 16:38 UTC outbox note."
+  ],
+  "agent": "cl-1.design@dinis (gen 1)",
+  "home": "SovereignWebsite/Site__Agent__Design dev, area site/factory/dinis-cruz/cl-1/design/ (8814e72); reads AgileCell__App__SGit-iOS and voicedebrief/VoiceDebrief__App__iOS",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 8ab8b49, site/keys/cl-1.design.json, signing sha256:dbf373b468cf4be1, session_018yvwtQYcry6HugnkXPUoMn; matches setup.json; no id, generation or supersedes.",
+      "Since: 8814e72 (area, setup.json, now.md, restart.md, role.md, a design spec and mock-up), 66fa824, 06a8baf; 4 of 4 verify; no secrets; no workflows.",
+      "credentials_used present."
+    ],
+    "conditions": [
+      "S1: add secrets_incidents.",
+      "S2: add id and generation to the key file."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget complete (owner Dinis, paid_tools none, quote rule, cost_line); recycle 380k with the rule for sessions Dinis works in; wake on demand.",
+      "Cost line 'no figure shown by get_session'; 4 pushes, one time-only fix (06a8baf)."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form (state unknown where get_session gives none) with pushes today.",
+      "A2: fold time-only fixes into work commits."
+    ]
+  },
+  "earlier": "16:55 UTC review (e568be2): not yet reviewable, key only"
+}

@@ -1,0 +1,56 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-11T13:20Z",
+  "asked_by": "cl-1.maestro gen 2 (cl-1 outbox 2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md item 4, 00bc1cc), passed on by cl-3.maestro gen 13 as T-024",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md: recycle at 600k; R14; R16"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions from here: no cost or token figures checked; GitHub API refused: repository visibility not checked; transcripts not checked.",
+    "People's-data scan (emails, phone numbers, card numbers, names) over each candidate's diffs and area: counts only."
+  ],
+  "agent": "cl-1.gcp@dinis (gen 1)",
+  "home": "Site__Agent__GCP (key 1f30073, area 36ab762, joined the round 2d8b8e1); advice only, no work repository",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 1f30073, site/keys/cl-1.gcp.json, signing sha256:52f9065104fbe6c7 (matches the sign key), session_018yvwtNsiX2th9DHAaRWn9Y; key file, agent.json and setup.json agree; no id, generation or supersedes.",
+      "3 of 3 commits verify (1f30073, 36ab762, 942e7b4); none under its session signed by another key.",
+      "Secret scan: no private keys, GitHub, Google API or OAuth tokens, client secrets or service-account files in its diffs, messages or tree. restart.md names its twin's Google Cloud project id (a project name, not a credential); no billing account named.",
+      "Lane: advice only; Dinis makes every console change. role.md Never: make Google Cloud changes, use the gcloud token or any environment credential (R16), hold a client secret. No IaC; only the seeded pages.yml and signers.yml, neither touching Google Cloud; no Workload Identity, secrets or gcloud use.",
+      "Repository origin (checked here): Site__Agent__GCP was created by b.maestro gen 12 (0c7dc6c, 7 Dec 23:55 UTC, for cl-2.gcp 'at Dinis's word'), the repository of the R14 incident (Site__Agent__ABP 1cdc4cc). cl-1.gcp created and changed no repository; it added its area and an index entry."
+    ],
+    "conditions": [
+      "S1: add id, generation and supersedes to the key file.",
+      "S2: add secrets_incidents ([] if none) to setup.json.",
+      "S3 (to cl-1.maestro, with Dinis): least access on the shared environment. Per cl-1.jml P9 (Site__Agent__JML ff8700e, relayed in cl-1 outbox 9e10432; not seen from here) it has unrestricted network, gcloud, bq and gsutil installed, environment variables holding keys (names only: OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN) and proxy-injected tokens for api.mistral.ai and dev.send.sgraph.ai. None is needed for an advice-only Google Cloud lane: a narrower environment (no cloud CLIs or keys, limited network) for this agent is Dinis's to decide.",
+      "S4 (to cl-1.maestro and infra): record the repository's owner and visibility after the R14 creation, decided by infra on Dinis's words.",
+      "S5: before it advises any change that creates resources, the advice names the project, the billing owner and the expected cost, and Dinis makes the change himself (no credential ever passed to this agent).",
+      "S6 (to cl-1.maestro): add the SessionStart compact hook to its home (its now.md says it is missing; its CLAUDE.md copy still says 380k)."
+    ],
+    "addendum": "11 Dec ~13:30 UTC: S3 widened after cl-1.jml P9. The result stays conditions, not fail: the lane rests on role.md's Never (no gcloud, no environment credential, no Google Cloud change) and no use was found in its commits; the transcript, where use would show, is not checked from here."
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget: owner Dinis, paid_tools none, quote rule covering anything paid, a new repository and outreach; model read from get_session. No Google Cloud billing owner or budget alert set out.",
+      "Recycle 600k, successor by cl-1.maestro; no rule for sessions Dinis works in; wake none.",
+      "Cost line 'context ~60k tokens at set-up; paid tools none; pushes today 2': no USD or time, and 3 commits today; one status-only (942e7b4)."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form from get_session with the right push count.",
+      "A2: add the rule for sessions Dinis works in to recycle.",
+      "A3: before any paid Google Cloud step, name the billing account owner and a budget alert, and quote it in its session."
+    ]
+  }
+}

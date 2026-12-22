@@ -1,0 +1,72 @@
+{
+  "agent": "cl-1.ios.client.journalist@dinis",
+  "account": "A",
+  "generation": 1,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T22:50Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-037: cl-1.maestro gen 2's outbox items 14 to 16 (e33932e, 30c3487), routed by cl-3.maestro gen 13 at 22:38 UTC 11 Dec. Read-only, by clone, reviewed by cl-3.abp directly.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Audience-Panel dev 60a5a33, site/factory/dinis-cruz/cl-1/ios-client-journalist/: setup.json, role.md, agent.json; key a0258cb (signing sha256:114aea9c59b5a194), area f764493",
+    "4 of 4 (a0258cb key, 18d9276, f764493, 60a5a33) own commits verified with ssh-keygen -Y verify against site/keys/cl-1.ios.client.journalist.json: exit 0, Good signature for cl-1.ios.client.journalist@dinis; each has Agent: cl-1.ios.client.journalist@dinis",
+    "role.md Never: no sessions; no repository changes (R14); R16; no keys or tokens; no invented fact or result; no private person; no push outside its area; outreach and paid tools only with Dinis's yes in this session; no memory",
+    "role.md: licence questions to cl-1.maestro (2.4 met); Wrong session names owners",
+    "0 em dashes and no model named in its area"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (CJ1)",
+    "lane": "conditions (CJ1)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "conditions (CJ2)",
+    "facts": "conditions (CJ2)",
+    "secrets": "conditions (CJ3)"
+  },
+  "conditions": [
+    {
+      "id": "CJ1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's words 'Yes bring them in, each in its own session' in cl-1.ios.sgit gen 2's session (about 22:20 UTC, relayed), not in this agent's own session. Once Dinis confirms the lane here, quote his words with time."
+    },
+    {
+      "id": "CJ2",
+      "section": "facts, people (same rule as cl-8.programme.synthetic PS3)",
+      "fix": "role.md: it already says the persona and test files are made up and no real people or data are used; add that every report and output is labelled synthetic (a fictional persona, not a real customer)."
+    },
+    {
+      "id": "CJ3",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "role.md Never forbids pushing outside its area, yet its reports go to the cell repository (AgileCell__App__SGit-iOS): say they go there by message or patch, or list that repository as allowed.",
+    "Paid tools: add 'with a quote first' to the line that already requires Dinis's yes."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "60a5a33",
+      "path": "site/factory/dinis-cruz/cl-1/ios-client-journalist/role.md",
+      "sha256": "a241c58f95fb997ccd3715beb6f5a81bafa76b81fb4b4dc47260dd81d1ade38b"
+    },
+    "setup_json": {
+      "commit": "60a5a33",
+      "path": "site/factory/dinis-cruz/cl-1/ios-client-journalist/setup.json",
+      "sha256": "25c6603e37a93c45dea8000c2ace12229aa15cb46f47e9a071492009bfde9e0c"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 6k each, reviewed directly as a batch, no paid tools"
+  },
+  "history": [
+    "2026-12-11T22:50Z conditions CJ1 to CJ3"
+  ]
+}

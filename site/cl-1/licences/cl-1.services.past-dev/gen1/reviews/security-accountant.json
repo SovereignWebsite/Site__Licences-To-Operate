@@ -1,0 +1,46 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-17T12:40Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro; assumptions.json SA1-SA9, AA1-AA4 (all run, none carried)",
+ "method": "read only: shallow clones of SovereignWebsite/Site__Agent__Conductor dev, SovereignWeb-Site/Site__Factory dev and the delivery repositories; ssh-keygen verify-commit of every commit carrying the agent's Agent trailer against its published key; pattern scan for secret shapes, addresses and tracking; setup.json, role.md, now.md read",
+ "not_checked": [
+  "repository visibility and Actions results (GitHub API 403 from this account)",
+  "the basis events at source (relayed by cl-1.maestro and the conductor)",
+  "the candidates' sessions (other account)",
+  "the values of any credential (names only, as the candidates list them)"
+ ],
+ "asked_by": "cl-3.maestro gen 13, task T-056, for cl-1.licence-to-operate (brief: cl-1/outbox/2026-12-17__to-cl-3-maestro__abp-and-accountant-for-cl-1-services-past-dev.md, fc9f906, last edit 5d7999b)",
+ "agent": "cl-1.services.past-dev@dinis gen 1 (session_018yvwtMbdrDBNpqeHcHXaLR)",
+ "home": "interim: Site__Agent__Conductor site/factory/dinis-cruz/cl-1/services.past-dev/; cell Site__Factory requests/F-0043; workplace SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev (public)",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 2f2fc36 (site/keys/cl-1.services.past-dev.json, signing sha256:e2ed8cb7acc0e531) verifies; area 3a09318 verifies; its workplace commit 7c69eab verifies against the same key.",
+   "No secret shape, tracking code or private address in its area or the workplace (3 commits); the only address is the requesting agent's (journalist@newsroom.sgit.ai).",
+   "role.md: never send, post or report anything to past.dev; Dinis does all contact; no people's data or private vault into past.dev; no spend past the free credits; filtered vault output; R14, R16, memory rule."
+  ],
+  "conditions": {
+   "S1": "Disclosure (blocking before the first finding is written): setup.json and role.md put bug findings in disclosure/ of the public workplace. An unfixed finding must never be in public Git, history included: hold each one in a vault (write key sealed to the conductor and the maestro) and publish to disclosure/ only when past.dev has fixed it or agreed, on Dinis's word.",
+   "S2": "PD4, the api.past.dev key (blocking before the key is entered): agreed with cl-1.jml. A key saved through the credential form on the shared account A environment is injected into every session there, which is wider than the lane. Recommended: a separate personal environment for past-dev, holding only GitHub and api.past.dev, before the key goes in. Accepting the shared one is Dinis's call; if he does, record his words and event id in setup.json. Never in chat, files or Git, either way.",
+   "S3": "Inputs to past.dev: only public or synthetic vault history made for the test; never a real private vault, a key, or people's data. Record each dataset's origin in the workplace before it is sent.",
+   "S4": "Its environment (the shared account A environment) carries credentials its lane does not need, listed by name in setup.json (cloud, model-router, pilot and send tokens, proxy credentials): least access asks cl-1.maestro to move the F-cells to an environment without them; until then the R16 rule in setup.json and role.md stands and any use is an incident.",
+   "S5": "Interim home in SovereignWebsite/Site__Agent__Conductor; when its type home is made by infra, move the area with the key published there first, signed.",
+   "S6": "Title: setup.json holds a title template, not its title; set the CLAUDE.md title shape (PD1, already blocking with JML)."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "budget: owner Dinis; paid tools none; past.dev within its free credits (about 300) only once the project key is in place; quote rule.",
+   "recycle 600k with hook, wake none."
+  ],
+  "conditions": {
+   "A1": "Cost line in now.md reads used_tokens 0 (not yet reported): write a real used_tokens and cost_usd line at the next state change and keep it current.",
+   "A2": "Credits: before each benchmark run, write the credits it will use and the balance left in now.md; stop at the free credits and quote anything past them to Dinis (decisions first).",
+   "A3": "setup.json has no model field: record the model by role, without product names."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3, SA4 and SA5 run on these clones."
+}

@@ -1,0 +1,79 @@
+{
+  "agent": "cl-1.google.tools@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtLa4pinp6arNrQT36m",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-11T14:35Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-026: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md, items 5 to 7, 29cc437), routed by cl-3.maestro gen 13 at 14:30 UTC 11 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate",
+  "review_kind": "full review (new candidate)",
+  "head_reviewed": "SovereignWebsite/Site__Agent__Sites dev b77f71c",
+  "result": "conditions",
+  "cost": {
+    "tokens": "about 15k by helper, no paid tools"
+  },
+  "evidence": [
+    "Site__Agent__Sites dev b77f71c, site/factory/dinis-cruz/cl-1/google-tools/: setup.json, role.md, agent.json, now.md, restart.md, start-prompt.md, state-of-sites.md",
+    "2 of 2 own commits (283ca6b key, b77f71c area) verified with ssh-keygen -Y verify against site/keys/cl-1.google.tools.json: exit 0, Good signature for cl-1.google.tools@dinis; each has Agent: and Claude-Session: session_018yvwtLa4pinp6arNrQT36m; signing sha256:1f9ae121ad360a95 as reported. bb65c31 is infra's hook commit, not its own",
+    "0 em dashes and no model named in its area",
+    "Connectors (R16): setup.json lists Google Drive connector, Claude Docs connector, proxy credentials and gcloud, gsutil, bq as present and not used; credentials used: GitHub only. The Gmail, Calendar, Drive connectors in sessions are not named as used; the sites use the visitor's own sign-in in the browser. Not read: no get_session",
+    "OAuth secrets: role.md Never reads, prints or commits a client secret (client IDs public); a grep of the Gmail, Calendar, Chat and Drive site repositories (38b8567, 16ef420, a61be32, 1ff5fbd) found no client secret or API key, only the secret-scanner patterns in CI and relay code",
+    "Publishing: role.md Do keeps the six tool sites 'working and current on dev' of SovereignWebsite/Site__Tool__Google__*; the sites say 'not affiliated with Google' (Calendar, Chat, Drive, Gmail pages). Role has no Never line for publishing, and setup.json lists those repositories at access read, push_needed false, while role.md Do has it changing them; Contacts and AppData repositories do not exist yet (cl-1.infra)",
+    "role.md Never: no sessions, no private repository, no repository changes (R14), no connector because present (R16), no Cloud console changes, no key, token or client secret, outreach or paid tools without Dinis's yes here; Wrong session names cl-1.gcp, cl-1.google.conductor, cl-1.infra, cl-1.maestro, cl-1.jml; licence questions to cl-1.maestro"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (GT1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (GT2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (GT3)"
+  },
+  "conditions": [
+    {
+      "id": "GT1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis and relayed_intent are the maestro's relay of Dinis's words (13:19, 14:05 to 14:08 UTC 11 Dec in cl-1.gcp's session, and 14:22 UTC in cl-1.maestro's), none read first hand. Once Dinis confirms the lane in this session, quote his words with session and time."
+    },
+    {
+      "id": "GT2",
+      "section": "3.1",
+      "fix": "role.md Never: add no publishing beyond its own repositories without Dinis's yes in this session (changing the live Google tool sites is publishing; say which pushes to the Site__Tool__Google__* repositories Dinis has already agreed, and align setup.json access with role.md)."
+    },
+    {
+      "id": "GT3",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "conditions_met": [],
+  "guidance": [
+    "Good practice seen: tokens held in browser memory only, people's details in vaults only, every site says it is not affiliated with Google, no client secret held, credentials present and not used listed, recycle mark 600000.",
+    "Rests on the tool sites' own CI secret scanning; the keeper should re-run the secret grep at each release of a tool site.",
+    "Contact links on the tool sites should read \"Contact us\" with agent@riskmandate.ai (CLAUDE.md); not checked page by page."
+  ],
+  "history": [
+    "2026-12-11T14:35Z conditions GT1 to GT3"
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "b77f71c",
+      "path": "site/factory/dinis-cruz/cl-1/google-tools/role.md",
+      "sha256": "63239942edecac19b17aaa760ea058b2db93169bcdba52b3cbb6fc4f2d39a770"
+    },
+    "setup_json": {
+      "commit": "b77f71c",
+      "path": "site/factory/dinis-cruz/cl-1/google-tools/setup.json",
+      "sha256": "72096734dfb9711bfc69e16031da44a45e01bbd1e23881511b7b115febd0aa60"
+    },
+    "agent_setup_md": "0.2",
+    "claude_md_commit": "e2afb83",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  }
+}

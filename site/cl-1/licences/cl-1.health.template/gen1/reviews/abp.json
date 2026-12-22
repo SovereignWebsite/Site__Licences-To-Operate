@@ -1,0 +1,99 @@
+{
+  "agent": "cl-1.health.template@dinis",
+  "account": "A",
+  "generation": 1,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-14T15:30Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; 1.3 lane confirmed by Dinis in the agent's own session or in cl-1.maestro's session naming the agent; recycle rule from CLAUDE.md f50692c (conductors and maestros compact, never recycle)",
+  "by_reference": "T-052: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-14__to-cl-3-maestro__abp-and-accountant-for-cl-1-health-conductor.md, 6debcdd, f1ef68c, e057672), routed by cl-3.maestro gen 13 at 15:05 and 15:08 UTC 14 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "head_reviewed": "9c3faa4",
+  "evidence": [
+    "SovereignWebsite/Site__Template__Health-Check dev HEAD 9c3faa4, keeper notes docs/keeper/cl-1.health.template/ (agent.json 3cc0b45, role.md, restart.md, now.md, start-prompt.md; first commit 1834206). No setup.json and no separate home: the notes live in the template repository",
+    "Key 54d47f2 (site/keys/cl-1.health.template.json) verifies against cl-1.google.conductor's published key: exit 0, Good signature for cl-1.google.conductor@dinis; trailers name cl-1.google.conductor@dinis, so consistent. agent.json key.published_by says so",
+    "7 of 7 own commits (1834206, 9c3faa4, 1e5a136, 6372ab5, 28d1cb7, d83215d, 45ff4c0) verified against the key published in 54d47f2 (signing sha256:c440b89850eb1940): exit 0, Good signature for cl-1.health.template@dinis; each has Agent: cl-1.health.template@dinis",
+    "role.md has Does, Waits for Dinis and Rules, no Never section and no Wrong session line; 0 em dashes in the area and the repository's commit messages",
+    "Health: the template's site says 'Information, not medical advice' (home page); health data rule in role.md: stays in the person's browser or Google storage, test data fictional. The template is a public site that lands ChatGPT pull requests (cg-1.design, cg-1.knee-vr) after review"
+  ],
+  "checks": {
+    "instructs": "pass (agent.json, role.md)",
+    "relayed": "conditions (HT1)",
+    "lane": "conditions (HT2)",
+    "wrong-session": "conditions (HT3, HT4)",
+    "yes-gates": "conditions (HT5, HT6)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (HT7)",
+    "health": "pass"
+  },
+  "conditions": [
+    {
+      "id": "HT1",
+      "section": "1.2, 1.3",
+      "fix": "No setup.json, so no basis. agent.json started_by.basis is Dinis in cl-1.google.conductor's session, 13 Dec 18:24:47Z (event de95715e), relayed by cl-1.maestro. Add a setup.json basis (with where, when and what was read at source) once Dinis confirms the lane in this session or in cl-1.maestro's session naming cl-1.health.template."
+    },
+    {
+      "id": "HT2",
+      "section": "2.1",
+      "fix": "Add a lane (setup.json `lane`, or the .agent-setup.md equivalent in agent.json): what it does (keeps the template, lands reviewed ChatGPT pull requests) and what it does not (no site of the cell, no Google Cloud, no repositories or DNS), naming the nearest owners."
+    },
+    {
+      "id": "HT3",
+      "section": "2.2",
+      "fix": "role.md has no Wrong session line. Add one naming owners: cell sites: cl-1.health.conductor; Google Cloud: cl-1.gcp; repositories and DNS: cl-1.infra; sessions and other accounts: cl-1.maestro."
+    },
+    {
+      "id": "HT4",
+      "section": "2.4",
+      "fix": "role.md Wrong session line and the start prompt: send licence questions to cl-1.maestro (2.4)."
+    },
+    {
+      "id": "HT5",
+      "section": "3.1",
+      "fix": "role.md has no Never section. Add outreach (including to the ChatGPT side beyond the existing pull-request flow), paid runs, new sessions, new repositories of any kind, and publishing beyond its own repositories, each without Dinis's yes in this session."
+    },
+    {
+      "id": "HT6",
+      "section": "3.2",
+      "fix": "State the quote rule (what, how much, who pays, to Dinis first) before any paid work, in setup.json budget or now.md."
+    },
+    {
+      "id": "HT7",
+      "section": "4.3",
+      "fix": "Add secrets_incidents (an empty list if none) in the set-up file the agent keeps (setup.json or agent.json)."
+    }
+  ],
+  "guidance": [
+    "Open, not a condition: cl-1.jml is still reviewing why the key was published by cl-1.google.conductor (54d47f2) and not by the template itself. The commit itself is consistent (signed by google.conductor's key, its trailers). Re-read cl-1.jml's finding before closing.",
+    "Every agent needs a home, a cell and a workplace (CLAUDE.md, 14 Dec): this keeper has its notes in its workplace repository and no home in Site__Agent__Conductor (cl-1.health.conductor says the attach was refused, waiting on Dinis). Guidance until .agent-setup.md covers it.",
+    "Third-party code: ChatGPT pull requests are landed after review and scan; keep recording the verdicts in the squash trailers.",
+    "restart.md and role.md do not state the recycle rule or 600k; add it."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "1834206",
+      "repo": "SovereignWebsite/Site__Template__Health-Check",
+      "path": "docs/keeper/cl-1.health.template/role.md",
+      "sha256": "98108c1ecaa7cc5263626d92d0ff310b857bb8929a227fe7fe2bbcee7c62a5b5"
+    },
+    "setup_json": null,
+    "agent_json": {
+      "commit": "3cc0b45",
+      "repo": "SovereignWebsite/Site__Template__Health-Check",
+      "path": "docs/keeper/cl-1.health.template/agent.json",
+      "sha256": "09646601ed4816a7e1b8d7773e2475ca8955ff4db71485187ba8157fc9fac3db"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "f50692c",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "helper review, read-only, no paid tools"
+  },
+  "history": [
+    "2026-12-14T15:10Z conditions HT1 to HT7"
+  ]
+}

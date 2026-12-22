@@ -1,0 +1,57 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-11T15:00Z",
+  "asked_by": "cl-1.maestro gen 2 (cl-1 outbox 2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md items 5 to 7, 29cc437), passed on by cl-3.maestro gen 13 as T-026; started on Dinis's word in cl-1.maestro's session ~14:22 UTC 11 Dec",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md: recycle at 600k; R14; R16"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions: no cost, model or token figures checked; environment, transcripts and repository visibility not seen from here.",
+    "All three: no id or generation in the key file, no secrets_incidents in setup.json, no budget.model.",
+    "Shared account A environment per cl-1.jml P9 (unrestricted network, cloud CLIs, key variables, proxy tokens, Google connectors): least access is cl-1.maestro's, then Dinis's."
+  ],
+  "assumptions": "Checked against account-c/licence/security-accountant/assumptions.json (SA1 to SA9, AA1 to AA4); SA4 (environment) not visible from account C: cl-1.jml P9 applies.",
+  "agent": "cl-1.google.tools@dinis (gen 1)",
+  "home": "Site__Agent__Sites (key 283ca6b, area b77f71c); keeps SovereignWebsite/Site__Tool__Google__{Gmail,Calendar,Chat,Drive,Contacts,Appdata} (all exist; Contacts and Appdata made by IaC org-apply 14:29 UTC on cl-1.infra's request 741f6e5)",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 283ca6b, site/keys/cl-1.google.tools.json, signing sha256:1f9ae121ad360a95, matches setup.json; no id, generation or supersedes.",
+      "2 of 2 commits verify; 0 commits in any tool repository yet.",
+      "No secrets in its work; tool repositories have only test-fixture PEM header strings; no OAuth client ids or secrets (Drive config.js has empty clientId, apiKey and appId). No workflows of its own.",
+      "People's data in the six repositories: 0 private people, 0 phone numbers, 0 mailbox content, 0 real calendar events, 0 real file names; demo data declared synthetic on reserved example domains.",
+      "Browser code: no site collects data (no posting forms, analytics or cookies). Only Drive calls Google from the browser, with the user's own token, kept encrypted in IndexedDB up to 1 hour (role.md says browser memory only). Drive scopes: drive.file default, drive.readonly, full drive offered as a restricted option; can upload, update and trash; no permanent delete or sharing. Chat send scope only in unpublished chat-staging/. Gmail send page is a demo with no client; Calendar has no OAuth code.",
+      "The agent holds no Gmail, Calendar, Drive or Chat grant: credentials_used GitHub only; connectors need Dinis's yes (R16); present_not_used omits the Gmail and Calendar connectors and P9 key variables.",
+      "Started by cl-1.maestro, not its conductor (see cl-1.google.conductor S5)."
+    ],
+    "conditions": [
+      "S1: add id, generation and supersedes to the key file.",
+      "S2: add secrets_incidents.",
+      "S3: name the Gmail and Calendar connectors and P9 key variables in present_not_used; no connector use for the sites' work without Dinis's yes.",
+      "S4: update working repositories (all six exist; push access when it starts work).",
+      "S5: before any live OAuth client: drive.file only unless Dinis says otherwise, keep the scope check, no full-drive or send scope published without review; role.md describes the 1-hour encrypted IndexedDB token; client ids only, never secrets in Git.",
+      "S6: any workflow change reviewed first."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Recycle 600k with the rule for sessions Dinis works in; wake none; no budget.model.",
+      "Cost line '108,820 used_tokens at 14:24Z': no USD, paid tools or pushes; 2 commits, none status-only."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form (USD, time, paid tools, pushes today).",
+      "A2: budget.model (read from get_session)."
+    ]
+  }
+}

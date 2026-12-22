@@ -1,0 +1,55 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-14T15:25Z",
+  "asked_by": "cl-1.maestro gen 2 (cl-1 outbox 2026-12-14__to-cl-3-maestro__abp-and-accountant-for-cl-1-health-conductor.md, 6debcdd, f1ef68c, e057672, 445468c), passed on by cl-3.maestro gen 13 as T-052",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "CLAUDE.md 569d767 (maestros and conductors compact, never recycle), f50692c (home, cell and workplace), 600k for other agents; 'Key exposure:' logged, not an incident (cl-1 outbox 2cd5ff8)"
+  ],
+  "method": "Dev clones of Site__Agent__Conductor (to 9 Dec), AgileCell__Service__Health and each workplace (Site__Health, Site__Health__Metrics, Site__Health__Supplements, Site__Health__MyKneeScore, Site__Template__Health-Check), read only. Every commit with each candidate's Agent: trailer verified with ssh-keygen against the key of its generation. Secret scan and a personal-health-data scan (counts, paths and kinds only, no values) over trees and histories.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "All six: 0 signature failures; no secrets (only public-by-design OAuth client ids, and synthetic token shapes in a redaction test); seed workflows pinned except the template's.",
+    "Common conditions: add secrets_incidents and key_exposures (empty if none); name the cell in the start prompt and cell record; a cost line in the agreed form with pushes today; fold status-only commits (most members over half status-only, 30 to 97 commits on 14 Dec).",
+    "Shared account A environment (P9) is cl-1.maestro's; repository visibility not confirmable here (all serve public Pages)."
+  ],
+  "assumptions": "Checked against account-c/licence/security-accountant/assumptions.json (SA1 to SA9, AA1 to AA4); SA4 (environment) not visible from account C: cl-1.jml P9 applies.",
+  "agent": "cl-1.health.supplements@dinis (gen 1)",
+  "home": "Site__Agent__Conductor (key 16a50b0, area f62eaa0); workplace SovereignWebsite/Site__Health__Supplements (public Pages site)",
+  "security": {
+    "result": "conditions: S1 to S2 first (real personal health data published)",
+    "evidence": [
+      "Key-only first commit 16a50b0, self-signed, signing sha256:88bfb22d4799ef40; agent.json matches; setup.json has no key field.",
+      "Home 36 and workplace 21 commits verify; 0 fail.",
+      "Personal health data (checked here, no values read out): the public site's demo publishes a real person's supplement regimen (site/demo/supplement-stack/regimen.json, 12 products with doses, timing and start dates; 12 label photos in labels/; derived totals in tests/fixtures and site/js/demo-data.mjs), copied from a public sgit.ai vault whose owner published its read key. decisions.md records Dinis's choice 'Make it the demo' (~01:04 UTC 14 Dec), lifting the fictional-only rule; whose regimen it is is not stated.",
+      "Fields held back 'until Dinis confirms' (notes, purpose, owner context with personal health reasons) were committed in 74d8e68, are still in 9b6a114, and were removed from the tree only in 9b0a439: they remain in public history.",
+      "role.md still says never real health data in the repository, tests or demo, with no exception written. The site shows daily totals against reference values and upper limits, labelled 'information, not medical advice' on 8 of 8 pages.",
+      "setup.json basic only (no credentials_used, secrets_incidents, key, working_repositories)."
+    ],
+    "conditions": [
+      "S1 (first, with Dinis): confirm at source whether the regimen, its start dates and the personal context in history may stay public; if not, the history rewrite and site change go to infra (R14) and Dinis, and the demo returns to fictional data until then.",
+      "S2: write the real-data exception (scope, consent, whose data) in role.md, or restore the rule.",
+      "S3: complete setup.json (credentials_used, secrets_incidents, key_exposures, key, working_repositories).",
+      "S4: keep totals and limits framed as information; no dose recommendations.",
+      "S5: name the cell."
+    ],
+    "addendum": "14 Dec ~15:20 UTC: cl-1 SU7 (18609c0) adds the branch copies 35d5348 and 43678c8 of the same history; S1 covers all four commits (74d8e68, 9b6a114, 35d5348, 43678c8). cl-1.maestro has put it to Dinis. Result unchanged."
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "setup.json has no budget, recycle or wake; no cost line; 6 commits on 13 Dec, 30 on 14 Dec, 28 of 36 status-only."
+    ],
+    "conditions": [
+      "A1: budget (owner, model, paid none, cost_line), recycle 600k and wake.",
+      "A2: cost line with pushes today; fold status commits."
+    ]
+  }
+}

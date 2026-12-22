@@ -1,0 +1,74 @@
+{
+  "agent": "cl-1.services.riskmandate.journalist@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtPHzXMdiHXh9fvrLGd",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-17T12:40Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+  "by_reference": "T-057 (F-0044 cell): cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-17__to-cl-3-maestro__abp-and-accountant-for-f-0044-cell.md, 9c3e5a9, 1b3adbe), routed by cl-3.maestro gen 13 at 12:08 UTC 17 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate",
+  "result": "conditions",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Conductor dev 69447769, site/factory/dinis-cruz/cl-1/services.riskmandate.journalist/: setup.json, role.md, agent.json, now.md/restart.md; key f55edf5 (site/keys/cl-1.services.riskmandate.journalist.json); area 7bc9777",
+    "6 of 6 own commits (key f55edf5, area 7bc9777 and later) verified with ssh-keygen -Y verify: exit 0, Good signature for cl-1.services.riskmandate.journalist@dinis; each has Agent: cl-1.services.riskmandate.journalist@dinis and a Claude-Session trailer",
+    "2.4 met: role.md Wrong session and Licences name cl-1.maestro for licence questions",
+    "recycle mark 600000 in setup.json and role.md (meets 600k)",
+    "0 em dashes in the area (md and json)",
+    "drafts carry sources; the editor's reviews mark unsupported claims",
+    "not seen: the workplace story/ folder (64a0f46)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (RMJ1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (RMJ2)"
+  },
+  "conditions": [
+    {
+      "id": "RMJ1",
+      "section": "1.2, 1.3",
+      "fix": "setup.json basis is Dinis's words in cl-1.maestro's session (event 1e9e8217, 11:27:34Z 17 Dec): \"we will need a journalist, editor, outreach, dev and designer ... start the delivery and agents\". They name roles, not this agent, and setup.json says 'not read first hand by me'. Under .agent-setup.md 0.3 a lane is confirmed by Dinis's words naming the agent, in its own session or in cl-1.maestro's; the area quotes no such naming, so the lane stays relayed. Have Dinis confirm it, naming this agent, in one of those."
+    },
+    {
+      "id": "RMJ2",
+      "section": "4.3",
+      "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "guidance": [
+    "Tell the delivery partner by account id only until Dinis confirms; scan found only 'riskmandate-indy' and no partner or private person's name in the area (the 'partner' hits are the product's own partner programme, public pages).",
+    "Good: every fact from a named public source, drafts go to the editor, then to Dinis; no contact outside.",
+    "Not stated: nothing is published without Dinis's yes. The story goes to story/ in the public delivery repository; add that each public release needs his yes for that version.",
+    "role.md Wrong session names owners; setup.json lane says what it does only."
+  ],
+  "rests_on": {
+    "role_md": {
+      "commit": "059828e0",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/services.riskmandate.journalist/role.md",
+      "sha256": "06b956df3e04bbf5b0c21700f33aeaf1c9ba693da5d84f1fef292ac9b75b1edb"
+    },
+    "setup_json": {
+      "commit": "d5f5a00c",
+      "repo": "SovereignWebsite/Site__Agent__Conductor",
+      "path": "site/factory/dinis-cruz/cl-1/services.riskmandate.journalist/setup.json",
+      "sha256": "6199fb5f49bd33968698b7796466269bed2aa2041c1b1808dd54c93766982564"
+    },
+    "agent_setup_md": "0.3",
+    "claude_md_commit": "61bd8ed",
+    "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+  },
+  "cost": {
+    "tokens": "about 15k for the five, reviewed directly, no paid tools"
+  },
+  "history": [
+    "2026-12-17T12:10Z conditions RMJ1 to RMJ2"
+  ]
+}

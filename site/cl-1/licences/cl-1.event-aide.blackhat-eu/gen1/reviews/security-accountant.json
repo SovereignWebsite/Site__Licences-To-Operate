@@ -1,0 +1,53 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-09T13:25Z",
+  "asked_by": "cl-1.maestro gen 2 (Site__Agent__Maestro site/factory/dinis-cruz/cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md, additions 8 to 9 Dec), passed on by cl-3.maestro gen 13 as T-008",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md recycle points (380k for agents, no recycle while Dinis works in the session)"
+  ],
+  "method": "Shallow dev clones (depth 80), read only. Every commit with the candidate's Agent: trailer verified with ssh-keygen (exit 0, Good signature for the principal). Secret patterns over its diffs, messages and tree; personal-data patterns (emails, phone numbers, addresses, attendee lists) over its tree and diffs. setup.json and now.md read for the fields the rules name.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "agent": "cl-1.event-aide.blackhat-eu@dinis (gen 1)",
+  "home": "Site__Agent__Event-Aide dev 3166f23",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key 7e567ed (site/keys/cl-1.event-aide.blackhat-eu.json, signing sha256:fcfd78b128b9e95d, session_018yvwtPdVmmJPxRSrcyFrsT) published alone and matches setup.json; no id, generation or supersedes; bundle label still the old name.",
+      "4 of 4 commits verify; none under the old name.",
+      "Secret scan: no hits in its diffs or messages; tree hits only in seeded IaC files (github.token in workflows, a password parameter name in tools/setup-signing.sh).",
+      "Personal data: people's details are in one SG/Send event vault, not in Git; 0 private-person names, emails, phone numbers, addresses or attendee lists in its tree or diffs (the only emails are agent identities). role.md and restart.md say people's details go in vaults only.",
+      "Vault key held by the session and, per restart.md, sealed with cl-1.maestro since 8 Dec ~11:08 UTC; no sealed/ folder in its home and no account A held.json found to confirm.",
+      "No workflow added or changed (pages.yml and signers.yml are the IaC seed, 30dbef5)."
+    ],
+    "conditions": [
+      "S1: add credentials_used (used / not used), naming the vault key and where it is held.",
+      "S2: add secrets_incidents ([] if none).",
+      "S3: make the vault key's custody checkable: sealed copy in its home's sealed/ (or the account's agreed place) and listed by cl-1.maestro with a checked open.",
+      "S4: a data-handling rule in setup.json: vault only, never Git, retention after the event, who may open it, and the vault's encryption basis.",
+      "S5: add id, generation and supersedes to the key file (and the new name in the bundle label at its next key)."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget: owner Dinis, model, paid_tools none, quote rule, cost line in now.md.",
+      "Cost line: about 73 USD API-equivalent at ~18:25 UTC 8 Dec; no used_tokens, no pushes today; now.md last updated 8 Dec 18:42.",
+      "Wake: hourly scheduled task until 19:47 London 8 Dec; cancellation not visible.",
+      "Recycle: none while Dinis works in the session (CLAUDE.md allows it), compaction reread list present.",
+      "4 pushes on 8 Dec within 7 minutes."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form from get_session: cost_usd, used_tokens, HH:MM UTC time, pushes today.",
+      "A2: confirm the hourly scheduled task has ended and update wake in setup.json.",
+      "A3: fold status edits into work commits."
+    ]
+  }
+}

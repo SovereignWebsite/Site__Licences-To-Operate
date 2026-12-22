@@ -11,7 +11,34 @@
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.maestro/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json)",
       "copied_at": "2026-12-07T13:40Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "4645a48b4225665db0a00955a397f8bc6177cfca027cd17f0db1803f6d0afc68",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "29c50ec7d33491c4dcafc0c5e43d3b2c44f19b12",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.maestro.json",
+      "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "reviews/security-accountant.json",
+      "sha256": "351d0703d0c5c945d4603c48a6a7560e9b474e050c2246335240ed07d2ac8261",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "61fdf13a2449ae4a7b523f4b56af7f0de3c1774c",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.maestro.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "reviews/security-accountant.recheck.json",
+      "sha256": "425d3f2dad0af35282b80e84f5146a03096ac44a4ed4f75393045d6ad7445bbc",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "ece58303e472cfda136bab275f68393b4fadb34a",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.maestro_recheck.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
     }
   ],
-  "updated_at": "2026-12-07T13:40Z"
+  "updated_at": "2026-12-22T18:56Z"
 }

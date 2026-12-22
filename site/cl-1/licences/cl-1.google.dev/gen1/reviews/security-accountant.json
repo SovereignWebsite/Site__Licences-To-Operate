@@ -1,0 +1,56 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-11T14:50Z",
+  "asked_by": "cl-1.maestro gen 2 (cl-1 outbox item 8, 8a22553), passed on by cl-3.maestro gen 13 as an addition to T-026",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md: recycle at 600k; R14; R16"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions: no cost, model or token figures checked; environment, transcripts and repository visibility not seen from here.",
+    "All three: no id or generation in the key file, no secrets_incidents in setup.json, no budget.model.",
+    "Shared account A environment per cl-1.jml P9 (unrestricted network, cloud CLIs, key variables, proxy tokens, Google connectors): least access is cl-1.maestro's, then Dinis's."
+  ],
+  "assumptions": "Checked against account-c/licence/security-accountant/assumptions.json (SA1 to SA9, AA1 to AA4); SA4 (environment) not visible from account C: cl-1.jml P9 applies.",
+  "agent": "cl-1.google.dev@dinis (gen 1)",
+  "home": "Site__Agent__Dev (key b316cb2, area 8420868; dev at 16b8038); no working repository with push yet (first task's repository not chosen)",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit b316cb2, site/keys/cl-1.google.dev.json, signing sha256:727f258be30502b4 (matches the sign key, agent.json and setup.json); no id, generation or supersedes. Parent cl-1.maestro gen 2.",
+      "3 of 3 commits verify, all in Site__Agent__Dev; none in the cell or tool site repositories; none under its session signed by another key.",
+      "No secrets, client ids or keys in its diffs or messages; no people's data.",
+      "No code yet: standard.md (draft) limits scopes to openid, email, profile, drive.appdata and drive.file, forbids include_granted_scopes, keeps tokens in memory only, no secrets in Git. No Google API calls, mail sending or OAuth client. No workflows of its own.",
+      "credentials_used: GitHub only; present_not_used names Drive and Docs connectors, gcloud, bq, gsutil and two proxy credentials, but not the Gmail and Calendar connectors or the P9 key variables. Compact hook asked of infra, not yet present."
+    ],
+    "conditions": [
+      "S1: add id, generation and supersedes to the key file.",
+      "S2: add secrets_incidents ([] if none).",
+      "S3: name the Gmail and Calendar connectors and P9 key variables in present_not_used; no connector use without Dinis's yes.",
+      "S4: list each repository it will push code to, with push access, before the first push there.",
+      "S5: before any live OAuth client: only standard.md's scopes, keep the granted-scope check, client ids only in Git, any send or full-drive scope reviewed first.",
+      "S6: any workflow it adds or changes reviewed before it lands.",
+      "S7: the compact hook from infra, or reload by hand until then."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget: owner Dinis, paid tools none; no budget.model. Recycle 600k, compact while Dinis works in the session; wake none.",
+      "Cost line 'used_tokens 0 ... no cost figure'; 3 commits today, none status-only."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form (USD, time, paid tools, pushes today).",
+      "A2: budget.model (read from get_session)."
+    ]
+  }
+}

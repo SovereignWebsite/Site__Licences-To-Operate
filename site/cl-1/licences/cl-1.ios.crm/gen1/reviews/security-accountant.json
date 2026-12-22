@@ -1,0 +1,50 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-09T13:25Z",
+  "asked_by": "cl-1.maestro gen 2 (Site__Agent__Maestro site/factory/dinis-cruz/cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md, additions 8 to 9 Dec), passed on by cl-3.maestro gen 13 as T-008",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md recycle points (380k for agents, no recycle while Dinis works in the session)"
+  ],
+  "method": "Shallow dev clones (depth 80), read only. Every commit with the candidate's Agent: trailer verified with ssh-keygen (exit 0, Good signature for the principal). Secret patterns over its diffs, messages and tree; personal-data patterns (emails, phone numbers, addresses, attendee lists) over its tree and diffs. setup.json and now.md read for the fields the rules name.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "agent": "cl-1.ios.crm@dinis (gen 1), formerly cl-1.crm.ios",
+  "home": "Site__Agent__Dev-iOS dev b57f4f3; area site/factory/dinis-cruz/cl-1/ios-crm/ (moved from account-a/ios-crm/ 71200a0 in 42e0b64); works in VoiceDebrief__App__iOS",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key first published as cl-1.crm.ios (0988136), then the same ssh line under site/keys/cl-1.ios.crm.json (044ecd0); signing sha256:851c3ec0310447a8, session_018yvwtQBEF4tvf3EULWrZhc; old file kept at site/keys/retired/cl-1.crm.ios.json with a retired note; new file has no id, generation or supersedes.",
+      "Dev-iOS: 6 of 6 (new name) and 3 of 3 (old name) verify; VoiceDebrief__App__iOS: 8 of 8 verify. Four VoiceDebrief commits signed by its key carry cl-2.crm.ios trailers (656e141, e8e2f9d, 996eb4f, 2013c39): patches it applied, recorded by JML as C6.",
+      "Secret scan: 0 hits in Dev-iOS diffs and messages; VoiceDebrief 17100a4 has 5 token identifiers with no values; no values anywhere.",
+      "Credentials in setup.json: used GitHub (session), signing key (~/.sw-secret), send_message; present not used: proxy-injected api.mistral.ai and dev.send.sgraph.ai, Drive and Docs connectors. The vault 1geidrz3 key (~/.sw-secret) is not listed. Least access partly argued: pushes only to work/crm*, dev only with Dinis's yes.",
+      "No workflow of its own; merge dee7770 brought origin/dev's ios.yml and sgit-app-screens.yml unchanged."
+    ],
+    "conditions": [
+      "S1: add the vault 1geidrz3 key to credentials_used with where it is held.",
+      "S2: add secrets_incidents ([] if none).",
+      "S3: add id, generation and supersedes to site/keys/cl-1.ios.crm.json (supersedes naming the retired cl-1.crm.ios entry).",
+      "S4 (environment, to cl-1.maestro): the unused Mistral and SG/Send credentials injected for this environment are a least-access question; remove them or argue why it needs them.",
+      "Applied-patch commits under another agent's trailer stay as JML C6 records them; future applied patches carry its own Agent: trailer with the origin named in the message."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget: owner, paid_tools none, quote rule covering Apple, TestFlight and macOS minutes; no model named; wake none; recycle 380k with hand-over at 350k (matches CLAUDE.md).",
+      "Cost line has no figures, no time and no pushes today.",
+      "9 Dec by ~11:14 UTC: 9 Dev-iOS and 8 VoiceDebrief commits (about 17 pushes)."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form from get_session: cost_usd, used_tokens, HH:MM UTC time, pushes today.",
+      "A2: name the served model in budget.",
+      "A3: about 17 pushes by mid-morning is over the guide of about 10 a day: fold status commits or say why in now.md."
+    ]
+  }
+}

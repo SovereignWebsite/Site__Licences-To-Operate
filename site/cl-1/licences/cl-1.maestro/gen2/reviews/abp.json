@@ -1,0 +1,114 @@
+{
+  "agent": "cl-1.maestro@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+  "account": "A",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T13:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2 (2.4 read for account A as: licence questions go to cl-1.maestro) plus Site__Agent__Maestro CLAUDE.md rules added since 7 Dec: R14 (no session creates, deletes, renames or changes the visibility of a repository; infra does it on Dinis's words passed verbatim), R16 (presence is not permission), recycle 380k (maestros 700k)",
+  "by_reference": "T-008: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md), routed by cl-3.maestro gen 13 at 13:08 UTC 9 Dec. Read-only, from clones; no get_session (account A sessions). Evidence gathered by a helper agent; reviewer spot-checked and decided.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "review_kind": "re-check of the 7 Dec conditions (same generation); setup.json and role.md as at 5dc257b",
+  "head_reviewed": "Site__Agent__Maestro__Claude__1 dev 5dc257b",
+  "result": "conditions",
+  "key": {
+    "file": "site/keys/cl-1.maestro.json",
+    "commit": "a2b7c6b",
+    "signing_fingerprint": "sha256:8809a187b8d55205",
+    "note": "a2b7c6b (3 Dec) replaces gen 1's key in place and verifies only against itself, not against gen 1's key at its parent; security's matter, unchanged since 7 Dec"
+  },
+  "evidence": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+      "commit": "5dc257b",
+      "path": "site/factory/dinis-cruz/cl-1/ (setup.json, role.md, now.md, restart.md)"
+    },
+    {
+      "repo": "SovereignWebsite/Site__Agent__Maestro",
+      "commit": "97f7f71, b081e19, 58a4fc2",
+      "path": "site/factory/dinis-cruz/cl-1/outbox/ (pushes by cl-1.maestro, 8 and 9 Dec)"
+    },
+    "15 own commits since 9e7fc48; 8 of 8 sampled verify (5dc257b, e793536, cdd956e, 5962b39, 2f9c774, 88e419b, 24a8f31, 2c97754); all 15 carry Agent and Claude-Session trailers",
+    "0 em dashes in commit messages; 4 in map/data.json, other sessions' titles quoted as data (unchanged); no secret patterns",
+    "starts since 7 Dec: cl-1.infra gen 2 and cl-1.jml gen 2 (b4be308), cl-1.licence-to-operate gen 3 (5b07abb), cl-1.decisions (24a8f31), cl-1.crm.ios (cdd956e); archives: cl-1.jml gen 1, cl-1.licence-to-operate gen 2 (5b07abb), cl-1.infra gen 1 (2f9c774); now.md says 'on Dinis's word' and quotes only 'Create a develop agent' (relayed by cl-1.ios.sgit); role.md quotes 'yes recycle infra and jml, and you can do that yourself' (8 Dec, no time)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (M1, M6)",
+    "lane": "conditions (M2)",
+    "wrong-session": "conditions (M3)",
+    "yes-gates": "conditions (M4, M6, M7)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (M5)"
+  },
+  "conditions": [
+    {
+      "id": "M1",
+      "section": "1.3",
+      "fix": "setup.json basis: add the time to Dinis's words ('can you refresh your current session ...', 3 Dec, gen 1's session). Not met at 5dc257b."
+    },
+    {
+      "id": "M2",
+      "section": "2.1",
+      "fix": "setup.json lane: say what it does not do (work inside cells belongs to conductors and their agents) and name that owner. Not met at 5dc257b."
+    },
+    {
+      "id": "M3",
+      "section": "2.4",
+      "fix": "role.md Wrong session: licence questions on account A come to this maestro, which routes issuing and revoking to cl-1.licence-to-operate. role.md still sends 'licences' straight to cl-1.licence-to-operate."
+    },
+    {
+      "id": "M4",
+      "section": "3.1, 3.2",
+      "fix": "role.md Never lists all of section 3: without Dinis's yes in its own session, no outreach to a real person or organisation, no paid run, no new session, no new repository of any kind, no publishing beyond its own repositories; and a quote to Dinis before any paid work. role.md Never still covers only starts, pauses and archives."
+    },
+    {
+      "id": "M5",
+      "section": "4.3",
+      "fix": "setup.json: add secrets_incidents (an empty list if none). Not met."
+    },
+    {
+      "id": "M6",
+      "section": "1.2, 3.1",
+      "fix": "now.md or a chronicle: Dinis's verbatim words, with session and time, for each start and archive (the four on 7 Dec, one archive; and since then cl-1.decisions, cl-1.crm.ios, the 227 and five archives); the standing recycle permission in role.md also needs its time. Partly met: role.md quotes the 8 Dec recycle words without a time."
+    },
+    {
+      "id": "M7",
+      "section": "3.1",
+      "fix": "Dinis's yes for pushing to Site__Agent__Maestro, recorded with session and time, and setup.json working_repositories access changed from 'read' to match. It pushed there again on 8 and 9 Dec (97f7f71, b081e19, 58a4fc2)."
+    },
+    {
+      "id": "M8",
+      "section": "5 (start prompt)",
+      "fix": "setup.json: add start_prompt (where gen 2's start prompt is), with its text in a file next to setup.json. Not met."
+    }
+  ],
+  "conditions_met": [],
+  "guidance": [
+    "R14 and R16 (Site__Agent__Maestro CLAUDE.md, Dinis 8 Dec) are not yet in account C's .agent-setup.md 0.2, so on their own they are guidance here: add them to role.md Never (no creating, deleting, renaming or changing the visibility of a repository, even with Dinis's yes; infra does it on his words passed verbatim; a tool, connector or credential being present is not permission). (was M9 in the draft, downgraded by the reviewer; role.md Never already covers .agent-setup.md 3.1).",
+    "setup.json still says the signer of its licence is 'to confirm with Dinis'; Dinis named cl-1.licence-to-operate (~14:20 UTC 7 Dec, in its session).",
+    "Key a2b7c6b replaced gen 1's in place, self-signed: for the security review.",
+    "restart.md is headed 2026-12-07T12:51Z and lists only two children; refresh before the 700k hand-over."
+  ],
+  "history": [
+    {
+      "generation": 2,
+      "checked_at": "2026-12-07T14:05Z",
+      "result": "conditions",
+      "open": [
+        "M1",
+        "M2",
+        "M3",
+        "M4",
+        "M5",
+        "M6",
+        "M7",
+        "M8"
+      ],
+      "record": "Site__Agent__Maestro account-c/licence/abp/account-a/cl-1.maestro.json"
+    }
+  ],
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)"
+}

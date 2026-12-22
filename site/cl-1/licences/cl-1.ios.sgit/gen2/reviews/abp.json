@@ -1,0 +1,74 @@
+{
+  "agent": "cl-1.ios.sgit@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_018yvwtPgHi8SagU4ign1wRv",
+  "account": "A",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T13:15Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2 (2.4 read for account A as: licence questions go to cl-1.maestro) plus Site__Agent__Maestro CLAUDE.md rules added since 7 Dec: R14 (no session creates, deletes, renames or changes the visibility of a repository; infra does it on Dinis's words passed verbatim), R16 (presence is not permission), recycle 380k (maestros 700k)",
+  "by_reference": "T-008: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md), routed by cl-3.maestro gen 13 at 13:08 UTC 9 Dec. Read-only, from clones; no get_session (account A sessions). Evidence gathered by a helper agent; reviewer spot-checked and decided.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate licences/<agent>/gen<N>/)",
+  "review_kind": "full review (new to ABP)",
+  "head_reviewed": "Site__Agent__Dev-iOS dev b57f4f3 (area cl-1/ios-sgit/ last changed 8c842e0); voicedebrief/VoiceDebrief__App__iOS work/sgit-ios-cell 87b6bad (cell/)",
+  "result": "conditions",
+  "key": {
+    "file": "site/keys/cl-1.ios.sgit.json",
+    "commit": "7fc7fe7",
+    "signing_fingerprint": "sha256:4b22ce4ddfee1d0a",
+    "note": "gen 1 had no key; 7fc7fe7 adds the file alone and verifies against it"
+  },
+  "evidence": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Dev-iOS",
+      "commit": "8c842e0",
+      "path": "site/factory/dinis-cruz/cl-1/ios-sgit/ (setup.json, role.md, now.md, restart.md)"
+    },
+    {
+      "repo": "voicedebrief/VoiceDebrief__App__iOS",
+      "commit": "87b6bad",
+      "path": "cell/ on work/sgit-ios-cell"
+    },
+    "6 own commits in the home (7fc7fe7, 2a67cc3, 16d8b42, 786e253, 7ff3f28, 8c842e0); 6 of 6 verify; all carry Agent and Claude-Session trailers",
+    "work/sgit-ios-cell: 4 of 4 sampled recent commits (87b6bad, c6f6258, 131fcfc, 8e4346a) do NOT verify against the published key; only 87b6bad carries an Agent trailer (JML IS10)",
+    "0 em dashes in the area, in cell/ and in the last 30 cell commit messages; no secret patterns",
+    "lane and role: SGit Vaults only, never SGit CRM or VoiceDebrief code (16d8b42, 'Dinis, 8 Dec'); Wrong session names owners and sends licence questions to cl-1.maestro; no-recycle on Dinis's words in this session, 8 Dec (setup.json recycle.basis, no time)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (SG1)",
+    "lane": "pass",
+    "wrong-session": "pass (licence questions to cl-1.maestro)",
+    "yes-gates": "conditions (SG2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (SG3)"
+  },
+  "conditions": [
+    {
+      "id": "SG1",
+      "section": "1.3",
+      "fix": "setup.json basis: the start is relayed and Dinis's words for the home and the lane (SGit Vaults only) carry a date but no time. Quote his own words in this session with time for the lane, or ask him to confirm it here."
+    },
+    {
+      "id": "SG2",
+      "section": "3.1, 3.2; CLAUDE.md R14, R16",
+      "fix": "role.md Never: add, without Dinis's yes in this session, no outreach to a real person or organisation, no paid run, no new repository of any kind (and no deleting, renaming or changing visibility: R14, infra does it), no publishing beyond its own repositories (TestFlight beyond internal, App Store); and R16 (presence is not permission: the proxy-injected SG/Send token and the repository's App Store Connect secrets are used only as Dinis granted). The quote rule is in setup.json budget."
+    },
+    {
+      "id": "SG3",
+      "section": "4.3",
+      "fix": "setup.json: add secrets_incidents (an empty list if none)."
+    }
+  ],
+  "conditions_met": [],
+  "guidance": [
+    "R14 and R16 (Site__Agent__Maestro CLAUDE.md, Dinis 8 Dec) are not yet in account C's .agent-setup.md 0.2, so on their own they are guidance here: add them to role.md Never (no creating, deleting, renaming or changing the visibility of a repository, even with Dinis's yes; infra does it on his words passed verbatim; a tool, connector or credential being present is not permission). The 3.1 gaps in the condition that cites them are the condition.",
+    "Commits on work/sgit-ios-cell after its key was published (87b6bad, 11:24 UTC 9 Dec) still do not verify against site/keys/cl-1.ios.sgit.json: for the security review (CLAUDE.md: sign every commit with your own published key).",
+    "now.md 'Open' still names cl-8.decisions; role.md says cl-1.decisions.",
+    "The 9 Dec compaction entry has no time or token count ('about 09:00 UTC'); the trial record is cl-1.licence-to-operate's.",
+    "Keep the start prompt text in a file next to setup.json."
+  ],
+  "history": [],
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)"
+}

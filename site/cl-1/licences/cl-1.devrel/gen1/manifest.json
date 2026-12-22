@@ -12,7 +12,25 @@
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:ccd496dacd6222e7)",
       "copied_at": "2026-12-11T21:14Z",
       "supersedes": "pass at dc191d1 (home Site__Agent__Conductor 0d8381d); mover check to Site__Agent__DevRel 0f870e6 (same key 1a58c9e): pass; only role.md, restart.md, setup.json reviewed (book rule); DR8 met; sealed vault key file and Dinis's yes for publishing the vault's read-only key (claimed, not read at source) to the security review"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "8e5ec1bf97baf4e4fc98e3e8a38f66f43ad87e3912be4ce395f1ce6f2f8afe2e",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "c9750d99a583e61c587bd3df84b464d46068fa4e",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.devrel.json",
+      "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "reviews/security-accountant.json",
+      "sha256": "db91bbc01763c2ec132a30644b95bbc76b2d2f28579ca5843cee2f15ff25d014",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "5e47d4b5b26a00dd72e05f61c44658c0a22a1b59",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.devrel.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+      "copied_at": "2026-12-22T18:56Z"
     }
   ],
-  "updated_at": "2026-12-11T21:14Z"
+  "updated_at": "2026-12-22T18:56Z"
 }

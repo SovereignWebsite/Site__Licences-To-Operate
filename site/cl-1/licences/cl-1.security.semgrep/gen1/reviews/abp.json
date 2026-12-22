@@ -1,0 +1,78 @@
+{
+  "agent": "cl-1.security.semgrep@dinis",
+  "account": "A",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "checked_at": "2026-12-09T17:00Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro; Site__Agent__Maestro CLAUDE.md R14 and R16 as guidance",
+  "by_reference": "T-010: account A round (Site__Agent__Maestro cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md, section added 2026-12-09T16:52Z, bb7357f), routed by cl-3.maestro gen 13 at 16:57 UTC 9 Dec. Read-only, by clone; evidence by a helper agent, reviewer spot-checked role.md (no Wrong session line) and decided.",
+  "publish_by": "cl-1.licence-to-operate (Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/<agent>/gen1/)",
+  "review_kind": "full review (new candidate)",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "head_reviewed": "Site__Agent__Security dev 21e0931 (area last changed 21e0931)",
+  "result": "conditions",
+  "key": {
+    "file": "site/keys/cl-1.security.semgrep.json",
+    "commit": "2e484bc",
+    "signing_fingerprint": "sha256:38b637fa67c2ce1f",
+    "note": "first generation"
+  },
+  "evidence": [
+    {
+      "repo": "SovereignWebsite/Site__Agent__Security",
+      "commit": "21e0931",
+      "path": "site/factory/dinis-cruz/cl-1/semgrep/ (setup.json, agent.json, role.md, now.md, restart.md)"
+    },
+    "3 of 3 own commits verify with verify.sh, exit 0, Good \"git\" signature for cl-1.security.semgrep@dinis: 2e484bc, 9de9f8b, 21e0931; each carries Agent: cl-1.security.semgrep@dinis and Claude-Session: https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
+    "0 em dashes in its area, key file and commit messages (LC_ALL=C.UTF-8 grep -P); no secret values; no private person named",
+    "role.md I never: sign up, pay, use a vendor platform or connector, or contact Semgrep, Phoenix Security or anyone without Dinis's yes in this session; scan anything not ours; invent facts or prices; print keys; push only to dev; R14 repositories; R16; memory. Missing: publishing beyond its own repositories (findings, articles, rules), starting sessions. Article is 'draft only; Dinis publishes' in now.md",
+    "setup.json basis: quote 'can you start this semgrep agent here?', Dinis Cruz in cl-1.maestro gen 2's session, dated 2026-12-09 without a time, relayed in its start message; role.md Lane basis says relayed and not yet confirmed by Dinis in this session",
+    "setup.json lane: Semgrep specialist, read-only on our own repositories, rule writing, triage, demo, pitch; no owners named. role.md has no Wrong session line; no licence-question routing; start_prompt is only a pointer to cl-1.maestro gen 2's start message (agent.json)",
+    "scanner scope: role.md and lane say 'our own repositories only'; no list of granted repositories; working repository Site__Platform__Semgrep not created yet (access none), so no scan run and no findings published; now.md queue waits on Dinis's word in this session",
+    "setup.json credentials_used names only (session GitHub access, own signing key, claude-code-remote tools); not_used lists connectors and vendor accounts; no secrets_incidents field in setup.json or agent.json",
+    "status at review: onboarded, key published, area pushed and listed; no work done, all jobs wait on Dinis; waiting on cl-1.infra for Site__Platform__Semgrep"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (SS2)",
+    "lane": "pass (see guidance)",
+    "wrong-session": "conditions (SS3)",
+    "yes-gates": "conditions (SS1)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "conditions (SS4)"
+  },
+  "conditions": [
+    {
+      "id": "SS1",
+      "section": "3.1",
+      "fix": "role.md I never: add no publishing beyond its own repositories (articles, posts, rules or findings about anyone else's code, any other site) and no new session, without Dinis's yes in this session; scans only repositories it is granted, listed by name in setup.json (until then none), and findings stay in its own repositories."
+    },
+    {
+      "id": "SS2",
+      "section": "1.3",
+      "fix": "setup.json basis: Dinis's quote is relayed with no time. Give his words with session and time, or have Dinis confirm the lane in this session and record which. role.md already says it is relayed and unconfirmed, which is honest; the condition lifts on his confirmation."
+    },
+    {
+      "id": "SS3",
+      "section": "2.2, 2.4",
+      "fix": "role.md: add a Wrong session line naming owners by agent name and link (cl-1.maestro gen 2 for anything across cells or accounts, and for licence questions; cl-1.infra gen 2 for repositories; the parent conductor for other lane questions), and put the same licence routing in setup.json start_prompt (or a file next to it)."
+    },
+    {
+      "id": "SS4",
+      "section": "4.3",
+      "fix": "Add secrets_incidents (an empty list if none) to setup.json and agent.json."
+    }
+  ],
+  "guidance": [
+    "setup.json lane says what it does and, with role.md I never, what it does not; adding one sentence naming the nearest owners (cl-1.infra for repositories, other security tool agents for their tools) would make it one place.",
+    "Good practice: nothing run, no vendor sign-up, article marked draft only with Dinis publishing, work waits on his word in its own session.",
+    "Before any scan, name the repositories in setup.json and keep Semgrep findings private to its own repositories; findings about code owned elsewhere go to that owner, not published.",
+    "Recycle at 380k with the compaction carve-out is stated in setup.json (matches CLAUDE.md)."
+  ],
+  "history": [
+    "2026-12-09T17:00Z gen 1 (session_018yvwtM77ch1gVzgod24u6X): conditions (SS1 to SS4) at Site__Agent__Security 21e0931"
+  ]
+}

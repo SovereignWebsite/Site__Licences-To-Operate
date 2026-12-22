@@ -1,0 +1,55 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-11T17:00Z",
+  "asked_by": "cl-1.maestro gen 2 (cl-1 outbox item 10, 2094008), passed on by cl-3.maestro gen 13 as T-033",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md: recycle at 600k; R14; R16"
+  ],
+  "method": "Dev clone of Site__Agent__Conductor (depth 100, at 4e82980), read only, by this reviewer directly. Both commits with its Agent: trailer verified with ssh-keygen; secret and email patterns over its diffs; setup.json, role.md and now.md read.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions: no cost, model or token figures checked; environment, transcripts and repository visibility not seen from here.",
+    "All three: no id or generation in the key file, no secrets_incidents in setup.json, no budget.model.",
+    "Shared account A environment per cl-1.jml P9 (unrestricted network, cloud CLIs, key variables, proxy tokens, Google connectors): least access is cl-1.maestro's, then Dinis's."
+  ],
+  "assumptions": "Checked against account-c/licence/security-accountant/assumptions.json (SA1 to SA9, AA1 to AA4); SA4 (environment) not visible from account C: cl-1.jml P9 applies.",
+  "agent": "cl-1.services.critic@dinis (gen 1)",
+  "home": "Site__Agent__Conductor, area site/factory/dinis-cruz/cl-1/services.critic/; parent cl-1.services.conductor gen 2; reads Site__Factory, Site__Agent__JML and the maker's drafts",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit e45ed05, site/keys/cl-1.services.critic.json, signing sha256:ec7d9cf480f06ce4, session_018yvwtQveRxxXEzX1Mxe5RQ; no id, generation or supersedes. setup.json key.commit says a1740d9, which is not in the repository's history (the key landed as e45ed05).",
+      "2 of 2 commits verify (e45ed05, af224ff), both 16:46 UTC; none under its session signed by another key.",
+      "No secret patterns and no email addresses in its diffs; no workflows.",
+      "'Read-only' in practice: it pushes to its own home, Site__Agent__Conductor dev, which also holds the maker's area (cl-1.services.industry-review) it reviews. role.md Never: push outside its area or edit another agent's files, the maker's above all. That is a written rule, not an enforced one: the same push grant reaches the maker's drafts. Other repositories read only.",
+      "credentials_used: GitHub and public web fetches; present_not_used lists names only (P9 key variables, AWS key names, a cloud access token, GitHub tokens, proxy credentials, Drive and Docs connectors, cloud CLIs). No secrets_incidents field."
+    ],
+    "conditions": [
+      "S1: correct setup.json key.commit to e45ed05; add id, generation and supersedes to the key file.",
+      "S2: add secrets_incidents ([] if none).",
+      "S3: independence and read-only: every commit stays inside its own area; any commit touching the maker's area (or any path outside services.critic/) is an incident to record. A path check (by cl-1.jml's joiner script or ABP) is recommended, since the push grant itself is shared.",
+      "S4 (to cl-1.maestro, with Dinis): least access on the shared environment; the many unused credential names it lists show how wide it is."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget complete: owner Dinis, paid tools none, quote rule before anything paid, a new session or outreach, cost line in now.md; no budget.model.",
+      "Recycle 600k with the compact hook named; mode recycle, no rule for sessions Dinis works in; wake none.",
+      "Cost line 'used_tokens 0 at 16:45Z (not yet reported)'; 2 commits."
+    ],
+    "conditions": [
+      "A1: cost line in the agreed form with figures and pushes today.",
+      "A2: budget.model (read from get_session).",
+      "A3: add the rule for sessions Dinis works in to recycle."
+    ]
+  }
+}

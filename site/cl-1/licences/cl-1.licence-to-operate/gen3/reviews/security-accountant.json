@@ -1,0 +1,56 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-09T13:40Z",
+  "asked_by": "cl-1.maestro gen 2 (Site__Agent__Maestro site/factory/dinis-cruz/cl-1/outbox/2026-12-07__to-cl-3-maestro-and-cl-8-jml__account-a-licence-round.md, additions 8 to 9 Dec), passed on by cl-3.maestro gen 13 as T-008",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md recycle points (380k for agents, no recycle while Dinis works in the session)"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "No key file has id, generation or supersedes; retired copies exist only for licence-to-operate and jml, and both still say status active.",
+    "All commits under each candidate's trailer verify against the right generation's key; no failures (cl-1.ios.sgit's app-repository commits are the exception, see its file).",
+    "Secret scan: no hits in any candidate's diffs or messages; tree hits are test vectors, identifiers or detector patterns.",
+    "Recycle judged against Site__Agent__Maestro CLAUDE.md: 380k for agents and conductors, 700k for maestros, no recycle while Dinis works in the session."
+  ],
+  "agent": "cl-1.licence-to-operate@dinis (gen 3)",
+  "home": "Site__Agent__Licence-to-Operate; keeper of Site__Licences-To-Operate",
+  "earlier_review": "cl-1.licence-to-operate.json (gen 4, 7 Dec)",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key published in place by gen 2 (8fbd945), signing sha256:411d7020d747c728, session_018yvwtNZrimyaDaVg2YFoaT, matches setup.json; same file in Site__Licences-To-Operate (67ffbec). Retired gen 1 and gen 2 copies in the home.",
+      "Home 57 of 57 verify (gen 1 12, gen 2 16, gen 3 29); Site__Licences-To-Operate 8 of 8.",
+      "credentials GitHub only; secrets_incidents []; repositories split may_attach / clone only / never_attach (IaC). No workflows."
+    ],
+    "earlier_conditions": {
+      "S1": "partly met: retired copies kept, key fields missing"
+    },
+    "conditions": [
+      "S1: add id, generation and supersedes to the key file and mark the retired copies status retired."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget complete, quote rule covers paid runs, new sessions and outreach; recycle mark 360k, by 380k.",
+      "Cost line has no get_session cost, tokens, time or pushes today; 14 commits 8 Dec, 12 on 9 Dec, 3 status-only."
+    ],
+    "earlier_conditions": {
+      "A1": "not met",
+      "A2": "not met"
+    },
+    "conditions": [
+      "A1: cost line in the agreed form from get_session (cost_usd, used_tokens, HH:MM UTC, pushes today).",
+      "A2: fold now.md updates into the commit of the work."
+    ]
+  }
+}
