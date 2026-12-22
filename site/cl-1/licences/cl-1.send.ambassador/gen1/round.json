@@ -1,0 +1,17 @@
+{
+  "schema": "licence.round/0.1",
+  "agent": "cl-1.send.ambassador",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtPFTDMdpCHoURdDtJT",
+  "parent": "cl-1.send.conductor@dinis gen 1",
+  "opened_at": "2026-12-22T19:12Z",
+  "home": "SovereignWebsite/Site__Agent__Outreach dev, site/factory/dinis-cruz/cl-1/send-ambassador/ (56eb2f2)",
+  "key": "site/keys/cl-1.send.ambassador.json (67f9dfc, signing sha256:d70ea085c45516ef, names its session, active)",
+  "verified": "67f9dfc and 56eb2f2 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+  "lane_as_written": "outreach for Send: drafts and page mock-ups only, writes to nobody outside (its message); setup.json lane: who we approach, why and in which order, the pages per group, drafts, weekly report",
+  "basis_as_written": "Dinis by voice in cl-1.send.conductor's session, 22 Dec, 'Yes, you can start it, but remember that the first step is to create the pages on the website'; time and event unknown, relayed, not read first hand",
+  "for_reviewers": ["basis needs time and event read at source", "outreach lane: no contact with any real person or organisation without Dinis's yes in its session", "push_needed on Issues__Send and AgileCell__App__SGit-Send, not attached yet"],
+  "reviews": {"jml": "asked of cl-1.jml gen 9 by the agent", "abp": "via cl-1.maestro to account C", "security-accountant": "via cl-1.maestro to account C"},
+  "signer": "cl-1.maestro",
+  "loop": "S5 for the Send cell: no unattended claims until the loop block is signed"
+}
