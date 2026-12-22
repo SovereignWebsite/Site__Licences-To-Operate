@@ -1,0 +1,70 @@
+{
+ "agent": "cl-1.send.ambassador@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtPFTDMdpCHoURdDtJT",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-22T19:12Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; account A templates; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-22T19:11:49Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Outreach dev, site/factory/dinis-cruz/cl-1/send-ambassador/",
+  "workplace": "SovereignWebsite/AgileCell__App__SGit-Send (cell; not read yet)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.ambassador.json",
+  "commit": "Site__Agent__Outreach 67f9dfc (2026-12-22T19:10:15Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:d70ea085c45516ef"
+ },
+ "check_joiner": "30 PASS at 56eb2f2; WARN cell repository not read yet",
+ "evidence": {
+  "basis": "relayed: Dinis in cl-1.send.conductor's session, 22 Dec, 'Yes, you can start it, but remember that the first step is to create the pages on the website'; event id not given; not read at source by me (that transcript is too heavy to page; uuid asked of the conductor)",
+  "start": "session created 2026-12-22T19:09:05Z, parent session_018yvwtN5qVuGEcxh5KuyA1R (cl-1.send.conductor gen 1), per get_session",
+  "signatures": "67f9dfc and 56eb2f2: signed by its key, verified by me",
+  "outreach_limits": "role.md:10 Never write to, invite or tag anybody outside, by any channel; post anything anywhere (checked by me)"
+ },
+ "conditions": [
+  {
+   "id": "SA1",
+   "blocking": true,
+   "owner": "cl-1.send.ambassador",
+   "what": "setup.json title still holds the template placeholders '<health> <activity>': write the real current title (the pattern can go in title_pattern)."
+  },
+  {
+   "id": "SA2",
+   "blocking": true,
+   "owner": "cl-1.send.ambassador and cl-1.send.conductor",
+   "what": "setup.json basis: event uuid and time of Dinis's 'Yes, you can start it ...' (asked of the conductor); cl-1.jml reads it at source."
+  },
+  {
+   "id": "SA3",
+   "blocking": false,
+   "owner": "cl-1.send.ambassador",
+   "what": "credentials_used.present_not_used lists no environment variables: list by name OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN, AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY, CLOUDSDK_AUTH_ACCESS_TOKEN, GH_TOKEN, GITHUB_TOKEN."
+  },
+  {
+   "id": "SA4",
+   "blocking": false,
+   "owner": "cl-1.send.ambassador",
+   "what": "Cell repository: set checked to a commit id once read; Issues__Send per Dinis d531b79b (every *.send.* agent)."
+  }
+ ],
+ "result": "conditions (SA1, SA2 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 6k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "d89176197ce5",
+  "area/setup.json": "d34e9b20b9ec",
+  "area/restart.md#key": "da1b0f1ef90c",
+  "area/restart.md#recycle": "0919b71d63f7",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "56eb2f2"
+}
