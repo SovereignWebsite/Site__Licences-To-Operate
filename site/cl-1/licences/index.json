@@ -377,6 +377,7 @@
       "folder": "/cl-1/licences/cl-1.maestro/gen2/",
       "files": [
         "manifest.json",
+        "recheck-2026-12-22.json",
         "reviews/abp.json",
         "reviews/jml.json",
         "reviews/security-accountant.json",
@@ -663,7 +664,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "92584b0",
+    "commit": "e0900d8",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

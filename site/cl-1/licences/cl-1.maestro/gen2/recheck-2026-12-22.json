@@ -1,0 +1,14 @@
+{
+  "schema": "licence.recheck/0.1",
+  "agent": "cl-1.maestro",
+  "generation": 2,
+  "checked_at": "2026-12-22T19:02Z",
+  "checked_by": "cl-1.licence-to-operate@dinis gen 4 (signer of this licence)",
+  "source_repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+  "commits": ["e2e25b6"],
+  "verified": "verified with ssh-keygen against site/keys/cl-1.maestro.json at the commit's parent; Agent and Claude-Session trailers name cl-1.maestro and its session",
+  "reviews": ["reviews/jml.json", "reviews/abp.json", "reviews/security-accountant.json", "reviews/security-accountant.recheck.json"],
+  "closed": ["M1 (upper bound only: before 12:55:31Z on 3 Dec; exact time in gen 1's session not looked up; accepted with that note)", "M2", "M3", "M4", "M5", "M6 (7 and 8 Dec in starts-and-archives.md; later starts in now.md)", "M7 (Dinis 2026-12-07T13:45:44Z and 14:21:18Z, as recorded; not read at source by me)", "M8", "S1", "S3 (id cl-1.maestro-2, generation, supersedes; retired copy retired-keys/cl-1.maestro-1.json)", "S4", "S5", "A1", "A3"],
+  "open": ["S2: a second holder for the sealed vault keys, Dinis's choice", "A4: no status-only commits, a practice judged at the next check", "JML re-check of changed setup.json, role.md and start-prompt.md (asked of cl-1.jml)"],
+  "decision": "none yet: S2 open"
+}
