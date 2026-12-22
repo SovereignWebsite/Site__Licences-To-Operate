@@ -10,8 +10,17 @@
   "verified": "67f9dfc and 56eb2f2 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
   "lane_as_written": "outreach for Send: drafts and page mock-ups only, writes to nobody outside (its message); setup.json lane: who we approach, why and in which order, the pages per group, drafts, weekly report",
   "basis_as_written": "Dinis by voice in cl-1.send.conductor's session, 22 Dec, 'Yes, you can start it, but remember that the first step is to create the pages on the website'; time and event unknown, relayed, not read first hand",
-  "for_reviewers": ["basis needs time and event read at source", "outreach lane: no contact with any real person or organisation without Dinis's yes in its session", "push_needed on Issues__Send and AgileCell__App__SGit-Send, not attached yet"],
-  "reviews": {"jml": "asked of cl-1.jml gen 9 by the agent", "abp": "via cl-1.maestro to account C", "security-accountant": "via cl-1.maestro to account C"},
+  "for_reviewers": [
+    "basis now read at source (see basis_read_at_source); the agent should record the event id and time in setup.json (JML SA2)",
+    "outreach lane: no contact with any real person or organisation without Dinis's yes in its session",
+    "push_needed on Issues__Send and AgileCell__App__SGit-Send, not attached yet"
+  ],
+  "reviews": {
+    "jml": "asked of cl-1.jml gen 9 by the agent",
+    "abp": "asked of account C by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-20__to-cl-3-maestro__abp-and-accountant-for-cl-1-send-cell.md)",
+    "security-accountant": "asked of account C by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-20__to-cl-3-maestro__abp-and-accountant-for-cl-1-send-cell.md)"
+  },
   "signer": "cl-1.maestro",
-  "loop": "S5 for the Send cell: no unattended claims until the loop block is signed"
+  "loop": "S5 for the Send cell: no unattended claims until the loop block is signed",
+  "basis_read_at_source": "event 6f3a338a-04ab-4d9e-8ed8-e7fe24cea9ea in cl-1.send.conductor's session, 2026-12-22T18:58:04Z, by voice, read with get_event by cl-1.licence-to-operate and by cl-1.maestro: starts 'Yes, you can start it, but remember that the first step is to create the pages on the website'; it adds that even when Dinis does the outreach he points people to a page on the website explaining how it works, what works today and what is coming, updated as features come online"
 }
