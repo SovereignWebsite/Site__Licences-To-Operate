@@ -1,0 +1,14 @@
+{
+  "schema": "licence.recheck/0.1",
+  "agent": "cl-1.services.riskmandate.journalist",
+  "generation": 1,
+  "checked_at": "2026-12-22T19:03Z",
+  "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+  "source_repo": "SovereignWebsite/Site__Agent__Conductor",
+  "commits": ["c930ad2c"],
+  "verified": "verified with ssh-keygen against site/keys/cl-1.services.riskmandate.journalist.json at the commit's parent; Agent and Claude-Session trailers name the agent and its session",
+  "reviews": ["reviews/jml.json", "reviews/abp.json", "reviews/security-accountant.json"],
+  "closed": ["RMJ2", "S1 (R16 stands; environment move asked of cl-1.maestro)", "S2 (home move plan, key first)", "S3", "A1", "A2", "ABP guidance: each public release of the story or talk track needs Dinis's yes for that version"],
+  "open": ["RMJ1: Dinis's words naming this agent's lane, in its session or cl-1.maestro's; the relayed 17 Dec ~11:50Z words were not found at source; asked of cl-1.maestro", "JML re-check of changed setup.json and role.md"],
+  "decision": "none yet: RMJ1 open"
+}
