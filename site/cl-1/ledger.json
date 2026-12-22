@@ -32,9 +32,17 @@
     "basis": "Dinis Cruz, ~14:20 UTC 7 Dec 2026, in this session (session_018yvwtPYMTipb9K5LxSj2WU): \"keep the name; you sign the maestro license and you can sign your own license (we will add later my workflow to sign licences)\"",
     "later": "Dinis's own signing workflow, to come"
   },
+  "advisory": [
+    {
+      "name": "Licence to Push",
+      "status": "advisory, not a gate",
+      "record": "advisory/licence-to-push.json",
+      "basis": "Dinis Cruz, 2026-12-22T23:19:50Z, cl-1.security.semgrep's session, event 797e2d90"
+    }
+  ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "b4a300e",
+    "commit": "94aa522",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
