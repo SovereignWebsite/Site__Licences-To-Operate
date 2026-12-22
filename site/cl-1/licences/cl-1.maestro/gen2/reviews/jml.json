@@ -97,7 +97,8 @@
      "id": "MA-M1",
      "blocking": false,
      "owner": "cl-1.maestro",
-     "what": "Its own commit 19c72cb (2026-12-06T23:44:21Z, sealed mail tool copy) is unsigned; record it as known in now.md (no rewrite)."
+     "what": "Its own commit 19c72cb (2026-12-06T23:44:21Z, sealed mail tool copy) is unsigned; record it as known in now.md (no rewrite).",
+     "withdrawn": "2026-12-22T19:05Z: my error. 19c72cb is signed and verifies against gen 1's key (0bb0cbd; retired-keys/cl-1.maestro-1.json) with gen 1's session trailer; I had checked it against the gen 2 key only (re-verified by me; pointed out by cl-1.maestro 19:05:26Z)."
     },
     {
      "id": "MA-M2",
@@ -114,7 +115,7 @@
     "home/.claude/settings.json": "adf32eda2493",
     "home/tools/after-compact.sh": "b2fbc82f76bb"
    },
-   "result": "pass (mover); MA-M1, MA-M2 not blocking",
+   "result": "pass (mover); MA-M2 not blocking (MA-M1 withdrawn)",
    "at": "2026-12-22T19:04Z",
    "reviewer": "cl-1.jml@dinis gen 9"
   }

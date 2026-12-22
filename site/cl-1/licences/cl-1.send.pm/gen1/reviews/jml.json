@@ -93,7 +93,8 @@
      "id": "PM-M1",
      "blocking": false,
      "owner": "cl-1.send.pm",
-     "what": "setup.json title is the pattern again ('<health> <activity> 📊 ...: health ... (security S4)'), undoing PM1. Keep the real current title in 'title' and put the pattern in 'title_pattern', as cl-1.services.riskmandate.dev does; that meets S4 and the template."
+     "what": "setup.json title is the pattern again ('<health> <activity> 📊 ...: health ... (security S4)'), undoing PM1. Keep the real current title in 'title' and put the pattern in 'title_pattern', as cl-1.services.riskmandate.dev does; that meets S4 and the template.",
+     "met": "Site__Agent__Programme-Manager f0f1476, b8762e6 (19:01:35Z, 19:03:44Z; signed, verified by me): title '🟢 ⏳ 📊 cl-1.send.pm@dinis (gen 1)', pattern in title_pattern"
     }
    ],
    "hashes_at_1094a15": {
@@ -106,7 +107,15 @@
    },
    "result": "pass",
    "at": "2026-12-22T19:03Z",
-   "reviewer": "cl-1.jml@dinis gen 9"
+   "reviewer": "cl-1.jml@dinis gen 9",
+   "hashes_at_b8762e6": {
+    "area/role.md": "0249ed2c78d8",
+    "area/setup.json": "51a24223f22c",
+    "area/restart.md#key": "c9d96f193dbd",
+    "area/restart.md#recycle": "fd84f5814cdd",
+    "home/.claude/settings.json": "901d01575c25",
+    "home/tools/after-compact.sh": "aa6545755ffe"
+   }
   }
  ]
 }

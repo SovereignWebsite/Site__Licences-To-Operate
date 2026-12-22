@@ -30,7 +30,7 @@
     "S5",
     "A1",
     "A3",
-    "JML re-check pass (Site__Agent__JML 198d186; MA-M1 unsigned 19c72cb and MA-M2 not blocking)"
+    "JML re-check pass (Site__Agent__JML 198d186; MA-M2 not blocking; MA-M1 withdrawn at 662c742, 19c72cb is signed by gen 1 key)"
   ],
   "open": [
     "S2: a second holder for the sealed vault keys, Dinis's choice",

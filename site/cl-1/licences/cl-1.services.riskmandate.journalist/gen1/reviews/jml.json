@@ -55,5 +55,25 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "7bc9777"
+ "hashed_at": "7bc9777",
+ "movers": [
+  {
+   "check": "light re-check of Site__Agent__Conductor c930ad2c (2026-12-22T19:02:25Z; agent.json, now.md, restart.md, role.md, setup.json; signed by its key, verified by me)",
+   "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-22T19:03:52Z)",
+   "change": "setup.json: RJ1 basis seen; move plan for the type home (S2); workplace attached with key copy c670289 (identical to f55edf5, signed, verified by me) and story/ 46b1605; title '🟢 ▶️ 📰 ...'; role.md lines for the licence conditions",
+   "check_joiner": "30 PASS, no WARN",
+   "conditions": [],
+   "hashes_at_c930ad2c": {
+    "area/role.md": "9046d4184050",
+    "area/setup.json": "94f013f99c9c",
+    "area/restart.md#key": "b6563d2181fd",
+    "area/restart.md#recycle": "c7e9293c2441",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "result": "pass",
+   "at": "2026-12-22T19:05Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
+ ]
 }
