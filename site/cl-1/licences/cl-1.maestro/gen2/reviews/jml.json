@@ -84,5 +84,39 @@
  "history": [
   "2026-12-07T12:50Z conditions (M2, M3 blocking; M1, M4, M5 not), cl-1.jml gen 1",
   "2026-12-07T12:51Z pass after M1 to M3 (5e9bba8); M4 open, not blocking (waits on Dinis for push to Site__Agent__Maestro); M5 withdrawn, cl-1.jml gen 1"
+ ],
+ "movers": [
+  {
+   "check": "light re-check of Site__Agent__Maestro__Claude__1 e2e25b6 (2026-12-22T18:59:56Z), the commit answering its licence conditions; signed by its gen 2 key (a2b7c6b, signing sha256:8809a187b8d55205), verified by me",
+   "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-22T19:02:47Z); its record licences/cl-1.maestro/gen2/recheck-2026-12-22.json",
+   "key": "site/keys/cl-1.maestro.json: only id cl-1.maestro-2, generation 2 and supersedes added; ssh line unchanged. retired-keys/cl-1.maestro-1.json (status retired) has the same ssh line and signing fingerprint (sha256:6e5669f9295fc4ef) as gen 1's key at 0bb0cbd (compared by me)",
+   "change": "role.md: a Never line (Dinis's yes for contact, paid runs, new sessions, publishing), Wrong session owners, recycle basis time made exact (2026-12-08T11:06:59Z); setup.json, start-prompt.md, starts-and-archives.md answer licence conditions; nothing outside them",
+   "check_joiner": "17 PASS against the account A templates; the FAILs are old and not from this change: 65 of 66 'unverified' area commits are by cl-1.observability and cl-1.pa, who share the account folder (team-layout WARN); role and setup template lines (memory sentence, decisions first, 8.1, start-or-archive wording, licence questions) predate the templates and were not required at the 7 Dec review",
+   "conditions": [
+    {
+     "id": "MA-M1",
+     "blocking": false,
+     "owner": "cl-1.maestro",
+     "what": "Its own commit 19c72cb (2026-12-06T23:44:21Z, sealed mail tool copy) is unsigned; record it as known in now.md (no rewrite)."
+    },
+    {
+     "id": "MA-M2",
+     "blocking": false,
+     "owner": "cl-1.maestro",
+     "what": "Account A template lines in role.md and setup.json (memory word for word, decisions first, 8.1, licence questions) when it next edits them; team members' areas under cl-1/<role>/ (team-layout)."
+    }
+   ],
+   "hashes_at_e2e25b6": {
+    "area/role.md": "a58541f7d38e",
+    "area/setup.json": "b2a056406385",
+    "area/start-prompt.md": "e99decd08cdd",
+    "area/restart.md#recycle": "74ec84413b17",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "b2fbc82f76bb"
+   },
+   "result": "pass (mover); MA-M1, MA-M2 not blocking",
+   "at": "2026-12-22T19:04Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
  ]
 }
