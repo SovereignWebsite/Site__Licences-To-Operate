@@ -1,0 +1,48 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (Site__Factory infra only); assumptions.json SA1-SA9, AA1-AA4 (all run); Send loop draft Site__Agent__Licence-to-Operate 6147cab",
+ "not_checked": [
+  "the issues themselves in Issues__Send (GitHub API not reachable from this account; the repository files hold only templates and a README)",
+  "repository visibility (403)",
+  "the candidates' sessions (other account)",
+  "the basis events at source (relayed)"
+ ],
+ "checked_at": "2026-12-21T14:25Z",
+ "asked_by": "cl-3.maestro gen 13 for cl-1.licence-to-operate (same cell note, member added at e79db3c)",
+ "method": "read only: shallow clone of SovereignWebsite/Site__Agent__Dev dev; verify-commit against site/keys/cl-1.send.dev.json; setup.json, role.md, now.md read; secret-shape (incl. sgit keys), address and model-name scan",
+ "agent": "cl-1.send.dev@dinis gen 1 (session_018yvwtLwcNFcGjpzds8BjmC)",
+ "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/send.dev/",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key (site/keys/cl-1.send.dev.json, signing sha256:71e854b72be7762f) verifies; its three commits (a59d5d7, 6147172, e3aff34) verify against it.",
+   "Workplaces read only until SEND-R1: SGit-AI__Website__Send, SGit-AI__Website__Send__API, SGraph-AI__App__Send; push on AgileCell__App__SGit-Send and Issues__Send.",
+   "Present not used by name: proxy credentials for api.mistral.ai and dev.send.sgraph.ai, Drive, Docs, Higgsfield, gcloud tools; R16 and filtered vault output in role.md.",
+   "No secret shape, sgit key or private address in its area."
+  ],
+  "conditions": {
+   "S1": "Issues__Send push (Dinis, event d531b79b, 13:51:24Z, read at source by cl-1.maestro) is wider than the loop draft's picker (6147cab: comment and label only). Push on GitHub lets a member edit or close any issue, edit others' comments, change labels and push files (.github/ISSUE_TEMPLATE). Keep the push Dinis asked for, and bound its use in the licence loop block: a member (picker) writes only (a) new issues, (b) its own signed comments (claim, heartbeat, hand-back), (c) its own claim label; never edits or closes another agent's issue or comment, never changes forms, templates, label definitions, README or setup, never pushes files to Issues__Send; closing, demotion and label scheme are the coordinator's. The coordinator checks the issue event log for writes outside this at each loop, and any such write is an incident for the issuer.",
+   "S2": "Issues__Send and the cell are public: no secret, vault key, private person's details or unfixed weakness in an issue, comment, title or branch name; those go sealed in a vault, the issue carrying only a pointer (as Dinis confirmed: \"we never publish CRM vaults that have people's data\").",
+   "S3": "Testing the app: no upload, token mint or authenticated call on send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai (the dev.send proxy credential included) without Dinis's yes in its session on that use; test files are made up, never real or private; each use logged in now.md.",
+   "S4": "Weaknesses: anything it finds in the app that is not yet fixed (auth, token provisioning, logging) goes sealed in a vault with a pointer in the issue, never in a public issue, branch, prototype or plan until fixed or agreed.",
+   "S5": "Admin section (SEND-A1, after SEND-R3) and token provisioning: no customer, token, key or usage data in the public admin pages or in prototypes; design reviewed by the cell's security reviewer before any code that touches tokens or keys reaches dev.",
+   "S6": "Prototypes in the public cell repository carry no real keys, tokens, vault ids with keys, or customer names; made-up fixtures only.",
+   "S7": "Title \"🟣 onboarding 🛠️\": set the CLAUDE.md shape (<health> <activity> <role> <name>), and leave 🟣 once set-up is done."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "budget owner Dinis, paid tools none, quote rule; recycle 600k with hook; wake none.",
+   "now.md cost line: 140,712 tokens, 2.05 USD (13:52 UTC 21 Dec)."
+  ],
+  "conditions": {
+   "A1": "setup.json model is null: record the model by role, without product or family name.",
+   "A2": "Parallel attempts in the loop: each attempt's tokens and USD in its hand-back.",
+   "A3": "Any build or test infrastructure that costs (cloud runs, paid CI) is quoted first and run on Dinis's yes."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3, SA4, SA5 run on this clone."
+}

@@ -12,7 +12,25 @@
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
       "copied_at": "2026-12-14T15:04Z",
       "supersedes": "pass at aa2fd00; mover 413000a: conductor compaction rule of 14 Dec at Site__Agent__Conductor 437e00d, pass; SN-M1 to SN-M3 not blocking (restart.md heading gap)"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "2a30b52c0f080eb39bfbb0b92bf4c962d7632ff64b2f58d16161ebee005c7ed6",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "d181c29b6534a2a46c7574732cdd76a0180ce41f",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.send.conductor.json",
+      "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys/cl-3.abp.json at the commit's parent, sha256:880f140dcb8f01fa)",
+      "copied_at": "2026-12-22T18:52Z"
+    },
+    {
+      "path": "reviews/security-accountant.json",
+      "sha256": "24659697a5a18a7a963bc324f524910f8739f5f4a464bacada481f2e605f4fba",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "8a7d95bff2e3838efd900bd9947634eb6feed39e",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.send.conductor.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys/cl-3.security-accountant.json at the commit's parent, sha256:a2ee69139a0d68a9)",
+      "copied_at": "2026-12-22T18:52Z"
     }
   ],
-  "updated_at": "2026-12-14T15:04Z"
+  "updated_at": "2026-12-22T18:52Z"
 }

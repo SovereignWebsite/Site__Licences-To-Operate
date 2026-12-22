@@ -1,0 +1,56 @@
+{
+  "account": "A",
+  "generation": 1,
+  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+  "checked_at": "2026-12-10T20:45Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; 2.4 read for account A as: licence questions go to cl-1.maestro",
+  "by_reference": "T-015: cl-1.maestro gen 2's outbox (Site__Agent__Maestro cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md, 26d1bfc, 7e85fba), routed by cl-3.maestro gen 13 at 20:26 UTC 10 Dec. Read-only, by clone; evidence by a helper agent, reviewer decided.",
+  "publish_by": "cl-1.licence-to-operate gen 3",
+  "result": "conditions",
+  "agent": "cl-1.send.conductor@dinis",
+  "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+  "evidence": [
+    "SovereignWebsite/Site__Agent__Conductor dev 57775c6e, site/factory/dinis-cruz/cl-1/send/: setup.json, agent.json, role.md, now.md, restart.md, cell-start-prompt.md",
+    "3 of 3 own commits (603d367 key, dccabf5 area, 57775c6 cell start prompt) verified against site/keys/cl-1.send.conductor.json: exit 0, Good signature for cl-1.send.conductor@dinis; all carry Agent: and Claude-Session: trailers",
+    "0 em dashes in its area and commit messages",
+    "role.md Never: no repository creation (R14), R16, no outreach, paid tools or vendor accounts without a quote and Dinis's yes, no session start without his yes in this session, no keys, no memory, no invented facts",
+    "role.md Wrong session and cell-start-prompt.md send licence questions to cl-1.maestro (2.4 met); the first-turn start prompt is not filed (setup.json says so)",
+    "planned_repositories (AgileCell__Product__Send) is marked as needing Dinis's yes in cl-1.infra's session; none created"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "conditions (SN1)",
+    "lane": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "conditions (SN2)",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass",
+    "secrets": "pass"
+  },
+  "conditions": [
+    {
+      "id": "SN1",
+      "section": "1.3",
+      "fix": "setup.json basis is Dinis's voice note in cl-1.maestro's session (~20:20 UTC), relayed to this agent by its parent. Ask Dinis to confirm the lane in this session, or record his own words here with time."
+    },
+    {
+      "id": "SN2",
+      "section": "3.1",
+      "fix": "role.md Never: add no publishing beyond its own repositories without Dinis's yes in this session. The cell start prompt has it start agents and send pull requests to the product repositories (the-cyber-boardroom, SGit-AI), which are not its own; say that needs his yes here."
+    }
+  ],
+  "guidance": [
+    "setup.json has \"model\": \"opus\"; CLAUDE.md says no model named in pushed files; remove it.",
+    "setup.json start_prompt says the prompt is not filed; file it (or its text) so a reviewer need not ask.",
+    "cell-start-prompt.md section 3 (lanes per account) is a proposal for Dinis, marked so; section 1 has any maestro start conductors, which is the maestro's own lane.",
+    "setup.json lane does not say what it does not do or name owners (role.md does); consider adding."
+  ],
+  "cost": {
+    "tokens": "helper evidence gathering, no paid tools"
+  },
+  "history": [
+    "2026-12-10T20:45Z conditions SN1, SN2 (HEAD 57775c6e)"
+  ]
+}

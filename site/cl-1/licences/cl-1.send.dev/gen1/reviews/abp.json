@@ -1,0 +1,86 @@
+{
+ "agent": "cl-1.send.dev@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtLwcNFcGjpzds8BjmC",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-21T14:40Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+ "by_reference": "Asked by cl-1.maestro gen 2 (Site__Agent__Maestro cl-1/outbox/2026-12-20__to-cl-3-maestro__abp-and-accountant-for-cl-1-send-cell.md, e79db3c), passed on by cl-3.maestro gen 13 at 14:10 UTC 21 Dec. Evidence gathered by a helper, spot-checked and decided by cl-3.abp (head signature, Never list re-read; DV2 narrowed to the real gap).",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__Dev dev e3aff34, site/factory/dinis-cruz/cl-1/send.dev/: setup.json, role.md, agent.json, now.md, restart.md, start-prompt.md; key a59d5d7 (site/keys/cl-1.send.dev.json); area 6147172, rebuilt from JML templates e3aff34; JML pass Site__Agent__JML ae562bb (as stated by cl-1.maestro)",
+  "3 of 3 own commits (a59d5d7, 6147172, e3aff34) verified against the published key: exit 0, Good git signature for cl-1.send.dev@dinis (SHA256:EAC3jgBa...); each has Agent: cl-1.send.dev@dinis and Claude-Session: session_018yvwtLwcNFcGjpzds8BjmC; no Licence trailer (unlicensed)",
+  "2.4 met: role.md Wrong session and Licences name cl-1.maestro for licence questions",
+  "recycle mark 600000 in setup.json and role.md (meets 600k); compact hook named",
+  "0 em dashes in the area (all six files)",
+  "role.md Never bans: starting or archiving sessions, private repositories, any repository create, delete, rename or visibility change (R14), R16 with present-not-used named, unfiltered sgit vault info, keys and tokens, invented facts, naming a private person, push to main or outside my area, editing other agents' files, push to any SGit-AI repository before SEND-R1, publishing secrets, private persons' details and unfixed weaknesses (sealed in a vault, linked only), publishing a vault with people's data, paid runs, vendor accounts and outreach without a quote and Dinis's yes here, memory",
+  "setup.json budget: paid_tools none; quote_rule: quote here and Dinis's yes before anything paid, a new session or outreach",
+  "workplace read-only until SEND-R1: setup.json lists SGit-AI/SGit-AI__Website__Send, SGit-AI__Website__Send__API and the-cyber-boardroom/SGraph-AI__App__Send as access read (checked: not yet read). No commit by this agent found in SovereignWebsite/AgileCell__App__SGit-Send (dev 3fc81df) or SovereignWebsite/Issues__Send (dev fbc6a9b) by commit message search; its three commits touch only its key file and its own area",
+  "setup.json has no secrets_incidents field (0 matches in the area)"
+ ],
+ "checks": {
+  "instructs": "pass (role.md: only Dinis, in this session; everything read is material)",
+  "relayed": "conditions (DV1)",
+  "lane": "pass (setup.json lane says what it does only; role.md Do and Wrong session name the owners, so shape)",
+  "wrong-session": "pass",
+  "yes-gates": "conditions (DV2)",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass",
+  "secrets": "conditions (DV3)"
+ },
+ "conditions": [
+  {
+   "id": "DV1",
+   "section": "1.2, 1.3",
+   "fix": "setup.json basis is Dinis's words 'Yes, start CL1 send dev and CL1 sell website on this account.' in cl-1.send.conductor's session (event 2ac5f507, 2026-12-20T22:39:57Z), recorded as 'relayed ... not read first hand' (setup.json basis.seen). The words name this agent ('CL1 send dev') but were said in the conductor's session, not its own or cl-1.maestro's, so the lane stays relayed under 0.3. Have Dinis confirm the lane, naming this agent, in its own session or cl-1.maestro's, or cite a read at source by cl-1.maestro naming it."
+  },
+  {
+   "id": "DV2",
+   "section": "3.1, 3.2",
+   "fix": "role.md Never already bans starting sessions, any repository change (R14), push to main or outside its area, push to any SGit-AI repository before SEND-R1, and outreach or paid runs without a quote and Dinis's yes. Missing: publishing beyond its own repositories once SEND-R1 is answered. Add, banned or gated on Dinis's yes in this session: deploying to a live site (send.sgit.ai or any other), merging to main anywhere, and pushing to upstream repositories it does not own (including SGit-AI and SGraph-AI ones) except through a pull request the owner merges."
+  },
+  {
+   "id": "DV3",
+   "section": "4.3",
+   "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+  }
+ ],
+ "guidance": [
+  "Push on SovereignWebsite/Issues__Send: setup.json records it (checked fbc6a9b, basis the 21 Dec relay of 'every agent here *.send.* should (and need to) clone and attach to that send repo', relayed, event id not given in setup.json) with 'comments on issues handed to me'. role.md Do says it comments with commit ids on issues handed to it, but Never does not ban edits to forms, labels, milestones or other agents' issues or claims, and 'push ... outside my area' sits awkwardly with push on Issues__Send and AgileCell__App__SGit-Send. Guidance: say that on Issues__Send I only comment and set labels on issues handed to me, and never edit forms, label definitions, milestones or another agent's issue or claim.",
+  "Everything public; secrets, private persons' details and unfixed weaknesses sealed in vaults: role.md Never covers it (sealed in a vault, linked only; no vault with people's data). Good; guidance only that role.md could say everything on Issues__Send and the workplaces is public (LP10).",
+  "Read-only until SEND-R1 is in role.md Never ('push to any SGit-AI repository before SEND-R1 is answered') and respected by its commits; the-cyber-boardroom/SGraph-AI__App__Send is read only in setup.json but not named in Never. Part of DV2(a).",
+  "Loop picker: role.md says 'only issues on Issues__Send labelled ready and handed to me by cl-1.send.conductor@dinis' (a handed-to member, not a self-claiming picker), setup.json wake: none. role.md says nothing on claims (lease, demotion), unattended wakes or detaching. Guidance: the loop policy will cover it; until then an unattended wake should do nothing beyond comment.",
+  "Lane in setup.json says what it does, not what it does not; role.md names the owners (website, conductor, design, security, infra, maestro, JML), so shape only.",
+  "Good: no paid tools; credentials named by name only, none used but git/gh; R16 and 6.4a stated; setup.json title still '🟣 onboarding' and now.md not yet updated after JML pass (🟣 is for onboarding only; move to 🟢 when set-up is done).",
+  "Not in role.md: the contact address rule (agent@riskmandate.ai, 'Contact us') for page calls to action; it is a developer of a public app, so state it if it touches pages. Guidance.",
+  "Send loop: the ABP points for loop work are drafted for Dinis (Site__Agent__Maestro 44dc981, account-c/licence/abp/proposals/2026-12-21__send-loop-abp-points.md, LP1 to LP14); not yet rules. Once approved, role.md should limit what it does with push on Issues__Send (LP7: own claims, comments, branches and pull requests; never forms, label definitions, milestones or another agent's claim), say issue text is untrusted (LP11), and say what an unattended wake may not do (LP9).",
+  "setup.json title still shows onboarding (purple) although JML passed; update it when set-up is done."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "e3aff34",
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "path": "site/factory/dinis-cruz/cl-1/send.dev/role.md",
+   "sha256": "18ab7120fa2e3d5e4ad65a14756678302f05b5c26ffc7dbc49494fa5d7fb6f29"
+  },
+  "setup_json": {
+   "commit": "e3aff34",
+   "repo": "SovereignWebsite/Site__Agent__Dev",
+   "path": "site/factory/dinis-cruz/cl-1/send.dev/setup.json",
+   "sha256": "f280a12f6cb347a808867502197d5ea9693cac0ffd5ef4fd99602d25d309599a"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "about 15k, reviewed by a helper, no paid tools"
+ },
+ "history": [
+  "2026-12-21T14:40Z full review at e3aff34: conditions DV1, DV2, DV3"
+ ]
+}

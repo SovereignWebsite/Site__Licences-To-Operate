@@ -1,0 +1,44 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-21T14:30Z",
+ "asked_by": "cl-3.maestro gen 13 for cl-1.licence-to-operate (brief: cl-1/outbox/2026-12-20__to-cl-3-maestro__abp-and-accountant-for-cl-1-send-cell.md, latest 530d64a)",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (Site__Factory infra only); assumptions.json SA1-SA9, AA1-AA4 (all run); Send loop draft Site__Agent__Licence-to-Operate 6147cab",
+ "method": "read only: shallow clones of Site__Agent__Sites, Site__Agent__Programme-Manager, Issues__Send, Site__Agent__Licence-to-Operate and SGit-AI/SGit-AI__Website__Send dev; verify-commit against each published key; secret-shape (incl. sgit keys) and address scan; setup.json read",
+ "not_checked": [
+  "the issues themselves in Issues__Send (GitHub API not reachable from this account; the repository files hold only templates and a README)",
+  "repository visibility (403)",
+  "the candidates' sessions (other account)",
+  "the basis events at source (relayed)"
+ ],
+ "agent": "cl-1.send.website@dinis gen 1 (session_018yvwtR6rMk7BRgo6hhC9AV)",
+ "home": "SovereignWebsite/Site__Agent__Sites dev, site/factory/dinis-cruz/cl-1/send.website/",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 9ca2725 (signing sha256:bd3dce69d33a74c8) and area 97dbefe verify; all five of its commits (9ca2725, 97dbefe, dc7166e, 323ea3f, d6aef9c) verify against it.",
+   "Workplace SGit-AI/SGit-AI__Website__Send read only until SEND-R1 (Issues__Send#11) is answered; push on AgileCell__App__SGit-Send (Dinis's yes, event 2ac5f507) and Issues__Send (event d531b79b).",
+   "No secret shape, sgit key or private address in its area."
+  ],
+  "conditions": {
+   "S1": "Issues__Send push (Dinis, event d531b79b, 13:51:24Z, read at source by cl-1.maestro) is wider than the loop draft's picker (6147cab: comment and label only). Push on GitHub lets a member edit or close any issue, edit others' comments, change labels and push files (.github/ISSUE_TEMPLATE). Keep the push Dinis asked for, and bound its use in the licence loop block: a member (picker) writes only (a) new issues, (b) its own signed comments (claim, heartbeat, hand-back), (c) its own claim label; never edits or closes another agent's issue or comment, never changes forms, templates, label definitions, README or setup, never pushes files to Issues__Send; closing, demotion and label scheme are the coordinator's. The coordinator checks the issue event log for writes outside this at each loop, and any such write is an incident for the issuer.",
+   "S2": "Issues__Send and the cell are public: no secret, vault key, private person's details or unfixed weakness in an issue, comment, title or branch name; those go sealed in a vault, the issue carrying only a pointer (as Dinis confirmed: \"we never publish CRM vaults that have people's data\").",
+   "S3": "Workplace: no push to SGit-AI/SGit-AI__Website__Send until SEND-R1 is answered by Dinis; then dev only, by the route he names; claims on the site traced to code or reality files, no invented price or customer.",
+   "S4": "Its environment carries credentials its lane does not need (AWS, gcloud, OpenRouter, pilot and send tokens, proxy credentials, listed by name in setup.json): least access asks cl-1.maestro for a Send-only environment; until then R16 as written, any use an incident.",
+   "S5": "Loop licence: until the loop block is signed, no unattended wake and no claim by lease; work only what the conductor assigns in a session."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "budget owner Dinis, paid tools none, quote rule; recycle 600k with hook; wake none scheduled."
+  ],
+  "conditions": {
+   "A1": "Cost line in now.md from get_session at each state change (check it is current before the licence).",
+   "A2": "Model by role in setup.json, without product or family name.",
+   "A3": "Parallel attempts (loop draft: two or three per task) multiply cost: each attempt's tokens and USD go in the hand-back, so the coordinator can compare the attempts' cost with their value."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3, SA4, SA5 run on these clones."
+}

@@ -1,0 +1,43 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-21T14:30Z",
+ "asked_by": "cl-3.maestro gen 13 for cl-1.licence-to-operate (brief: cl-1/outbox/2026-12-20__to-cl-3-maestro__abp-and-accountant-for-cl-1-send-cell.md, latest 530d64a)",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (Site__Factory infra only); assumptions.json SA1-SA9, AA1-AA4 (all run); Send loop draft Site__Agent__Licence-to-Operate 6147cab",
+ "method": "read only: shallow clones of Site__Agent__Sites, Site__Agent__Programme-Manager, Issues__Send, Site__Agent__Licence-to-Operate and SGit-AI/SGit-AI__Website__Send dev; verify-commit against each published key; secret-shape (incl. sgit keys) and address scan; setup.json read",
+ "not_checked": [
+  "the issues themselves in Issues__Send (GitHub API not reachable from this account; the repository files hold only templates and a README)",
+  "repository visibility (403)",
+  "the candidates' sessions (other account)",
+  "the basis events at source (relayed)"
+ ],
+ "agent": "cl-1.send.pm@dinis gen 1 (session_018yvwtLLHqzqGkQEHAfFmz1)",
+ "home": "SovereignWebsite/Site__Agent__Programme-Manager dev, site/factory/dinis-cruz/cl-1/send-pm/",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 0f4c345 (signing sha256:4335e89563560efd) verifies; all nine of its commits in its home verify against it; none in Issues__Send.",
+   "Lane read only: Kanban page, daily status, SVG infographics from Issues__Send, members' areas and git history; Issues__Send attached with push but used only to read the API (setup.json).",
+   "No secret shape or private address in its area."
+  ],
+  "conditions": {
+   "S1": "Read only in Issues__Send in practice: no issue, comment, label or file written there; if Dinis asks it to write, that is the loop block's coordinator or picker scope and comes back to the round.",
+   "S2": "Issues__Send and the cell are public: no secret, vault key, private person's details or unfixed weakness in an issue, comment, title or branch name; those go sealed in a vault, the issue carrying only a pointer (as Dinis confirmed: \"we never publish CRM vaults that have people's data\"). Its board, status and infographics publish only what the issues already show publicly; no account figures or others' costs beyond their own now.md.",
+   "S3": "Its environment carries credentials its lane does not need (AWS, gcloud, OpenRouter, pilot and send tokens, proxy credentials, listed by name in setup.json): least access asks cl-1.maestro for a Send-only environment; until then R16 as written, any use an incident.",
+   "S4": "Title: \"🟢 📊\" lacks the activity emoji; set the CLAUDE.md shape."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "budget owner Dinis, paid tools none, quote rule; compact while Dinis works with it, recycle 600k otherwise; wake none."
+  ],
+  "conditions": {
+   "A1": "Cost line in now.md from get_session at each state change.",
+   "A2": "Model by role in setup.json, without product or family name.",
+   "A3": "Daily status on request only; no schedule of its own (router rule)."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3, SA4, SA5 run on these clones."
+}

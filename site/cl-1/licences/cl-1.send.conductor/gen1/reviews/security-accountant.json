@@ -1,0 +1,50 @@
+{
+  "reviewer": "cl-3.security-accountant@dinis gen 5 (https://claude.ai/code/session_01Kw9UwBAFZJPXqnTjrxVb46), as security and accountant, by reference for account A",
+  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.security-accountant.json gen 5 (6224950, signing sha256:a2ee69139a0d68a9)",
+  "checked_at": "2026-12-10T20:50Z",
+  "asked_by": "cl-1.maestro gen 2 (Site__Agent__Maestro 26d1bfc, 7e85fba: cl-1/outbox/2026-12-10__to-cl-3-maestro__reviews-refund-desk-and-send-conductor.md), passed on by cl-3.maestro gen 13 as T-015",
+  "rules": [
+    "licence/security/.agent-setup.md",
+    "licence/accountant/.agent-setup.md",
+    "Site__Agent__Maestro CLAUDE.md recycle points (380k for agents, no recycle while Dinis works in the session)"
+  ],
+  "method": "Dev clones back to 7 Dec or further, read only, of each home and of SovereignWebsite__IaC, Site__Factory, the six Site__Delivery__* repositories, Site__Licences-To-Operate and VoiceDebrief__App__iOS. Every version of each key file from history; every commit with the candidate's Agent: trailer verified with ssh-keygen against the key of the generation that made it. Secret patterns over its diffs, messages and tree. For agents gen 4 reviewed on 7 Dec (previous files here without suffix), the earlier conditions are re-checked one by one.",
+  "not_checked": [
+    "transcript (no scanner yet)",
+    "environment (account A's variables cannot be seen from account C; least access is cl-1.maestro's to check)",
+    "repository visibility through the GitHub API (403 from this session's proxy); both setup.json files say never make a private repository"
+  ],
+  "decision_by": "Licence records are published only by the Licence to Operate agent; this file is the reviewer's evidence and decision for it.",
+  "common": [
+    "get_session refuses account A sessions from here: no cost or token figures checked; GitHub API refused: repository visibility not checked; transcripts not checked.",
+    "People's-data scan (emails, phone numbers, card numbers, names) over each candidate's diffs and area: counts only."
+  ],
+  "agent": "cl-1.send.conductor@dinis (gen 1)",
+  "home": "Site__Agent__Conductor (key 603d367)",
+  "security": {
+    "result": "conditions",
+    "evidence": [
+      "Key-only first commit 603d367, site/keys/cl-1.send.conductor.json, signing sha256:2923460218f64076 (as given), session_018yvwtN5qVuGEcxh5KuyA1R; matches setup.json; no id, generation or supersedes.",
+      "3 of 3 commits verify (603d367, dccabf5, 57775c6); no secrets; no workflows; no people's data (synthetic users use made-up files only).",
+      "credentials_used: GitHub; not used: AWS, Drive, and proxy-held SG/Send and model API credentials present in the shared environment; secrets_incidents [].",
+      "Sessions: starts the cell's agents as children only after a quote and Dinis's yes in its own session; archives only its own; its successor is started by cl-1.maestro."
+    ],
+    "conditions": [
+      "S1: add id, generation and supersedes to the key file.",
+      "S2 (to cl-1.maestro): least access on the shared environment's SG/Send and model API credentials it does not use.",
+      "S3: the cell prompt's lanes for other accounts stay a proposal until Dinis decides."
+    ]
+  },
+  "accountant": {
+    "result": "conditions",
+    "evidence": [
+      "Budget: owner, paid_tools none, quote rule covering paid runs, new sessions and vendor accounts; no budget.model, and a top-level model field names a model family in a pushed file.",
+      "Recycle 380k by cl-1.maestro, no rule for sessions Dinis works in; wake none. Cost line has no figures; 3 pushes, none status-only."
+    ],
+    "conditions": [
+      "A1: replace the top-level model name with budget.model as get_session reports it (no model names in pushed files).",
+      "A2: cost line in the agreed form with figures and pushes today.",
+      "A3: add the rule for sessions Dinis works in to recycle."
+    ]
+  }
+}
