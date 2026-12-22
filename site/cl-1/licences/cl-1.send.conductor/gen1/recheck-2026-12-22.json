@@ -1,0 +1,34 @@
+{
+  "schema": "licence.recheck/0.1",
+  "agent": "cl-1.send.conductor",
+  "generation": 1,
+  "checked_at": "2026-12-22T19:00Z",
+  "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+  "source_repo": "SovereignWebsite/Site__Agent__Conductor",
+  "commits": [
+    "3f8bb234",
+    "5194d6f5"
+  ],
+  "verified": "each commit verified with ssh-keygen against site/keys/cl-1.send.conductor.json at its parent; Agent and Claude-Session trailers name the agent and its session",
+  "reviews": [
+    "reviews/jml.json",
+    "reviews/abp.json",
+    "reviews/security-accountant.json"
+  ],
+  "closed": [
+    "SN1 (R1, Dinis event de6ded86)",
+    "SN2",
+    "S1 key id, generation, supersedes (5194d6f5)",
+    "S3",
+    "A1 (no model name; 'as get_session reports it', accepted by cl-1.maestro as no product name)",
+    "A2",
+    "A3"
+  ],
+  "open": [
+    "S2 least access: a Send-only environment, Dinis's decision (cl-1.maestro, 18:56Z); the agent cannot close it",
+    "Its own push to two SGit-AI repositories is recorded on Dinis's 'Yes, connect both' in its session: event id asked, not yet read at source by me; maintainer bound on Issues__Send differs from members' and goes in the loop block",
+    "Loop block (proposals/2026-12-20__send-loop-licence.md) unsigned: cl-1.maestro signs nothing until Dinis sets coordinator, lease, usage ceiling and max parallel; the Issues__Send bound is to be reworded to Issues__Send #175 (plan comment, hourly update, free after an hour) and agents' role.md aligned after",
+    "JML re-check: role.md and setup.json changed since the JML pass (LtO hash changed); asked of cl-1.jml"
+  ],
+  "decision": "none yet: licence not complete; no unattended claims (S5) until the loop block is signed"
+}

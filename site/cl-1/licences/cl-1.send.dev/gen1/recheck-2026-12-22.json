@@ -1,0 +1,38 @@
+{
+  "schema": "licence.recheck/0.1",
+  "agent": "cl-1.send.dev",
+  "generation": 1,
+  "checked_at": "2026-12-22T19:00Z",
+  "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+  "source_repo": "SovereignWebsite/Site__Agent__Dev",
+  "commits": [
+    "08ca590"
+  ],
+  "verified": "each commit verified with ssh-keygen against site/keys/cl-1.send.dev.json at its parent; Agent and Claude-Session trailers name the agent and its session",
+  "reviews": [
+    "reviews/jml.json",
+    "reviews/abp.json",
+    "reviews/security-accountant.json"
+  ],
+  "closed": [
+    "DV1 (R1)",
+    "DV2",
+    "DV3",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "A1",
+    "A2",
+    "A3",
+    "S1 copied into role.md (wording to align with the loop block)"
+  ],
+  "open": [
+    "Attach with push to SGit-AI__Website__Send: NOT approved; waits for Dinis's yes in this agent's own session (cl-1.maestro correction, 18:56Z)",
+    "Loop block (proposals/2026-12-20__send-loop-licence.md) unsigned: cl-1.maestro signs nothing until Dinis sets coordinator, lease, usage ceiling and max parallel; the Issues__Send bound is to be reworded to Issues__Send #175 (plan comment, hourly update, free after an hour) and agents' role.md aligned after",
+    "JML re-check: role.md and setup.json changed since the JML pass (LtO hash changed); asked of cl-1.jml"
+  ],
+  "decision": "none yet: licence not complete; no unattended claims (S5) until the loop block is signed"
+}
