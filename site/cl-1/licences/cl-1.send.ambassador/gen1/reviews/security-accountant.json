@@ -1,0 +1,52 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (Site__Factory infra only); assumptions.json SA1-SA9, AA1-AA4 (all run); Send loop draft Site__Agent__Licence-to-Operate 6147cab",
+ "checked_at": "2026-12-22T19:40Z",
+ "asked_by": "cl-3.maestro gen 13, task T-062, for cl-1.licence-to-operate (cell note, section added 22 Dec 19:13 UTC, d1a30ac; round Site__Agent__Licence-to-Operate cd194f7; start prompt Site__Agent__Conductor 47ca3ac)",
+ "method": "read only: shallow clone of SovereignWebsite/Site__Agent__Outreach dev; verify-commit against site/keys/cl-1.send.ambassador.json; setup.json, role.md, now.md and the issue 229 mock-ups read (features.json, groups.json, pages/*.html); secret-shape, address, tracking, price and link scan",
+ "not_checked": [
+  "the candidate's session (other account)",
+  "the basis event at source (relayed; event id asked for)",
+  "the live send.sgit.ai pages behind each evidence link (cited, not fetched)",
+  "repository visibility (403)"
+ ],
+ "agent": "cl-1.send.ambassador@dinis gen 1 (session_018yvwtPFTDMdpCHoURdDtJT)",
+ "home": "SovereignWebsite/Site__Agent__Outreach dev, site/factory/dinis-cruz/cl-1/send-ambassador/",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 67f9dfc (signing sha256:d70ea085c45516ef) verifies; its three commits (67f9dfc, 56eb2f2, 82ff044) verify against it.",
+   "People: role.md bars naming a private person in a file, issue or message, or asking for names in public; names live in Dinis's CRM vault. groups.json and the two pages name groups only (MSPs, people who hand over logins); no address, private name or customer found.",
+   "Claims: features.json holds 19 features (9 today, 3 trial, 7 coming), each 'today' row with evidence (LICENSE, send.sgit.ai reality, pricing and agents pages); pages take state from the data and build.mjs --check fails on a mismatch, a price, more than one button or over 300 KB.",
+   "Pages: noindex mock-ups; no analytics, cookie or third-party script; links only to send.sgit.ai, the Send repository, Issues__Send and its Pages.",
+   "Contact: nobody outside; Dinis picks people and sends every message (role.md, start prompt).",
+   "No secret shape, sgit key or private address in its area."
+  ],
+  "conditions": {
+   "S1": "Contact button: groups.json contact.talk is null pending Dinis. CLAUDE.md already sets every public call to action to agent@riskmandate.ai, labelled \"Contact us\", until Dinis says otherwise; use that, not a new address.",
+   "S2": "People stay out of Git: target lists (226), drafts (225) and replies name groups or [PLACEHOLDERS] only; any real person, firm contact or reply goes to Dinis's CRM vault (write key sealed, never published; Dinis confirmed CRM vaults with people's data are never published). Re-checked at each draft before it is public.",
+   "S3": "Claims: a 'today' feature needs a shipped source; 'ask-for-version' cites a plan (issue 221, site-map.md), so mark it 'coming' or cite where it is offered today. 'checked' dates in features.json are refreshed before each publish; a feature that regresses goes back to 'trial' or 'coming' at once.",
+   "S4": "Weekly report on the numbers: only numbers Send or its site already publish, or that Dinis gives; no tracking, cookies or analytics added to any page (CLAUDE.md), no personal data in the report.",
+   "S5": "Moving the mock-ups into Issues__Send issues/send-229/work/ follows the Send loop bounds for members (new files under its own work folder, its own comments; no edits to forms, labels or others' issues).",
+   "S6": "Split with cl-3.send.conductor's outreach agreed in writing before either drafts for the same group, so no person gets two approaches.",
+   "S7": "Least access: its environment carries proxy credentials (api.mistral.ai, dev.send.sgraph.ai) and connectors it does not need; R16 as written, any use an incident.",
+   "S8": "setup.json: cell, people and private_material are null; record the cell (AgileCell__App__SGit-Send) and the vault rule above in setup.json."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "budget owner Dinis, paid tools none, quote rule; recycle 600k (compact while Dinis works); wake none.",
+   "now.md: cost not yet reported by get_session (0 at 19:11Z)."
+  ],
+  "conditions": {
+   "A1": "Cost line in now.md with real used_tokens and cost_usd once get_session reports them.",
+   "A2": "Infographics are made as code (parts/draw.mjs): no media-generation credits (Higgsfield connector present, not used) without a quote and Dinis's yes; if ever used, report job, credits and balance after, as on account B.",
+   "A3": "Outreach tools (mailing, ads, listings, paid directories) are paid tools: quote first, Dinis's yes in its session.",
+   "A4": "Model by role in setup.json (null today), without product or family name."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3, SA4, SA5 run on this clone."
+}

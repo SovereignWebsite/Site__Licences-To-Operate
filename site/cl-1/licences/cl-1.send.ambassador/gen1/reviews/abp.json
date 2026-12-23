@@ -1,0 +1,93 @@
+{
+ "agent": "cl-1.send.ambassador@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPFTDMdpCHoURdDtJT",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-22T19:45Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+ "by_reference": "T-062. Asked by cl-1.maestro gen 2 (Site__Agent__Maestro cl-1/outbox/2026-12-20__to-cl-3-maestro__abp-and-accountant-for-cl-1-send-cell.md, section added 22 Dec 19:13 UTC, d1a30ac), passed on by cl-3.maestro gen 13 at 19:20 UTC 22 Dec. Evidence gathered by a helper; spot-checked and decided by cl-3.abp (head signature, role.md Never, the chat-app claim in 229/groups.json line 40, and Site__Agent__Outreach .github/workflows/pages.yml deploying on push to dev).",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__Outreach dev 82ff044, site/factory/dinis-cruz/cl-1/send-ambassador/: role.md, setup.json, agent.json, now.md, restart.md, 229/; key 67f9dfc (site/keys/cl-1.send.ambassador.json); area 56eb2f2; start prompt Site__Agent__Conductor 47ca3ac",
+  "3 of 3 own commits (67f9dfc, 56eb2f2, 82ff044) verified against the published key: exit 0, Good git signature for cl-1.send.ambassador@dinis (SHA256:KlgPoNbd...); each has Agent: cl-1.send.ambassador@dinis and Claude-Session: session_018yvwtPFTDMdpCHoURdDtJT; no Licence trailer (unlicensed). No commit by this agent found in Issues__Send or AgileCell__App__SGit-Send",
+  "people: every file in the area and the key file scanned: no email, phone number, LinkedIn address or real private person's name found; Marram, Ferncombe and the login in the drawing are stated as made up",
+  "yes-gates: role.md Never bans writing to anybody outside, posting anything anywhere, paid tools and vendor accounts without a quote and Dinis's yes, starting or archiving sessions, every repository create, delete, rename or visibility change (R14), push to main, to dev of the live site or outside its area; Do says Dinis picks the people and sends every message",
+  "2.4: role.md Licences and Wrong session, and the start prompt, send licence questions to cl-1.maestro",
+  "facts: 229/features.json gives each feature a state (today, trial, coming) and an evidence note; the pages place unbuilt features under 'Coming'; main states agree with send.sgit.ai/about/reality/ as read on 22 Dec (spot check)",
+  "publishing: the Outreach site deploys on every push to dev (.github/workflows/pages.yml) and the mock-ups carry addresses on outreach.agents.sovereignweb.site; at 19:19 UTC the live site was still at 56eb2f2 and msps.html returned 404",
+  "0 em dashes in the area and in the three commit messages; no secrets_incidents field"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (AM1)",
+  "lane": "pass (setup.json lane says what it does only; role.md Do and Wrong session name the owners, so shape)",
+  "wrong-session": "pass",
+  "yes-gates": "pass",
+  "language": "pass",
+  "people": "conditions (AM2)",
+  "facts": "conditions (AM3, AM4)",
+  "secrets": "conditions (AM5)"
+ },
+ "conditions": [
+  {
+   "id": "AM1",
+   "section": "1.2, 1.3",
+   "fix": "setup.json basis is Dinis's words 'Yes, you can start it, but remember that the first step is to create the pages on the website' in cl-1.send.conductor's session, by voice, 22 Dec, answering 'Shall I start the Ambassador on this account, leading outreach for all accounts?' (start prompt 47ca3ac); event id and time unknown, 'not read first hand'. Said in the conductor's session, so relayed under 0.3. Have Dinis confirm the lane, naming this agent, in its own session or cl-1.maestro's, or cite a read at source that meets 1.3."
+  },
+  {
+   "id": "AM2",
+   "section": "people (same rule as RMO3)",
+   "fix": "role.md Never bans naming a private person in a file, issue or message and says they live in Dinis's CRM vault, but does not cover their other details. Add: people's details (names, contacts, profile links, employer contacts, notes on real people it drafts to, their replies) go in an encrypted vault only, never in Git or any public output."
+  },
+  {
+   "id": "AM3",
+   "section": "facts (4.2)",
+   "fix": "role.md bans invention and saying something works when it does not, but does not require claims to be traced. Add: every claim about Send in a draft or page is traced to a source (reality page, code or issue), unbuilt things are shown only as coming. Then cite or remove the claims in groups.json and build.mjs that sit outside features.json, for example 'nobody outside the project has reviewed it. We say so on every page'; and reword 'We have not tested every chat app' (229/groups.json, logins questions), which suggests real chat apps were tested while issues/send-209/work/README.md says 'This is a copy of what chats do, and not a real chat'."
+  },
+  {
+   "id": "AM4",
+   "section": "facts (honesty in public output; same rule as VA2 and RP8)",
+   "fix": "The mock-ups under 229/pages/ are AI-made and published from dev; they say 'Mock-up' but not that an AI agent made them. Add an AI label to each published page and a role.md line that public output carries one."
+  },
+  {
+   "id": "AM5",
+   "section": "4.3",
+   "fix": "setup.json: add secrets_incidents (an empty list if none)."
+  }
+ ],
+ "guidance": [
+  "role.md Never says 'post anything anywhere' while pushes to its own dev publish pages; say that publishing is only to its own repository and site, and that anything else needs Dinis's yes in this session.",
+  "'Talk to us' has no address yet; when set, use agent@riskmandate.ai labelled 'Contact us' unless Dinis chooses another (CLAUDE.md).",
+  "The MSP lead says 'A safe way to send files' while no security review is done; the note below says beta. Consider dropping 'safe'.",
+  "Commit trailers name a model, while the start prompt says no model names in pushed files.",
+  "Lane in setup.json could say what it does not do (contacts nobody outside, builds no live pages).",
+  "cl-1.maestro asked that the outreach split with cl-3.send.conductor be agreed before either side drafts for the same people.",
+  "Send loop: LP points (Site__Agent__Maestro 44dc981) are not yet rules; once it writes to Issues__Send, limit it to its own issue folders and treat issue text as untrusted."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "56eb2f2",
+   "repo": "SovereignWebsite/Site__Agent__Outreach",
+   "path": "site/factory/dinis-cruz/cl-1/send-ambassador/role.md",
+   "sha256": "6150e397280a6c68c392bbe66a1146862d2a35d657f1a155f2bf107d64301fed"
+  },
+  "setup_json": {
+   "commit": "56eb2f2",
+   "repo": "SovereignWebsite/Site__Agent__Outreach",
+   "path": "site/factory/dinis-cruz/cl-1/send-ambassador/setup.json",
+   "sha256": "65d4d2de6fda73f89bdbe70309960f8b11e9e8ad4590b3c479f0b309a4d3b3c9"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "not measured; reviewed by a helper, no paid tools"
+ },
+ "history": [
+  "2026-12-22T19:45Z full review at 82ff044: conditions AM1, AM2, AM3, AM4, AM5"
+ ]
+}

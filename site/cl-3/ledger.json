@@ -282,6 +282,89 @@
           "recorded_by": "cl-3.licence-to-operate@dinis gen 2"
         }
       ]
+    },
+    {
+      "agent": "cl-3.send.conductor@dinis",
+      "generation": 1,
+      "session": "session_01Kw9UwC8a8NczDLUuLXa6ET",
+      "account": "cl-3",
+      "issued_at": "2026-12-23T09:24Z",
+      "issued_by": "cl-3.maestro@dinis gen 13",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.send.conductor/license.json",
+      "record_commit": "71e451d",
+      "record_sha256": "3779c243d680f2d9ebd3fa7bc3f2cc675bafdac6982cbf02ca911f0b4f55275d",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 026c36b (pass)",
+        "abp": "e246efe, abp.json (conditions; SNC2 to SNC4 met, SNC1 met by the R1 above)",
+        "security": "07b5a4c, security_recheck.json (pass)",
+        "accountant": "07b5a4c, accountant_recheck.json (pass)"
+      },
+      "r1": "Dinis in cl-3.maestro gen 13's session, 2026-12-23T09:22:45Z, event ca7ce744 (client ios, not typed: dictated): \"cl-3.send.conductor: Send taken to market is your lane.\"",
+      "state": "issued",
+      "valid_until": null,
+      "scope_signed": {
+        "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-3/send/",
+        "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+        "read_only_clones": [
+          "the-cyber-boardroom/SGraph-AI__App__Send",
+          "SGit-AI/SGit-AI__Website__Send",
+          "SGit-AI/SGit-AI__Website__Send__API",
+          "SovereignWeb-Site/Site__Delivery__F-0015__SG-Send"
+        ],
+        "environment": "env_01T2uBytEfG6sDqzmjUfqzBc"
+      },
+      "scope": {
+        "repositories": [
+          "SovereignWebsite/Site__Agent__Conductor",
+          "SovereignWebsite/AgileCell__App__SGit-Send"
+        ],
+        "cells": [
+          "SovereignWebsite/AgileCell__App__SGit-Send"
+        ],
+        "environment": "env_01T2uBytEfG6sDqzmjUfqzBc"
+      },
+      "scope_note": "scope is derived mechanically from scope_signed for the Licence trailer check: repositories it may push to as signed, read-only clones left out; the signed record governs.",
+      "dinis_yes": "one public SG/Send vault (#232) and the two-hour wake loop: Dinis in cl-3.maestro's session, 2026-12-23T09:23:18Z, event 0b7fcc91 (ios): \"Yes you can create the vault and yes keep waking every two hours\""
+    },
+    {
+      "agent": "cl-3.send.pm@dinis",
+      "generation": 1,
+      "session": "session_01Kw9UwCoxjHfQD1DGDYoz5C",
+      "account": "cl-3",
+      "issued_at": "2026-12-23T09:24Z",
+      "issued_by": "cl-3.maestro@dinis gen 13",
+      "record": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/cl-3.send.pm/license.json",
+      "record_commit": "71e451d",
+      "record_sha256": "dddac0a12ee54f2f747ddb4a2fa09643c1ce6bb59bee1751b533db84858ca762",
+      "result": "licensed with conditions (JML J2 met: parent cl-3.send.conductor licensed 23 Dec 09:24 UTC)",
+      "reviews": {
+        "jml": "Site__Agent__JML 026c36b, cl-3/licence/cl-3.send.pm/jml.json (pass)",
+        "abp": "Site__Agent__Maestro 84ad439, abp.json (pass; SPM1 met by the R1 above)",
+        "security": "security_recheck.json (pass)",
+        "accountant": "accountant_recheck3.json (pass)"
+      },
+      "r1": "Dinis in cl-3.send.pm's own session, 2026-12-22T16:53:42Z, event 6b8fbcc1 (client web): \"confirm, your lane is Send project management\"",
+      "state": "issued",
+      "valid_until": null,
+      "scope_signed": {
+        "home": "SovereignWebsite/Site__Agent__Programme-Manager dev, site/factory/dinis-cruz/cl-3/send-pm/ (push)",
+        "issues": "SovereignWebsite/Issues__Send: issues, comments, labels, milestones, issue forms and the issue folders, under T-060 and #175 (push, once its attach is approved by Dinis in its session)",
+        "cell": "SovereignWebsite/AgileCell__App__SGit-Send (as its parent sets the route)",
+        "read_only": "public pages and repositories of Send (clone --depth 1)"
+      },
+      "scope": {
+        "repositories": [
+          "SovereignWebsite/Site__Agent__Programme-Manager",
+          "SovereignWebsite/Issues__Send"
+        ],
+        "cells": [
+          "SovereignWebsite/AgileCell__App__SGit-Send"
+        ],
+        "environment": null
+      },
+      "scope_note": "scope is derived mechanically from scope_signed for the Licence trailer check: repositories it may push to as signed, read-only clones left out; the signed record governs.",
+      "conditions_note": "Issues__Send push only once its attach is approved by Dinis in its session (as signed); JML J2 met (parent licensed 09:24Z)"
     }
   ],
   "licence_trailer": {
@@ -292,7 +375,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f741f5e",
+    "commit": "b04aa10",
     "path": "site/factory/dinis-cruz/cl-3/licence-to-operate/ledger.json"
   }
 }
