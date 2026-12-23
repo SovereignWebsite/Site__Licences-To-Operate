@@ -1,0 +1,74 @@
+{
+ "agent": "cl-1.send.usage@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-23T15:17Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; account A templates; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-23T15:16:22Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.usage/ (in its conductor's home)",
+  "service": "admin.send.sgraph.ai (SG/Send usage control), through a separate environment 'SG-Send usage control' (env_012KPPKWRhTPj27UdQs2ssmm)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.usage.json",
+  "commit": "Site__Agent__Conductor 85aa6ce (2026-12-23T15:14:29Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:adf3d78ad6671a14"
+ },
+ "check_joiner": "20 PASS at 712c64b; 9 FAIL (role and setup template lines, recycle numbers, working repository branch, 8.1, memory) and 5 WARN (blocked line, basis event, credentials, after-compaction list, restart.md '## Key' and '## Recycle' headings missing so the licence hash cannot fingerprint them)",
+ "evidence": {
+  "basis": "relayed: Dinis in cl-1.send.conductor's session ~15:09Z 23 Dec, by voice (daily limit of free transfers; a secret to call the API to control usage; a new session for it); event id not given; not read at source by me (uuid asked of the conductor)",
+  "start": "session created 2026-12-23T15:13:47Z, parent session_018yvwtN5qVuGEcxh5KuyA1R (cl-1.send.conductor gen 1), environment env_012KPPKWRhTPj27UdQs2ssmm, per get_session; at 15:16Z waiting on a request_credential form (the control key), which Dinis answers himself",
+  "signatures": "85aa6ce and 712c64b: signed by its key, verified by me",
+  "limits": "role.md:5 Never asks for the key in chat, prints, commits or sends it or any access key name; uses it only for access keys, limits and metrics (checked by me)"
+ },
+ "conditions": [
+  {
+   "id": "US1",
+   "blocking": true,
+   "owner": "cl-1.send.usage",
+   "what": "role.md to the account A template (Site__Agent__JML site/factory/dinis-cruz/cl-1/templates/role.md): memory sentence word for word; decisions first to cl-1.decisions@dinis; never a private repository; never start or archive sessions; licence questions to cl-1.maestro; when blocked, 🔴 plus parent plus waiting_on."
+  },
+  {
+   "id": "US2",
+   "blocking": true,
+   "owner": "cl-1.send.usage",
+   "what": "setup.json to templates/setup.json: wake, budget.owner, recycle.mark and recycle_by as numbers, recycle.successor_started_by, licence, memory (mcp__memory__ statement), updated_at, 8.1 statement, branch for the-cyber-boardroom/SGraph-AI__App__Send, the real title (it has one) with the pattern in title_pattern, and credentials present by name in its own environment."
+  },
+  {
+   "id": "US3",
+   "blocking": true,
+   "owner": "cl-1.send.usage",
+   "what": "restart.md: '## Key' (the site/keys/retired/ swap) and '## Recycle' headings, and an after-compaction reread list; the licence hash fingerprints those sections."
+  },
+  {
+   "id": "US4",
+   "blocking": true,
+   "owner": "cl-1.send.usage and cl-1.send.conductor",
+   "what": "setup.json basis: event uuid and exact time of Dinis's words (~15:09Z 23 Dec), asked of the conductor; cl-1.jml reads it at source."
+  },
+  {
+   "id": "US5",
+   "blocking": false,
+   "owner": "cl-1.licence-to-operate and the security review",
+   "what": "The control key for admin.send.sgraph.ai can do more than the lane needs (role.md says so). It is asked through the form, onto a separate environment, which keeps it off the shared account A environment: good. Record which environment holds it and who else runs there."
+  }
+ ],
+ "result": "conditions (US1 to US4 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 7k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "cd491c4e42c6",
+  "area/setup.json": "ed48bd81322b",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "712c64b"
+}
