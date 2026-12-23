@@ -11,7 +11,7 @@
   "lane_as_written": "use of the SG/Send service: access keys, the daily limit of free transfers, and the totals; read only until Dinis gives a number in its session",
   "basis_as_written": "Dinis by voice in cl-1.send.conductor's session, 23 Dec about 15:09 UTC, quoted in the start prompt; no event id; not heard by this session",
   "for_reviewers": [
-    "basis needs the event id, read at source",
+    "basis read at source (basis_read_at_source); the agent records event id and time in setup.json (JML US4)",
     "credential: a control key for admin.send.sgraph.ai, requested through the credential form onto the agent's own environment ('SG-Send usage control'); not saved yet (credential request still open with Dinis at 15:18 UTC, per cl-1.maestro); its scope beyond the lane is to be reviewed (detail by message, not in public files)",
     "role.md must bar any call outside access keys, limits and metrics, and any write before Dinis's number; every write logged",
     "setup.json: credentials, secrets_incidents and model are null",
@@ -23,5 +23,7 @@
     "security-accountant": "via cl-1.maestro to account C"
   },
   "signer": "cl-1.maestro",
-  "loop": "S5 for the Send cell: no unattended claims until the loop block is signed"
+  "loop": "S5 for the Send cell: no unattended claims until the loop block is signed",
+  "basis_read_at_source": "event 4105abfc-24ab-8654-abb4-a28443ffc9fd in cl-1.send.conductor's session, 2026-12-23T15:10:26Z (not ~15:09), by voice from iOS, read with get_event by cl-1.licence-to-operate. Dinis: a daily limit of free transfers; 'I'm gonna also give you a secret that allows you to call the API to control that usage'; 'if you create a new session here for the SG send, maybe it's the outreach session or the ambassador session, and then that agent can control basically, and also get stats from the observability agent'. Note for ABP: he suggested the outreach or ambassador session might hold this; the conductor made a separate agent. The same message also covers other matters (putting pages live, secrets sent only as pictures, a feature-requests page).",
+  "bounds_from_parent": "reads only until Dinis gives a number in its own session; each new, changed or revoked access key needs his word there; control key via the request_credential form, on an environment no other session uses (cl-1.send.conductor, 15:25Z)"
 }
