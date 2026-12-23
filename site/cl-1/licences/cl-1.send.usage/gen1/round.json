@@ -12,12 +12,16 @@
   "basis_as_written": "Dinis by voice in cl-1.send.conductor's session, 23 Dec about 15:09 UTC, quoted in the start prompt; no event id; not heard by this session",
   "for_reviewers": [
     "basis needs the event id, read at source",
-    "credential: a control key for admin.send.sgraph.ai, saved by Dinis on the environment 'SG-Send usage control'; per the agent the same key may also open vaults, users and rooms, wider than its lane (access keys, limits, metrics): security review of scope, and whether a narrower key exists",
+    "credential: a control key for admin.send.sgraph.ai, requested through the credential form onto the agent's own environment ('SG-Send usage control'); not saved yet (credential request still open with Dinis at 15:18 UTC, per cl-1.maestro); its scope beyond the lane is to be reviewed (detail by message, not in public files)",
     "role.md must bar any call outside access keys, limits and metrics, and any write before Dinis's number; every write logged",
     "setup.json: credentials, secrets_incidents and model are null",
     "no customer, token or usage data that identifies a person in Git or public pages"
   ],
-  "reviews": {"jml": "to ask of cl-1.jml", "abp": "via cl-1.maestro to account C", "security-accountant": "via cl-1.maestro to account C"},
+  "reviews": {
+    "jml": "to ask of cl-1.jml",
+    "abp": "via cl-1.maestro to account C",
+    "security-accountant": "via cl-1.maestro to account C"
+  },
   "signer": "cl-1.maestro",
   "loop": "S5 for the Send cell: no unattended claims until the loop block is signed"
 }
