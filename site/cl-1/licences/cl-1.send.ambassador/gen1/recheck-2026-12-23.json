@@ -1,0 +1,20 @@
+{
+  "schema": "licence.recheck/0.1",
+  "agent": "cl-1.send.ambassador",
+  "generation": 1,
+  "checked_at": "2026-12-23T14:18Z",
+  "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+  "source_repo": "SovereignWebsite/Site__Agent__Outreach",
+  "commits": ["44538d0"],
+  "verified": "verified with ssh-keygen against site/keys/cl-1.send.ambassador.json; Agent and Claude-Session trailers name the agent and its session",
+  "closed": ["AM1 (event 6f3a338a)", "AM2", "AM3", "AM4 pages carry an AI label (all six)", "AM5", "S2", "S3", "S4", "S5 (as stated)", "S8", "A1", "A2", "A3", "A4"],
+  "open": [
+    "AM4 second half: a role.md line that public output carries an AI label (not found at 44538d0)",
+    "S1: the contact address is already decided: CLAUDE.md sets agent@riskmandate.ai, labelled 'Contact us', for every public call to action (Dinis, 5 Dec 2026 11:47:38Z, signed record Site__Agent__Decisions cdd9047); groups.json contact.talk is still null",
+    "S6: outreach split with cl-3.send.conductor agreed in writing before either drafts for the same group",
+    "S7: least access, Dinis's decision (Send-only environment)",
+    "JML re-check of changed role.md and setup.json",
+    "Send loop block unsigned (S5 cell rule)"
+  ],
+  "decision": "none yet"
+}
