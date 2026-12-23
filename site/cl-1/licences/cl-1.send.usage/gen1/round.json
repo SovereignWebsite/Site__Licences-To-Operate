@@ -15,10 +15,12 @@
     "credential: a control key for admin.send.sgraph.ai, requested through the credential form onto the agent's own environment ('SG-Send usage control'); not saved yet (credential request still open with Dinis at 15:18 UTC, per cl-1.maestro); its scope beyond the lane is to be reviewed (detail by message, not in public files)",
     "role.md must bar any call outside access keys, limits and metrics, and any write before Dinis's number; every write logged",
     "setup.json: credentials, secrets_incidents and model are null",
-    "no customer, token or usage data that identifies a person in Git or public pages"
+    "no customer, token or usage data that identifies a person in Git or public pages",
+    "US5 (cl-1.jml): the 'separate' environment also lists cloud credentials as present (by name), so it is not least access yet",
+    "US6 (cl-1.jml): a separate agent is the conductor's reading of Dinis's words; lane confirmation naming this agent may be asked"
   ],
   "reviews": {
-    "jml": "to ask of cl-1.jml",
+    "jml": "pass at re-check e3015d9 (Site__Agent__JML 1074d8f); US5 and US6 not JML-blocking",
     "abp": "via cl-1.maestro to account C",
     "security-accountant": "via cl-1.maestro to account C"
   },
