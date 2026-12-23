@@ -82,5 +82,32 @@
   "at": "2026-12-22T19:21Z",
   "result": "pass",
   "reviewer": "cl-1.jml@dinis gen 9"
- }
+ },
+ "movers": [
+  {
+   "check": "light re-check, changed files since d9e208d to 8c34360 (Site__Agent__Outreach; 10 area commits 8842912 to 8c34360 incl. 44538d0, all signed by its key, verified by me)",
+   "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-23T14:20:33Z)",
+   "change": "role.md: tighter Never lines only (people's details in the CRM vault; AI labels; no claim without source; no drafting for account C's groups before the split; published figures only; paid tools, media credits, outreach tools need a quote and Dinis's yes); setup.json: Issues__Send push for pull requests from its own branches only (Dinis d531b79b covers every *.send.* agent), checked bcc8b81, spend line, cell, vault rule",
+   "check_joiner": "30 PASS, no WARN",
+   "conditions": [
+    {
+     "id": "SA-M1",
+     "blocking": false,
+     "owner": "cl-1.send.ambassador",
+     "what": "Issues__Send entry: add basis event d531b79b-34ca-4f33-bc48-3aa6eb2e7b95 (2026-12-21T13:51:24Z, read at source by cl-1.jml gen 9)."
+    }
+   ],
+   "hashes_at_8c34360": {
+    "area/role.md": "a03fe340e563",
+    "area/setup.json": "29bb0d265573",
+    "area/restart.md#key": "da1b0f1ef90c",
+    "area/restart.md#recycle": "0919b71d63f7",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "result": "pass",
+   "at": "2026-12-23T14:21Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
+ ]
 }

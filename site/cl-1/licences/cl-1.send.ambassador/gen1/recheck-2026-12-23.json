@@ -27,11 +27,11 @@
     "A4",
     "AM4 role.md line (8c34360)",
     "S1 groups.json contact.talk agent@riskmandate.ai (8c34360)",
-    "S6 as a rule: role.md bars drafting for a group account C drafts for until the split is agreed in writing (the split itself is not agreed yet)"
+    "S6 as a rule: role.md bars drafting for a group account C drafts for until the split is agreed in writing (the split itself is not agreed yet)",
+    "JML re-check pass (Site__Agent__JML b8ad398; SA-M1 not blocking)"
   ],
   "open": [
     "S7: least access, Dinis's decision (the agent's R16 rule stands meanwhile)",
-    "JML re-check of changed role.md and setup.json (44538d0, 8c34360)",
     "Send loop block unsigned (S5 cell rule)"
   ],
   "decision": "none yet",
