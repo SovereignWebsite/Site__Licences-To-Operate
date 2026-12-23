@@ -1,0 +1,23 @@
+{
+  "schema": "licence.round/0.1",
+  "agent": "cl-1.send.usage",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
+  "parent": "cl-1.send.conductor@dinis gen 1",
+  "opened_at": "2026-12-23T15:17Z",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.usage/ (712c64b3)",
+  "key": "site/keys/cl-1.send.usage.json (85aa6ce0, signing sha256:adf3d78ad6671a14, names its session, active)",
+  "verified": "85aa6ce0 and 712c64b3 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+  "lane_as_written": "use of the SG/Send service: access keys, the daily limit of free transfers, and the totals; read only until Dinis gives a number in its session",
+  "basis_as_written": "Dinis by voice in cl-1.send.conductor's session, 23 Dec about 15:09 UTC, quoted in the start prompt; no event id; not heard by this session",
+  "for_reviewers": [
+    "basis needs the event id, read at source",
+    "credential: a control key for admin.send.sgraph.ai, saved by Dinis on the environment 'SG-Send usage control'; per the agent the same key may also open vaults, users and rooms, wider than its lane (access keys, limits, metrics): security review of scope, and whether a narrower key exists",
+    "role.md must bar any call outside access keys, limits and metrics, and any write before Dinis's number; every write logged",
+    "setup.json: credentials, secrets_incidents and model are null",
+    "no customer, token or usage data that identifies a person in Git or public pages"
+  ],
+  "reviews": {"jml": "to ask of cl-1.jml", "abp": "via cl-1.maestro to account C", "security-accountant": "via cl-1.maestro to account C"},
+  "signer": "cl-1.maestro",
+  "loop": "S5 for the Send cell: no unattended claims until the loop block is signed"
+}
