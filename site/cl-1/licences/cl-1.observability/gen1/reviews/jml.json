@@ -50,7 +50,8 @@
    "id": "OB4",
    "blocking": true,
    "owner": "cl-1.observability and cl-1.maestro",
-   "what": "Basis: the event uuid of Dinis's 13 Dec ~21:50Z request (the newsroom writer's session) so cl-1.jml can read it at source, or Dinis's confirmation in this agent's or cl-1.maestro's session."
+   "what": "Basis: the event uuid of Dinis's 13 Dec ~21:50Z request (the newsroom writer's session) so cl-1.jml can read it at source, or Dinis's confirmation in this agent's or cl-1.maestro's session.",
+   "met": "Dinis in cl-1.maestro gen 2's session, event e7e80a69-f3bc-4088-b71b-725c1a165492, 2026-12-13T23:25:46Z (iOS), read at source by me: one line of a list of answers, 'Yes to 3 observability questions' (other lines not copied; one names a person). Per the agent it answers cl-1.maestro's question c6bb7b90 (23:13:31Z) with scope in bc5a6657 (21:52:09Z), not read by me. Recorded at Site__Agent__Maestro__Claude__1 b025b27 (signed, verified by me; 30 PASS)."
   },
   {
    "id": "OB5",
@@ -66,7 +67,7 @@
    "what": "Move to its own home (Site__Template__Observability or a type home) when cl-1.maestro says; a mover check then."
   }
  ],
- "result": "conditions (OB1 to OB4 blocking)",
+ "result": "pass at re-check (b025b27); was conditions",
  "cost": {
   "parent": {
    "gen": 9,
@@ -79,7 +80,7 @@
   "commit": "Site__Agent__Maestro__Claude__1 e9c25e4",
   "check_joiner": "30 PASS, no FAIL, no WARN",
   "met": "OB1 setup.json from the template (credentials by name with the placeholder test; vaults; secrets_incidents: one key exposure in its own transcript on 14 Dec, the vault remade, logged not an incident per Dinis 14 Dec as relayed); OB2 role.md template lines; OB3 restart.md Key, Recycle, after-compaction; OB5 time",
-  "open": "OB4 blocking: basis event uuid of Dinis's 'Yes to 3 observability questions' (cl-1.maestro's session, ~23:25Z 13 Dec), asked of cl-1.maestro",
+  "open": "",
   "hashes_at_e9c25e4": {
    "area/role.md": "ffd7c235a1c0",
    "area/setup.json": "27e249c0c259",
@@ -89,8 +90,17 @@
    "home/.claude/settings.json": "adf32eda2493",
    "home/tools/after-compact.sh": "b2fbc82f76bb"
   },
-  "at": "2026-12-24T10:34Z",
-  "result": "conditions (OB4 open)",
-  "reviewer": "cl-1.jml@dinis gen 9"
+  "at": "2026-12-24T10:36Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 9",
+  "hashes_at_b025b27": {
+   "area/role.md": "ffd7c235a1c0",
+   "area/setup.json": "5eb5ff055b92",
+   "area/start-prompt.md": "774e8b5bd241",
+   "area/restart.md#key": "f5971186436d",
+   "area/restart.md#recycle": "68c363eecaa5",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "b2fbc82f76bb"
+  }
  }
 }
