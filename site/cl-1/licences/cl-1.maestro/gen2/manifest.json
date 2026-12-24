@@ -39,6 +39,12 @@
       "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.maestro_recheck.json",
       "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
       "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "licence.json",
+      "sha256": "f90b6314ae1ac28520479129c4592b5f05a41a7ab0324695e733231ea0bfc913",
+      "signed_by": "cl-1.licence-to-operate@dinis gen 4 (this commit)",
+      "copied_at": "2026-12-24T10:27Z"
     }
   ],
   "updated_at": "2026-12-22T19:07Z"

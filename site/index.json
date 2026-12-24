@@ -8,8 +8,8 @@
       "revocations": "/cl-1/revocations.json",
       "decision_folders": "/cl-1/licences/index.json",
       "issuer_now": "cl-1.maestro@dinis (until the switch-over line below is set)",
-      "licences": 2,
-      "issued": 2
+      "licences": 3,
+      "issued": 3
     },
     {
       "account": "cl-2",
@@ -45,6 +45,6 @@
   "halt": "/halt.json",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "39603b0"
+    "commit": "49add46"
   }
 }

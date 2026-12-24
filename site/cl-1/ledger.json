@@ -88,6 +88,33 @@
       ],
       "recorded_at": "2026-12-24T10:25Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)"
+    },
+    {
+      "agent": "cl-1.maestro@dinis",
+      "generation": 2,
+      "session": "session_018yvwtQ8JszmVNHVrwRPTPC",
+      "account": "cl-1",
+      "issued_at": "2026-12-24T10:27Z",
+      "issued_by": "cl-1.licence-to-operate@dinis gen 4",
+      "record": "Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.maestro/gen2/licence.json",
+      "record_sha256": "f90b6314ae1ac28520479129c4592b5f05a41a7ab0324695e733231ea0bfc913",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 198d186 and 662c742 (pass at e2e25b6; MA-M1 withdrawn, MA-M2 not blocking)",
+        "abp": "Site__Agent__Maestro 29c50ec (conditions; M1 to M8 met at e2e25b6, M1 as an upper bound)",
+        "security-accountant": "Site__Agent__Maestro ece5830, recheck (conditions; S1, S3 to S5, A1, A3 met at e2e25b6; S2 kept as a condition; A4 a practice)"
+      },
+      "state": "issued",
+      "valid_until": "end of this session (gen 2)",
+      "conditions": [
+        "Starts and archives sessions only on Dinis's words, as parent only, with his words, session and time recorded (starts-and-archives.md, now.md); a line of expected cost to him before each new session.",
+        "Yes-gates hold: no contact with a real person or organisation, no paid run, no publishing beyond its own repositories without Dinis's yes in its session; never creates, deletes, renames or changes the visibility of a repository.",
+        "S2 (open, Dinis's choice): the vault keys it holds have a second holder; until then each is sealed and listed with a checked date, and none is printed, committed or sent unsealed.",
+        "A4: no status-only commits; status goes with work commits.",
+        "Recycles at 700k with its hand-over in restart.md and the compaction reload hook, unless Dinis is working in its session.",
+        "Licence questions on account A come to it and go on to cl-1.licence-to-operate; it signs other account A licences, never its own."
+      ],
+      "recorded_at": "2026-12-24T10:27Z"
     }
   ],
   "signers": {
@@ -107,7 +134,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "39603b0",
+    "commit": "49add46",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
