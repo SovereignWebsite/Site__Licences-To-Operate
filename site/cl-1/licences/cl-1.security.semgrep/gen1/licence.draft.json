@@ -5,7 +5,7 @@
  "parent": "cl-1.maestro@dinis gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC)",
  "status": "DRAFT for cl-1.maestro to sign",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
- "drafted_at": "2026-12-24T10:39Z",
+ "drafted_at": "2026-12-24T10:40Z",
  "valid_until": "end of this session (gen 1); it is past its recycle mark, so gen 2 needs its own joiner review and a carry-forward check",
  "result": "licensed with conditions",
  "lane": "Semgrep specialist: open-source engine and rules, read-only on our own repositories, rule writing and tuning, triage, demo and pitch; the template for one agent per security tool in a security cell.",
@@ -20,18 +20,19 @@
   "read_only": "the repositories in setup.json scan_scope, by clone; a new one only when its keeper sends a range within a cell or engagement Dinis approved in its session; never anything that is not ours"
  },
  "reviews": {
-  "jml": "Site__Agent__JML 5662b96 (pass at 64906b1; SG4 wording, not blocking)",
+  "jml": "Site__Agent__JML 5662b96 and 6d58fa5 (pass at 64906b1; SG4 met at 718a437, still pass)",
   "abp": "Site__Agent__Maestro f66f8db (conditions; SS1 to SS4 met at c84fd18)",
   "security-accountant": "Site__Agent__Maestro 5fd02d3 (conditions; S1 to S5 and A1 to A4 met at c84fd18)"
  },
- "changes_since_last_pass": "none since 64906b1 (JML pass)",
+ "changes_since_last_pass": "role.md and setup.json changed at 718a437 for JML SG4 (wording); re-checked by cl-1.jml, still pass (6d58fa5)",
  "conditions": [
   "Yes-gates hold: nothing published beyond its own repositories, nothing paid, no new session or repository, no contact outside, without Dinis's yes in its own session.",
   "Scans only the repositories in its scan_scope, read-only; findings stay in its own repositories; an unfixed weakness that could expose people's data goes privately to its keeper, never under site/ or anywhere public.",
   "Licence to Push attestations are advisory, not a gate (Dinis, 2026-12-22T23:19:50Z, event 797e2d90): a 'findings' result asks the keeper to fix or triage and rescan; it blocks nothing.",
   "No scheduled workflows enabled without Dinis's yes; the rules before any.",
   "Least access: credentials present in its environment that its lane does not need are named in setup.json and not used; any use is an incident for the issuer.",
-  "No model names in pushed files; cost line in now.md."
+  "No model names in pushed files; cost line in now.md.",
+  "Recycle: its setup.json mark (380k, from its start prompt) is below the 600k floor (CLAUDE.md, 11 Dec); no new generation before 600k unless its parent hands over early on purpose"
  ],
  "open": [
   "gen 2 joiner review and carry-forward (hand-over due)"

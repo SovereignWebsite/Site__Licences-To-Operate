@@ -49,7 +49,8 @@
    "id": "SG4",
    "blocking": false,
    "owner": "cl-1.security.semgrep (or its gen 2)",
-   "what": "Wording only, for check-joiner: role.md says decisions go first to cl-1.decisions@dinis and never to make a repository private, but the checker looks for 'decision request' and 'private repository'; setup.json licence as {file, commit, state}; recycle.mark as a number (380000), not '380k'."
+   "what": "Wording only, for check-joiner: role.md says decisions go first to cl-1.decisions@dinis and never to make a repository private, but the checker looks for 'decision request' and 'private repository'; setup.json licence as {file, commit, state}; recycle.mark as a number (380000), not '380k'.",
+   "met": "Site__Agent__Security 718a437 (2026-12-24T10:39:07Z; signed, verified by me); check-joiner 29 PASS, no FAIL"
   }
  ],
  "result": "pass at re-check (64906b1); was conditions",
@@ -80,6 +81,21 @@
   },
   "at": "2026-12-24T10:38Z",
   "result": "pass",
-  "reviewer": "cl-1.jml@dinis gen 9"
+  "reviewer": "cl-1.jml@dinis gen 9",
+  "later": {
+   "commit": "Site__Agent__Security 718a437",
+   "check_joiner": "29 PASS; WARN no 'full session link' wording; WARN recycle 380000 below the 600k floor (set in its start prompt by cl-1.maestro; for cl-1.maestro)",
+   "hashes_at_718a437": {
+    "area/role.md": "4538beba726d",
+    "area/setup.json": "cb53889b0b26",
+    "area/restart.md#key": "86e9f34bfd40",
+    "area/restart.md#recycle": "b88a1ff5e652",
+    "home/.claude/settings.json": "7252eff90a99",
+    "home/tools/after-compact.sh": "b3b0f2733de0"
+   },
+   "at": "2026-12-24T10:39Z",
+   "result": "pass",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
  }
 }
