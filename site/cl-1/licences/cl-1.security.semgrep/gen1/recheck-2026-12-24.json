@@ -1,0 +1,35 @@
+{
+  "schema": "licence.recheck/0.1",
+  "agent": "cl-1.security.semgrep",
+  "generation": 1,
+  "checked_at": "2026-12-24T10:33Z",
+  "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+  "source_repo": "SovereignWebsite/Site__Agent__Security",
+  "commits": [
+    "c84fd18"
+  ],
+  "area": "site/factory/dinis-cruz/cl-1/semgrep/",
+  "key": "site/keys/cl-1.security.semgrep.json (first 2e484bc, signing sha256:38b637fa67c2ce1f)",
+  "verified": "c84fd18 verified with ssh-keygen against the key at its parent; trailers right",
+  "closed_as_stated": [
+    "SS1",
+    "SS2 (Dinis in its session 2026-12-10T15:37:36Z, event id to cite)",
+    "SS3",
+    "SS4",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "A1 (no model name)",
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "open": [
+    "JML review (none yet; asked of cl-1.jml)",
+    "SS2 event id for the 10 Dec words",
+    "recycle: context 672,825 at 10:33Z, past its old 380k mark (the rule is now 600k); a gen 2 would need a carry-forward check"
+  ],
+  "decision": "none yet"
+}

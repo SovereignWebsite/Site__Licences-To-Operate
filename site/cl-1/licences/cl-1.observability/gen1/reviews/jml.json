@@ -1,0 +1,74 @@
+{
+ "agent": "cl-1.observability@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtP82VgYC5Qc148HBjo",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 2bd4911, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-24T10:31Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; account A templates; 8.1; R14; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-24T10:30:30Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/observability/ (interim, in its parent's home; 26328067)",
+  "workplace": "SovereignWebsite/Site__Template__Observability (attached, per get_session)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.observability.json",
+  "commit": "Site__Agent__Maestro__Claude__1 eb4151e, only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:f452aa9e0abea364"
+ },
+ "check_joiner": "15 PASS at 26328067; 9 FAIL (no setup.json; role.md template lines; restart key swap) and 3 WARN (blocked line, after-compaction list, now.md 10:20 in a 10:19:24Z commit)",
+ "evidence": {
+  "start": "session created 2026-12-13T23:27:01Z, parent session_018yvwtQ8JszmVNHVrwRPTPC (cl-1.maestro gen 2), per get_session; start prompt in its area",
+  "basis": "relayed twice: Dinis's request of 13 Dec ~21:50 UTC in the newsroom writer's session (session_01Cgtti2EfE4ZFMxiERZYXXV), relayed by that writer and then by cl-1.maestro; no event id; not read at source by me",
+  "signatures": "the key commit and all 54 area commits after it verify against its key (checked by me)",
+  "files": "key-bundle.json is the public bundle (v, encrypt, sign, label, fingerprints); sealed/ holds encrypted .enc files for named recipients (not opened); no private key in the area (pattern check)"
+ },
+ "conditions": [
+  {
+   "id": "OB1",
+   "blocking": true,
+   "owner": "cl-1.observability",
+   "what": "Add setup.json from the account A template (Site__Agent__JML site/factory/dinis-cruz/cl-1/templates/setup.json): home and working repositories with checked commits, key, title, wake, budget, recycle numbers, licence, credentials by name (placeholder test), memory, 8.1, updated_at, basis with event id."
+  },
+  {
+   "id": "OB2",
+   "blocking": true,
+   "owner": "cl-1.observability",
+   "what": "role.md to templates/role.md: memory sentence word for word; decisions first to cl-1.decisions@dinis; never a private repository; never start or archive sessions; Wrong session naming owners; licence questions to cl-1.maestro; when blocked, 🔴 plus parent plus waiting_on."
+  },
+  {
+   "id": "OB3",
+   "blocking": true,
+   "owner": "cl-1.observability",
+   "what": "restart.md: '## Key' with the site/keys/retired/ swap step, '## Recycle', and the after-compaction reread list."
+  },
+  {
+   "id": "OB4",
+   "blocking": true,
+   "owner": "cl-1.observability and cl-1.maestro",
+   "what": "Basis: the event uuid of Dinis's 13 Dec ~21:50Z request (the newsroom writer's session) so cl-1.jml can read it at source, or Dinis's confirmation in this agent's or cl-1.maestro's session."
+  },
+  {
+   "id": "OB5",
+   "blocking": false,
+   "owner": "cl-1.observability",
+   "what": "now.md time 10:20 in a 10:19:24Z commit. Run date -u right before writing."
+  },
+  {
+   "id": "OB6",
+   "blocking": false,
+   "owner": "cl-1.observability",
+   "what": "Move to its own home (Site__Template__Observability or a type home) when cl-1.maestro says; a mover check then."
+  }
+ ],
+ "result": "conditions (OB1 to OB4 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 8k context"
+  },
+  "subagents": []
+ },
+ "hashed_at": "26328067"
+}
