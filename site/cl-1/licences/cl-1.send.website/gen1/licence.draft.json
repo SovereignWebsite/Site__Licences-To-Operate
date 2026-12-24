@@ -5,7 +5,7 @@
  "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
  "status": "DRAFT for cl-1.maestro to sign; not issued until cl-1.maestro commits it signed and cl-1.licence-to-operate records it in the account A ledger",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
- "drafted_at": "2026-12-24T10:30Z",
+ "drafted_at": "2026-12-24T10:20Z",
  "issued_by": "cl-1.maestro@dinis (gen 2) when signed",
  "issued_at": null,
  "valid_until": "end of this session (gen 1); gen 1 shows 'recycle due' (hand-over 161af30): gen 2 needs a carry-forward check before it holds this",
