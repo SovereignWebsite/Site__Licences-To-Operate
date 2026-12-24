@@ -1,7 +1,10 @@
 {
   "schema": "licence.carry-forward/0.1",
-  "agent": "cl-1.infra", "from_generation": 2, "to_generation": 4,
-  "checked_at": "2026-12-24T10:22Z", "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+  "agent": "cl-1.infra",
+  "from_generation": 2,
+  "to_generation": 4,
+  "checked_at": "2026-12-24T10:22Z",
+  "checked_by": "cl-1.licence-to-operate@dinis gen 4",
   "compared": "SovereignWebsite/Site__Agent__Infra 4164087 (reviewed by account C, 9 Dec) to fc63e86 (dev, 24 Dec): role.md, setup.json, restart.md, .claude/settings.json, tools/after-compact.sh",
   "result": "does not carry forward in full: assumptions changed",
   "changed": [
@@ -10,6 +13,22 @@
     "new rules in role.md: red status and parent told when blocked; certificate limits; consistency of names before applying a request (tightening)",
     "compact hook added (.claude/settings.json, tools/after-compact.sh), kept by infra for other agents"
   ],
-  "held": ["lane: account A infrastructure, IaC changes on Dinis's words", "key published in IaC team/keys.json (gen 4 entry)"],
-  "needs": ["account C: fresh security-accountant review of the IaC push and repository-creation authority at gen 4", "account C ABP: the basis and recycle mark only", "JML of gen 4 by cl-1.jml (none published here)", "the 15 Dec basis event id, read at source"]
+  "held": [
+    "lane: account A infrastructure, IaC changes on Dinis's words",
+    "key published in IaC team/keys.json (gen 4 entry)"
+  ],
+  "needs": [
+    "account C: fresh security-accountant review of the IaC push and repository-creation authority at gen 4",
+    "account C ABP: the basis and recycle mark only",
+    "JML of gen 4 by cl-1.jml (none published here)",
+    "mark 600000 done (a60e70e)"
+  ],
+  "basis_read_at_source": {
+    "read_at": "2026-12-24T10:34Z",
+    "event": "bcd00bbc-1158-8fad-90dd-920eaf63a02f",
+    "when": "2026-12-24T10:32:42Z",
+    "words": "Yes",
+    "answering": "cl-1.infra's message at 2026-12-24T10:30:03Z (event 2070b263) asking Dinis to confirm three approvals: (1) 15 Dec ~22:58Z, attach SovereignWebsite__IaC with push and create repositories through it; (2) 17 Dec ~11:24Z, create SovereignWeb-Site/Site__Delivery__F-0043__Past-Dev; (3) 17 Dec ~11:43Z, create SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice",
+    "recorded_by_agent": "Site__Agent__Infra 128a90b setup.json basis.confirmed"
+  }
 }
