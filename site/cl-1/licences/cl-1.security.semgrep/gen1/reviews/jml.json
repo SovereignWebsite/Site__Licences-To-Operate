@@ -1,0 +1,61 @@
+{
+ "agent": "cl-1.security.semgrep@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 2bd4911, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-24T10:35Z",
+ "method": "short check (the agent is at 672,825 tokens with a hand-over due), inline",
+ "rules": "set-up standard; checks-account-a.md; account A templates; 8.1; R14; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-24T10:33:30Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Security dev, site/factory/dinis-cruz/cl-1/semgrep/ (c84fd18)",
+  "workplace": "SovereignWebsite/Site__Platform__Semgrep"
+ },
+ "key": {
+  "file": "site/keys/cl-1.security.semgrep.json",
+  "commit": "Site__Agent__Security 2e484bc (2026-12-09T16:50:30Z), only the key file, verifies against it; session matches; c84fd18 adds id and generation only (ssh unchanged; checked by me)",
+  "signing_fingerprint": "sha256:38b637fa67c2ce1f"
+ },
+ "check_joiner": "22 PASS at c84fd18; FAIL role memory, decisions-first, 8.1, start-or-archive; setup basis fields (words, where, when), recycle.handover_file and successor_started_by, licence, memory; Site__Platform__Semgrep entry; WARN blocked line, recycle numbers, restart.md '## Key' and '## Recycle'",
+ "evidence": {
+  "basis": "relayed start: Dinis in cl-1.maestro gen 2's session, 9 Dec, 'can you start this semgrep agent here?' (no time); confirmed by Dinis by voice in its own session 2026-12-10T15:37:36Z ('We need a Sam Grepp agent ...', Semgrep transcribed); no event ids; not read at source by me",
+  "signatures": "the key commit and all 246 area commits after it verify against its key (checked by me)",
+  "title": "setup.json title is the pattern '<health> <activity> 🔍 ... (gen N): <state>', not the current title"
+ },
+ "conditions": [
+  {
+   "id": "SG1",
+   "blocking": true,
+   "owner": "cl-1.security.semgrep (or its gen 2)",
+   "what": "role.md template lines: memory sentence word for word; decisions first to cl-1.decisions@dinis; never a private repository; never start or archive sessions; when blocked, 🔴 plus parent plus waiting_on."
+  },
+  {
+   "id": "SG2",
+   "blocking": true,
+   "owner": "cl-1.security.semgrep (or its gen 2)",
+   "what": "setup.json: basis words, where and when at top level with event uuids (the 9 Dec start and the 10 Dec 15:37:36Z confirmation) for cl-1.jml to read at source; recycle numbers, handover_file and successor_started_by; licence; memory (mcp__memory__ statement); Site__Platform__Semgrep push_needed and checked; the real title with the pattern in title_pattern."
+  },
+  {
+   "id": "SG3",
+   "blocking": true,
+   "owner": "cl-1.security.semgrep (or its gen 2)",
+   "what": "restart.md '## Key' (site/keys/retired/ swap) and '## Recycle' so the licence hash can fingerprint them; its gen 2 will need them at hand-over."
+  }
+ ],
+ "result": "conditions (SG1 to SG3 blocking); its hand-over to gen 2 can carry them, and gen 2 then needs its own joiner review",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 5k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "6247112aaff4",
+  "area/setup.json": "c7fd7af4cd3d",
+  "home/.claude/settings.json": "7252eff90a99",
+  "home/tools/after-compact.sh": "b3b0f2733de0"
+ },
+ "hashed_at": "c84fd18"
+}

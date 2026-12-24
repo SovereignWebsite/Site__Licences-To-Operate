@@ -28,8 +28,8 @@
   ],
   "open": [
     "JML review (none yet; asked of cl-1.jml)",
-    "SS2 event id for the 10 Dec words",
     "recycle: context 672,825 at 10:33Z, past its old 380k mark (the rule is now 600k); a gen 2 would need a carry-forward check"
   ],
-  "decision": "none yet"
+  "decision": "none yet",
+  "basis_read_at_source": "event 01f3511d-b32c-4dc5-afa3-b90305a8b430, its session, 2026-12-10T15:37:36Z, by voice: 'We need a Sam Grepp [Semgrep] agent that is now the expert of Sam Grepp on every account'; the same message proposes a signed Semgrep sign-off before code is pushed, the origin of Licence to Push (advisory entry)"
 }
