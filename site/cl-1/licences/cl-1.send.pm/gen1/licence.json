@@ -1,0 +1,44 @@
+{
+ "agent": "cl-1.send.pm@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
+ "drafted_at": "2026-12-24, commit 225b972 of Site__Agent__Licence-to-Operate",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "issued_at": "2026-12-24T10:20Z",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Read only, then report: Kanban board page, daily status on request, and hand-drawn SVG status infographics of the Send work, from Issues__Send, members' areas and git history.",
+ "r1": "Dinis, in cl-1.maestro's session, 2026-12-22T18:48:01Z, event de6ded86-32fc-85ce-bfb0-b59902bf3552: \"Yes, I confirm the lanes.\" (the four Send agents' lanes; read at source by cl-1.maestro and the agents)",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e-95a6-81d7-bc49-fd7235e0dcb1: \"can you make sure that we are using ABPs and LtOs for all agents\" (read at source by cl-1.maestro and cl-1.licence-to-operate); cl-1.maestro asked for these drafts the same morning",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Programme-Manager dev, site/factory/dinis-cruz/cl-1/send-pm/",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+  "push_covered": [
+   "SovereignWebsite/Site__Agent__Programme-Manager (own area)",
+   "SovereignWebsite/AgileCell__App__SGit-Send: site/admin/status/ only",
+   "SovereignWebsite/Issues__Send: read only"
+  ]
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 662c742 (pass at b8762e6)",
+  "abp": "Site__Agent__Maestro bba6235 (conditions; PMA1 met by R1, PMA2 and PMA3 met at 3606c77)",
+  "security-accountant": "Site__Agent__Maestro 911d7b4 (conditions; S1, S2, S4, A1 to A3 met at 3606c77; S3 kept as the least-access condition)"
+ },
+ "changes_since_last_pass": "none to role.md or setup.json since b8762e6 (checked 10:20Z 24 Dec)",
+ "conditions": [
+  "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
+  "Writes nothing to Issues__Send (issue, comment, label, file or branch) until Dinis gives it that scope in its session; then the member bound applies and the scope comes back to the licence round.",
+  "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
+  "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
+  "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+  "Status on request only, no schedule of its own; publishes only in its own area and site/admin/status/ in the cell; no secret, private person's details or unfixed weakness on any board or status page."
+ ],
+ "open": [
+  "least access (Dinis)"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title.",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}

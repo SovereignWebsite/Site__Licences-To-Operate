@@ -1,0 +1,49 @@
+{
+ "agent": "cl-1.send.conductor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtN5qVuGEcxh5KuyA1R",
+ "generation": 1,
+ "parent": "cl-1.maestro@dinis gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
+ "drafted_at": "2026-12-24, commit 225b972 of Site__Agent__Licence-to-Operate",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "issued_at": "2026-12-24T10:20Z",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Conductor of the SG/Send product cell on account A: the product line SG/Send and its vaults (send.sgit.ai, dev.send.sgraph.ai); cell charter, backlog and the cell start prompt; starts the cell's agents on account A on Dinis's yes.",
+ "r1": "Dinis, in cl-1.maestro's session, 2026-12-22T18:48:01Z, event de6ded86-32fc-85ce-bfb0-b59902bf3552: \"Yes, I confirm the lanes.\" (the four Send agents' lanes; read at source by cl-1.maestro and the agents)",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e-95a6-81d7-bc49-fd7235e0dcb1: \"can you make sure that we are using ABPs and LtOs for all agents\" (read at source by cl-1.maestro and cl-1.licence-to-operate); cl-1.maestro asked for these drafts the same morning",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send/",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+  "push_covered": [
+   "SovereignWebsite/Site__Agent__Conductor (own area)",
+   "SGit-AI/SGit-AI__Website__Send and __API (event 56420c7e)",
+   "SovereignWebsite/Issues__Send (maintainer bound)",
+   "SovereignWebsite/GitHub-Issues-FS (own tools)",
+   "SovereignWebsite/AgileCell__App__SGit-Send"
+  ]
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 912922c (pass at 440bc05a)",
+  "abp": "Site__Agent__Maestro d181c29 (conditions; SN1 met by R1, SN2 met at 3f8bb234)",
+  "security-accountant": "Site__Agent__Maestro 8a7d95b (conditions; S1 met at 5194d6f5, S3 and A1 to A3 met at 3f8bb234; S2 kept as the least-access condition)"
+ },
+ "changes_since_last_pass": "role.md and setup.json unchanged since 440bc05a (checked 10:20Z 24 Dec)",
+ "conditions": [
+  "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
+  "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): at most three open tasks for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
+  "Issues__Send, as its maintainer (push, event d531b79b): may also change templates, label definitions, README and the issues/ files it owns, each by a signed commit naming the issue, and close issues per #175 section 6; never edits another agent's comment and never closes a task another account holds without its hand-back or the hour rule.",
+  "Wakes only as Dinis set them (every two hours, by the basis quoted in the scheduled wake itself: his words of 22 Dec 2026, \"start yourself on a loop every couple of hours\"; event id still to be added by cl-1.licence-to-operate); on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
+  "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
+  "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+  "Push to SGit-AI/SGit-AI__Website__Send and __API on Dinis's \"Yes, connect both\" (its session, 2026-12-22T16:52:31Z, event 56420c7e, read at source): own branches and dev only, and each push to dev that goes live needs his go-ahead for that release.",
+  "Starts only the agents Dinis approves in its session or cl-1.maestro's; a successor goes through its parent; every new agent gets a licence round before work."
+ ],
+ "open": [
+  "least access (Dinis)",
+  "coordinator, usage ceiling, parallel attempts (Dinis)"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title.",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.conductor/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}

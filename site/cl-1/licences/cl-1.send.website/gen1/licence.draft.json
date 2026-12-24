@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtR6rMk7BRgo6hhC9AV",
  "generation": 1,
  "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
- "status": "DRAFT for cl-1.maestro to sign; not issued until cl-1.maestro commits it signed and cl-1.licence-to-operate records it in the account A ledger",
+ "status": "WITHDRAWN 2026-12-24 (cl-1.maestro, 10:21Z): gen 1 is idle at its recycle mark and takes no new work; license gen 2 when Dinis starts it. Kept for the record; the basis to check then is its setup.json quote of Dinis ~22 Dec 23:05Z, and cl-1.send.conductor knows of no yes giving it push on the Send site",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
  "drafted_at": "2026-12-24T10:20Z",
  "issued_by": "cl-1.maestro@dinis (gen 2) when signed",

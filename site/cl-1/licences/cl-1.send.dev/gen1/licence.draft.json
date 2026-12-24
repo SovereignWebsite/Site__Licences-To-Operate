@@ -5,7 +5,7 @@
  "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
  "status": "DRAFT for cl-1.maestro to sign; not issued until cl-1.maestro commits it signed and cl-1.licence-to-operate records it in the account A ledger",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
- "drafted_at": "2026-12-24T10:20Z",
+ "drafted_at": "2026-12-24T10:25Z",
  "issued_by": "cl-1.maestro@dinis (gen 2) when signed",
  "issued_at": null,
  "valid_until": "end of this session (gen 1)",
@@ -20,8 +20,8 @@
    "SovereignWebsite/Site__Agent__Dev (own area)",
    "SovereignWebsite/AgileCell__App__SGit-Send (dev)",
    "SovereignWebsite/Issues__Send (member bound)",
-   "SGit-AI/SGit-AI__Website__Send: NOT covered until the ~22 Dec 23:09Z yes is read at source (asked 10:22Z)",
-   "SovereignWebsite/AgileCell__Backend__SGit-Send: NOT covered until Dinis's words are read at source (asked 10:22Z)"
+   "SGit-AI/SGit-AI__Website__Send: own branches only; nothing to dev (the live site) or main without Dinis's go-ahead for that release. Basis: Dinis in its session, 2026-12-22T23:09:59Z, event c3888c5d-d706-8473-9b2c-74e151d97b7e, \"I'm ok with you doing the actions mentioned above\", answering its question at 19:01:33Z (event 5240447b) \"Do you want me to start #206 now, without waiting for the licence round, and attach SGit-AI/SGit-AI__Website__Send with push?\" (both read at source by cl-1.licence-to-operate)",
+   "SovereignWebsite/AgileCell__Backend__SGit-Send (dev, own branches; Issues__Send #287): Dinis in cl-1.send.conductor's session, 2026-12-23T14:02:54Z, event e3718618-4220-8055-b6df-16ba5160261b, \"Use the backend repo for the same server. That's fine.\" (read at source; a cell decision handed to send.dev by its conductor)"
   ]
  },
  "reviews": {
@@ -29,7 +29,7 @@
   "abp": "Site__Agent__Maestro c4e732c (conditions; DV1 met by R1, DV2 and DV3 met at 08ca590)",
   "security-accountant": "Site__Agent__Maestro acd0115 (conditions; S1 to S7 and A1 to A3 met at 08ca590; least access kept as a condition)"
  },
- "changes_since_last_pass": "setup.json changed at 5d754e8 (23 Dec): push bases for SGit-AI__Website__Send and AgileCell__Backend__SGit-Send added, and a near-miss entry in secrets_incidents; checked by cl-1.licence-to-operate 10:20Z 24 Dec; the two push bases are not yet read at source, so not covered",
+ "changes_since_last_pass": "setup.json changed at 5d754e8 (23 Dec): push bases for SGit-AI__Website__Send and AgileCell__Backend__SGit-Send, and a near-miss entry in secrets_incidents; checked 24 Dec, both push bases read at source (events c3888c5d, 5240447b, e3718618), so both pushes are covered as bounded above",
  "conditions": [
   "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
   "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): at most three open tasks for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
@@ -42,8 +42,7 @@
  ],
  "open": [
   "least access (Dinis)",
-  "coordinator, usage ceiling, parallel attempts (Dinis)",
-  "Website__Send and Backend push bases to read at source"
+  "coordinator, usage ceiling, parallel attempts (Dinis)"
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title."
 }
