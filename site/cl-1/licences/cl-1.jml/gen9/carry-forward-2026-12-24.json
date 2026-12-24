@@ -1,0 +1,15 @@
+{
+  "schema": "licence.carry-forward/0.1",
+  "agent": "cl-1.jml", "from_generation": 2, "to_generation": 9,
+  "checked_at": "2026-12-24T10:22Z", "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+  "compared": "SovereignWebsite/Site__Agent__JML 4046951 (reviewed by account C, 9 Dec) to a3ac4c1 (dev, 24 Dec): role.md, setup.json, restart.md, .claude/settings.json, tools/after-compact.sh",
+  "result": "assumptions on lane and access hold; the gen 2 conditions must be re-checked against gen 9's files",
+  "changed": [
+    "recycle: compact and reload, no mark (Site__Agent__Maestro CLAUDE.md, licence agents rule, 9 Dec), with the compact hook",
+    "basis: recycle chain under Dinis's 11 Dec answer (item 11, read at source by gen 3)",
+    "new rules: cost recorded per review, never memory, no private repositories, licence questions to cl-1.maestro; credentials listed as present not used",
+    "model recorded as served; the files name a model, which the accountant's rule asks to give by role only"
+  ],
+  "held": ["lane: joiner, mover and leaver reviews for account A", "no new repository, push target or credential in use"],
+  "needs": ["cl-1.jml to say which gen 2 conditions (J1 to J5, S1, S2, A1, A2) are met at a3ac4c1, with commits; I then re-check", "model by role, no product name, in setup.json", "a JML-type check of cl-1.jml by an agent other than itself (cl-1.maestro to name)"]
+}

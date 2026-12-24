@@ -1,0 +1,15 @@
+{
+  "schema": "licence.carry-forward/0.1",
+  "agent": "cl-1.infra", "from_generation": 2, "to_generation": 4,
+  "checked_at": "2026-12-24T10:22Z", "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+  "compared": "SovereignWebsite/Site__Agent__Infra 4164087 (reviewed by account C, 9 Dec) to fc63e86 (dev, 24 Dec): role.md, setup.json, restart.md, .claude/settings.json, tools/after-compact.sh",
+  "result": "does not carry forward in full: assumptions changed",
+  "changed": [
+    "basis: gen 4 rests on Dinis in its own session, 15 Dec ~22:58Z, 'Okay, yes, you need to attach that and you need to create those repositories.' (IaC push attach and repository creation); not read at source by me",
+    "recycle mark 570k (cl-1.maestro's gen 4 start prompt), below the 600k rule in CLAUDE.md (11 Dec)",
+    "new rules in role.md: red status and parent told when blocked; certificate limits; consistency of names before applying a request (tightening)",
+    "compact hook added (.claude/settings.json, tools/after-compact.sh), kept by infra for other agents"
+  ],
+  "held": ["lane: account A infrastructure, IaC changes on Dinis's words", "key published in IaC team/keys.json (gen 4 entry)"],
+  "needs": ["account C: fresh security-accountant review of the IaC push and repository-creation authority at gen 4", "account C ABP: the basis and recycle mark only", "JML of gen 4 by cl-1.jml (none published here)", "the 15 Dec basis event id, read at source"]
+}
