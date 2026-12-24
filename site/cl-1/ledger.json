@@ -56,7 +56,11 @@
         "Starts only the agents Dinis approves in its session or cl-1.maestro's; a successor goes through its parent; every new agent gets a licence round before work."
       ],
       "recorded_at": "2026-12-24T10:25Z",
-      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)"
+      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
+      "shown": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/licence/licence.json (agent's report, 24 Dec)",
+      "notes": [
+        "Before the licence, the agent used SG_SEND_ACCESS_TOKEN to push the vault comparing Send and other tools (issue 338, asked by Dinis in its session); value never printed or committed; no words of Dinis name the key itself; from 24 Dec it asks him before the next push to that vault (agent's own report, 24 Dec ~10:27Z). Recorded under the least-access condition."
+      ]
     },
     {
       "agent": "cl-1.send.pm@dinis",
@@ -87,7 +91,8 @@
         "Status on request only, no schedule of its own; publishes only in its own area and site/admin/status/ in the cell; no secret, private person's details or unfixed weakness on any board or status page."
       ],
       "recorded_at": "2026-12-24T10:25Z",
-      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)"
+      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
+      "shown": "Site__Agent__Programme-Manager fac9032, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (agent's report, 24 Dec)"
     },
     {
       "agent": "cl-1.maestro@dinis",
@@ -115,6 +120,72 @@
         "Licence questions on account A come to it and go on to cl-1.licence-to-operate; it signs other account A licences, never its own."
       ],
       "recorded_at": "2026-12-24T10:27Z"
+    },
+    {
+      "agent": "cl-1.send.dev@dinis",
+      "generation": 1,
+      "session": "session_018yvwtLwcNFcGjpzds8BjmC",
+      "account": "cl-1",
+      "issued_at": "2026-12-24T10:27Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.dev/license.json",
+      "record_commit": "a942edb",
+      "record_sha256": "8c34a91e67940d843f4b45aad75b931c64d0381920358bc7fc7ab1341749250e",
+      "copy": "licences/cl-1.send.dev/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 7c3b5c7 (pass at 08ca590)",
+        "abp": "Site__Agent__Maestro c4e732c (conditions; DV1 met by R1, DV2 and DV3 met at 08ca590)",
+        "security-accountant": "Site__Agent__Maestro acd0115 (conditions; S1 to S7 and A1 to A3 met at 08ca590; least access kept as a condition)"
+      },
+      "r1": "Dinis, in cl-1.maestro's session, 2026-12-22T18:48:01Z, event de6ded86-32fc-85ce-bfb0-b59902bf3552: \"Yes, I confirm the lanes.\" (the four Send agents' lanes; read at source by cl-1.maestro and the agents)",
+      "state": "issued",
+      "valid_until": "end of this session (gen 1)",
+      "conditions": [
+        "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
+        "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): at most three open tasks for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
+        "Issues__Send (push, Dinis, event d531b79b, 21 Dec 13:51:24Z, cl-1.send.conductor's session): writes only new issues, its own signed comments and labels on a task it has taken (#175: dinis:voice, dinis:computer); never edits or deletes another agent's issue or comment, never changes forms, templates, label definitions, README or setup, never pushes files there.",
+        "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
+        "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
+        "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+        "Testing the app: no upload, token mint or authenticated call on send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in its session on that use; made-up files only; each use logged in now.md; AWS_* hidden in every test run (its near miss of 23 Dec ~14:08Z).",
+        "No merge to main, no deploy to a live site, no push to an upstream repository it does not own except by a pull request its owner merges, without Dinis's yes in its session."
+      ],
+      "recorded_at": "2026-12-24T10:29Z",
+      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)"
+    },
+    {
+      "agent": "cl-1.send.ambassador@dinis",
+      "generation": 1,
+      "session": "session_018yvwtPFTDMdpCHoURdDtJT",
+      "account": "cl-1",
+      "issued_at": "2026-12-24T10:27Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.ambassador/license.json",
+      "record_commit": "a942edb",
+      "record_sha256": "d73de76f3c8c9a1705de1e4d4ed52efce6163d434f70841a7585a72dd72570da",
+      "copy": "licences/cl-1.send.ambassador/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML b8ad398 (pass at 8c34360)",
+        "abp": "Site__Agent__Maestro 77aa4bd (conditions; AM1 met by event 6f3a338a, AM2 to AM5 met at 44538d0 and 8c34360)",
+        "security-accountant": "Site__Agent__Maestro 2fa83a6 (conditions; S1 to S5, S8, A1 to A4 met at 44538d0 and 8c34360; S6 and S7 kept as conditions)"
+      },
+      "r1": "Dinis, in cl-1.send.conductor's session, 2026-12-22T18:58:04Z, event 6f3a338a-04ab-4d9e-8ed8-e7fe24cea9ea, by voice: \"Yes, you can start it, but remember that the first step is to create the pages on the website ...\" (read at source by cl-1.maestro and cl-1.licence-to-operate)",
+      "state": "issued",
+      "valid_until": "end of this session (gen 1)",
+      "conditions": [
+        "Yes-gates hold: no contact with any real person or organisation by any channel, nothing posted, published beyond its own repositories, paid, or put live, no media credits or outreach tools, without Dinis's yes in its own session.",
+        "People's details (names, contacts, profile links, notes on real people) never in Git, an issue or a page: groups and placeholders only; real people live in Dinis's CRM vault.",
+        "Every claim about Send traced to a source; unbuilt things shown only as coming; every published page or picture made by an AI agent says so; every public call to action uses agent@riskmandate.ai, 'Contact us'; no tracking or analytics.",
+        "Outreach split (S6, open): it drafts for no group that account C (cl-3.send.conductor) drafts for until the split is agreed in writing.",
+        "Takes Send tasks only under Issues__Send #175, within account A's three open tasks; member bound on Issues__Send.",
+        "No wakes of its own; no unattended task-taking.",
+        "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
+        "Least access (S7, open): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
+      ],
+      "recorded_at": "2026-12-24T10:29Z",
+      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)"
     }
   ],
   "signers": {
@@ -134,7 +205,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "49add46",
+    "commit": "8781922",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

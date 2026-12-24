@@ -1,0 +1,15 @@
+{
+  "schema": "licence.round/0.1",
+  "agent": "cl-1.observability", "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtP82VgYC5Qc148HBjo",
+  "parent": "cl-1.maestro@dinis gen 2",
+  "opened_at": "2026-12-24T10:29Z",
+  "basis_for_round": "cl-1.maestro, 24 Dec 10:22Z, on Dinis's words 2026-12-24T10:04:08Z, event 99a3a90e (\"ABPs and LtOs for all agents\")",
+  "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/observability/ (26328067)",
+  "key": "site/keys/cl-1.observability.json (eb4151e, 13 Dec, key file only; signing sha256:f452aa9e0abea364); also published in Site__Template__Observability 068d6fd",
+  "verified": "eb4151e and 26328067 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+  "work_today": "the sg-obs template (Site__Template__Observability) and the private counting vaults for newsroom.sgit.ai and send.sgit.ai, drained by hand when woken (agent's report)",
+  "for_reviewers": ["no setup.json: setup is in restart.md and agent.json; the JML template asks for setup.json", "private counting vaults and their keys: sealed/ holds ciphertext only (agent's report); who holds the write keys", "counting on public sites: no cookies or tracking (CLAUDE.md); what is counted and kept", "a scheduled daily drain was asked of Dinis (sessions list, 22 Dec)"],
+  "reviews": {"jml": "asked of cl-1.jml", "abp": "via cl-1.maestro to account C", "security-accountant": "via cl-1.maestro to account C"},
+  "signer": "cl-1.maestro"
+}

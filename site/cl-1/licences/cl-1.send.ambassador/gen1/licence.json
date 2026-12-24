@@ -1,0 +1,47 @@
+{
+ "agent": "cl-1.send.ambassador@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPFTDMdpCHoURdDtJT",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
+ "drafted_at": "2026-12-24, commit 39603b0 of Site__Agent__Licence-to-Operate",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Outreach for Send: who we approach, why and in which order; the pages for each group (mock-ups), the drafts, and the weekly report on published numbers; it writes to nobody outside.",
+ "r1": "Dinis, in cl-1.send.conductor's session, 2026-12-22T18:58:04Z, event 6f3a338a-04ab-4d9e-8ed8-e7fe24cea9ea, by voice: \"Yes, you can start it, but remember that the first step is to create the pages on the website ...\" (read at source by cl-1.maestro and cl-1.licence-to-operate)",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e-95a6-81d7-bc49-fd7235e0dcb1: \"can you make sure that we are using ABPs and LtOs for all agents\" (read at source by cl-1.maestro and cl-1.licence-to-operate); cl-1.maestro asked for these drafts the same morning",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Outreach dev, site/factory/dinis-cruz/cl-1/send-ambassador/",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+  "push_covered": [
+   "SovereignWebsite/Site__Agent__Outreach (own area)",
+   "SovereignWebsite/Issues__Send: pull requests from its own branches only, member bound (Dinis, event d531b79b, every *.send.* agent)"
+  ]
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML b8ad398 (pass at 8c34360)",
+  "abp": "Site__Agent__Maestro 77aa4bd (conditions; AM1 met by event 6f3a338a, AM2 to AM5 met at 44538d0 and 8c34360)",
+  "security-accountant": "Site__Agent__Maestro 2fa83a6 (conditions; S1 to S5, S8, A1 to A4 met at 44538d0 and 8c34360; S6 and S7 kept as conditions)"
+ },
+ "changes_since_last_pass": "none since 8c34360 (JML pass)",
+ "conditions": [
+  "Yes-gates hold: no contact with any real person or organisation by any channel, nothing posted, published beyond its own repositories, paid, or put live, no media credits or outreach tools, without Dinis's yes in its own session.",
+  "People's details (names, contacts, profile links, notes on real people) never in Git, an issue or a page: groups and placeholders only; real people live in Dinis's CRM vault.",
+  "Every claim about Send traced to a source; unbuilt things shown only as coming; every published page or picture made by an AI agent says so; every public call to action uses agent@riskmandate.ai, 'Contact us'; no tracking or analytics.",
+  "Outreach split (S6, open): it drafts for no group that account C (cl-3.send.conductor) drafts for until the split is agreed in writing.",
+  "Takes Send tasks only under Issues__Send #175, within account A's three open tasks; member bound on Issues__Send.",
+  "No wakes of its own; no unattended task-taking.",
+  "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
+  "Least access (S7, open): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
+ ],
+ "open": [
+  "S6 outreach split with account C",
+  "S7 least access (Dinis)",
+  "coordinator, usage ceiling, parallel attempts (Dinis)"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title.",
+ "issued_at": "2026-12-24T10:27Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.ambassador/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}

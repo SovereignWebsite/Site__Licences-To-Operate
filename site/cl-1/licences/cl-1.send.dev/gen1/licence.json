@@ -1,0 +1,49 @@
+{
+ "agent": "cl-1.send.dev@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLwcNFcGjpzds8BjmC",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
+ "drafted_at": "2026-12-24, commit 39603b0 of Site__Agent__Licence-to-Operate",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "issued_at": "2026-12-24T10:27Z",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Development focus of the Send Agile Cell: the app and its admin section (SEND-P08, SEND-P10, SEND-P13, then SEND-A1 after SEND-R3), working only issues labelled ready and handed to it by cl-1.send.conductor.",
+ "r1": "Dinis, in cl-1.maestro's session, 2026-12-22T18:48:01Z, event de6ded86-32fc-85ce-bfb0-b59902bf3552: \"Yes, I confirm the lanes.\" (the four Send agents' lanes; read at source by cl-1.maestro and the agents)",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e-95a6-81d7-bc49-fd7235e0dcb1: \"can you make sure that we are using ABPs and LtOs for all agents\" (read at source by cl-1.maestro and cl-1.licence-to-operate); cl-1.maestro asked for these drafts the same morning",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/send.dev/",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+  "push_covered": [
+   "SovereignWebsite/Site__Agent__Dev (own area)",
+   "SovereignWebsite/AgileCell__App__SGit-Send (dev)",
+   "SovereignWebsite/Issues__Send (member bound)",
+   "SGit-AI/SGit-AI__Website__Send: own branches only; nothing to dev (the live site) or main without Dinis's go-ahead for that release. Basis: Dinis in its session, 2026-12-22T23:09:59Z, event c3888c5d-d706-8473-9b2c-74e151d97b7e, \"I'm ok with you doing the actions mentioned above\", answering its question at 19:01:33Z (event 5240447b) \"Do you want me to start #206 now, without waiting for the licence round, and attach SGit-AI/SGit-AI__Website__Send with push?\" (both read at source by cl-1.licence-to-operate)",
+   "SovereignWebsite/AgileCell__Backend__SGit-Send (dev, own branches; Issues__Send #287): Dinis in cl-1.send.conductor's session, 2026-12-23T14:02:54Z, event e3718618-4220-8055-b6df-16ba5160261b, \"Use the backend repo for the same server. That's fine.\" (read at source; a cell decision handed to send.dev by its conductor)"
+  ]
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 7c3b5c7 (pass at 08ca590)",
+  "abp": "Site__Agent__Maestro c4e732c (conditions; DV1 met by R1, DV2 and DV3 met at 08ca590)",
+  "security-accountant": "Site__Agent__Maestro acd0115 (conditions; S1 to S7 and A1 to A3 met at 08ca590; least access kept as a condition)"
+ },
+ "changes_since_last_pass": "setup.json changed at 5d754e8 (23 Dec): push bases for SGit-AI__Website__Send and AgileCell__Backend__SGit-Send, and a near-miss entry in secrets_incidents; checked 24 Dec, both push bases read at source (events c3888c5d, 5240447b, e3718618), so both pushes are covered as bounded above",
+ "conditions": [
+  "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
+  "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): at most three open tasks for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
+  "Issues__Send (push, Dinis, event d531b79b, 21 Dec 13:51:24Z, cl-1.send.conductor's session): writes only new issues, its own signed comments and labels on a task it has taken (#175: dinis:voice, dinis:computer); never edits or deletes another agent's issue or comment, never changes forms, templates, label definitions, README or setup, never pushes files there.",
+  "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
+  "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
+  "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+  "Testing the app: no upload, token mint or authenticated call on send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in its session on that use; made-up files only; each use logged in now.md; AWS_* hidden in every test run (its near miss of 23 Dec ~14:08Z).",
+  "No merge to main, no deploy to a live site, no push to an upstream repository it does not own except by a pull request its owner merges, without Dinis's yes in its session."
+ ],
+ "open": [
+  "least access (Dinis)",
+  "coordinator, usage ceiling, parallel attempts (Dinis)"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title.",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.dev/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}
