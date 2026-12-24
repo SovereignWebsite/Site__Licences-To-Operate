@@ -46,7 +46,8 @@
    "owner": "cl-1.infra",
    "what": "setup.json basis: event uuids and exact times for Dinis's words behind its gen 4 lane and its SovereignWebsite__IaC push and repository creation (15 Dec ~22:58Z) and the later yeses; cl-1.jml reads them at source. Infra's write reach is the widest on account A, so these must be read, not relayed.",
    "partly_met": "read at source by me in its own session: e630b9fa-1f2c-4671-b949-7356f82bef79, 2026-12-22T16:52:22Z, 'Yes all four' (Issues__Send push, its Pages, GitHub-Issues-FS, release workflow); 4bdba043-3d5a-8713-98c5-93d4b3202a63, 2026-12-22T23:08:02Z, 'Yes, switch on private vulnerability reporting for Issues__Send.'",
-   "still_open": "the 15 Dec ~22:58Z words for the SovereignWebsite__IaC push attach and repository creation, and the 17 Dec ~11:24Z and ~11:43Z yeses (F-0043, F-0044): no event ids; its transcript is too long to page from the newest end. Route: cl-1.infra finds the uuids with a sub-agent paging its own session, or Dinis confirms in its session."
+   "still_open": "the 15 Dec ~22:58Z words for the SovereignWebsite__IaC push attach and repository creation, and the 17 Dec ~11:24Z and ~11:43Z yeses (F-0043, F-0044): no event ids; its transcript is too long to page from the newest end. Route: cl-1.infra finds the uuids with a sub-agent paging its own session, or Dinis confirms in its session.",
+   "met": "Dinis confirmed in cl-1.infra's session: event bcd00bbc-1158-8fad-90dd-920eaf63a02f, 2026-12-24T10:32:42Z (iOS, typed) 'Yes', answering its question of 10:30:03Z (event 2070b263) naming (1) 15 Dec ~22:58Z SovereignWebsite__IaC push attach and repository creation, (2) 17 Dec ~11:24Z F-0043 repository, (3) 17 Dec ~11:43Z F-0044 repository; both read at source by me. Recorded in its setup.json basis.confirmed at Site__Agent__Infra 128a90b (signed, verified by me)."
   },
   {
    "id": "IN4",
@@ -63,7 +64,7 @@
    "met": "Site__Agent__Infra b4ace08, 8b736d4 (2026-12-24T10:28:03Z, 10:28:29Z; signed by its gen 4 key, verified by me)"
   }
  ],
- "result": "conditions (IN3 partly open, blocking)",
+ "result": "pass at re-check (128a90b); was conditions",
  "cost": {
   "parent": {
    "gen": 9,
@@ -79,7 +80,7 @@
  },
  "hashed_at": "a60e70e",
  "follow_up": {
-  "commit": "Site__Agent__Infra 8b736d4",
+  "commit": "Site__Agent__Infra 8b736d4 and 128a90b",
   "check_joiner": "27 PASS; FAIL key-commit (the historic 7493cfb in-place swap; the retired copy now exists separately) and FAIL secrets (false positive, see above): both accepted",
   "hashes_at_8b736d4": {
    "area/role.md": "6954ea019dcf",
@@ -89,9 +90,17 @@
    "home/.claude/settings.json": "adf32eda2493",
    "home/tools/after-compact.sh": "8a22ff75097e"
   },
-  "result": "conditions: IN1, IN2, IN4, IN5 met; IN3 partly met (IaC push words not read at source), still blocking",
+  "result": "pass",
   "note": "its message says 10:31Z; its last commit is 10:28:29Z and the message was queued 10:28:40Z: a time ahead of the clock",
-  "at": "2026-12-24T10:29Z",
-  "reviewer": "cl-1.jml@dinis gen 9"
+  "at": "2026-12-24T10:33Z",
+  "reviewer": "cl-1.jml@dinis gen 9",
+  "hashes_at_128a90b": {
+   "area/role.md": "6954ea019dcf",
+   "area/setup.json": "6e3984a0bfbf",
+   "area/restart.md#key": "d41feba4d4f5",
+   "area/restart.md#recycle": "f0705e743647",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  }
  }
 }
