@@ -1,0 +1,33 @@
+{
+ "agent": "cl-1.maestro@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQ8JszmVNHVrwRPTPC",
+ "generation": 2,
+ "issued_by": "cl-1.licence-to-operate@dinis (gen 4, key site/keys/cl-1.licence-to-operate.json, signing sha256:d803503058b7c417); signer of cl-1.maestro's licence per ledger.json signers (Dinis, ~14:20 UTC 7 Dec 2026)",
+ "issued_at": "2026-12-24T10:27Z",
+ "valid_until": "end of this session (gen 2)",
+ "result": "licensed with conditions",
+ "lane": "account A's maestro: relay, starts and archives (parent only), sealed vault keys, the account A map by delivery; not work inside a cell, joiner reviews or writing and issuing licences",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e-95a6-81d7-bc49-fd7235e0dcb1: \"can you make sure that we are using ABPs and LtOs for all agents\" (read at source)",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/",
+  "shared": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/ only (Dinis, 2026-12-07T13:45:44Z and 14:21:18Z, its session)"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 198d186 and 662c742 (pass at e2e25b6; MA-M1 withdrawn, MA-M2 not blocking)",
+  "abp": "Site__Agent__Maestro 29c50ec (conditions; M1 to M8 met at e2e25b6, M1 as an upper bound)",
+  "security-accountant": "Site__Agent__Maestro ece5830, recheck (conditions; S1, S3 to S5, A1, A3 met at e2e25b6; S2 kept as a condition; A4 a practice)"
+ },
+ "recheck": "licences/cl-1.maestro/gen2/recheck-2026-12-22.json",
+ "conditions": [
+  "Starts and archives sessions only on Dinis's words, as parent only, with his words, session and time recorded (starts-and-archives.md, now.md); a line of expected cost to him before each new session.",
+  "Yes-gates hold: no contact with a real person or organisation, no paid run, no publishing beyond its own repositories without Dinis's yes in its session; never creates, deletes, renames or changes the visibility of a repository.",
+  "S2 (open, Dinis's choice): the vault keys it holds have a second holder; until then each is sealed and listed with a checked date, and none is printed, committed or sent unsealed.",
+  "A4: no status-only commits; status goes with work commits.",
+  "Recycles at 700k with its hand-over in restart.md and the compaction reload hook, unless Dinis is working in its session.",
+  "Licence questions on account A come to it and go on to cl-1.licence-to-operate; it signs other account A licences, never its own."
+ ],
+ "open": [
+  "S2 second holder for vault keys (Dinis)"
+ ],
+ "how_to_show": "1. Copy this file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title."
+}

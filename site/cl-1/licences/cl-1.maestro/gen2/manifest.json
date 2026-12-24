@@ -42,9 +42,16 @@
     },
     {
       "path": "licence.json",
-      "sha256": "f90b6314ae1ac28520479129c4592b5f05a41a7ab0324695e733231ea0bfc913",
+      "sha256": "dc1c85cb5164296ac622b1059c0683b9c7cf1e0e0c0c397f62c3c04ebc7eed02",
       "signed_by": "cl-1.licence-to-operate@dinis gen 4 (this commit)",
-      "copied_at": "2026-12-24T10:27Z"
+      "version": 2,
+      "copied_at": "2026-12-24T10:31Z"
+    },
+    {
+      "path": "licence.v1-superseded.json",
+      "sha256": "f90b6314ae1ac28520479129c4592b5f05a41a7ab0324695e733231ea0bfc913",
+      "state": "superseded",
+      "copied_at": "2026-12-24T10:31Z"
     }
   ],
   "updated_at": "2026-12-22T19:07Z"
