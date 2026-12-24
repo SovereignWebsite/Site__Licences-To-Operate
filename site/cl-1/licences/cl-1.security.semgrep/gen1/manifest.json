@@ -30,6 +30,15 @@
       "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.security.semgrep.json",
       "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
       "copied_at": "2026-12-22T18:56Z"
+    },
+    {
+      "path": "licence.json",
+      "sha256": "743f942e7f3fbaec1dc42543b37926d797f3fd84af4b92d6c2f0603c7c85163f",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+      "source_commit": "b90c03b",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.security.semgrep/license.json",
+      "source_signed_by": "cl-1.maestro@dinis (verified)",
+      "copied_at": "2026-12-24T10:41Z"
     }
   ],
   "updated_at": "2026-12-24T10:40Z"

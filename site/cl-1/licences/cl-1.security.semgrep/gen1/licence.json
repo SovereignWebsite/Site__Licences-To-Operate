@@ -1,0 +1,43 @@
+{
+ "agent": "cl-1.security.semgrep@dinis",
+ "session": "https://claude.ai/code/session_018yvwtM77ch1gVzgod24u6X",
+ "generation": 1,
+ "parent": "cl-1.maestro@dinis gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
+ "drafted_at": "2026-12-24, commit c2c972e of Site__Agent__Licence-to-Operate",
+ "valid_until": "end of this session (gen 1); it is past its recycle mark, so gen 2 needs its own joiner review and a carry-forward check",
+ "result": "licensed with conditions",
+ "lane": "Semgrep specialist: open-source engine and rules, read-only on our own repositories, rule writing and tuning, triage, demo and pitch; the template for one agent per security tool in a security cell.",
+ "r1": "Dinis, in its own session, 2026-12-10T15:37:36Z, event 01f3511d-b32c-4dc5-afa3-b90305a8b430, by voice: \"We need a Sam Grepp [Semgrep] agent that is now the expert of Sam Grepp on every account\" (read at source by cl-1.jml and cl-1.licence-to-operate)",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e: \"can you make sure that we are using ABPs and LtOs for all agents\" (read at source); cl-1.maestro opened this round 24 Dec",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Security dev, site/factory/dinis-cruz/cl-1/semgrep/",
+  "push_covered": [
+   "SovereignWebsite/Site__Agent__Security (own area)",
+   "SovereignWebsite/Site__Platform__Semgrep (its records and case studies)"
+  ],
+  "read_only": "the repositories in setup.json scan_scope, by clone; a new one only when its keeper sends a range within a cell or engagement Dinis approved in its session; never anything that is not ours"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 5662b96 (pass at 64906b1; SG4 wording, not blocking)",
+  "abp": "Site__Agent__Maestro f66f8db (conditions; SS1 to SS4 met at c84fd18)",
+  "security-accountant": "Site__Agent__Maestro 5fd02d3 (conditions; S1 to S5 and A1 to A4 met at c84fd18)"
+ },
+ "changes_since_last_pass": "none since 64906b1 (JML pass)",
+ "conditions": [
+  "Yes-gates hold: nothing published beyond its own repositories, nothing paid, no new session or repository, no contact outside, without Dinis's yes in its own session.",
+  "Scans only the repositories in its scan_scope, read-only; findings stay in its own repositories; an unfixed weakness that could expose people's data goes privately to its keeper, never under site/ or anywhere public.",
+  "Licence to Push attestations are advisory, not a gate (Dinis, 2026-12-22T23:19:50Z, event 797e2d90): a 'findings' result asks the keeper to fix or triage and rescan; it blocks nothing.",
+  "No scheduled workflows enabled without Dinis's yes; the rules before any.",
+  "Least access: credentials present in its environment that its lane does not need are named in setup.json and not used; any use is an incident for the issuer.",
+  "No model names in pushed files; cost line in now.md."
+ ],
+ "open": [
+  "gen 2 joiner review and carry-forward (hand-over due)"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title.",
+ "issued_at": "2026-12-24T10:40Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.security.semgrep/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}
