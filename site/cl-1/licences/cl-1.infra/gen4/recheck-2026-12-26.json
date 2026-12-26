@@ -1,7 +1,8 @@
 {
   "commits": [
     "62d5915",
-    "16b7dfe (Site__Agent__Infra)"
+    "16b7dfe (Site__Agent__Infra)",
+    "cfe5e03"
   ],
   "closed_as_stated": [
     "I1",
@@ -14,10 +15,10 @@
     "S4",
     "S5",
     "A1",
-    "A2"
+    "A2",
+    "A3 (cfe5e03: model by role)"
   ],
   "open": [
-    "A3 setup.json still names the model ('opus (served ...)'): by role only",
     "S1 sealed (cl-1.maestro and Dinis)"
   ],
   "schema": "licence.recheck/0.1",

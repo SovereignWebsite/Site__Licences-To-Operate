@@ -317,7 +317,8 @@
         "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use."
       ],
       "recorded_at": "2026-12-26T13:02Z",
-      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)"
+      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
+      "shown": "Site__Agent__JML bde89ed, site/factory/dinis-cruz/cl-1/licence/licence.json (agent's report)"
     }
   ],
   "signers": {
@@ -337,7 +338,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "85578df",
+    "commit": "a799d64",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
