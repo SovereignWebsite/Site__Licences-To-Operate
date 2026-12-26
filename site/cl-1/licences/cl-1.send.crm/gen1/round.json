@@ -19,7 +19,7 @@
     "outreach split with cl-1.send.ambassador and account C's outreach"
   ],
   "reviews": {
-    "jml": "asked of cl-1.jml by the agent",
+    "jml": "pass at re-check 1ee1858 (Site__Agent__JML 19a41a4)",
     "abp": "via cl-1.maestro to account C",
     "security-accountant": "via cl-1.maestro to account C"
   },
@@ -27,13 +27,23 @@
   "erasure_test": {
     "reported_at": "2026-12-26T14:26Z",
     "by": "cl-1.send.crm (its now.md at Site__Agent__Conductor a69df26; agent's report, not yet checked by me)",
-    "basis": "Dinis's yes in its session ~14:13Z, naming the test and the SG/Send dev token (event id asked)",
+    "basis": "Dinis, its session, 2026-12-26T14:13:01Z, event 66b5b8a5-7c50-8c58-9b9e-22d16dd30291: \"Yes, you can run tests with throwaway tokens, throwaway votes [vaults]. In fact, let's create one to collaborate.\", answering its 13:27:14Z question (event cb4093f4) that named the test and the dev access token; both read at source by cl-1.licence-to-operate",
     "results": [
       "removing files from a vault is not enough: a fresh clone read the person from history",
       "a new vault without the person, then the old one deleted on the server (47 files, ~10 s): every object asked for by address answered 404 and a new clone failed",
       "a copy cloned before keeps everything offline; it could not restore the vault in the two ways tried",
       "not looked at: server backups and logs"
     ],
-    "beyond_the_test": "on Dinis's words in its session ('let's create one to collaborate', then test mails to his own accounts; event ids asked): one shared trial vault with made-up people and Dinis's own accounts only; three made-up test files on the dev server, stopped; a fourth ends after seven days. No other real person before the licence."
-  }
+    "beyond_the_test": "on Dinis's words in its session ('let's create one to collaborate', then test mails to his own accounts; event ids asked): one shared trial vault with made-up people and Dinis's own accounts only; three made-up test files on the dev server, stopped; a fourth ends after seven days. No other real person before the licence.",
+    "beyond_the_test_basis": "Dinis, its session, 2026-12-26T14:16:34Z, event 19276e0b-1dd5-4524-9f2d-0ecfd3f5287d, by voice: send emails to himself and to some people he knows about SG Send, start with the agent mail accounts, and test sending secrets and files through email; read at source. 'Some people I know' and real contacts wait for the licence and the forgetting rule (agent's undertaking)"
+  },
+  "forgetting_rule": {
+    "agreed": "Dinis, its session, 2026-12-26T15:12:55Z, event 5bc240ec-5973-4744-b88e-0e1d602e9ec9, typed: \"I agree to the rule\" (read at source by cl-1.licence-to-operate)",
+    "rule": "Site__Agent__Conductor b3ead54, site/factory/dinis-cruz/cl-1/send.crm/forgetting.md",
+    "summary": "a new vault without the person and the old one deleted within 24 hours; every copy cleared; Dinis deletes their messages from his Gmail and WhatsApp; nobody told before all is done (agent's summary)"
+  },
+  "open_now": [
+    "account C ABP and security-accountant reviews (asked by cl-1.maestro 26 Dec; none in Site__Agent__Maestro at 15:13Z)",
+    "then cl-1.maestro signs; real people only after the licence"
+  ]
 }
