@@ -33,13 +33,19 @@
     },
     {
       "path": "licence.json",
-      "sha256": "ce81df9c248fcf644c23897c9a1fc56f0f2c2ec4736224d90cb3a70035b55f7f",
+      "sha256": "fdf42fb65ac017e475af5471b749bbb84cba8bcbc67f8db41a54ac275328b85c",
       "source_repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
-      "source_commit": "92ad4eb",
-      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/license.json",
-      "source_signed_by": "cl-1.maestro@dinis (verified with ssh-keygen at the commit's parent)",
-      "copied_at": "2026-12-24T10:25Z"
+      "source_commit": "49714ea",
+      "version": 2,
+      "source_signed_by": "cl-1.maestro@dinis (verified)",
+      "copied_at": "2026-12-26T14:19Z"
+    },
+    {
+      "path": "licence.v1-superseded.json",
+      "sha256": "ce81df9c248fcf644c23897c9a1fc56f0f2c2ec4736224d90cb3a70035b55f7f",
+      "state": "superseded",
+      "copied_at": "2026-12-26T14:19Z"
     }
   ],
-  "updated_at": "2026-12-26T14:18Z"
+  "updated_at": "2026-12-26T14:19Z"
 }

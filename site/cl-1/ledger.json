@@ -72,7 +72,7 @@
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/license.json",
       "record_commit": "92ad4eb",
       "record_sha256": "ce81df9c248fcf644c23897c9a1fc56f0f2c2ec4736224d90cb3a70035b55f7f",
-      "copy": "licences/cl-1.send.pm/gen1/licence.json",
+      "copy": "licences/cl-1.send.pm/gen1/licence.v1-superseded.json",
       "result": "licensed with conditions",
       "reviews": {
         "jml": "Site__Agent__JML 662c742 (pass at b8762e6)",
@@ -80,7 +80,7 @@
         "security-accountant": "Site__Agent__Maestro 911d7b4 (conditions; S1, S2, S4, A1 to A3 met at 3606c77; S3 kept as the least-access condition)"
       },
       "r1": "Dinis, in cl-1.maestro's session, 2026-12-22T18:48:01Z, event de6ded86-32fc-85ce-bfb0-b59902bf3552: \"Yes, I confirm the lanes.\" (the four Send agents' lanes; read at source by cl-1.maestro and the agents)",
-      "state": "issued",
+      "state": "superseded",
       "valid_until": "end of this session (gen 1)",
       "conditions": [
         "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
@@ -95,7 +95,9 @@
       "shown": "Site__Agent__Programme-Manager fac9032, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (agent's report, 24 Dec)",
       "notes": [
         "26 Dec 2026: version 1's read-only line on Issues__Send no longer binds it: Dinis's words in its session (events e72cf9d2, 14:10:39Z, and 7a9751da, 14:11:09Z, read at source) make it curator and creator of issues with one daily wake; version 2 drafted, to be signed by cl-1.maestro (cl-1.maestro, 26 Dec)"
-      ]
+      ],
+      "superseded_at": "2026-12-26T14:19Z",
+      "superseded_by": "version 2 (49714ea)"
     },
     {
       "agent": "cl-1.maestro@dinis",
@@ -354,6 +356,39 @@
       "recorded_at": "2026-12-26T13:10Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
       "shown": "Site__Agent__Decisions 12063e0, site/factory/dinis-cruz/cl-1/licence/licence.json (agent's report)"
+    },
+    {
+      "agent": "cl-1.send.pm@dinis",
+      "generation": 1,
+      "version": 2,
+      "session": "session_018yvwtLLHqzqGkQEHAfFmz1",
+      "account": "cl-1",
+      "issued_at": "2026-12-26T14:18Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/license.json",
+      "record_commit": "49714ea",
+      "record_sha256": "fdf42fb65ac017e475af5471b749bbb84cba8bcbc67f8db41a54ac275328b85c",
+      "copy": "licences/cl-1.send.pm/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 662c742 and 1749bd2 (pass; mover check at c75ce4e, scope bounded to issues/, wake once a day)",
+        "abp": "Site__Agent__Maestro bba6235 (conditions; PMA1 met by R1, PMA2 and PMA3 met at 3606c77)",
+        "security-accountant": "Site__Agent__Maestro 911d7b4 (conditions; S1, S2, S4, A1 to A3 met at 3606c77; S3 kept as the least-access condition)"
+      },
+      "state": "issued",
+      "valid_until": "end of this session (gen 1)",
+      "conditions": [
+        "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
+        "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
+        "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
+        "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+        "Curator and creator of issues in Issues__Send (rules/roles.json curator, issues/ only; Dinis's words above): creates, edits, joins and closes issues to keep the list short and the ontology and taxonomy right; never closes a question waiting for Dinis, an unrepaired weakness, or a task someone is working on; never changes ontology/, releases/, rules/, settings.json, GitHub-Issues-FS/ or library/ (the maintainer's); never claims or assigns work; every commit signed with its name and account; nothing private or unfixed in an issue.",
+        "One scheduled wake a day (06:13 UTC) for the issue pass, on Dinis's words; on that wake only the issue pass: nothing live, no money, no new sessions, nothing that is Dinis's to decide; a cost line each pass. Status otherwise on request only; publishes only in its own area and site/admin/status/ in the cell.",
+        "Closing by the pass follows Dinis's rule: a closed issue keeps one line with the reason and a link, and can be reopened."
+      ],
+      "supersedes": "version 1 (sha256 ce81df9c248fcf644c23897c9a1fc56f0f2c2ec4736224d90cb3a70035b55f7f)",
+      "recorded_at": "2026-12-26T14:19Z",
+      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)"
     }
   ],
   "signers": {
@@ -373,7 +408,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "603e2bc",
+    "commit": "9b24838",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
