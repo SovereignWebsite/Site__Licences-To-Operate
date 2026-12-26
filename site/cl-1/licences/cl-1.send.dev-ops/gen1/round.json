@@ -1,6 +1,7 @@
 {
   "schema": "licence.round/0.1",
-  "agent": "cl-1.send.dev-ops", "generation": 1,
+  "agent": "cl-1.send.dev-ops",
+  "generation": 1,
   "session": "https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF",
   "parent": "cl-1.send.conductor@dinis gen 1",
   "opened_at": "2026-12-26T16:32Z",
@@ -10,7 +11,16 @@
   "lane_as_written": "how SGit Send is tested, built and put live: ci.yml, deploy-pages.yml, which test belongs to which code, one command on one's own machine, and the numbers",
   "asked_for": "push of its own branches to SGit-AI/SGit-AI__Website__Send with changes to .github/workflows/, tests/ and tools/ about how tests run; comments on Issues__Send. Not asked: push to dev or main, publishing, re-running or cancelling dev runs, any new service, runner, secret or token permission; each workflow change read by cl-1.security.semgrep before it is joined",
   "basis_as_written": "Dinis in cl-1.send.conductor's session, 2026-12-26T16:16:50Z: 'create a new cl-1.send/dev-ops agent (and also create an issue that the other accounts can pick it up and proposed improvements)'; NOT read at source: the id given (fc3606ea) is not on the server (get_event: not found), and the last page of that session's events (from 16:29Z) does not reach 16:16Z",
-  "for_reviewers": ["basis needs a server event id read at source, or Dinis's confirmation naming the agent in its own session or cl-1.maestro's", "workflow changes are supply-chain sensitive: no new secrets, token permissions, third-party actions or runners; pinned actions; semgrep read before join", "push to the live Send site repository: own branches only, never dev or main"],
-  "reviews": {"jml": "asked of cl-1.jml by the agent", "abp": "via cl-1.maestro to account C", "security-accountant": "via cl-1.maestro to account C"},
-  "signer": "cl-1.maestro"
+  "for_reviewers": [
+    "basis now read at source (see basis_read_at_source); the agent puts the server ids in setup.json",
+    "workflow changes are supply-chain sensitive: no new secrets, token permissions, third-party actions or runners; pinned actions; semgrep read before join",
+    "push to the live Send site repository: own branches only, never dev or main"
+  ],
+  "reviews": {
+    "jml": "conditions (Site__Agent__JML 0504c63): DO1 met, DO5 agreed by the conductor, DO2 (setup.json title and wake) blocking",
+    "abp": "via cl-1.maestro to account C",
+    "security-accountant": "via cl-1.maestro to account C"
+  },
+  "signer": "cl-1.maestro",
+  "basis_read_at_source": "Dinis in cl-1.send.conductor's session: event b7bd1d24-268f-4a90-9fd5-2804e202664d, 2026-12-26T16:16:50Z (with a screenshot), 'create a new cl-1.send/dev-ops agent ...' (read at source by cl-1.jml gen 9); event 66724ce3-0014-4bfb-af4e-1f00667c5ee4, 16:17:37Z, 'yap and sorry, it should be cl-1.send.dev-ops@dinis (since that is our current naming formula right?)' (read at source by cl-1.jml and cl-1.licence-to-operate)"
 }

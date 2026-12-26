@@ -20,16 +20,16 @@
  },
  "check_joiner": "22 PASS, 7 FAIL, 3 WARN at 32efcb7",
  "evidence": {
-  "basis": "setup.json quotes Dinis in cl-1.send.conductor's session session_018yvwtN5qVuGEcxh5KuyA1R, event fc3606ea-be5c-452a-812b-f15467344229, 2026-12-26T16:16:50Z ('... create a new cl-1.send/dev-ops agent ...'), and a name correction, both relayed. get_event on that session and uuid answered 'event not found' (16:33Z, by me). Not read at source.",
+  "basis": "Dinis in cl-1.send.conductor's session session_018yvwtN5qVuGEcxh5KuyA1R, read at source: event b7bd1d24-268f-4a90-9fd5-2804e202664d, 2026-12-26T16:16:50Z (web, user role, one screenshot not opened): 'create a new cl-1.send/dev-ops agent  (and also create an issue that the other accounts can pick it up and proposed improvements)' (read by a sub-agent of mine, text only); event 66724ce3-0014-4bfb-af4e-1f00667c5ee4, 16:17:37Z, read by me: 'yap and sorry, it should be cl-1.send.dev-ops@dinis (since that is our current naming formula right?)'. The uuid in setup.json (fc3606ea) is a local id, not on the server; the conductor gave the server ids at 16:34:57Z.",
   "start": "parent cl-1.send.conductor gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R); start prompt send/start-prompts/cl-1.send.dev-ops-gen1.md, first published as cl-1.send.devops-gen1.md (b78c351)",
   "signatures": "5983b7c, 2074cc4 and 32efcb7 signed by its key; bb70658 by the retired wrong-name key; all verified by me"
  },
  "conditions": [
   {
    "id": "DO1",
-   "blocking": true,
+   "blocking": false,
    "owner": "cl-1.send.conductor, or Dinis in cl-1.send.dev-ops's own session",
-   "what": "Basis not read at source: event fc3606ea is not on the server. Either the server uuid of Dinis's words in the conductor's session (to read with get_event), or Dinis's yes in this agent's own session naming the agent and its lane."
+   "what": "Met 2026-12-26T16:35Z: basis read at source (b7bd1d24, 66724ce3). Left to the agent: setup.json basis.event to b7bd1d24 and the name correction's event to 66724ce3, seen to 'read at source by cl-1.jml gen 9', and the words quoted as written ('running one there is a fail one', 'immeditaly')."
   },
   {
    "id": "DO2",
@@ -53,7 +53,7 @@
    "id": "DO5",
    "blocking": false,
    "owner": "cl-1.send.conductor, cl-1.licence-to-operate",
-   "what": "Push attaches before the licence (R16). Issues__Send push is covered by Dinis d531b79b (every *.send.* agent). SGit-AI__Website__Send push has no basis of its own in the record: the conductor's allowance is material. Until a basis names it, use there stays read only, and comments go through Issues__Send."
+   "what": "Push attaches before the licence (R16). Issues__Send push is covered by Dinis d531b79b (every *.send.* agent). SGit-AI__Website__Send push has no basis of its own in the record: the conductor's allowance is material. Until a basis names it, use there stays read only, and comments go through Issues__Send. Conductor agreed 16:34:57Z: Website__Send stays read only, no push attach, until Dinis's yes naming it; it asks him."
   },
   {
    "id": "DO6",
@@ -62,13 +62,18 @@
    "what": "working_repositories checked fields for Issues__Send and SGit-AI__Website__Send__API name no commit id: set them to the commits read."
   }
  ],
- "result": "conditions (DO1 and DO2 blocking)",
+ "result": "conditions (DO2 blocking; DO1 met 16:35Z)",
  "cost": {
   "parent": {
    "gen": 9,
    "note": "inline, no sub-agent; about 15k context"
   },
-  "subagents": []
+  "subagents": [
+   {
+    "task": "read event b7bd1d24 text only (screenshot event)",
+    "tokens": 68697
+   }
+  ]
  },
  "hashed_files": {
   "area/role.md": "826fd625cb03",
@@ -78,5 +83,6 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "32efcb7"
+ "hashed_at": "32efcb7",
+ "updated_at": "2026-12-26T16:35Z"
 }
