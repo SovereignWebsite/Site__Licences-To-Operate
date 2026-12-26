@@ -4,10 +4,10 @@
  "generation": 1,
  "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
- "drafted_at": "2026-12-26T14:15Z",
+ "drafted_at": "2026-12-26T14:16Z",
  "valid_until": "end of this session (gen 1)",
  "result": "licensed with conditions",
- "lane": "Read only, then report: Kanban board page, daily status on request, and hand-drawn SVG status infographics of the Send work, from Issues__Send, members' areas and git history.",
+ "lane": "Curator and creator of Send issues (Issues__Send issues/ only: keeps the list short, the ontology and taxonomy right, closes what is done), and reports: Kanban board page, status on request, hand-drawn SVG status infographics of the Send work",
  "r1": "Dinis, in cl-1.maestro's session, 2026-12-22T18:48:01Z, event de6ded86-32fc-85ce-bfb0-b59902bf3552: \"Yes, I confirm the lanes.\" (the four Send agents' lanes; read at source by cl-1.maestro and the agents)",
  "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e-95a6-81d7-bc49-fd7235e0dcb1: \"can you make sure that we are using ABPs and LtOs for all agents\" (read at source by cl-1.maestro and cl-1.licence-to-operate); cl-1.maestro asked for these drafts the same morning",
  "scope": {
@@ -16,7 +16,7 @@
   "push_covered": [
    "SovereignWebsite/Site__Agent__Programme-Manager (own area)",
    "SovereignWebsite/AgileCell__App__SGit-Send: site/admin/status/ only",
-   "SovereignWebsite/Issues__Send: read only"
+   "SovereignWebsite/Issues__Send: issues/ only, as curator (rules/roles.json): signed commits, and issue and label changes on GitHub; the maintainer's files stay with cl-1.send.conductor"
   ]
  },
  "reviews": {
@@ -31,10 +31,12 @@
   "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
   "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
   "Curator and creator of issues in Issues__Send (rules/roles.json curator, issues/ only; Dinis's words above): creates, edits, joins and closes issues to keep the list short and the ontology and taxonomy right; never closes a question waiting for Dinis, an unrepaired weakness, or a task someone is working on; never changes ontology/, releases/, rules/, settings.json, GitHub-Issues-FS/ or library/ (the maintainer's); never claims or assigns work; every commit signed with its name and account; nothing private or unfixed in an issue.",
-  "One scheduled wake a day (06:13 UTC, trig_0165rVSjChd6aHbErrdQg4MY) for the issue pass, on Dinis's words; on that wake only the issue pass: nothing live, no money, no new sessions, nothing that is Dinis's to decide; a cost line each pass. Status otherwise on request only; publishes only in its own area and site/admin/status/ in the cell."
+  "One scheduled wake a day (06:13 UTC, trig_0165rVSjChd6aHbErrdQg4MY) for the issue pass, on Dinis's words; on that wake only the issue pass: nothing live, no money, no new sessions, nothing that is Dinis's to decide; a cost line each pass. Status otherwise on request only; publishes only in its own area and site/admin/status/ in the cell.",
+  "Closing by the pass follows Dinis's rule: a closed issue keeps one line with the reason and a link, and can be reopened."
  ],
  "open": [
-  "least access (Dinis)"
+  "JML re-check (asked of cl-1.jml)",
+  "account C look at the wider Issues__Send write (asked by cl-1.maestro; does not hold the licence)"
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title.",
  "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",

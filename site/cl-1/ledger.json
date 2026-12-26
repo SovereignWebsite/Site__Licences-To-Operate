@@ -92,7 +92,10 @@
       ],
       "recorded_at": "2026-12-24T10:25Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "Site__Agent__Programme-Manager fac9032, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (agent's report, 24 Dec)"
+      "shown": "Site__Agent__Programme-Manager fac9032, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (agent's report, 24 Dec)",
+      "notes": [
+        "26 Dec 2026: version 1's read-only line on Issues__Send no longer binds it: Dinis's words in its session (events e72cf9d2, 14:10:39Z, and 7a9751da, 14:11:09Z, read at source) make it curator and creator of issues with one daily wake; version 2 drafted, to be signed by cl-1.maestro (cl-1.maestro, 26 Dec)"
+      ]
     },
     {
       "agent": "cl-1.maestro@dinis",
@@ -370,7 +373,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "5577334",
+    "commit": "f070e1d",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
