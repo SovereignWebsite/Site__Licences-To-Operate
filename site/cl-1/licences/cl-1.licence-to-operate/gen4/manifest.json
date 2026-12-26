@@ -29,7 +29,15 @@
       "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.licence-to-operate_gen4.json",
       "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
       "copied_at": "2026-12-26T12:58Z"
+    },
+    {
+      "path": "licence.json",
+      "sha256": "ac5d10c0863def7a3e3a28ebb8adf39fa2f8fc7858db545d3fcef488869207b4",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+      "source_commit": "18cbeae",
+      "source_signed_by": "cl-1.maestro@dinis (verified)",
+      "copied_at": "2026-12-26T13:02Z"
     }
   ],
-  "updated_at": "2026-12-26T12:58Z"
+  "updated_at": "2026-12-26T13:02Z"
 }

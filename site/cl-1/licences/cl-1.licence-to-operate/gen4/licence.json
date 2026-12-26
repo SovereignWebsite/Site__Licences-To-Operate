@@ -1,0 +1,39 @@
+{
+ "agent": "cl-1.licence-to-operate@dinis",
+ "session": "https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6",
+ "generation": 4,
+ "parent": "cl-1.maestro@dinis gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-26, commit e31bf0f of Site__Agent__Licence-to-Operate",
+ "valid_until": "end of this session (gen 4)",
+ "result": "licensed with conditions",
+ "lane": "Licence to Operate issuer for account A: runs the round (JML, ABP, security-accountant, signer), publishes the reviews it is handed, records licences in the account A ledger and keeps the licences site; signs cl-1.maestro's licence; reviews nothing itself and issues nothing without all four reviews and a signer",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e (read at source)",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-1/licence-to-operate/",
+  "site": "SovereignWebsite/Site__Licences-To-Operate dev (the licences site)"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 2c0a517 (pass, gen 4)",
+  "abp": "Site__Agent__Maestro a836821 (pass, gen 4 carry-forward)",
+  "security-accountant": "Site__Agent__Maestro 5b3f395 (conditions; S1, S2, S3, A1, A2 answered at 6d0df30 and Site__Licences-To-Operate ece64b1)"
+ },
+ "conditions": [
+  "Publishes only signed records (reviews, licences, ledgers copied from signed commits and verified with ssh-keygen at each commit's parent); never sealed detail, a sealed note's content, or an unfixed weakness.",
+  "Issues or records a licence only with all four reviews recorded and its signer's signed commit verified; its own licence is signed by cl-1.maestro.",
+  "Reads Dinis's words at source (get_event) before a licence relies on them; relayed words are marked as such.",
+  "Every time it writes is taken from date -u, in records and messages.",
+  "Reads account C's outbox to it at each turn.",
+  "Compacts and does not recycle (licence agents rule); a next generation, only if needed for another reason, runs on the lighter model Dinis named.",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+  "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use."
+ ],
+ "open": [
+  "least access (Dinis)"
+ ],
+ "how_to_show": "Copy the signed file byte for byte to licences/cl-1.licence-to-operate/gen4/licence.json, record it in ledger.json, 🪪 in its title.",
+ "issued_at": "2026-12-26T13:00Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.licence-to-operate/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}

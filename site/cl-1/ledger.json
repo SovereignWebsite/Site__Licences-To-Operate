@@ -254,6 +254,70 @@
         "role.md and setup.json wording changed at 718a437, JML pass 6d58fa5; recycle mark is 600000 (cl-1.maestro, 24 Dec 10:41Z). Both go into gen 2's licence; gen 2 takes the name sdlc.semgrep (Dinis, 22 Dec, per its restart.md), so its carry-forward covers a change of name and key."
       ],
       "shown": "Site__Agent__Security 2f0f152, site/factory/dinis-cruz/cl-1/semgrep/licence/licence.json (agent's report); recycle.mark 600000 set"
+    },
+    {
+      "agent": "cl-1.licence-to-operate@dinis",
+      "generation": 4,
+      "session": "session_018yvwtMuk2hgB66c4ojiTc6",
+      "account": "cl-1",
+      "issued_at": "2026-12-26T13:00Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.licence-to-operate/license.json",
+      "record_commit": "18cbeae",
+      "record_sha256": "ac5d10c0863def7a3e3a28ebb8adf39fa2f8fc7858db545d3fcef488869207b4",
+      "copy": "licences/cl-1.licence-to-operate/gen4/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 2c0a517 (pass, gen 4)",
+        "abp": "Site__Agent__Maestro a836821 (pass, gen 4 carry-forward)",
+        "security-accountant": "Site__Agent__Maestro 5b3f395 (conditions; S1, S2, S3, A1, A2 answered at 6d0df30 and Site__Licences-To-Operate ece64b1)"
+      },
+      "state": "issued",
+      "valid_until": "end of this session (gen 4)",
+      "conditions": [
+        "Publishes only signed records (reviews, licences, ledgers copied from signed commits and verified with ssh-keygen at each commit's parent); never sealed detail, a sealed note's content, or an unfixed weakness.",
+        "Issues or records a licence only with all four reviews recorded and its signer's signed commit verified; its own licence is signed by cl-1.maestro.",
+        "Reads Dinis's words at source (get_event) before a licence relies on them; relayed words are marked as such.",
+        "Every time it writes is taken from date -u, in records and messages.",
+        "Reads account C's outbox to it at each turn.",
+        "Compacts and does not recycle (licence agents rule); a next generation, only if needed for another reason, runs on the lighter model Dinis named.",
+        "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+        "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use."
+      ],
+      "recorded_at": "2026-12-26T13:02Z",
+      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
+      "shown": "this file is the issuer's own copy (licences/cl-1.licence-to-operate/gen4/licence.json); 🪪 in its title"
+    },
+    {
+      "agent": "cl-1.jml@dinis",
+      "generation": 9,
+      "session": "session_018yvwtMZGy594KZbg7pfR5D",
+      "account": "cl-1",
+      "issued_at": "2026-12-26T13:02Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.jml/license.json",
+      "record_commit": "3bc3dd4",
+      "record_sha256": "149de81ca9e660f4d4e8a4fb609b38c42620f848a13ac9022d69b9bbd4f3d3b1",
+      "copy": "licences/cl-1.jml/gen9/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML d5affa4 by cl-3.jml (pass, no conditions; another agent, as asked)",
+        "abp": "Site__Agent__Maestro a836821 (pass, carry-forward)",
+        "security-accountant": "Site__Agent__Maestro 5b3f395 (security pass; accountant A1 met at Site__Agent__JML 1021d58)",
+        "carry_forward": "licences/cl-1.jml/gen9/carry-forward-2026-12-24.json; gen 2 conditions J1 to J5, S1, S2, A1, A2 met (2bd4911, f7f89f9)"
+      },
+      "state": "issued",
+      "valid_until": "end of this session (gen 9)",
+      "conditions": [
+        "Reviews only; it never issues, signs or records a licence, and never reviews itself.",
+        "Every review reads Dinis's words at source before relying on them, verifies signatures at each commit's parent, and records tokens and cost.",
+        "Key exposures: a key printed only in a session's own transcript, and in no file, commit or message, is logged as \"Key exposure:\" and is not an incident (Dinis, cl-1.maestro's session, 2026-12-14T14:59:39Z, event b56c8909-9767-482c-858a-32410fa2a394, read at source by cl-1.maestro); any other exposure is an incident. It reports both to the issuer.",
+        "Compacts and does not recycle (licence agents rule); cost line with figures from get_session at each state change.",
+        "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+        "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use."
+      ],
+      "recorded_at": "2026-12-26T13:02Z",
+      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)"
     }
   ],
   "signers": {
@@ -273,7 +337,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "0986095",
+    "commit": "cc31a09",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

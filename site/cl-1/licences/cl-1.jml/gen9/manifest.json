@@ -29,7 +29,15 @@
       "source_path": "site/factory/dinis-cruz/cl-3/licence/cl-1.jml/jml_gen9.json",
       "source_signed_by": "cl-3.jml@dinis (verified with ssh-keygen at the commit's parent)",
       "copied_at": "2026-12-26T13:01Z"
+    },
+    {
+      "path": "licence.json",
+      "sha256": "149de81ca9e660f4d4e8a4fb609b38c42620f848a13ac9022d69b9bbd4f3d3b1",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+      "source_commit": "3bc3dd4",
+      "source_signed_by": "cl-1.maestro@dinis (verified)",
+      "copied_at": "2026-12-26T13:02Z"
     }
   ],
-  "updated_at": "2026-12-26T13:01Z"
+  "updated_at": "2026-12-26T13:02Z"
 }
