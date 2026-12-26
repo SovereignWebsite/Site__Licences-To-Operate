@@ -252,7 +252,8 @@
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
       "notes": [
         "role.md and setup.json wording changed at 718a437, JML pass 6d58fa5; recycle mark is 600000 (cl-1.maestro, 24 Dec 10:41Z). Both go into gen 2's licence; gen 2 takes the name sdlc.semgrep (Dinis, 22 Dec, per its restart.md), so its carry-forward covers a change of name and key."
-      ]
+      ],
+      "shown": "Site__Agent__Security 2f0f152, site/factory/dinis-cruz/cl-1/semgrep/licence/licence.json (agent's report); recycle.mark 600000 set"
     }
   ],
   "signers": {
@@ -272,7 +273,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "babb5c7",
+    "commit": "f565ede",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

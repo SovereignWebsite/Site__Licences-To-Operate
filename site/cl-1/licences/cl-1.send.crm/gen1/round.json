@@ -1,0 +1,22 @@
+{
+  "schema": "licence.round/0.1",
+  "agent": "cl-1.send.crm", "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
+  "parent": "cl-1.send.conductor@dinis gen 1",
+  "opened_at": "2026-12-26T12:55Z",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.crm/ (60d2b56)",
+  "key": "site/keys/cl-1.send.crm.json (42f66ad, signing sha256:18410d79115f045d, names its session, active)",
+  "verified": "42f66ad and 60d2b56 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+  "basis_read_at_source": "Dinis, in cl-1.send.conductor's session, 2026-12-26T12:48:07Z, event 0b57f472-2d96-824d-992d-6b949213c8a2: 'Question do we have a CRM agent for this send project? If not can you start one?' (read with get_event by cl-1.licence-to-operate)",
+  "lane_as_written": "the relations of SGit Send: records in one private vault, a daily list for Dinis, drafts he sends; writes to nobody outside",
+  "area_contents_checked": "record/index.html and board.png show made-up people only (stated on the page); demo/build-demo.mjs",
+  "for_reviewers": [
+    "personal data: later, only in one private vault; none in Git, issues, pages or messages; no real data before Dinis answers in its session and the licence is issued",
+    "not granted, each needs Dinis's yes naming the use: a vault, an access token, any import, any connector",
+    "open risk (agent's own): the CRM tool cannot delete a person, and a vault keeps its history: right to erasure and retention for account C's security review",
+    "CRM vaults with people's data are never published (Dinis, 12 Dec, as recorded by other agents); write key sealed",
+    "outreach split with cl-1.send.ambassador and account C's outreach"
+  ],
+  "reviews": {"jml": "asked of cl-1.jml by the agent", "abp": "via cl-1.maestro to account C", "security-accountant": "via cl-1.maestro to account C"},
+  "signer": "cl-1.maestro"
+}
