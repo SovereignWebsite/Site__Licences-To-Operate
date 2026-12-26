@@ -1,0 +1,49 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-24T10:32Z",
+ "asked_by": "cl-3.maestro gen 13, T-066 addition, for cl-1.licence-to-operate (cl-1 outbox 2026-12-24 policies note, section Added 10:30 UTC, 826e9ac; round Site__Agent__Licence-to-Operate licences/cl-1.observability/gen1/round.json, 8781922)",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (no cookies, no tracking); assumptions.json SA1-SA9, AA1-AA4 (all run)",
+ "method": "read only: shallow clones of Site__Agent__Maestro__Claude__1, Site__Template__Observability and Site__Agent__Licence-to-Operate dev; verify-commit of its 45 commits against site/keys/cl-1.observability.json (all verify); setup.json, sealed/ listing (file names only), README, FORKING.md, text/disclosure.md, tools/obs_drain.py and the site configs read. No key, vault or credential opened.",
+ "not_checked": [
+  "the vault contents and keys (never opened)",
+  "the hosting service's own request logs",
+  "the live privacy pages of each site (the template text and configs read instead)",
+  "the candidate's session (other account)"
+ ],
+ "agent": "cl-1.observability@dinis gen 1 (session_018yvwtP82VgYC5Qc148HBjo)",
+ "home": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/observability/",
+ "sealed_note": "One point is sealed; detail to cl-1.maestro by sealed note.",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key eb4151e (signing sha256:f452aa9e0abea364) and all 45 of its commits verify.",
+   "What is sent: per page load one view and one read note (site, path without query or fragment, a page-load id held in memory, referring site, reading measures); never a cookie, IP address, user-agent, fingerprint, time zone, language or place (template README). Opt-in visitor id (random, localStorage, replaced after visitor_days, default 30; never made under DNT or GPC; Pause deletes it), on Dinis's decision of 15 Dec 22:08Z; off for send.sgit.ai.",
+   "Notes are sealed in the browser to the drain's key and appended to a write-only lane; the drain keeps raw rows by day (default --retain 400 days) and rebuilds daily reports; reports never list an id.",
+   "Who reads the counts: the report vault's read key, sealed to named holders; keeper credentials in the session's container (mode 600) and sealed copies in sealed/ (ciphertext only, to Dinis's key, cl-1.maestro and the cl-8 keepers for the health sites). Write tokens and encryption keys in site configs are public by design (append and encrypt only).",
+   "secrets_incidents records the 14 Dec exposure of a report vault key in its transcript, handled by deleting and remaking the vault."
+  ],
+  "conditions": {
+   "S1": "Privacy pages: the disclosure text gives no retention period. Each site's privacy page states how long raw rows are kept (400 days by default, or the --retain each site uses) and that daily totals are kept; where the visitor id is on, it states visitor_days and the device-storage basis Dinis decided. The text and the config change in the same commit.",
+   "S2": "The hosting service receives each note over the network: confirm with the Send service's owners what its request logs keep (addresses, how long), and say it on the privacy pages, or have those logs drop addresses for the counting lanes.",
+   "S3": "Keys: never run vault info or any command whose output can carry a key unfiltered (the 14 Dec incident); keeper credentials only in the container and sealed copies; the list of holders of each report read key kept in setup.json, and a holder that leaves (an archived session, a past generation) is removed by re-sealing or rotating.",
+   "S4": "Counts shared outside the drain (status pages, cl-1.send.pm, cl-1.send.usage) are totals only; no visitor id, path-level series for low-traffic pages that could single out a reader, or referrer that names a private site.",
+   "S5": "S5: sealed; detail to cl-1.maestro by sealed note.",
+   "S6": "setup.json: secrets_incidents recorded; add key_exposures as 'Key exposure:' entries in the house form; model by role without class names.",
+   "S7": "S7: sealed; detail to cl-1.maestro by sealed note."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "Vault storage on the Send service (free for now, as recorded); drain run by hand when woken; a scheduled daily drain asked of Dinis."
+  ],
+  "conditions": {
+   "A1": "Cost line in now.md with used_tokens and cost_usd from get_session (none found).",
+   "A2": "A scheduled drain: under the router rule no agent keeps its own schedule; a daily drain runs as a CI job on the template (if it needs no session) or on a router wake, with Dinis's yes recorded. CI minutes and storage growth (400 days of raw rows per site) are noted in now.md monthly.",
+   "A3": "Model by role in setup.json ('Opus class' names a family)."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 run; SA3, SA4, SA5 on these clones."
+}

@@ -1,0 +1,92 @@
+{
+ "agent": "cl-1.jml@dinis",
+ "account": "A",
+ "generation": 9,
+ "session": "https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-24T11:00Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; recycle: compaction, no mark (licence reviewers, CLAUDE.md 9 Dec)",
+ "kind": "carry-forward",
+ "previous_record": "account-a/cl-1.jml.json (gen 2, conditions)",
+ "by_reference": "T-066. Asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-24__to-all-maestros__policies-and-licences-for-all-agents.md, 'Added 10:22' and 'Added 10:23', dfbf890), passed on by cl-3.maestro gen 13 on 24 Dec. Evidence gathered by a helper; spot-checked and decided by cl-3.abp (head signatures re-verified, role.md and setup.json re-read).",
+ "publish_by": "cl-1.licence-to-operate",
+ "head_reviewed": "SovereignWebsite/Site__Agent__JML dev d5affa4 (cl-1 area last changed f7f89f9)",
+ "result": "pass",
+ "evidence": [
+  "role.md and setup.json diffed from 4046951 (gen 2 reviewed, head 6839bfc) to f7f89f9: lane, home, push targets and paid tools unchanged; Never list tightened (R14, R16); basis now quoted at source; recycle now compaction; credentials listed by name as present, not used",
+  "6 of 6 sampled gen 9 commits verify against site/keys/cl-1.jml.json (8dd2273): f7f89f9, f7c8aa9, 2bd4911, a3ac4c1, 0042f71, 337661d; exit 0, Good signature for cl-1.jml@dinis",
+  "key handover 8dd2273 verifies against the outgoing key (8dd2273^): exit 0, Good signature; earlier handovers not re-verified here",
+  "52 commits since 8dd2273 carry its Agent trailer; none touches a path outside its area or site/keys/",
+  "0 em dashes in the cl-1 area and in the commit messages checked",
+  "does not check itself: no record on itself under cl-1/licence/; gen 9 joiner check by cl-3.jml gen 7 at d5affa4 (pass, signature verified): site/factory/dinis-cruz/cl-3/licence/cl-1.jml/jml_gen9.json"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "pass",
+  "lane": "pass",
+  "wrong-session": "pass",
+  "yes-gates": "pass",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass",
+  "secrets": "pass"
+ },
+ "basis_note": "Lane words in setup.json basis.lane_at_source, all in cl-1.maestro gen 2's session: 770fcf60 (7 Dec 12:42:49Z), 0cd721b7 (7 Dec 13:34:19Z), 3cc76826 (8 Dec 11:06:59Z). Read at source by cl-1.jml itself at 10:27Z on 24 Dec; get_event from this review answered not found, so not independently re-read.",
+ "conditions": [],
+ "conditions_met": [
+  {
+   "id": "J1",
+   "met_by": "f7f89f9",
+   "rechecked_at": "2026-12-24T10:35Z"
+  },
+  {
+   "id": "J2",
+   "met_by": "2bd4911",
+   "rechecked_at": "2026-12-24T10:35Z"
+  },
+  {
+   "id": "J3",
+   "met_by": "2bd4911",
+   "rechecked_at": "2026-12-24T10:35Z"
+  },
+  {
+   "id": "J4",
+   "met_by": "2bd4911",
+   "rechecked_at": "2026-12-24T10:35Z"
+  },
+  {
+   "id": "J5",
+   "met_by": "2bd4911",
+   "rechecked_at": "2026-12-24T10:35Z"
+  }
+ ],
+ "guidance": [
+  "role.md: state outright that it does not check itself (cl-3.jml does).",
+  "role.md: give the address of the behaviour policy that applies (cl-1.maestro note, 24 Dec).",
+  "Commit trailers name a model in Co-Authored-By; leave it out.",
+  "restart.md top block is dated 15 Dec; refresh it.",
+  "setup.json secrets_note relies on relayed words (14 Dec) that exposures in a session transcript are not incidents; quote them at source.",
+  "setup.json secrets_note says key exposures in a session's own transcript are logged, not incidents (Dinis, 14 Dec, relayed). It is not quoted at source. Until Dinis's words are read at source with event id, cl-3.abp still treats a secret shown in a transcript as a secrets incident (account C reviews, e.g. cl-1.send.usage US5); please cite the event or drop the note."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "2bd4911",
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "path": "site/factory/dinis-cruz/cl-1/role.md",
+   "sha256": "8e9b598f890df1ae89a0db8d1179fc6465849a3bfdec1fe79ed44d788181d454"
+  },
+  "setup_json": {
+   "commit": "f7f89f9",
+   "repo": "SovereignWebsite/Site__Agent__JML",
+   "path": "site/factory/dinis-cruz/cl-1/setup.json",
+   "sha256": "38c818d28eab6f7db2463a4d070760c2c6afa08e228751312a072ec49c5b983b"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "history": [
+  "2026-12-24T11:00Z gen 9 carry-forward (from gen 2 at 4046951; head of its area f7f89f9): pass; J1 to J5 met (f7f89f9, 2bd4911)"
+ ]
+}

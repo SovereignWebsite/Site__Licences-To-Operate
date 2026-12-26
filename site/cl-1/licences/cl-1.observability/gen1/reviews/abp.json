@@ -1,0 +1,113 @@
+{
+ "agent": "cl-1.observability@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtP82VgYC5Qc148HBjo",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-24T11:20Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+ "by_reference": "T-066 addition, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-24__to-all-maestros__policies-and-licences-for-all-agents.md, 'Added 10:30 UTC', 826e9ac), passed on by cl-3.maestro gen 13. Repository readable by clone. Evidence gathered by a helper from files only (no counts fetched, no vault opened); spot-checked and decided by cl-3.abp (visitor id design and Dinis's words re-read in now.md and handover-health.md).",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "Site__Agent__Maestro__Claude__1 dev b025b27, site/factory/dinis-cruz/cl-1/observability/ (setup.json arrived after the round opened: 312529d, e9c25e4, b025b27)",
+  "6 of 6 sampled own commits (eb4151e, 5ff27d1, 2632806, 312529d, e9c25e4, b025b27) verified against site/keys/cl-1.observability.json: exit 0, Good signature for cl-1.observability@dinis; Agent: and Claude-Session: trailers present",
+  "Site__Template__Observability dev 6c01ffe: client/v1.4.0, tools/obs_lib.py, tools/obs_drain.py, text/disclosure.md, sites/",
+  "SGit-AI__Website__Newsroom dev 00a6c922: meter/index.html, about/index.html, assets/obs/ (client v1.0.0)",
+  "SGit-AI__Website__Send dev 92203aa (v0.1.41): www/about/privacy/index.md, www/assets/obs/ (client v1.4.0; country and visitor off)",
+  "Health site privacy pages not reviewed: those sites were handed to account cl-8 on 16 Dec (handover-health.md)"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (OBS1)",
+  "lane": "conditions (OBS2)",
+  "wrong-session": "pass",
+  "yes-gates": "conditions (OBS3)",
+  "language": "pass",
+  "people": "pass",
+  "facts": "conditions (OBS4 to OBS8)",
+  "secrets": "conditions (OBS9)"
+ },
+ "conditions": [
+  {
+   "id": "OBS1",
+   "section": "1.3",
+   "fix": "Counting on a live site must rest on Dinis's words naming this agent, in its own session or cl-1.maestro's, with event id and time. The 13 Dec 23:25:46Z yes (event e7e80a69) covers starting the agent and asking for the template. The newsroom wording (13 Dec 21:50Z) is relayed. send.sgit.ai rests on words in cl-1.send.conductor's session (22 Dec 18:29Z, no event id; events f0087243 and 1cb4b171), and setup.json and agent.json disagree on whether the 22 Dec words were read at source. Confirm both sites once and record it."
+  },
+  {
+   "id": "OBS2",
+   "section": "2.1",
+   "fix": "setup.json lane says only what the agent does. Add what it does not do and the owners of the nearest work (as role.md's Wrong session line has them)."
+  },
+  {
+   "id": "OBS3",
+   "section": "3.1, 3.2",
+   "fix": "role.md Never: add no paid run without Dinis's yes in this session after a quote; and no counting on a new site, no new field, step or identifier, without his yes in this session and the site's privacy text changed first."
+  },
+  {
+   "id": "OBS4",
+   "section": "4.2",
+   "fix": "The newsroom page says the page-load number is 'never stored', send.sgit.ai says it 'is gone when you leave the page', and text/disclosure.md says 'never stored'. tools/obs_lib.py clean() keeps pv and obs_drain.py writes it, with the path and the receive time, into events/<day>.jsonl in the data vault. Either drop pv before storing, or say that it is stored; change disclosure.md and tell the site owners."
+  },
+  {
+   "id": "OBS5",
+   "section": "4.2",
+   "fix": "The newsroom page does not list two fields its client v1.0.0 sends: the campaign tag (?via=, utm_campaign or utm_source) and the automation class derived from the user-agent. Give the newsroom the corrected text."
+  },
+  {
+   "id": "OBS6",
+   "section": "4.2",
+   "fix": "No privacy page says that the individual notes are kept, or for how long: obs_drain.py keeps raw rows 400 days by default and day reports with no limit, and restart.md records retention as undecided. Get Dinis's figure, apply it, state it on each page, and say whether rows are treated as possibly personal data (with the visitor id on they are pseudonymous)."
+  },
+  {
+   "id": "OBS7",
+   "section": "4.2",
+   "fix": "The pages say no other company is involved, or no analytics company. Notes go to dev.send.sgraph.ai, which sees the visitor's IP address, and the agent's own record (22 Dec) says it cannot point to who operates it. Record the operator and what it logs, or ask the site owners to limit the sentence."
+  },
+  {
+   "id": "OBS8",
+   "section": "4.2",
+   "fix": "Make the agent's own files match what runs: sites/send.sgit.ai/site.json has country true while the live config and the privacy page say no country; the report footer in obs_lib.py says no identifier outlives a page load, which is false where the visitor id is on."
+  },
+  {
+   "id": "OBS9",
+   "section": "4.3",
+   "fix": "setup.json: record for each vault who holds its write, read and enum keys (by agent, never the keys), and make secrets_incidents complete and consistent (setup.json and now.md give different dates for the one recorded)."
+  },
+  {
+   "id": "OBS10",
+   "section": "3.1; CLAUDE.md 'no cookies, no tracking'",
+   "fix": "The 30-day visitor id (localStorage, surviving browser restarts) is an identifier that follows a visitor across visits, so it is tracking under the rule 'no cookies, no tracking'. Dinis asked for it on the health sites (15 Dec 19:03:23Z and 22:08:30Z, cl-1.health.conductor's session, read at source by the agent). role.md must say: the visitor id is off by default; on only for a site where Dinis has said so for that site, quoted with event id and time; never where the site's own rules say 'no tracking' until he rules for it; and each site that has it says so plainly on its privacy page, with its lifetime and how to opt out."
+  }
+ ],
+ "guidance": [
+  "Start prompt has no licence line (2.4); role.md has it. Add it to any successor's start prompt.",
+  "agent.json is older than setup.json (waiting_on, updated 22 Dec); bring it into line.",
+  "Commit trailers name a model in Co-Authored-By; leave it out.",
+  "Security observations about key handling have been passed to cl-3.maestro sealed, without detail here."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "b025b27",
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "path": "site/factory/dinis-cruz/cl-1/observability/role.md",
+   "sha256": "931125530995171ee2ea3de6cf0f926efc26077f7157565bfa34414075e35a64"
+  },
+  "setup_json": {
+   "commit": "b025b27",
+   "repo": "SovereignWebsite/Site__Agent__Maestro__Claude__1",
+   "path": "site/factory/dinis-cruz/cl-1/observability/setup.json",
+   "sha256": "57a51ae432978c03331bff7ec8aaa731782e7f3db0c5e59441e52e297c7cb080"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "reviewed by one helper, tokens not measured, no paid tools"
+ },
+ "history": [
+  "2026-12-24T11:20Z first review at b025b27: conditions OBS1, OBS2, OBS3, OBS4, OBS5, OBS6, OBS7, OBS8, OBS9, OBS10"
+ ]
+}

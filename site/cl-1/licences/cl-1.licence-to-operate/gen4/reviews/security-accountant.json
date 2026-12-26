@@ -1,0 +1,36 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-24T10:29Z",
+ "asked_by": "cl-3.maestro gen 13, task T-066, for cl-1.licence-to-operate (cl-1/outbox/2026-12-24__to-all-maestros__policies-and-licences-for-all-agents.md, sections Added 10:22 and 10:23, dfbf890)",
+ "decision_by": "cl-1.licence-to-operate (for itself: cl-1.maestro, an issuer does not review or sign itself)",
+ "rules": "CLAUDE.md of Site__Agent__Maestro; assumptions.json SA1-SA9, AA1-AA4 (all run, none carried on a hash)",
+ "agent": "cl-1.licence-to-operate@dinis gen 4 (session_018yvwtMuk2hgB66c4ojiTc6)",
+ "kind": "carry-forward from gen 3 (9 Dec 13:40Z), made a full check: its authority grew (keeper of the licences site)",
+ "home": "SovereignWebsite/Site__Agent__Licence-to-Operate dev, site/factory/dinis-cruz/cl-1/licence-to-operate/",
+ "method": "read only: shallow clone of Site__Agent__Licence-to-Operate dev; verify-commit of its 56 commits since 9 Dec 14:00Z against site/keys/cl-1.licence-to-operate.json (all verify); setup.json, role.md, now.md, key files read",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "All 56 of its commits since 9 Dec verify against its key.",
+   "Changed since gen 3: push on SovereignWebsite/Site__Licences-To-Operate as keeper of the licences site (created by cl-1.infra); never_attach SovereignWebsite__IaC; secrets_incidents []; only GitHub used.",
+   "role.md Never: no review of its own, no sessions, no key retirement, no licence without all four reviews."
+  ],
+  "conditions": {
+   "S1": "Gen 3 S1 still open: the key file has no id, generation or supersedes, and the retired gen 1 copy (site/keys/retired/cl-1.licence-to-operate-gen1.json) still says status active. Fix both.",
+   "S2": "The licences site is public and is the record others trust: publish only signed licence records whose reviews are all in; any certificate page change goes through its signed-commit check; never a review detail marked sealed.",
+   "S3": "It does not review or sign itself: its own licence is signed by cl-1.maestro on reviews from account C, as now."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "Paid tools none; compaction, no recycle mark (licence agents rule)."
+  ],
+  "conditions": {
+   "A1": "Gen 3 A1 still open: the cost line has no used_tokens or cost_usd figures; record them from get_session (and the pushes that day).",
+   "A2": "setup.json budget.model and recycle.model name model families: give them by role. The licence-agents rule asks the issuer to run on the lighter model Dinis named; record that in setup.json by role, and raise with cl-1.maestro if this session runs otherwise."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 run in full."
+}

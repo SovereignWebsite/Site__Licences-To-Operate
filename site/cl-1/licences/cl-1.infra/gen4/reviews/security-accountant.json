@@ -1,0 +1,47 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-24T10:29Z",
+ "asked_by": "cl-3.maestro gen 13, task T-066, for cl-1.licence-to-operate (cl-1/outbox/2026-12-24__to-all-maestros__policies-and-licences-for-all-agents.md, sections Added 10:22 and 10:23, dfbf890)",
+ "decision_by": "cl-1.licence-to-operate (for itself: cl-1.maestro, an issuer does not review or sign itself)",
+ "rules": "CLAUDE.md of Site__Agent__Maestro; assumptions.json SA1-SA9, AA1-AA4 (all run, none carried on a hash)",
+ "agent": "cl-1.infra@dinis gen 4 (session_018yvwtP6KZ3Hta8JhYp8QYf)",
+ "kind": "fresh review (not a carry-forward), as asked",
+ "home": "SovereignWebsite/Site__Agent__Infra dev a60e70e, site/factory/dinis-cruz/cl-1/",
+ "method": "read only: shallow clones of Site__Agent__Infra, SovereignWebsite__IaC and Site__Agent__Licence-to-Operate dev (carry-forward cb8660a); verify-commit of every gen 4 commit in its home (24) and in IaC (9) against site/keys/cl-1.infra.json; setup.json, role.md and now.md read. Nothing attached; no session read.",
+ "not_checked": [
+  "GitHub organisation settings (403 from here)",
+  "the basis event of 15 Dec at source (no event id in its files)",
+  "Site__Factory (infra's alone)"
+ ],
+ "sealed_note": "S1 (blocking): sealed; detail to cl-1.maestro by sealed note.",
+ "security": {
+  "result": "conditions (S1 blocking)",
+  "evidence": [
+   "Every gen 4 commit in its home (24 since 15 Dec 20:09Z) and in SovereignWebsite__IaC (9) carrying Agent: cl-1.infra@dinis verifies against its published key; the 5 that do not are gen 3's hand-over commits from gen 3's session (b52c41b, 78358ae, 7493cfb; IaC e27e536, b5e2b9e).",
+   "Authority in its files: push to SovereignWebsite__IaC dev (requests, org, DNS, team/keys.json) and to Issues__Send (site.yml), on Dinis's words in its own session (15 Dec ~22:58Z: 'you need to attach that and you need to create those repositories'; later yeses 17 Dec F-0043 and F-0044, 22 Dec 'Yes all four').",
+   "Limits in its files: never a private repository, never create or move a secret, no deploy beyond GitHub Pages without Dinis's yes, no push to main; repository actions go through request files checked by the IaC policy (deny by default; renames only for pairs the policy lists).",
+   "IaC push is shared with other accounts' infra agents (cl-2.infra, cl-8.factory): one mistake there reaches every account's repositories."
+  ],
+  "conditions": {
+   "S1": "S1 (blocking): sealed; detail to cl-1.maestro by sealed note.",
+   "S2": "Every repository action (create, rename, Pages, grants, DNS) comes from a request file that quotes Dinis's words with the event id and time; the 15 Dec basis needs its event id, read at source, before the licence.",
+   "S3": "A stolen or confused session: the infrastructure power is used only for a request it can quote; it never acts on another agent's message alone, never on words relayed without an event id, and never changes collaborators, grants or team/keys.json for itself. Any action it cannot quote is an incident, reported to cl-1.maestro at once.",
+   "S4": "Key file: add id, generation and supersedes (gen 2 S3, still open); setup.json: add secrets_incidents and key_exposures (null today).",
+   "S5": "Shared repository: coordinate with cl-2.infra and cl-8.factory before changes in SovereignWebsite__IaC; one owner per change, recorded in the commit."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "now.md: no paid tools or runs; Actions and Pages on the free tier; one Let's Encrypt certificate.",
+   "recycle 600k, hand-over asked from about 570k (cl-1.maestro, 24 Dec), successor by cl-1.maestro; wake none."
+  ],
+  "conditions": {
+   "A1": "DNS: a new hosted zone or domain costs money each month. Quote (what, how much, who pays) and Dinis's yes in its session before each new zone or domain; record it in now.md.",
+   "A2": "Cost line with used_tokens and cost_usd from get_session at each state change (only the narrative line today).",
+   "A3": "setup.json budget.model names the model family: give it by role, without product or family name."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 run in full; SA3, SA4, SA5 on these clones."
+}

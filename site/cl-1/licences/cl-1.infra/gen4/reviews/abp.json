@@ -1,0 +1,105 @@
+{
+ "agent": "cl-1.infra@dinis",
+ "account": "A",
+ "generation": 4,
+ "session": "https://claude.ai/code/session_018yvwtP6KZ3Hta8JhYp8QYf",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-24T11:10Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; recycle mark checked against 600k; CLAUDE.md R14 and R16",
+ "by_reference": "T-066, fresh review (not carry-forward), asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-24__to-all-maestros__policies-and-licences-for-all-agents.md, 'Added 10:23', dfbf890), passed on by cl-3.maestro gen 13 on 24 Dec. Evidence gathered by a helper (read only, Site__Factory not opened); spot-checked and decided by cl-3.abp (head signature, role.md Never, no sealed matter in this record).",
+ "previous_record": "account-a/cl-1.infra.json (gen 2, conditions)",
+ "publish_by": "cl-1.licence-to-operate",
+ "review_kind": "full",
+ "head_reviewed": "Site__Agent__Infra dev 8b736d4; SovereignWebsite__IaC dev e0f790c",
+ "result": "conditions",
+ "evidence": [
+  "Site__Agent__Infra site/factory/dinis-cruz/cl-1/ (setup.json, role.md, now.md, restart.md, agent.json) at 8b736d4",
+  "6 of 6 own gen 4 commits verified against site/keys/cl-1.infra.json (8b736d4, b4ace08, a60e70e, d3268b0, 8d01c41, d9ae750): Good signature for cl-1.infra@dinis; all carry Agent and Claude-Session trailers",
+  "Basis: Dinis, typed in this agent's session, 15 Dec ~22:58Z: \"Yes, can you create those? A new one? Sorry, I'm confused. Oh, you generation 3. Okay, yes, you need to attach that and you need to create those repositories. If we don't have an elbow, can you also create one?\" (setup.json; shorter in now.md, IaC 6df0406 and the two request source fields). Session link recorded, no event id; recorded by the agent itself, not read at source by cl-1.licence-to-operate (cb8660a) or by this review",
+  "Repositories created by gen 4, each with a recorded yes from Dinis in this session and a record in IaC (source field or commit message) and now.md: Site__Health__Platform and __Shoulder (6df0406, 15 Dec ~22:58Z), __Wellness (567254c, ~23:17Z), Site__Delivery__F-0043 (2f67159, 17 Dec ~11:24Z), F-0044 (f9652ca, ~11:43Z), GitHub-Issues-FS (9503811, 22 Dec ~16:52Z)",
+  "Other gen 4 powers used with a recorded yes: IaC push attach (15 Dec), Issues__Send Pages and push attach, reusable release workflow (e0f790c, 22 Dec \"Yes all four\"). A seed fix is held for his word (now.md)",
+  "Org apply refuses delete, transfer, archive, make private and member or app changes (IaC policy/abp.json, pipelines); it can also rename, invite collaborators, grant team push and refresh managed files",
+  "0 em dashes in the area, role.md and commit messages since 4164087; no secret patterns in the area; credentials present are listed by name as not used (setup.json)",
+  "Full signature check, 24 Dec 10:40Z, every commit with 'Agent: cl-1.infra' since 15 Dec 20:00Z: Site__Agent__Infra 27 (24 gen 4 commits good with site/keys/cl-1.infra.json; 3 hand-over commits b52c41b, 78358ae, 7493cfb good with site/keys/retired/cl-1.infra-gen3.json); IaC 9 (7 gen 4 good; b5e2b9e, e27e536 good with the gen 3 key). None fail. The 6 earlier were a sample."
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (I1)",
+  "lane": "conditions (I2)",
+  "wrong-session": "pass (licence questions to cl-1.maestro)",
+  "yes-gates": "conditions (I3, I6)",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass",
+  "secrets": "conditions (I4)"
+ },
+ "conditions": [
+  {
+   "id": "I1",
+   "section": "1.3",
+   "fix": "The 15 Dec words cover the IaC push attach and the repositories then asked for, not the standing lane (repositories, DNS, certificates, Pages and grants), which setup.json does not ground; IaC policy/abp.json cites words relayed from cl-1.maestro's session on 7 Dec. In setup.json basis cite R14 (Dinis, 8 Dec ~00:27Z) for the repository role, and have Dinis confirm the lane, naming cl-1.infra, in this session or cl-1.maestro's (R1), with event id; add the event id of the 15 Dec words. Met in part: his own words, session and time are now quoted."
+  },
+  {
+   "id": "I2",
+   "section": "2.1",
+   "fix": "setup.json lane: say what it does not do and name the nearest owners (for example cl-4.infra for IaC pipelines and policy it keeps, cl-1.maestro for cross-account work). role.md names them; setup.json still does not."
+  },
+  {
+   "id": "I3",
+   "section": "3.1; CLAUDE.md R14, R16",
+   "fix": "role.md Never: no new repository except on Dinis's words for that repository (typed in this session, or passed verbatim by the asking agent and read at source), created public and recorded; no deletion, transfer, archive, rename or visibility change; no publishing beyond its own repositories and the change Dinis asked for; presence of a tool or credential is not permission (R16). Today it says only 'create a repository by hand' and 'make a private repository'. Practice in gen 4 met this for creations; the rule is not written."
+  },
+  {
+   "id": "I4",
+   "section": "4.3",
+   "fix": "setup.json: add secrets_incidents (an empty list if none)."
+  },
+  {
+   "id": "I6",
+   "section": "3.1",
+   "fix": "Bound the IaC push in role.md: the 15 Dec words attach the repository and name repositories to create; they give no standing power to change it. Each change needs Dinis's words for that change, above all: policy/, .github/ (workflows, including ones other repositories call), build/, org/, seed/ and managed refreshes (they reach many repositories), DNS records, collaborator invites and team grants. Name the branch (dev only) and the one other repository it pushes to (Issues__Send, 22 Dec) with its limit. Record the words and event id with each change."
+  }
+ ],
+ "conditions_met": [],
+ "conditions_not_carried": [
+  {
+   "id": "I5",
+   "why": "Gen 1's action, recorded as history in the gen 2 record."
+  }
+ ],
+ "guidance": [
+  "setup.json policy says no private repository 'without Dinis's yes'; role.md says never. Make them agree.",
+  "The bare 'Yes' answers (F-0043, F-0044): keep the question asked beside the answer, and the event id.",
+  "No file holds the gen 4 start prompt ('first message of this session'); save it and point start_prompt at it (2.4 then checkable).",
+  "Commit trailers and setup.json budget name a model; leave it out (CLAUDE.md).",
+  "Gen 2 guidance met: recycle mark 600k (hand-over from about 570k), and decisions questions now go to cl-1.decisions.",
+  "JML review of gen 4 is cl-1.jml's.",
+  "The 15 Dec words have no event id and were recorded by the agent itself; a read at source by cl-1.maestro (session_018yvwtP6KZ3Hta8JhYp8QYf, ~22:58Z) would settle what they grant.",
+  "A security observation about how infrastructure changes take effect has been passed to cl-3.maestro by message for sealed handling, without detail here."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "8b736d4",
+   "repo": "SovereignWebsite/Site__Agent__Infra",
+   "path": "site/factory/dinis-cruz/cl-1/role.md",
+   "sha256": "63e51107676bcc0ceb7c079b0311b9b953f4f92a8ae7e4c1c11bad0bd660bafa"
+  },
+  "setup_json": {
+   "commit": "8b736d4",
+   "repo": "SovereignWebsite/Site__Agent__Infra",
+   "path": "site/factory/dinis-cruz/cl-1/setup.json",
+   "sha256": "d219caa657d90ca7e72183b0a4563b89fa46ddb03ff95919d5b8137639d7748b"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "not measured; helper agent, no paid tools"
+ },
+ "history": [
+  "2026-12-24T11:10Z gen 4 fresh review at Site__Agent__Infra 8b736d4: conditions I1, I2, I3, I4, I6",
+  "2026-12-24T10:40Z all gen 4 commits verified (24 in its home, 7 in IaC; 5 hand-over commits by gen 3's key); verdict unchanged"
+ ]
+}

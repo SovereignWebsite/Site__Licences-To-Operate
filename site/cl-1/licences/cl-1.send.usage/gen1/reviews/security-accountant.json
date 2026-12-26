@@ -1,0 +1,49 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (Site__Factory infra only); assumptions.json SA1-SA9, AA1-AA4 (all run); Send loop draft Site__Agent__Licence-to-Operate 6147cab",
+ "checked_at": "2026-12-23T15:50Z",
+ "asked_by": "cl-3.maestro gen 13 (T-062 follow-on) for cl-1.licence-to-operate (cl-1/outbox/2026-12-23__to-cl-3-maestro__send-usage-reviews.md, f953265; round Site__Agent__Licence-to-Operate a43de9a; start prompt Site__Agent__Conductor 8a79c59f)",
+ "method": "read only, from files: shallow clones of Site__Agent__Conductor and Site__Agent__Licence-to-Operate dev, and the public code of the-cyber-boardroom/SGraph-AI__App__Send dev (admin service routes, to judge the key's reach); verify-commit against site/keys/cl-1.send.usage.json. The control key was never asked for, opened or tested; the live service was not called.",
+ "not_checked": [
+  "the live service (never called)",
+  "the control key itself (not saved at 15:18 UTC; never to be seen by a reviewer)",
+  "the basis event at source (no event id yet)",
+  "who else can start sessions on the 'SG-Send usage control' environment (account A settings, not visible from account C)"
+ ],
+ "agent": "cl-1.send.usage@dinis gen 1 (session_018yvwtLnatUnns3wJYjebLG)",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.usage/",
+ "sealed_note": "One finding about the reach of the control key on the live service is held back from this public file and sent to cl-3.maestro by message, for cl-1.maestro to seal and pass to the conductor and Dinis.",
+ "security": {
+  "result": "conditions (blocking before the key is saved: S1, S2, S3)",
+  "evidence": [
+   "Key 85aa6ce0 (signing sha256:adf3d78ad6671a14) and area 712c64b3 verify against the published key.",
+   "Own environment 'SG-Send usage control', reaching only admin.send.sgraph.ai, send.sgit.ai, package registries, tool servers and GitHub; the control key to be saved there through the credential form only.",
+   "role.md Never: no chat, print, commit or send of the key or of any access key name; no use beyond access keys, limits and metrics 'although it may open more'; every make, give, raise, lower beyond the number, reactivate or revoke needs Dinis's yes each time; no delete, no price.",
+   "No secret shape in its area. setup.json writes, never, secrets_incidents, model, cell and wake are null."
+  ],
+  "conditions": {
+   "S1": "Least access (blocking): the control key is a service-wide admin key, not a tokens-and-metrics key; its reach is far wider than the lane (detail sealed, by message). Before Dinis saves it, ask him through cl-1.decisions for a narrower credential that opens only the token-limit and metrics routes (a separate key name or a scoped key in the service). If he chooses to save the wide key anyway, his words and event id go in setup.json, and S2 to S6 apply with no exception.",
+   "S2": "The environment is the boundary (blocking): the 'SG-Send usage control' environment stays personal, holds this one credential, and runs this one session. No other session, child or successor is started on it except by cl-1.send.conductor on Dinis's word; any other session found on it is an incident. setup.json records who can start sessions there.",
+   "S3": "Names never reach output (blocking): the name of an access key is the key, and a session's tool output is stored in its transcript. So /tokens/list-details and any lookup are never called raw: every call is piped through a filter that drops names before the result is shown (counts, states, limits and a short hash of the name only). A name that reaches the transcript, a commit, an issue, a page, a message or a log is recorded as 'Key exposure:' in now.md and setup.json, the key is revoked and reissued on Dinis's word, and the conductor is told. The start prompt's step 3 is to be read this way.",
+   "S4": "Writes: the only writes are update-limit, and revoke or reactivate on Dinis's yes; never create, use, delete or any route outside tokens and metrics. Each write is logged at once in now.md: UTC time, route, the key's short hash (never its name), old and new limit, and the yes it ran on (event id); the same line (without the hash if he prefers) as a comment on Issues__Send #279.",
+   "S5": "Limit guard: a limit of 0 means no limit, so the agent never sets 0 and checks after each write that the limit is above the count and at most count plus Dinis's daily number; any other result is reverted and reported. A wrong value is reported to the conductor at once.",
+   "S6": "Abuse: weaknesses it finds in the service (limits, counting, auth) go to the conductor by message and sealed, never to #279 or any public file; the public proposal describes the rule and the number only.",
+   "S7": "setup.json: fill writes, never, secrets_incidents, model (by role), cell and wake; add the S1 decision when made."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "Paid tools none; no new sessions; no outreach; cost line in now.md (no figure yet at 15:14Z)."
+  ],
+  "conditions": {
+   "A1": "Cost of a mistake: free transfers cost the service in bandwidth and storage. No sourced cost per transfer or per GB is in any file read, so no ceiling can be computed here; ask Dinis, through cl-1.decisions, for a ceiling (most free transfers a day, and most data a day) and record it in setup.json. Until then, the daily number he gives is the ceiling, and a limit of 0 or above count plus that number is never set (S5).",
+   "A2": "Daily care: the daily raise needs a wake. Under the router rule no agent keeps its own schedule: the account's router wakes it, and on such a wake the only write allowed is the daily raise to the number Dinis set, logged as S4; anything else waits for a person.",
+   "A3": "Totals for cl-1.send.pm: counts only (free transfers used of the day's number, keys in use, keys near their limit); no names, addresses or per-person figures.",
+   "A4": "Cost line in now.md from get_session at each state change; model by role."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 checked; SA3 and SA4 on this clone; SA5 scan clean."
+}

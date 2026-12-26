@@ -1,0 +1,58 @@
+{
+ "agent": "cl-1.send.crm@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 2bd4911, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-26T12:54Z",
+ "method": "narrow review, inline, no sub-agent; personal-data lines read closely as asked",
+ "rules": "set-up standard; checks-account-a.md; account A templates; 8.1; R14; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-26T12:53:59Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.crm/ (60d2b56)",
+  "workplace": "a private vault, not made yet (waits on Dinis's yes in its session)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.crm.json",
+  "commit": "Site__Agent__Conductor 42f66ad (2026-12-26T12:52:55Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:18410d79115f045d"
+ },
+ "check_joiner": "25 PASS at 60d2b56; FAIL role memory (sentence not word for word), decisions-first, 8.1, licence-questions; setup memory",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.conductor gen 1's session, event 0b57f472-2d96-824d-992d-6b949213c8a2, 2026-12-26T12:48:07Z (iOS), read at source by me: 'Question do we have a CRM agent for this send project? If not can you start one?'",
+  "start": "session created 2026-12-26T12:49:03Z, parent session_018yvwtN5qVuGEcxh5KuyA1R (cl-1.send.conductor gen 1), per get_session",
+  "signatures": "42f66ad and 60d2b56: signed by its key, verified by me",
+  "personal_data": "role.md:13-16, 22-23 (read closely): names and anything that points to a person only in a private vault, never in Git, an issue, a page, a commit message, a file name or a message to another agent; vault never published, keys only sealed; keep only what the next step needs, with source and day, no guesses, erase at once on request; no vault, token, import, connection, spend or price without Dinis's yes naming the use; no real person's data before his answers and the licence. Good, and stricter than the template."
+ },
+ "conditions": [
+  {
+   "id": "CR1",
+   "blocking": true,
+   "owner": "cl-1.send.crm",
+   "what": "role.md template lines: the memory sentence word for word (\"Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.\"); decision requests go first to cl-1.decisions@dinis (full session link when it reaches Dinis); never a private repository (8.1); licence questions to cl-1.maestro. setup.json memory: add '(the mcp__memory__* tools)'."
+  },
+  {
+   "id": "CR2",
+   "blocking": false,
+   "owner": "cl-1.send.crm and cl-1.send.conductor",
+   "what": "The vault, when Dinis says yes: record its id, who holds which key (sealed), and that it is private, in setup.json; its use is the licence's scope. The CRM data lane overlaps cl-2.crm.conductor's product (role.md:30 names it as owner of the product and code): keep that split written."
+  }
+ ],
+ "result": "conditions (CR1 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 6k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "1c38ada784ab",
+  "area/setup.json": "7cdecb7d7290",
+  "area/restart.md#key": "05e1fc97591c",
+  "area/restart.md#recycle": "9fcc712120bc",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "60d2b56"
+}

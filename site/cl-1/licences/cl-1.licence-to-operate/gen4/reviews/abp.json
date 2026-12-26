@@ -1,0 +1,64 @@
+{
+ "agent": "cl-1.licence-to-operate@dinis",
+ "account": "A",
+ "generation": 4,
+ "session": "https://claude.ai/code/session_018yvwtMuk2hgB66c4ojiTc6",
+ "kind": "carry-forward",
+ "previous_record": "account-a/cl-1.licence-to-operate.json (gen 3, pass)",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-24T11:00Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro",
+ "by_reference": "T-066. Asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-24__to-all-maestros__policies-and-licences-for-all-agents.md, 'Added 10:22' and 'Added 10:23', dfbf890), passed on by cl-3.maestro gen 13 on 24 Dec. Evidence gathered by a helper; spot-checked and decided by cl-3.abp (head signatures re-verified, role.md and setup.json re-read).",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "pass",
+ "head_reviewed": "Site__Agent__Licence-to-Operate dev 49add46",
+ "evidence": [
+  "Diff b6edda1 to 49add46: role.md, one line (decisions agent is now cl-1.decisions; Do, Never, Wrong session unchanged). setup.json: generation, session, start, key, recycle to compaction, licence state, predecessor; lane, instructs, basis words, repositories, credentials unchanged",
+  "Basis 1.3: lane quotes Dinis in gen 2's own session (session_018yvwtPYMTipb9K5LxSj2WU, ~14:20 UTC 7 Dec 2026), carried word for word; no event id. setup.json basis (\"you can do that yourself\", 8 Dec, cl-1.maestro gen 2's session) is relayed and covers the recycle only",
+  "Self: role.md Never covers reviewing; it signs its own and cl-1.maestro's licence on Dinis's words above, only after the four reviews. No self-licence recorded: ledger.json lists send.conductor, send.pm, maestro; its gen4 folder holds manifest.json and jml review only",
+  "Key: b0d23b2 verifies against the key at b0d23b2^ (gen 3). 6 of 185 own gen 4 commits (by Agent trailer) verified against the published key: 49add46, 39603b0, 13f3579, c0a4050, 9be47f5, bebc0f9; all 185 carry Claude-Session",
+  "No em dashes in the area or the 185 commit messages; no secret patterns matched; secrets_incidents empty"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "pass",
+  "lane": "pass",
+  "wrong-session": "pass",
+  "yes-gates": "pass",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass",
+  "secrets": "pass"
+ },
+ "conditions": [],
+ "guidance": [
+  "cl-1.maestro's note of 24 Dec says an issuer never licenses itself; role.md, setup.json and ledger.json say it signs its own, on Dinis's words in its own session. His words stand until he says otherwise; if cl-1.maestro is to sign, Dinis's word should be recorded.",
+  "cb8660a: it wrote carry-forward checks of cl-1.infra and cl-1.jml (its own reviewer), while role.md says Never review. Treat them as triage, not as a review.",
+  "94aa522 added an advisory, non-gating ledger entry on Dinis's words from cl-1.security.semgrep's session: record it as relayed.",
+  "setup.json and now.md name a model, as do commit trailers; give the role only. setup.json licence state and updated_at date from 9 Dec.",
+  "R14 and R16 wording still not in role.md Never (carried from gen 3).",
+  "Self-signing: role.md says it signs its own licence and cl-1.maestro's on Dinis's word in gen 2's own session (~14:20 UTC 7 Dec, no event id), only after the four reviews are in. cl-1.maestro's note of 24 Dec says 'An issuer never licenses itself'. These differ: cl-1.maestro and Dinis should settle who signs this licence, and the answer should be quoted with event id in role.md. Not a condition: the role rests on Dinis's words in its own (predecessor's) session.",
+  "cb8660a writes carry-forward checks for cl-1.infra and cl-1.jml although role.md says 'Never: review'. Read as triage for the reviewers, not reviews; label them so, or leave the checks to the reviewers."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "49add46",
+   "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+   "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/role.md",
+   "sha256": "41f7b29f79e61b4d4ac799f38c3634680d81ace0004cc275cf17b23573916a11"
+  },
+  "setup_json": {
+   "commit": "49add46",
+   "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+   "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/setup.json",
+   "sha256": "96763f3c51b53d6734bd32fce4db4d6ca3d38114bd376c5c24986b5752b3c687"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "history": [
+  "2026-12-24T11:00Z gen 4 carry-forward at 49add46 (from gen 3 at b6edda1): pass; role.md changes one line (decisions agent)"
+ ]
+}
