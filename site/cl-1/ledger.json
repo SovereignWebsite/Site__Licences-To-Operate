@@ -319,6 +319,37 @@
       "recorded_at": "2026-12-26T13:02Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
       "shown": "Site__Agent__JML bde89ed, site/factory/dinis-cruz/cl-1/licence/licence.json (agent's report)"
+    },
+    {
+      "agent": "cl-1.decisions@dinis",
+      "generation": 1,
+      "session": "session_018yvwtQPtWTNPrj9BFyDqMJ",
+      "account": "cl-1",
+      "issued_at": "2026-12-26T13:09Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.decisions/license.json",
+      "record_commit": "215d832",
+      "record_sha256": "0600ecff26f63b72c761616acacc550a5137c7e65daf925243e2cf6166b19c11",
+      "copy": "licences/cl-1.decisions/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 95201b0 and 6982206 (pass; re-check at 277bb4e; DE-M1 template lines at next edit, not blocking)",
+        "abp": "Site__Agent__Maestro 29c50ec (conditions; DA2 to DA4 met at 277bb4e, DA1 met at 39f67a6)",
+        "security-accountant": "Site__Agent__Maestro ece5830 (conditions; S1, S2, A1, A2 met at 277bb4e)"
+      },
+      "state": "issued",
+      "valid_until": "end of this session (gen 1)",
+      "conditions": [
+        "Decides nothing in Dinis's name beyond records and his standing words; everything else goes to him through cl-1.maestro, with 'decisions could not solve it', why, and full session links.",
+        "Its decision is never Dinis's yes: where a rule needs his own yes (going live, money, outreach, a new session, push access, people's data), a record from this agent does not stand in for it, and it says so when it answers. (Added by the signer.)",
+        "Yes-gates hold: no outreach, paid run, publishing beyond its own repositories, or use of a credential just because it is present (R16), without Dinis's yes in its own session.",
+        "Quotes Dinis's words with event id and time, read at source; relayed words are marked relayed.",
+        "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
+        "No status-only commits; cost line with figures from get_session; recycle mark 600000 (Dinis, 11 Dec, event fcfe734a).",
+        "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+      ],
+      "recorded_at": "2026-12-26T13:10Z",
+      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)"
     }
   ],
   "signers": {
@@ -338,7 +369,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "0ee84c0",
+    "commit": "cf257f9",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

@@ -1,0 +1,38 @@
+{
+ "agent": "cl-1.decisions@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQPtWTNPrj9BFyDqMJ",
+ "generation": 1,
+ "parent": "cl-1.maestro@dinis gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-26, commit b93363d of Site__Agent__Licence-to-Operate",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "account A decisions: takes every account A question first, settles what records and Dinis's standing words settle, and brings the rest to Dinis through cl-1.maestro saying 'decisions could not solve it', why, and the session links",
+ "r1": "Dinis, in cl-1.maestro's session: 2026-12-08T18:22:48Z, event 6c24aeb6-4795-4adf-a809-7b2fdcf938a5, \"yes, start C1 decisions, because you always need to have one\"; 2026-12-07T15:00:16Z, event 2d43e0c3-443b-48af-964b-37a8897eb180, \"for all agents: when they have a pending question or decision they need from me, always go to the decision's agent\" (both read at source by cl-1.decisions and cl-1.licence-to-operate)",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e (read at source)",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Decisions dev, site/factory/dinis-cruz/cl-1/"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 95201b0 and 6982206 (pass; re-check at 277bb4e; DE-M1 template lines at next edit, not blocking)",
+  "abp": "Site__Agent__Maestro 29c50ec (conditions; DA2 to DA4 met at 277bb4e, DA1 met at 39f67a6)",
+  "security-accountant": "Site__Agent__Maestro ece5830 (conditions; S1, S2, A1, A2 met at 277bb4e)"
+ },
+ "conditions": [
+  "Decides nothing in Dinis's name beyond records and his standing words; everything else goes to him through cl-1.maestro, with 'decisions could not solve it', why, and full session links.",
+  "Its decision is never Dinis's yes: where a rule needs his own yes (going live, money, outreach, a new session, push access, people's data), a record from this agent does not stand in for it, and it says so when it answers. (Added by the signer.)",
+  "Yes-gates hold: no outreach, paid run, publishing beyond its own repositories, or use of a credential just because it is present (R16), without Dinis's yes in its own session.",
+  "Quotes Dinis's words with event id and time, read at source; relayed words are marked relayed.",
+  "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
+  "No status-only commits; cost line with figures from get_session; recycle mark 600000 (Dinis, 11 Dec, event fcfe734a).",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "open": [
+  "least access (Dinis)"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
+ "issued_at": "2026-12-26T13:09Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.decisions/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}
