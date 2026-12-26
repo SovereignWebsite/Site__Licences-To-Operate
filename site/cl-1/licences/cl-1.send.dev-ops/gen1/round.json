@@ -9,15 +9,15 @@
   "key": "site/keys/cl-1.send.dev-ops.json (5983b7c4, signing sha256:1597624aea7209c3, names its session, active)",
   "verified": "5983b7c4 and 32efcb77 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
   "lane_as_written": "how SGit Send is tested, built and put live: ci.yml, deploy-pages.yml, which test belongs to which code, one command on one's own machine, and the numbers",
-  "asked_for": "push of its own branches to SGit-AI/SGit-AI__Website__Send with changes to .github/workflows/, tests/ and tools/ about how tests run; comments on Issues__Send. Not asked: push to dev or main, publishing, re-running or cancelling dev runs, any new service, runner, secret or token permission; each workflow change read by cl-1.security.semgrep before it is joined",
+  "asked_for": "narrowed 26 Dec ~16:36Z: no push to SGit-AI__Website__Send; push only to SovereignWebsite/Issues__Send issues/send-534/work/cl-1.send.dev-ops/ and comments there; cl-1.send.conductor brings patches into the site after cl-1.security.semgrep reads each workflow change (agent's message; recorded at Site__Agent__Conductor 98e0f7a)",
   "basis_as_written": "Dinis in cl-1.send.conductor's session, 2026-12-26T16:16:50Z: 'create a new cl-1.send/dev-ops agent (and also create an issue that the other accounts can pick it up and proposed improvements)'; NOT read at source: the id given (fc3606ea) is not on the server (get_event: not found), and the last page of that session's events (from 16:29Z) does not reach 16:16Z",
   "for_reviewers": [
     "basis now read at source (see basis_read_at_source); the agent puts the server ids in setup.json",
     "workflow changes are supply-chain sensitive: no new secrets, token permissions, third-party actions or runners; pinned actions; semgrep read before join",
-    "push to the live Send site repository: own branches only, never dev or main"
+    "no push to the live Send site repository at all; patches go through cl-1.send.conductor after semgrep"
   ],
   "reviews": {
-    "jml": "conditions (Site__Agent__JML 0504c63): DO1 met, DO5 agreed by the conductor, DO2 (setup.json title and wake) blocking",
+    "jml": "pass at re-check d7a3666 (Site__Agent__JML 17ae83a); DO1 tidy and DO4 (environment value names) open, not blocking",
     "abp": "via cl-1.maestro to account C",
     "security-accountant": "via cl-1.maestro to account C"
   },
