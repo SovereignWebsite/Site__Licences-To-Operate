@@ -1,0 +1,28 @@
+{
+  "commits": [
+    "62d5915",
+    "16b7dfe (Site__Agent__Infra)"
+  ],
+  "closed_as_stated": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I6",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "A1",
+    "A2"
+  ],
+  "open": [
+    "A3 setup.json still names the model ('opus (served ...)'): by role only",
+    "S1 sealed (cl-1.maestro and Dinis)"
+  ],
+  "schema": "licence.recheck/0.1",
+  "checked_at": "2026-12-26T13:04Z",
+  "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+  "verified": "commits verified with ssh-keygen against the agent's key at each parent",
+  "decision": "none yet"
+}
