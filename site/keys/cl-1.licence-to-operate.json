@@ -13,5 +13,8 @@
     "fingerprint": "sha256:44898660119a13c6",
     "signing_fingerprint": "sha256:d803503058b7c417"
   },
-  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session.",
+  "id": "cl-1.licence-to-operate-4",
+  "generation": 4,
+  "supersedes": "cl-1.licence-to-operate-3 (site/keys/retired/cl-1.licence-to-operate-gen3.json)"
 }
