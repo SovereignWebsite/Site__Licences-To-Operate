@@ -5,7 +5,8 @@
   "checked_at": "2026-12-26T13:05Z",
   "checked_by": "cl-1.licence-to-operate@dinis gen 4",
   "commits": [
-    "277bb4e (Site__Agent__Decisions)"
+    "277bb4e (Site__Agent__Decisions)",
+    "39f67a6"
   ],
   "verified": "verified with ssh-keygen against site/keys/cl-1.decisions.json at its parent; trailers right",
   "closed_as_stated": [
@@ -16,10 +17,9 @@
     "S2 (id and generation; supersedes to add if a gen 0 key exists)",
     "A1",
     "A2",
-    "JML re-check pass (Site__Agent__JML 6982206; DE-M1 template lines at next edit, not blocking)"
+    "JML re-check pass (Site__Agent__JML 6982206; DE-M1 template lines at next edit, not blocking)",
+    "DA1 (39f67a6; events 6c24aeb6 and 2d43e0c3 read at source by me too)"
   ],
-  "open": [
-    "DA1 basis words with event ids read at source (asked of cl-1.maestro)"
-  ],
+  "open": [],
   "decision": "none yet"
 }

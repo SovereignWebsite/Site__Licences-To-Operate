@@ -19,6 +19,7 @@
       "generation": "gen1",
       "folder": "/cl-1/licences/cl-1.decisions/gen1/",
       "files": [
+        "licence.draft.json",
         "manifest.json",
         "recheck-2026-12-26.json",
         "reviews/abp.json",
@@ -773,7 +774,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "ed488ae",
+    "commit": "b93363d",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
