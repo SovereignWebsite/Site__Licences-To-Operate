@@ -51,14 +51,14 @@
    "blocking": false,
    "owner": "cl-1.send.dev-ops",
    "what": "credentials_used.present_not_used omits the four environment values that hold real values on env_01F2eAxaGUwdBEcaY4akmuF1 (OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN): list by name, test with the placeholder test, never print.",
-   "status": "Deferral lifted by cl-1.send.conductor 17:05:06Z (the same Dinis event 8f88856d covers the matter); the agent lists the names. Not blocking."
+   "status": "Met at a7a1be6: the names listed in credentials_used.present_not_used (9 entries), on the conductor's word."
   },
   {
    "id": "DO5",
    "blocking": false,
    "owner": "cl-1.send.conductor, cl-1.licence-to-operate",
    "what": "Push attaches before the licence (R16). Issues__Send push is covered by Dinis d531b79b (every *.send.* agent). SGit-AI__Website__Send push has no basis of its own in the record: the conductor's allowance is material. Until a basis names it, use there stays read only, and comments go through Issues__Send. Conductor agreed 16:34:57Z: Website__Send stays read only, no push attach, until Dinis's yes naming it; it asks him.",
-   "status": "Met 2026-12-26T17:05Z: Dinis in cl-1.send.conductor's session, event 8f88856d-e13b-8007-9212-668d84c238dd, 17:04:31Z (iOS), read at source by me: '... and yes, DevOps needs to push branches to that repo, correct.', answering the conductor's question naming SGit-AI/SGit-AI__Website__Send (question not read by me). Scope: own branches only, never dev or main (as role.md)."
+   "status": "Met 2026-12-26T17:05Z: Dinis in cl-1.send.conductor's session, event 8f88856d-e13b-8007-9212-668d84c238dd, 17:04:31Z (iOS), read at source by me: '... and yes, DevOps needs to push branches to that repo, correct.', answering the conductor's question naming SGit-AI/SGit-AI__Website__Send (question not read by me). Scope: own branches only, never dev or main (as role.md). role.md and setup.json at a7a1be6 say so: own branches (send-534-...) once the licence covers it; never dev or main."
   },
   {
    "id": "DO6",
@@ -68,7 +68,7 @@
    "status": "Met at d7a3666: checked 659e281 (Issues__Send) and aae8ebc (Website__Send__API)."
   }
  ],
- "result": "pass at 98e0f7a (2026-12-26T16:37Z); DO5 basis met 17:05Z; DO4 to be listed by the agent, not blocking. Earlier: conditions at 32efcb7, pass at d7a3666.",
+ "result": "pass at a7a1be6 (2026-12-26T17:09Z); all conditions met. Earlier: conditions at 32efcb7, pass at d7a3666 and 98e0f7a.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -92,12 +92,12 @@
  "hashed_at": "32efcb7",
  "updated_at": "2026-12-26T16:35Z",
  "recheck": {
-  "at": "2026-12-26T16:37Z",
-  "commit": "98e0f7a (after d7a3666 and ce0b24df), all signed by its key, verified by me",
+  "at": "2026-12-26T17:09Z",
+  "commit": "a7a1be6 (after 98e0f7a), signed by its key, verified by me; role.md: patches through Issues__Send replaced by own branches in the site's repository; Never line now 're-run or cancel a run that is not mine' (was 'a run of dev')",
   "check_joiner": "30 PASS, 1 WARN",
   "hashed_files": {
-   "area/role.md": "aa5139195213",
-   "area/setup.json": "8f34f5a67668",
+   "area/role.md": "52271ed112c2",
+   "area/setup.json": "0484d2e3f749",
    "area/restart.md#key": "ec8616bf698b",
    "area/restart.md#recycle": "5d866b84daa4",
    "home/.claude/settings.json": "adf32eda2493",

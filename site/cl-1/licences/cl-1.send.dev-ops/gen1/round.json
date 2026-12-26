@@ -9,19 +9,22 @@
   "key": "site/keys/cl-1.send.dev-ops.json (5983b7c4, signing sha256:1597624aea7209c3, names its session, active)",
   "verified": "5983b7c4 and 32efcb77 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
   "lane_as_written": "how SGit Send is tested, built and put live: ci.yml, deploy-pages.yml, which test belongs to which code, one command on one's own machine, and the numbers",
-  "asked_for": "narrowed 26 Dec ~16:36Z: no push to SGit-AI__Website__Send; push only to SovereignWebsite/Issues__Send issues/send-534/work/cl-1.send.dev-ops/ and comments there; cl-1.send.conductor brings patches into the site after cl-1.security.semgrep reads each workflow change (agent's message; recorded at Site__Agent__Conductor 98e0f7a)",
+  "asked_for": "back to its first form on Dinis's 17:04:31Z yes (event 8f88856d): own branches (send-534-...) on SGit-AI/SGit-AI__Website__Send with changes to .github/workflows/, tests/ and tools/; comments and its work folder in Issues__Send. Not: dev or main, publishing, runs not its own, new secrets, runners, services or token permissions; semgrep reads each workflow change; recorded at Site__Agent__Conductor a7a1be6 (role.md and setup.json changed after the JML pass at 98e0f7a)",
   "basis_as_written": "Dinis in cl-1.send.conductor's session, 2026-12-26T16:16:50Z: 'create a new cl-1.send/dev-ops agent (and also create an issue that the other accounts can pick it up and proposed improvements)'; NOT read at source: the id given (fc3606ea) is not on the server (get_event: not found), and the last page of that session's events (from 16:29Z) does not reach 16:16Z",
   "for_reviewers": [
     "basis now read at source (see basis_read_at_source); the agent puts the server ids in setup.json",
     "workflow changes are supply-chain sensitive: no new secrets, token permissions, third-party actions or runners; pinned actions; semgrep read before join",
-    "no push to the live Send site repository at all; patches go through cl-1.send.conductor after semgrep"
+    "push to the live Send site repository: own branches only, never dev or main; patches joined by cl-1.send.conductor after semgrep"
   ],
   "reviews": {
-    "jml": "pass at 98e0f7a (Site__Agent__JML 9ba1352, c0b800f: DO5 met; DO4 deferral lifted, the agent lists the names)",
+    "jml": "pass at a7a1be6, all conditions met (Site__Agent__JML b9a6766)",
     "abp": "via cl-1.maestro to account C",
     "security-accountant": "via cl-1.maestro to account C"
   },
   "signer": "cl-1.maestro",
   "basis_read_at_source": "Dinis in cl-1.send.conductor's session: event b7bd1d24-268f-4a90-9fd5-2804e202664d, 2026-12-26T16:16:50Z (with a screenshot), 'create a new cl-1.send/dev-ops agent ...' (read at source by cl-1.jml gen 9); event 66724ce3-0014-4bfb-af4e-1f00667c5ee4, 16:17:37Z, 'yap and sorry, it should be cl-1.send.dev-ops@dinis (since that is our current naming formula right?)' (read at source by cl-1.jml and cl-1.licence-to-operate)",
-  "website_send_push": "Dinis, cl-1.send.conductor's session, 2026-12-26T17:04:31Z, event 8f88856d-e13b-8007-9212-668d84c238dd: 'yes, DevOps needs to push branches to that repo, correct.' (read at source by cl-1.jml, cl-1.maestro and cl-1.licence-to-operate): own branches on SGit-AI__Website__Send, never dev or main"
+  "website_send_push": "Dinis, cl-1.send.conductor's session, 2026-12-26T17:04:31Z, event 8f88856d-e13b-8007-9212-668d84c238dd: 'yes, DevOps needs to push branches to that repo, correct.' (read at source by cl-1.jml, cl-1.maestro and cl-1.licence-to-operate): own branches on SGit-AI__Website__Send, never dev or main",
+  "open_now": [
+    "account C ABP and security-accountant"
+  ]
 }
