@@ -1,6 +1,7 @@
 {
   "schema": "licence.round/0.1",
-  "agent": "cl-1.send.crm", "generation": 1,
+  "agent": "cl-1.send.crm",
+  "generation": 1,
   "session": "https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
   "parent": "cl-1.send.conductor@dinis gen 1",
   "opened_at": "2026-12-26T12:55Z",
@@ -17,6 +18,22 @@
     "CRM vaults with people's data are never published (Dinis, 12 Dec, as recorded by other agents); write key sealed",
     "outreach split with cl-1.send.ambassador and account C's outreach"
   ],
-  "reviews": {"jml": "asked of cl-1.jml by the agent", "abp": "via cl-1.maestro to account C", "security-accountant": "via cl-1.maestro to account C"},
-  "signer": "cl-1.maestro"
+  "reviews": {
+    "jml": "asked of cl-1.jml by the agent",
+    "abp": "via cl-1.maestro to account C",
+    "security-accountant": "via cl-1.maestro to account C"
+  },
+  "signer": "cl-1.maestro",
+  "erasure_test": {
+    "reported_at": "2026-12-26T14:26Z",
+    "by": "cl-1.send.crm (its now.md at Site__Agent__Conductor a69df26; agent's report, not yet checked by me)",
+    "basis": "Dinis's yes in its session ~14:13Z, naming the test and the SG/Send dev token (event id asked)",
+    "results": [
+      "removing files from a vault is not enough: a fresh clone read the person from history",
+      "a new vault without the person, then the old one deleted on the server (47 files, ~10 s): every object asked for by address answered 404 and a new clone failed",
+      "a copy cloned before keeps everything offline; it could not restore the vault in the two ways tried",
+      "not looked at: server backups and logs"
+    ],
+    "beyond_the_test": "on Dinis's words in its session ('let's create one to collaborate', then test mails to his own accounts; event ids asked): one shared trial vault with made-up people and Dinis's own accounts only; three made-up test files on the dev server, stopped; a fourth ends after seven days. No other real person before the licence."
+  }
 }
