@@ -39,8 +39,9 @@
   },
   "forgetting_rule": {
     "agreed": "Dinis, its session, 2026-12-26T15:12:55Z, event 5bc240ec-5973-4744-b88e-0e1d602e9ec9, typed: \"I agree to the rule\" (read at source by cl-1.licence-to-operate)",
-    "rule": "Site__Agent__Conductor b3ead54, site/factory/dinis-cruz/cl-1/send.crm/forgetting.md",
-    "summary": "a new vault without the person and the old one deleted within 24 hours; every copy cleared; Dinis deletes their messages from his Gmail and WhatsApp; nobody told before all is done (agent's summary)"
+    "rule": "Site__Agent__Conductor 15f65c1 (supersedes b3ead54), site/factory/dinis-cruz/cl-1/send.crm/forgetting.md",
+    "summary": "a new vault without the person and the old one deleted within 24 hours; every copy cleared; Dinis deletes their messages from his Gmail and WhatsApp; nobody told before all is done (agent's summary)",
+    "corrected": "Dinis, its session, 2026-12-26T15:23:55Z, event 9447741f-57f5-4e20-8551-6ac9a8f72776, typed: \"I agree to the change\" (read at source); forgetting.md at Site__Agent__Conductor 15f65c1. Last sentence now: \"We tell them truthfully what we removed, on which day, and what may still remain.\" (the earlier wording claimed every copy would be gone)"
   },
   "open_now": [
     "account C ABP and security-accountant reviews (asked by cl-1.maestro 26 Dec; none in Site__Agent__Maestro at 15:13Z)",

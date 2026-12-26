@@ -17,11 +17,11 @@
     "S4",
     "S6",
     "A1",
-    "A3"
+    "A3",
+    "OBS6/S1 retention: Dinis, its session, 2026-12-26T15:35:53Z, event 7de28e86-1c13-436d-a4f1-bd1f1c58a698, 'Keep 400 days' (the button it offered, sent as his message; read at source), answering its 13:03:19Z question 'Keep notes 400 days and daily totals indefinitely?' (event 8a655f91); send.sgit.ai privacy page v0.2.12 states it; newsroom at its next release"
   ],
   "open": [
     "OBS5 page wording with cl-1.send.conductor and the newsroom writer (next releases)",
-    "OBS6/S1 retention figure (Dinis)",
     "OBS7/S2 who operates dev.send.sgraph.ai and what its logs keep (Dinis)",
     "A2 its 4-hourly drain is a scheduled task on Dinis's words (77acd871, 51e7f828); CI or router wake is his call",
     "S5 and S7 sealed (cl-1.maestro and Dinis)"
