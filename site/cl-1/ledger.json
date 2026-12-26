@@ -349,7 +349,8 @@
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
       ],
       "recorded_at": "2026-12-26T13:10Z",
-      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)"
+      "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
+      "shown": "Site__Agent__Decisions 12063e0, site/factory/dinis-cruz/cl-1/licence/licence.json (agent's report)"
     }
   ],
   "signers": {
@@ -369,7 +370,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "cf257f9",
+    "commit": "5577334",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
