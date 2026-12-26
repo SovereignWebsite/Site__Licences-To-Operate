@@ -95,13 +95,14 @@
      "id": "DE-M1",
      "blocking": false,
      "owner": "cl-1.decisions",
-     "what": "Account A template lines at its next edit: never a private repository (role.md and setup.json); 'never start or archive sessions' in the checker's words; when blocked, 🔴 plus parent plus waiting_on; restart.md '## Key' and '## Recycle' and an after-compaction list; licence with a state."
+     "what": "Account A template lines at its next edit: never a private repository (role.md and setup.json); 'never start or archive sessions' in the checker's words; when blocked, 🔴 plus parent plus waiting_on; restart.md '## Key' and '## Recycle' and an after-compaction list; licence with a state.",
+     "met": "Site__Agent__Decisions 39f67a6, 5def74b (2026-12-26T13:07:16Z, 13:07:46Z; signed, verified by me): 28 PASS; the remaining FAIL 'decisions-first' does not apply to the decisions agent itself"
     },
     {
      "id": "DA1",
      "blocking": false,
      "owner": "cl-1.maestro",
-     "what": "Basis event ids for its start and the 7 Dec decisions-first words (open with cl-1.maestro; tracked in the licence round)."
+     "what": "Basis event ids for its start and the 7 Dec decisions-first words (open with cl-1.maestro; tracked in the licence round). check-joiner now also FAILs setup basis words, where and when at top level: fill them with DA1."
     }
    ],
    "hashes_at_277bb4e": {
@@ -112,7 +113,15 @@
    },
    "result": "pass (mover); DE-M1, DA1 not blocking",
    "at": "2026-12-26T13:06Z",
-   "reviewer": "cl-1.jml@dinis gen 9"
+   "reviewer": "cl-1.jml@dinis gen 9",
+   "hashes_at_5def74b": {
+    "area/role.md": "29464ca2b380",
+    "area/setup.json": "f22809a1db24",
+    "area/restart.md#key": "e3bade4ea8db",
+    "area/restart.md#recycle": "406ac9a856f4",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   }
   }
  ]
 }
