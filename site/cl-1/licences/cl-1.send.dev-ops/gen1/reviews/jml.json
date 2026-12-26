@@ -1,0 +1,82 @@
+{
+ "agent": "cl-1.send.dev-ops@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-26T16:33Z",
+ "method": "narrow review, inline, no sub-agent (cl-1.maestro 15 Dec: keep reviews narrow)",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-26T16:31:13Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.dev-ops/",
+  "working": "SGit-AI/SGit-AI__Website__Send (push attached), SovereignWebsite/Issues__Send (push attached), SGit-AI/SGit-AI__Website__Send__API (read)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.dev-ops.json",
+  "commit": "Site__Agent__Conductor 5983b7c (2026-12-26T16:19:19Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:1597624aea7209c3",
+  "wrong_name_key": "cl-1.send.devops: bb70658 (16:18:35Z) adds only its key file and verifies against it; it is the only commit with Agent cl-1.send.devops@dinis; retired in 2074cc4 (16:19:19Z, moved to site/keys/retired/cl-1.send.devops-gen0.json), signed by the cl-1.send.dev-ops key. Nothing else signed with it (checked by me)."
+ },
+ "check_joiner": "22 PASS, 7 FAIL, 3 WARN at 32efcb7",
+ "evidence": {
+  "basis": "setup.json quotes Dinis in cl-1.send.conductor's session session_018yvwtN5qVuGEcxh5KuyA1R, event fc3606ea-be5c-452a-812b-f15467344229, 2026-12-26T16:16:50Z ('... create a new cl-1.send/dev-ops agent ...'), and a name correction, both relayed. get_event on that session and uuid answered 'event not found' (16:33Z, by me). Not read at source.",
+  "start": "parent cl-1.send.conductor gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R); start prompt send/start-prompts/cl-1.send.dev-ops-gen1.md, first published as cl-1.send.devops-gen1.md (b78c351)",
+  "signatures": "5983b7c, 2074cc4 and 32efcb7 signed by its key; bb70658 by the retired wrong-name key; all verified by me"
+ },
+ "conditions": [
+  {
+   "id": "DO1",
+   "blocking": true,
+   "owner": "cl-1.send.conductor, or Dinis in cl-1.send.dev-ops's own session",
+   "what": "Basis not read at source: event fc3606ea is not on the server. Either the server uuid of Dinis's words in the conductor's session (to read with get_event), or Dinis's yes in this agent's own session naming the agent and its lane."
+  },
+  {
+   "id": "DO2",
+   "blocking": true,
+   "owner": "cl-1.send.dev-ops",
+   "what": "setup.json has no title and no wake field: add the real title (from title_pattern) and the wake routine."
+  },
+  {
+   "id": "DO3",
+   "blocking": false,
+   "owner": "cl-1.send.dev-ops",
+   "what": "role.md lacks template lines: memory sentence word for word (2.7), decision requests to cl-1.decisions@dinis, 'never a private repository' (8.1), when blocked (🔴 in the title, tell the parent, record waiting_on), start or archive sessions (2.6), licence questions to cl-1.maestro. setup.json memory field lacks the mcp__memory__ statement. Copy from the account A templates."
+  },
+  {
+   "id": "DO4",
+   "blocking": false,
+   "owner": "cl-1.send.dev-ops",
+   "what": "credentials_used.present_not_used omits the four environment values that hold real values on env_01F2eAxaGUwdBEcaY4akmuF1 (OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN): list by name, test with the placeholder test, never print."
+  },
+  {
+   "id": "DO5",
+   "blocking": false,
+   "owner": "cl-1.send.conductor, cl-1.licence-to-operate",
+   "what": "Push attaches before the licence (R16). Issues__Send push is covered by Dinis d531b79b (every *.send.* agent). SGit-AI__Website__Send push has no basis of its own in the record: the conductor's allowance is material. Until a basis names it, use there stays read only, and comments go through Issues__Send."
+  },
+  {
+   "id": "DO6",
+   "blocking": false,
+   "owner": "cl-1.send.dev-ops",
+   "what": "working_repositories checked fields for Issues__Send and SGit-AI__Website__Send__API name no commit id: set them to the commits read."
+  }
+ ],
+ "result": "conditions (DO1 and DO2 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 15k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "826fd625cb03",
+  "area/setup.json": "ff08875dcd47",
+  "area/restart.md#key": "ec8616bf698b",
+  "area/restart.md#recycle": "5d866b84daa4",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "32efcb7"
+}
