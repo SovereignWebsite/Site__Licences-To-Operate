@@ -116,6 +116,25 @@
     "home/.claude/settings.json": "901d01575c25",
     "home/tools/after-compact.sh": "aa6545755ffe"
    }
+  },
+  {
+   "check": "changed files since b8762e6, to c75ce4e (Site__Agent__Programme-Manager; fac9032, ec07010, 4b598e1, 171169a, c75ce4e, all signed by its key, verified by me)",
+   "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-26T14:15:45Z)",
+   "basis_at_source": "Dinis in its own session, read at source by me: e72cf9d2-9862-8681-9cb1-74ebd8c0d899, 2026-12-26T14:10:39Z (iOS): 'Yes, you may change issues and wake once a day. And close 10, 11, 12, 14, 15 and 16: decided.'; 7a9751da-c6db-4c58-9dc3-36d5bbf2ea0b, 2026-12-26T14:11:09Z (web, voice): 'And yes, can you become the creator of issues? ... especially from an ontology and taxonomy ... we don't keep issues open for quite a long time ...'",
+   "change": "role.md: curator and creator of issues, bounded to issues/ (ontology/, releases/, rules/, settings.json, GitHub-Issues-FS/ and library/ stay the maintainer's, proposals only); no closing of questions waiting for Dinis, unrepaired weaknesses or tasks in progress. setup.json: Issues__Send push for issues/, basis the two events above (first hand), wake once a day 06:13 UTC (scheduled task), licence shown",
+   "check_joiner": "30 PASS, no WARN",
+   "conditions": [],
+   "hashes_at_c75ce4e": {
+    "area/role.md": "6f58efb0e104",
+    "area/setup.json": "e51bc518a4d9",
+    "area/restart.md#key": "c9d96f193dbd",
+    "area/restart.md#recycle": "fd84f5814cdd",
+    "home/.claude/settings.json": "901d01575c25",
+    "home/tools/after-compact.sh": "aa6545755ffe"
+   },
+   "result": "pass",
+   "at": "2026-12-26T14:17Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
   }
  ]
 }

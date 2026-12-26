@@ -4,7 +4,7 @@
  "generation": 1,
  "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
- "drafted_at": "2026-12-26T14:16Z",
+ "drafted_at": "2026-12-26T14:18Z",
  "valid_until": "end of this session (gen 1)",
  "result": "licensed with conditions",
  "lane": "Curator and creator of Send issues (Issues__Send issues/ only: keeps the list short, the ontology and taxonomy right, closes what is done), and reports: Kanban board page, status on request, hand-drawn SVG status infographics of the Send work",
@@ -20,11 +20,11 @@
   ]
  },
  "reviews": {
-  "jml": "Site__Agent__JML 662c742 (pass at b8762e6)",
+  "jml": "Site__Agent__JML 662c742 and 1749bd2 (pass; mover check at c75ce4e, scope bounded to issues/, wake once a day)",
   "abp": "Site__Agent__Maestro bba6235 (conditions; PMA1 met by R1, PMA2 and PMA3 met at 3606c77)",
   "security-accountant": "Site__Agent__Maestro 911d7b4 (conditions; S1, S2, S4, A1 to A3 met at 3606c77; S3 kept as the least-access condition)"
  },
- "changes_since_last_pass": "role.md and setup.json changed at 171169a for this scope; JML re-check asked of cl-1.jml",
+ "changes_since_last_pass": "role.md and setup.json changed at 171169a and c75ce4e for this scope; cl-1.jml mover check pass (1749bd2)",
  "conditions": [
   "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
   "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
@@ -35,7 +35,6 @@
   "Closing by the pass follows Dinis's rule: a closed issue keeps one line with the reason and a link, and can be reopened."
  ],
  "open": [
-  "JML re-check (asked of cl-1.jml)",
   "account C look at the wider Issues__Send write (asked by cl-1.maestro; does not hold the licence)"
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title.",
