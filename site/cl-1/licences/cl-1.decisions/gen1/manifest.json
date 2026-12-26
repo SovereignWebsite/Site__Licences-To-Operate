@@ -5,13 +5,13 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "0ecf47c0a9cf3f89739048cc60a979c7c1e00ad6d5e45cc7fdf6cad80837c34b",
+      "sha256": "55b58c1382e233faf493dbb73a5d20b527ca7c1bfb31a96006d72d33f78e10e6",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "1b0568dc3463bd28a4f616e846c1e63bca77cdea",
+      "source_commit": "6982206fff8cb688e2ed95733cd797b04e284465",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.decisions/jml.json",
-      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json, signing sha256:f7d2c5510ac9ba49)",
-      "copied_at": "2026-12-08T18:34Z",
-      "supersedes": "the same review at ac0209c without follow_up (kept in this repository's history at 9ed98d1); follow-up re-check at Site__Agent__Decisions 3698422: D1, D2, D4, D5 met, pass stands"
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
+      "copied_at": "2026-12-26T13:07Z",
+      "supersedes": "JML re-check"
     },
     {
       "path": "reviews/abp.json",
@@ -32,5 +32,5 @@
       "copied_at": "2026-12-22T18:56Z"
     }
   ],
-  "updated_at": "2026-12-22T18:56Z"
+  "updated_at": "2026-12-26T13:07Z"
 }

@@ -15,11 +15,11 @@
     "S1",
     "S2 (id and generation; supersedes to add if a gen 0 key exists)",
     "A1",
-    "A2"
+    "A2",
+    "JML re-check pass (Site__Agent__JML 6982206; DE-M1 template lines at next edit, not blocking)"
   ],
   "open": [
-    "DA1 basis words with event ids read at source (asked of cl-1.maestro)",
-    "JML re-check of changed role.md and setup.json (asked of cl-1.jml)"
+    "DA1 basis words with event ids read at source (asked of cl-1.maestro)"
   ],
   "decision": "none yet"
 }

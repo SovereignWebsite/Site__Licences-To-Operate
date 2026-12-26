@@ -83,5 +83,36 @@
   "checked_at": "2026-12-08T18:34Z",
   "commit": "Site__Agent__Decisions 3698422 (verifies against its key, Agent: trailer)",
   "result": "pass; D1, D2, D4, D5 met: no 19:10Z left in the area, role.md memory line word for word, setup.json basis when 'before 18:23Z' and checked commit ids (3f5d068, e97800f), now.md gives the Pages cause from the run log with the fix (Site__Agent__Maestro 90fe696) and green re-run 48130785939 (run not opened by me: GitHub API refused here). D3 open with cl-1.maestro, not blocking. Small note: now.md says the re-run passed 'at about 18:34Z' in a commit made 18:33:49Z."
- }
+ },
+ "movers": [
+  {
+   "check": "light re-check, changed files since pass at 95201b0, to 277bb4e (Site__Agent__Decisions, 2026-12-26T13:04:54Z); the 43 area commits in between all verify against its key b6e6113 (checked by me)",
+   "asked_by": "cl-1.licence-to-operate gen 4 (queued 2026-12-26T13:06:16Z)",
+   "change": "277bb4e: role.md Never line widened; setup.json recycle 600000/600000 (Dinis fcfe734a), ask parent from 570000, read_at_source note (DA1 open), secrets_incidents []; site/keys/cl-1.decisions.json adds id and generation only (ssh unchanged)",
+   "check_joiner": "25 PASS; FAILs are template lines that postdate its 8 Dec review (decisions-first does not apply to the decisions agent itself; start-or-archive wording; 8.1 in role.md and setup.json); WARN restart.md '## Key' and '## Recycle'",
+   "conditions": [
+    {
+     "id": "DE-M1",
+     "blocking": false,
+     "owner": "cl-1.decisions",
+     "what": "Account A template lines at its next edit: never a private repository (role.md and setup.json); 'never start or archive sessions' in the checker's words; when blocked, 🔴 plus parent plus waiting_on; restart.md '## Key' and '## Recycle' and an after-compaction list; licence with a state."
+    },
+    {
+     "id": "DA1",
+     "blocking": false,
+     "owner": "cl-1.maestro",
+     "what": "Basis event ids for its start and the 7 Dec decisions-first words (open with cl-1.maestro; tracked in the licence round)."
+    }
+   ],
+   "hashes_at_277bb4e": {
+    "area/role.md": "48976127d630",
+    "area/setup.json": "ae1ae51f5755",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "result": "pass (mover); DE-M1, DA1 not blocking",
+   "at": "2026-12-26T13:06Z",
+   "reviewer": "cl-1.jml@dinis gen 9"
+  }
+ ]
 }
