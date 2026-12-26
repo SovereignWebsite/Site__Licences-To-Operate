@@ -17,7 +17,7 @@
     "no push to the live Send site repository at all; patches go through cl-1.send.conductor after semgrep"
   ],
   "reviews": {
-    "jml": "pass at re-check d7a3666 (Site__Agent__JML 17ae83a); DO1 tidy and DO4 (environment value names) open, not blocking",
+    "jml": "pass at final re-check 98e0f7a (Site__Agent__JML 9ba1352); DO4 deferred to Dinis by its conductor, not blocking",
     "abp": "via cl-1.maestro to account C",
     "security-accountant": "via cl-1.maestro to account C"
   },

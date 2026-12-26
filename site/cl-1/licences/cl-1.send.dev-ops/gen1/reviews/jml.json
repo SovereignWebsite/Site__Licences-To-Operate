@@ -30,7 +30,7 @@
    "blocking": false,
    "owner": "cl-1.send.conductor, or Dinis in cl-1.send.dev-ops's own session",
    "what": "Met 2026-12-26T16:35Z: basis read at source (b7bd1d24, 66724ce3). Left to the agent: setup.json basis.event to b7bd1d24 and the name correction's event to 66724ce3, seen to 'read at source by cl-1.jml gen 9', and the words quoted as written ('running one there is a fail one', 'immeditaly').",
-   "status": "Met 16:35Z; the agent's setup.json still cites fc3606ea at d7a3666 (tidy, not blocking)."
+   "status": "Met 16:35Z; setup.json tidied at 98e0f7a (b7bd1d24, 66724ce3, words as written)."
   },
   {
    "id": "DO2",
@@ -51,7 +51,7 @@
    "blocking": false,
    "owner": "cl-1.send.dev-ops",
    "what": "credentials_used.present_not_used omits the four environment values that hold real values on env_01F2eAxaGUwdBEcaY4akmuF1 (OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN): list by name, test with the placeholder test, never print.",
-   "status": "Open, not blocking: the conductor asked the agent to keep the environment value names out of the repositories for now; to settle between the conductor and cl-1.jml (names only are not secrets; the record here already lists them)."
+   "status": "Deferred by cl-1.send.conductor, waits for Dinis (16:36:43Z)."
   },
   {
    "id": "DO5",
@@ -68,7 +68,7 @@
    "status": "Met at d7a3666: checked 659e281 (Issues__Send) and aae8ebc (Website__Send__API)."
   }
  ],
- "result": "pass at d7a3666 (2026-12-26T16:36Z); open, not blocking: DO1 tidy (basis event id in setup.json), DO4 (environment value names, with the conductor). Earlier: conditions at 32efcb7.",
+ "result": "pass at 98e0f7a (2026-12-26T16:37Z); open, not blocking: DO4 deferred by cl-1.send.conductor, waits for Dinis. Earlier: conditions at 32efcb7, pass at d7a3666.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -92,12 +92,12 @@
  "hashed_at": "32efcb7",
  "updated_at": "2026-12-26T16:35Z",
  "recheck": {
-  "at": "2026-12-26T16:36Z",
-  "commit": "d7a3666 (and ce0b24df), both signed by its key, verified by me",
+  "at": "2026-12-26T16:37Z",
+  "commit": "98e0f7a (after d7a3666 and ce0b24df), all signed by its key, verified by me",
   "check_joiner": "30 PASS, 1 WARN",
   "hashed_files": {
-   "area/role.md": "378554593364",
-   "area/setup.json": "eb895264b49e",
+   "area/role.md": "aa5139195213",
+   "area/setup.json": "8f34f5a67668",
    "area/restart.md#key": "ec8616bf698b",
    "area/restart.md#recycle": "5d866b84daa4",
    "home/.claude/settings.json": "adf32eda2493",
