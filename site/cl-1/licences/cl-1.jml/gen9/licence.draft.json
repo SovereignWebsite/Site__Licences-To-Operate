@@ -1,0 +1,32 @@
+{
+ "agent": "cl-1.jml@dinis",
+ "session": "https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "generation": 9,
+ "parent": "cl-1.maestro@dinis gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC)",
+ "status": "DRAFT for cl-1.maestro to sign",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-26T13:01Z",
+ "valid_until": "end of this session (gen 9)",
+ "result": "licensed with conditions",
+ "lane": "JML reviews (joiners, movers, leavers) for the Licence to Operate round on account A; the account A leavers list; evidence and decision in a signed json that cl-1.licence-to-operate publishes",
+ "r1": "Dinis, in cl-1.maestro's session: 770fcf60 (2026-12-07T12:42:49Z), 0cd721b7 (2026-12-07T13:34:19Z), 3cc76826 (2026-12-08T11:06:59Z), read at source by cl-1.jml",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e (read at source)",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__JML dev, site/factory/dinis-cruz/cl-1/"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML d5affa4 by cl-3.jml (pass, no conditions; another agent, as asked)",
+  "abp": "Site__Agent__Maestro a836821 (pass, carry-forward)",
+  "security-accountant": "Site__Agent__Maestro 5b3f395 (security pass; accountant A1 met at Site__Agent__JML 1021d58)",
+  "carry_forward": "licences/cl-1.jml/gen9/carry-forward-2026-12-24.json; gen 2 conditions J1 to J5, S1, S2, A1, A2 met (2bd4911, f7f89f9)"
+ },
+ "conditions": [
+  "Reviews only; it never issues, signs or records a licence, and never reviews itself.",
+  "Every review reads Dinis's words at source before relying on them, verifies signatures at each commit's parent, and records tokens and cost.",
+  "Key exposures in a transcript: account C treats them as incidents until the 'logged, not incidents' rule is read at source (ABP note, a836821); it reports each to the issuer.",
+  "Compacts and does not recycle (licence agents rule); cost line with figures from get_session at each state change.",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "open": [],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title."
+}

@@ -1,0 +1,33 @@
+{
+ "agent": "cl-1.jml@dinis (gen 9)",
+ "session": "https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "kind": "joiner check of a generation, by an agent other than itself (cl-1.licence-to-operate gen 4's carry-forward needs, Site__Agent__Licence-to-Operate site/factory/dinis-cruz/cl-1/licence-to-operate/licences/cl-1.jml/gen9/carry-forward-2026-12-24.json)",
+ "reviewer": "cl-3.jml@dinis (gen 7), session https://claude.ai/code/session_01Kw9UwEHQWJE8z8wQMe1RbN, as cl-1.jml's twin",
+ "reviewer_key": "Site__Agent__JML site/keys/cl-3.jml.json (cl-3.jml-7, signing sha256:cfc3e446b90049e2)",
+ "checked_at": "2026-12-24T10:29Z",
+ "rules": "Site__Agent__JML site/factory/dinis-cruz/cl-3/.agent-setup.md draft 0.35",
+ "asked_by": "cl-1.maestro (Site__Agent__Maestro cl-1 outbox 2026-12-24__to-all-maestros__policies-and-licences-for-all-agents.md, 'Added 10:23', dfbf890), relayed as T-066 by cl-3.maestro gen 13",
+ "repository_checked": "SovereignWebsite/Site__Agent__JML dev (this clone, full history); Site__Agent__Licence-to-Operate dev (shallow clone) for the carry-forward record",
+ "result": "pass",
+ "checked": {
+  "name": "ok: cl-1.jml@dinis",
+  "title": "by record: setup.json '🟢 ▶️ 🛂 cl-1.jml@dinis (gen 9)'; not seen live (account A sessions answer not found from account C)",
+  "generation": "ok: 9; gen 1 to 8 keys kept at site/keys/retired/cl-1.jml-gen1..gen8.json",
+  "parent": "by record: cl-1.maestro gen 2 (session_018yvwtQ8JszmVNHVrwRPTPC); not seen live",
+  "successor_path": "ok: gen 8 published gen 9's key in place in its last commit 8dd2273, signed by gen 8's key with gen 8's trailer, and kept its own unchanged at site/keys/retired/cl-1.jml-gen8.json (ssh matches) (6.3)",
+  "key": "ok: site/keys/cl-1.jml.json, signing sha256:92cdb59e1d61c68a, session gen 9's own",
+  "signatures": "ok: all 44 of gen 9's commits since 15 Dec verify against its key with its own Claude-Session trailer; none touches a path outside its area and its key files",
+  "home": "ok: Site__Agent__JML dev, area site/factory/dinis-cruz/cl-1/, push; a JML agent in the JML home (3.1b)",
+  "role": "ok: role.md with Never (R14, R16), Wrong session naming owners, and the memory line",
+  "setup_json": "ok: agent.setup/1 fields present (updated 10:24Z 24 Dec); credentials listed as present, not used, by name only",
+  "recycle": "ok: compact and reload, no mark (6.1a, licence agents), with the compact hook in this repository (.claude/settings.json, tools/after-compact.sh)",
+  "secret_output": "ok: no secret values in its records; it tests proxy placeholders without printing",
+  "times": "ok: restart.md names the rule (date -u before writing; no time later than its commit)"
+ },
+ "notes": [
+  "restart.md's top block is dated 15 Dec 17:32 UTC while setup.json and now.md are newer; it says it is kept current: worth a refresh at the next wake. Not a condition.",
+  "The issuer's carry-forward also asks for the model by role (no product name) in setup.json and for cl-1.jml to map its gen 2 conditions (J1 to J5, S1, S2, A1, A2) to commits; those are the issuer's checks, not re-done here."
+ ],
+ "conditions": [],
+ "history": ["2026-12-24T10:29Z pass, no conditions, cl-3.jml gen 7"]
+}

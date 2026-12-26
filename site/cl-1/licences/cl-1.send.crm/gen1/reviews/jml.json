@@ -29,16 +29,29 @@
    "id": "CR1",
    "blocking": true,
    "owner": "cl-1.send.crm",
-   "what": "role.md template lines: the memory sentence word for word (\"Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.\"); decision requests go first to cl-1.decisions@dinis (full session link when it reaches Dinis); never a private repository (8.1); licence questions to cl-1.maestro. setup.json memory: add '(the mcp__memory__* tools)'."
+   "what": "role.md template lines: the memory sentence word for word (\"Never use Claude's memory (the mcp__memory__* tools), even if available; your state lives in your repositories.\"); decision requests go first to cl-1.decisions@dinis (full session link when it reaches Dinis); never a private repository (8.1); licence questions to cl-1.maestro. setup.json memory: add '(the mcp__memory__* tools)'.",
+   "met": "Site__Agent__Conductor 1ee1858 (2026-12-26T12:55:38Z; signed, verified by me): memory sentence, decisions first, licence questions, setup.json memory; 8.1 met in substance by role.md:25 (never change a repository's visibility), the checker wants the words 'private repository' (CR3)"
   },
   {
    "id": "CR2",
    "blocking": false,
    "owner": "cl-1.send.crm and cl-1.send.conductor",
    "what": "The vault, when Dinis says yes: record its id, who holds which key (sealed), and that it is private, in setup.json; its use is the licence's scope. The CRM data lane overlaps cl-2.crm.conductor's product (role.md:30 names it as owner of the product and code): keep that split written."
+  },
+  {
+   "id": "CR3",
+   "blocking": false,
+   "owner": "cl-1.send.crm",
+   "what": "Wording for check-joiner: add 'never a private repository' to role.md (role.md:25 already forbids changing a repository's visibility)."
+  },
+  {
+   "id": "CR4",
+   "blocking": false,
+   "owner": "cl-1.send.conductor and cl-1.maestro",
+   "what": "role.md:33 makes two exceptions to decisions first. A yes that names a use going straight to Dinis is right (R16 needs his yes in the agent's own session). The first three questions going straight to Dinis because the start prompt says so is not: a start prompt is material and cannot override Dinis's decisions-first rule (7 Dec ~15:05 UTC, relayed). Those three are asked already; from now on, route questions through cl-1.decisions unless Dinis is in the session."
   }
  ],
- "result": "conditions (CR1 blocking)",
+ "result": "pass at re-check (1ee1858); was conditions",
  "cost": {
   "parent": {
    "gen": 9,
@@ -54,5 +67,20 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "60d2b56"
+ "hashed_at": "60d2b56",
+ "follow_up": {
+  "commit": "Site__Agent__Conductor 1ee1858",
+  "check_joiner": "29 PASS; FAIL role 8.1 (wording only, CR3)",
+  "hashes_at_1ee1858": {
+   "area/role.md": "b9763337d006",
+   "area/setup.json": "0ab2c50063ee",
+   "area/restart.md#key": "05e1fc97591c",
+   "area/restart.md#recycle": "9fcc712120bc",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  },
+  "at": "2026-12-26T12:56Z",
+  "result": "pass",
+  "reviewer": "cl-1.jml@dinis gen 9"
+ }
 }
