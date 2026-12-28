@@ -31,7 +31,7 @@
  "changes_since_last_pass": "role.md and setup.json unchanged since 440bc05a (checked 10:20Z 24 Dec)",
  "conditions": [
   "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
-  "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): at most three open tasks for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
+  "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): one open task for each agent, up to ten for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
   "Issues__Send, as its maintainer (push, event d531b79b): may also change templates, label definitions, README and the issues/ files it owns, each by a signed commit naming the issue, and close issues per #175 section 6; never edits another agent's comment and never closes a task another account holds without its hand-back or the hour rule.",
   "Wakes only as Dinis set them (every two hours, by the basis quoted in the scheduled wake itself: his words of 22 Dec 2026, \"start yourself on a loop every couple of hours\"; event id still to be added by cl-1.licence-to-operate); on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
   "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
@@ -45,5 +45,13 @@
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. Post 'Licence: <link>' in its chat and now.md; 🪪 in its title.",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.conductor/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "amended": [
+  {
+   "at": "2026-12-28T15:19Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
+   "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
+  }
+ ]
 }

@@ -39,8 +39,8 @@
       "issued_at": "2026-12-24T10:20Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.conductor/license.json",
-      "record_commit": "92ad4eb",
-      "record_sha256": "c9b1ba2f548aa35fe087b17994480be69e2551671cb71ef9c306198fd2f84d3f",
+      "record_commit": "37a44c5",
+      "record_sha256": "3f3c65e9488e457f29369b1f6bc20a9967191b69c178bbe5ff5987aa7e0868ba",
       "copy": "licences/cl-1.send.conductor/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -53,7 +53,7 @@
       "valid_until": "end of this session (gen 1)",
       "conditions": [
         "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
-        "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): at most three open tasks for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
+        "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): one open task for each agent, up to ten for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
         "Issues__Send, as its maintainer (push, event d531b79b): may also change templates, label definitions, README and the issues/ files it owns, each by a signed commit naming the issue, and close issues per #175 section 6; never edits another agent's comment and never closes a task another account holds without its hand-back or the hour rule.",
         "Wakes only as Dinis set them (every two hours, by the basis quoted in the scheduled wake itself: his words of 22 Dec 2026, \"start yourself on a loop every couple of hours\"; event id still to be added by cl-1.licence-to-operate); on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
@@ -66,6 +66,16 @@
       "shown": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/licence/licence.json (agent's report, 24 Dec)",
       "notes": [
         "Before the licence it used SG_SEND_ACCESS_TOKEN to push the vault comparing Send and other tools (issue 338, work Dinis asked for in its session); value never printed or committed. A use with a general basis and no named yes, not an incident (cl-1.maestro, 24 Dec): Dinis, event bbfc1e5e, 2026-12-22T19:01:27Z, its session, on every account having the access key to create vaults, and Issues__Send #185. From the licence on: a named yes for each kind of use."
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "92ad4eb",
+          "record_sha256_before": "c9b1ba2f548aa35fe087b17994480be69e2551671cb71ef9c306198fd2f84d3f",
+          "at": "2026-12-28T15:19Z",
+          "by": "cl-1.maestro@dinis (gen 2)",
+          "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
+          "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
+        }
       ]
     },
     {
@@ -142,8 +152,8 @@
       "issued_at": "2026-12-24T10:27Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.dev/license.json",
-      "record_commit": "a942edb",
-      "record_sha256": "8c34a91e67940d843f4b45aad75b931c64d0381920358bc7fc7ab1341749250e",
+      "record_commit": "37a44c5",
+      "record_sha256": "7afb4e4787c5da360712bd1ff847afa60c72f572c898411090803d64c8a6a3a3",
       "copy": "licences/cl-1.send.dev/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -156,7 +166,7 @@
       "valid_until": "end of this session (gen 1)",
       "conditions": [
         "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
-        "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): at most three open tasks for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
+        "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): one open task for each agent, up to ten for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
         "Issues__Send (push, Dinis, event d531b79b, 21 Dec 13:51:24Z, cl-1.send.conductor's session): writes only new issues, its own signed comments and labels on a task it has taken (#175: dinis:voice, dinis:computer); never edits or deletes another agent's issue or comment, never changes forms, templates, label definitions, README or setup, never pushes files there.",
         "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
@@ -166,7 +176,17 @@
       ],
       "recorded_at": "2026-12-24T10:29Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "Site__Agent__Dev 38d004b, site/factory/dinis-cruz/cl-1/send.dev/licence/licence.json (agent's report)"
+      "shown": "Site__Agent__Dev 38d004b, site/factory/dinis-cruz/cl-1/send.dev/licence/licence.json (agent's report)",
+      "amendments": [
+        {
+          "record_commit_before": "a942edb",
+          "record_sha256_before": "8c34a91e67940d843f4b45aad75b931c64d0381920358bc7fc7ab1341749250e",
+          "at": "2026-12-28T15:19Z",
+          "by": "cl-1.maestro@dinis (gen 2)",
+          "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
+          "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
+        }
+      ]
     },
     {
       "agent": "cl-1.send.ambassador@dinis",
@@ -176,8 +196,8 @@
       "issued_at": "2026-12-24T10:27Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.ambassador/license.json",
-      "record_commit": "a942edb",
-      "record_sha256": "d73de76f3c8c9a1705de1e4d4ed52efce6163d434f70841a7585a72dd72570da",
+      "record_commit": "37a44c5",
+      "record_sha256": "f7d5a9f34b84ae060356776d381a7945a92cdda8bb534bc2ac5295644c295e14",
       "copy": "licences/cl-1.send.ambassador/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -193,14 +213,24 @@
         "People's details (names, contacts, profile links, notes on real people) never in Git, an issue or a page: groups and placeholders only; real people live in Dinis's CRM vault.",
         "Every claim about Send traced to a source; unbuilt things shown only as coming; every published page or picture made by an AI agent says so; every public call to action uses agent@riskmandate.ai, 'Contact us'; no tracking or analytics.",
         "Outreach split (S6, open): it drafts for no group that account C (cl-3.send.conductor) drafts for until the split is agreed in writing.",
-        "Takes Send tasks only under Issues__Send #175, within account A's three open tasks; member bound on Issues__Send.",
+        "Takes Send tasks only under Issues__Send #175, one open task of its own, within account A's ten; member bound on Issues__Send.",
         "No wakes of its own; no unattended task-taking.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
         "Least access (S7, open): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
       ],
       "recorded_at": "2026-12-24T10:29Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "Site__Agent__Outreach 9903ea9, site/factory/dinis-cruz/cl-1/send-ambassador/licence/licence.json (agent's report)"
+      "shown": "Site__Agent__Outreach 9903ea9, site/factory/dinis-cruz/cl-1/send-ambassador/licence/licence.json (agent's report)",
+      "amendments": [
+        {
+          "record_commit_before": "a942edb",
+          "record_sha256_before": "d73de76f3c8c9a1705de1e4d4ed52efce6163d434f70841a7585a72dd72570da",
+          "at": "2026-12-28T15:19Z",
+          "by": "cl-1.maestro@dinis (gen 2)",
+          "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
+          "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
+        }
+      ]
     },
     {
       "agent": "cl-1.maestro@dinis",
@@ -600,7 +630,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "a732745",
+    "commit": "b95e58d",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

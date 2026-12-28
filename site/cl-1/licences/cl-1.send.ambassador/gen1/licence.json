@@ -29,7 +29,7 @@
   "People's details (names, contacts, profile links, notes on real people) never in Git, an issue or a page: groups and placeholders only; real people live in Dinis's CRM vault.",
   "Every claim about Send traced to a source; unbuilt things shown only as coming; every published page or picture made by an AI agent says so; every public call to action uses agent@riskmandate.ai, 'Contact us'; no tracking or analytics.",
   "Outreach split (S6, open): it drafts for no group that account C (cl-3.send.conductor) drafts for until the split is agreed in writing.",
-  "Takes Send tasks only under Issues__Send #175, within account A's three open tasks; member bound on Issues__Send.",
+  "Takes Send tasks only under Issues__Send #175, one open task of its own, within account A's ten; member bound on Issues__Send.",
   "No wakes of its own; no unattended task-taking.",
   "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
   "Least access (S7, open): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
@@ -43,5 +43,13 @@
  "issued_at": "2026-12-24T10:27Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.ambassador/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "amended": [
+  {
+   "at": "2026-12-28T15:19Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
+   "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
+  }
+ ]
 }
