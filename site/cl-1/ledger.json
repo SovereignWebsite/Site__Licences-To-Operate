@@ -407,9 +407,13 @@
       "basis": "Dinis Cruz, 2026-12-22T23:19:50Z, cl-1.security.semgrep's session, event 797e2d90"
     }
   ],
+  "reviewers": {
+    "default": "ABP and security-accountant from another account; account A's from account C (cl-3.abp, cl-3.security-accountant)",
+    "account_b": "account B's reviewers (cl-2.abp, cl-2.security, cl-2.accountant) may review account A licences when account C cannot: Dinis, cl-1.maestro's session, 2026-12-28T14:23:34Z, event 2fd9bc33-ca44-4525-b7c2-a56e6391010f, \"so each account to should be free to pick up most tasks\", answering cl-1.maestro's question whether account B's reviewers may do the four Send licences (crm, dev-ops, drive, design) instead of account C (read at source by cl-1.licence-to-operate). The rule that reviews come from another account than the candidate's is unchanged."
+  },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "813167d",
+    "commit": "e46d340",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

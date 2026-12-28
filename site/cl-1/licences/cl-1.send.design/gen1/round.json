@@ -20,5 +20,5 @@
     "security-accountant": "via cl-1.maestro to account C"
   },
   "signer": "cl-1.maestro",
-  "website_send_push": "Dinis, its session, 2026-12-28T10:59:45Z, event 4b12935c-7f2a-48d6-b482-996bbb7a0ace: 'Allow repair branches' (button answer to its question 'May I push repair branches named send-design-<topic> to SGit-AI/SGit-AI__Website__Send?', as the agent reports; his answer read at source by cl-1.licence-to-operate): own send-design-* branches only, never dev or main, never a release"
+  "website_send_push": "Dinis, its session, 2026-12-28T10:59:45Z, event 4b12935c-7f2a-48d6-b482-996bbb7a0ace: 'Allow repair branches' (button answer to its question 'May I push repair branches named send-design-<topic> to SGit-AI/SGit-AI__Website__Send?', as the agent reports; his answer read at source by cl-1.licence-to-operate): own send-design-* branches only, never dev or main, never a release; also Dinis in cl-1.send.conductor's session, 2026-12-28T11:03:27Z, event ebe1f694-a9f5-4231-b6bf-e66f2c476768: 'Allow both for design' (read at source; what 'both' covers is per send.conductor's question)"
 }
