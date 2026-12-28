@@ -29,35 +29,40 @@
    "id": "SD1",
    "blocking": true,
    "owner": "cl-1.send.design",
-   "what": "setup.json is missing title, wake, memory and updated_at: add them (title from title_pattern; memory with the mcp__memory__ statement)."
+   "what": "setup.json is missing title, wake, memory and updated_at: add them (title from title_pattern; memory with the mcp__memory__ statement).",
+   "status": "Met at 7097fde: title, wake, memory (with mcp__memory__), updated_at set. Its title '⏳ ready for your notes and bugs 🎨 ...' has no health mark before the activity (title_pattern '<health> <activity>'): not blocking."
   },
   {
    "id": "SD2",
    "blocking": false,
    "owner": "cl-1.send.design",
-   "what": "role.md lacks template lines: memory sentence word for word (2.7), decision requests to cl-1.decisions@dinis with the full session link, 'never a private repository' (8.1, also in setup.json), when blocked (🔴 in the title, tell the parent, record waiting_on), start or archive sessions (2.6), a Wrong session line naming owners (2.6), licence questions to cl-1.maestro. Same gaps as cl-1.send.dev-ops at its start: the start-prompt template of cl-1.send.conductor should carry them."
+   "what": "role.md lacks template lines: memory sentence word for word (2.7), decision requests to cl-1.decisions@dinis with the full session link, 'never a private repository' (8.1, also in setup.json), when blocked (🔴 in the title, tell the parent, record waiting_on), start or archive sessions (2.6), a Wrong session line naming owners (2.6), licence questions to cl-1.maestro. Same gaps as cl-1.send.dev-ops at its start: the start-prompt template of cl-1.send.conductor should carry them.",
+   "status": "Met at 7097fde: 29 PASS. check-joiner still fails 'wrong-session' because the line is under a '## Wrong session' heading, not '**Wrong session:**'; the content names owners (read by me), so met. One WARN: no 'full session link' wording."
   },
   {
    "id": "SD3",
    "blocking": false,
    "owner": "cl-1.send.design",
-   "what": "credentials_used.present_not_used omits the four environment values on env_01F2eAxaGUwdBEcaY4akmuF1 that cl-1.send.dev-ops lists (a7a1be6): list them by name."
+   "what": "credentials_used.present_not_used omits the four environment values on env_01F2eAxaGUwdBEcaY4akmuF1 that cl-1.send.dev-ops lists (a7a1be6): list them by name.",
+   "status": "Met at 7097fde: the four names listed."
   },
   {
    "id": "SD4",
    "blocking": false,
    "owner": "cl-1.send.design",
-   "what": "Issues__Send checked '28 Dec 2026' names no commit id."
+   "what": "Issues__Send checked '28 Dec 2026' names no commit id.",
+   "status": "Met at 7097fde: Issues__Send checked 664d8dd."
   },
   {
    "id": "SD5",
    "blocking": false,
    "owner": "cl-1.send.conductor, cl-1.licence-to-operate",
-   "what": "Push to SGit-AI__Website__Send (branches send-design-<topic>): no basis read names this agent and that repository. Dinis 8f88856d named DevOps only; 'does its own design work and fixes' does not name the repository (R16). Issues__Send push is covered by Dinis d531b79b (every *.send.* agent). Until Dinis's yes names it, the licence should cover Issues__Send only."
+   "what": "Push to SGit-AI__Website__Send (branches send-design-<topic>): no basis read names this agent and that repository. Dinis 8f88856d named DevOps only; 'does its own design work and fixes' does not name the repository (R16). Issues__Send push is covered by Dinis d531b79b (every *.send.* agent). Until Dinis's yes names it, the licence should cover Issues__Send only.",
+   "status": "Open, not blocking: the agent asks Dinis in its session; it pushes no branch to Website__Send until then. Licence scope: Issues__Send only until a yes names it."
   }
  ],
  "notes": "The agent reports that tools/check.sh in Site__Agent__Conductor stops at site/index.html (no link preview tags), before its first commit; not a JML matter, for the conductor.",
- "result": "conditions (SD1 blocking)",
+ "result": "pass at 7097fde (2026-12-28T10:58Z); open, not blocking: SD5 (Website__Send push not yet named by Dinis; licence scope Issues__Send only). Earlier: conditions at 6e80592.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -73,5 +78,18 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "6e80592"
+ "hashed_at": "6e80592",
+ "recheck": {
+  "at": "2026-12-28T10:58Z",
+  "commit": "7097fde (after 8e90ed3), both signed by its key, verified by me",
+  "check_joiner": "29 PASS, 1 FAIL (format only, see SD2), 1 WARN",
+  "hashed_files": {
+   "area/role.md": "fcd37f8f3283",
+   "area/setup.json": "7b36d17c81d2",
+   "area/restart.md#key": "ec8616bf698b",
+   "area/restart.md#recycle": "5d866b84daa4",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  }
+ }
 }
