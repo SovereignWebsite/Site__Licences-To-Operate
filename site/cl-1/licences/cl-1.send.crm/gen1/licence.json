@@ -1,0 +1,52 @@
+{
+ "agent": "cl-1.send.crm@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-28T15:01Z, Site__Agent__Licence-to-Operate 830e69d",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions: MADE-UP PEOPLE ONLY until P1 to P5 are met",
+ "lane": "The relations of SGit Send: records in one private vault, a daily list for Dinis, drafts that he sends; it writes to nobody outside. Not: sending mail itself, outreach (Dinis sends), the site (cl-1.send.conductor and its agents).",
+ "r1": "Dinis, cl-1.send.conductor's session, 2026-12-26T12:48:07Z, event 0b57f472: 'do we have a CRM agent for this send project? If not can you start one?' (read at source); tests and trial vault on his words in its own session (66b5b8a5, 14:13:01Z; 19276e0b, 14:16:34Z); forgetting rule agreed (5bc240ec 15:12:55Z, corrected 9447741f 15:23:55Z), all read at source. A confirmation naming the lane in its own session or cl-1.maestro's is still to come (ABP CM1)",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e (read at source)",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.crm/",
+  "push_covered": [
+   "SovereignWebsite/Site__Agent__Conductor (own area)",
+   "SovereignWebsite/Issues__Send: comments and its work folder (member bound)"
+  ],
+  "vault": "one private trial vault with made-up people and Dinis's own accounts only, until P1 to P5 are met"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 19a41a4 (pass at 1ee1858)",
+  "abp": "Site__Agent__Maestro 32425bc (conditions CM1 to CM3, PD1 to PD5)",
+  "security-accountant": "Site__Agent__Maestro 9a792bd (conditions P1 to P7, A1, A2; P1 to P5 before the first real person)"
+ },
+ "conditions": [
+  "HARD LIMIT: made-up people and Dinis's own accounts only. No real person's name, address, message or any detail is held anywhere (vault, session machine, drafts, cards) until P1 to P5 are met, re-checked by cl-1.licence-to-operate and the licence amended. Cards and drafts for real people or companies already on the session machine are deleted or moved into Dinis's hands now (PD5).",
+  "P1: before the first real record, Dinis decides and role.md records the lawful basis per kind of person, what is recorded on each record as that basis, and how and when the person is told.",
+  "P2: a fixed retention period after the last contact, set by Dinis; then the forgetting procedure; checked at each daily list.",
+  "P3: forgetting by forgetting.md (Site__Agent__Conductor 15f65c1, agreed by Dinis 5bc240ec and 9447741f): a new vault without the person, the old one deleted on the server, every key holder deletes their copy and says so; the person is told truthfully what was removed, on which day, and what may remain; every place to clear is listed (session clones, scratch files, cards, drafts).",
+  "P4: real people's details never in the session's own output: vault reads print counts or record ids only, through a script; nothing in commands, links or file names; the session is treated like a personal assistant's notebook.",
+  "P5: the vault is opened by this session and Dinis only; a successor receives the key sealed to its published key; the holder list in forgetting.md is kept current, by agent or person, never with a name from the vault; no connector to the vault without Dinis's yes.",
+  "P6: public files (letters, cards, drafts, people-to-reach, issues) carry kinds and placeholders only, re-checked at each push; a slip is removed, the history noted, and Dinis told.",
+  "P7: a person may ask what is held; it exports that one record for Dinis to send, within a month.",
+  "Yes-gates hold: no mail, message or post to anyone outside; no publishing beyond its own area (public vaults, files on a Send server, posts, comments); nothing paid; no new repository or session, without Dinis's yes in its own session.",
+  "Test files on the Send dev server carry an expiry; none left without one.",
+  "Least access: credentials present in its environment that it does not need are not used; any use is an incident for the issuer.",
+  "Cost line with figures from get_session; model by role; no ids of scheduled tasks or environments in public files.",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "open": [
+  "CM1 lane confirmation naming cl-1.send.crm (Dinis)",
+  "CM2, CM3 file fixes (lane_not, what it makes, Never lines)",
+  "P1 lawful basis and P2 retention period: Dinis's decisions",
+  "re-check of P1 to P5, then an amendment lifts the made-up-people limit"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
+ "issued_at": "2026-12-28T15:02Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.crm/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}

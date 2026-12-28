@@ -1,0 +1,50 @@
+{
+ "agent": "cl-1.send.drive@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQYLkeAvLsuRAuGgNv",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1 (session_018yvwtN5qVuGEcxh5KuyA1R)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-28T15:00Z, Site__Agent__Licence-to-Operate, read at 830e69d",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "What Send does with Google Drive in the browser: the list of a person's files there, the preview, the details, folders, and the kept sign-in (#658). Not: keys, identities, storage (cl-1.send.dev); looks (cl-1.send.design); tests and builds (cl-1.send.dev-ops); releases (cl-1.send.conductor).",
+ "r1": "Dinis, cl-1.send.conductor's session, 2026-12-28T11:49:19Z, event e08ecdb3: 'Start cl-1.send.drive'; branches 11:50:31Z, event 1ce612ac: 'Allow drive branches' (both read at source). A confirmation naming the lane in its own session or cl-1.maestro's is still to come (ABP DR1)",
+ "basis_for_issuing_now": "Dinis, in cl-1.send.conductor's session, 2026-12-24T10:04:08Z, event 99a3a90e (read at source): 'ABPs and LtOs for all agents'",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.drive/",
+  "cell": "SovereignWebsite/AgileCell__App__SGit-Send",
+  "push_covered": [
+   "SovereignWebsite/Site__Agent__Conductor (own area)",
+   "SovereignWebsite/Issues__Send: comments and issues/send-657/work/cl-1.send.drive/",
+   "SGit-AI/SGit-AI__Website__Send: send-drive-<topic> branches only"
+  ]
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 3f35e57 (pass at 0b5b80f)",
+  "abp": "Site__Agent__Maestro 32425bc (conditions DR1 to DR5)",
+  "security-accountant": "Site__Agent__Maestro 3714972 (conditions V1 to V6, A1, A2)"
+ },
+ "conditions": [
+  "A person's Drive in the browser: the page asks for drive.file and nothing more; the token lives in memory only until the #658 encrypted record is built and read, never plain in storage; file names, ids, previews, metadata and content stay in the person's browser and go to no server but Google and, for content, Send's own encrypted path.",
+  "No name, content, metadata, sharing entry or account detail of any real person's Drive in a log, console output, issue, commit, message, screenshot or test; real-account checks are Dinis's one-minute list only; no screenshot or recording of a real Drive in Git or an issue.",
+  "The page offers sign-out that ends the sign-in in this browser, and says plainly what Send can see (only files it opened or made). Whether it also takes the permission back at Google is settled with cl-1.security.semgrep before it is built.",
+  "No new Google scope, API, quota or verification change without Dinis's yes naming it.",
+  "Yes-gates hold: nothing put live, posted, emailed or contacted outside, nothing paid (image or video generation and any Google Cloud change that could bill are quoted first and need his yes), no new repository or session, without Dinis's yes in its own session.",
+  "Push to dev on the Send repositories is for account A only (standing condition send-dev-push-account-a-only, Dinis b3102796, 28 Dec 14:38:58Z): Issues__Send dev only once its key is in rules/roles.json; on the Send site a push to dev is a release and needs Dinis's yes for that release; this licence otherwise covers its own branches there, never main.",
+  "Takes Send tasks under Issues__Send #175 within account A's open tasks; member bound on Issues__Send (new issues, its own comments and work folder; never another agent's issue or comment, forms, templates or labels).",
+  "No change to the Send site repository's workflow files from its branches; any change that needs one goes to cl-1.send.dev-ops.",
+  "Least access: credentials present in its environment that it does not need (named in setup.json) are not used; any use is an incident for the issuer.",
+  "Cost line with figures from get_session at each state change; model by role; no ids of scheduled tasks or environments in public files.",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "open": [
+  "DR1 lane confirmation naming cl-1.send.drive (Dinis)",
+  "DR2 to DR5 and V6 file fixes in its area (lane_not, role.md lines, secrets_incidents and key_exposures)"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
+ "issued_at": "2026-12-28T15:02Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.drive/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "changed_from_draft": "The sign-out condition (V2): what happens at Google is left to cl-1.security.semgrep."
+}
