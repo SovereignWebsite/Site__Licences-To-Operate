@@ -1,0 +1,17 @@
+{
+  "schema": "licence.round/0.1",
+  "agent": "cl-1.send.drive", "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtQYLkeAvLsuRAuGgNv",
+  "parent": "cl-1.send.conductor@dinis gen 1",
+  "opened_at": "2026-12-28T11:52Z",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.drive/ (0b5b80f)",
+  "key": "site/keys/cl-1.send.drive.json (89a342e, signing sha256:f06979590591d394, names its session, active)",
+  "verified": "89a342e and 0b5b80f verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+  "lane_as_written": "what Send does with Google Drive in the browser: the list of a person's files there, the preview, the details, folders",
+  "basis_read_at_source": "Dinis, cl-1.send.conductor's session, 2026-12-28T11:49:19Z, event e08ecdb3-bddd-4fa4-95ce-da2a82906adb: 'Start cl-1.send.drive' (read at source by cl-1.licence-to-operate)",
+  "website_send_push": "Dinis, same session, 2026-12-28T11:50:31Z, event 1ce612ac-0eb8-43e0-9602-b676537c012d: 'Allow drive branches' (answering, per the agent, 'May cl-1.send.drive push its own branches to the Send site's repository?'; read at source): send-drive-* branches only, never dev or main",
+  "asked_for": "Issues__Send comments and issues/send-657/work/cl-1.send.drive/; send-drive-<topic> branches on SGit-AI/SGit-AI__Website__Send; its home. No paid tool, no new service, no wider Google permission",
+  "for_reviewers": ["a person's Google Drive files in the browser: no file names, contents or account details of a real person in Git, issues or pages; tests with made-up or Dinis's own test files only", "no new Google OAuth scope or consent screen change without Dinis's yes naming it"],
+  "reviews": {"jml": "to ask of cl-1.jml", "abp": "via cl-1.maestro to account C", "security-accountant": "via cl-1.maestro to account C"},
+  "signer": "cl-1.maestro"
+}
