@@ -1,0 +1,16 @@
+{
+  "schema": "licence.round/0.1",
+  "agent": "cl-1.send.skill", "generation": 1,
+  "session": "https://claude.ai/code/session_018yvwtQXVACgm5564kVGgks",
+  "parent": "cl-1.maestro@dinis gen 2",
+  "opened_at": "2026-12-28T14:36Z",
+  "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/send.skill/ (a9682bc)",
+  "key": "site/keys/cl-1.send.skill.json (fcb69d5, signing sha256:51be2501b7ee00ab, names its session, active)",
+  "verified": "fcb69d5 and a9682bc verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+  "lane_as_written": "build the public repository SGit-AI/SGit-AI__Skill__Send-as-Picture: make, read and check pictures that carry information, first open, and locked ones after a security reading",
+  "basis_read_at_source": "Dinis, in the newsroom journalist's session (session_01Cgtti2EfE4ZFMxiERZYXXV), 2026-12-28T14:22:47Z, event b2b525fb-1e0c-4314-b831-e1c87e1b26ec: 'ask the maestro on this account to Create the repo for the kit and skill (and the agent to build it)' (read at source by cl-1.licence-to-operate)",
+  "start_prompt": "Site__Agent__Maestro__Claude__1 4c32cbf, site/factory/dinis-cruz/cl-1/starts/2026-12-28__cl-1.send.skill-gen1.md",
+  "for_reviewers": ["the repository does not exist yet: cl-1.infra creates it (public) on Dinis's words; push access only once it exists and is attached", "'locked' pictures carry secrets: no real secret, key or private data in the public repository or its tests; locked mode only after a security reading (semgrep and account B or C)"],
+  "reviews": {"jml": "asked of cl-1.jml by the agent", "abp": "via cl-1.maestro to another account (B or C)", "security-accountant": "via cl-1.maestro to another account (B or C)"},
+  "signer": "cl-1.maestro"
+}
