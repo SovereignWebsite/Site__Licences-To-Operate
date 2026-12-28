@@ -11,13 +11,14 @@
   "basis_read_at_source": "Dinis, cl-1.send.conductor's session, 2026-12-28T10:50:55Z, event 1f1e468c-2f0c-4667-aa51-f800e883a357, typed: 'ah, can you create a cl-1.send.design here on this account which is also part of the team team, works with ChatGPT and does it's own design work and fixes (so that we keep your context protected)' (read at source by cl-1.licence-to-operate)",
   "asked_for": "own area at home; comments and issues/send-<n>/work/cl-1.send.design/ in Issues__Send; branches send-design-<topic> on SGit-AI/SGit-AI__Website__Send, never dev or main, never a release; no paid tools",
   "for_reviewers": [
-    "the basis says 'design work and fixes' but does not name push to SGit-AI__Website__Send; that push needs his words naming it (as send.dev-ops had, event 8f88856d)",
+    "Website__Send branch push now named by Dinis (see website_send_push); SD5 met",
     "works with ChatGPT: nothing private or unfixed passed to another provider; outputs labelled as AI-made where published"
   ],
   "reviews": {
-    "jml": "pass at re-check 7097fde (Site__Agent__JML e76b887); SD5 open, not blocking: Website__Send push not named by Dinis, scope Issues__Send only until then",
+    "jml": "pass at re-check 7097fde (Site__Agent__JML e76b887); SD5 open, not blocking: Website__Send push not named by Dinis, scope Issues__Send only until then; SD5 met by event 4b12935c",
     "abp": "via cl-1.maestro to account C",
     "security-accountant": "via cl-1.maestro to account C"
   },
-  "signer": "cl-1.maestro"
+  "signer": "cl-1.maestro",
+  "website_send_push": "Dinis, its session, 2026-12-28T10:59:45Z, event 4b12935c-7f2a-48d6-b482-996bbb7a0ace: 'Allow repair branches' (button answer to its question 'May I push repair branches named send-design-<topic> to SGit-AI/SGit-AI__Website__Send?', as the agent reports; his answer read at source by cl-1.licence-to-operate): own send-design-* branches only, never dev or main, never a release"
 }
