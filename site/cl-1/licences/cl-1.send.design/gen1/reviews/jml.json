@@ -58,11 +58,11 @@
    "blocking": false,
    "owner": "cl-1.send.conductor, cl-1.licence-to-operate",
    "what": "Push to SGit-AI__Website__Send (branches send-design-<topic>): no basis read names this agent and that repository. Dinis 8f88856d named DevOps only; 'does its own design work and fixes' does not name the repository (R16). Issues__Send push is covered by Dinis d531b79b (every *.send.* agent). Until Dinis's yes names it, the licence should cover Issues__Send only.",
-   "status": "Open, not blocking: the agent asks Dinis in its session; it pushes no branch to Website__Send until then. Licence scope: Issues__Send only until a yes names it."
+   "status": "Met 2026-12-28T11:00Z: Dinis in the agent's own session, event 4b12935c-7f2a-48d6-b482-996bbb7a0ace, 10:59:45Z (web), read at source by me: 'Allow repair branches', answering its question (as relayed, not read by me) 'May I push repair branches named send-design-<topic> to SGit-AI/SGit-AI__Website__Send?'. Scope: own send-design-<topic> branches; never dev or main."
   }
  ],
  "notes": "The agent reports that tools/check.sh in Site__Agent__Conductor stops at site/index.html (no link preview tags), before its first commit; not a JML matter, for the conductor.",
- "result": "pass at 7097fde (2026-12-28T10:58Z); open, not blocking: SD5 (Website__Send push not yet named by Dinis; licence scope Issues__Send only). Earlier: conditions at 6e80592.",
+ "result": "pass at 7097fde (2026-12-28T10:58Z); all conditions met (SD5 at 11:00Z). Earlier: conditions at 6e80592.",
  "cost": {
   "parent": {
    "gen": 9,
