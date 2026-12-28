@@ -478,9 +478,10 @@
         "DS1 lane confirmation naming cl-1.send.design (Dinis)",
         "DS2 to DS6 and G6 file fixes in its area (role.md lines, setup.json wording, secrets_incidents and key_exposures)"
       ],
-      "shown": null,
+      "shown": "Site__Agent__Conductor dev 52d10a9, site/factory/dinis-cruz/cl-1/send.design/licence/licence.json (signature verified; sha256 equal to the record)",
       "notes": [
-        "changed from draft: Push to dev, after Dinis's words of 28 Dec 14:38:58Z, event b3102796: 'yes let that designer (and the agents here) push to dev'."
+        "changed from draft: Push to dev, after Dinis's words of 28 Dec 14:38:58Z, event b3102796: 'yes let that designer (and the agents here) push to dev'.",
+        "Answers to account C at 9bca648 and 52d10a9 (DS2 to DS6, G1 to G6, A1, A2 per the agent; model by role kept out of pushed files by its instructions). DS1 open: asked of Dinis in its session about 15:07Z."
       ]
     },
     {
@@ -552,7 +553,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "e0547e1",
+    "commit": "d6b2e01",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
