@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.infra",
+  "generation": 5,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "d0572b00b4a50fbe509dd0a6024c012bbbf6df9c6ba7edbc064e75e8a19ca794",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "fe2ded2510bf6d2dc384e52831bb6c13df8c1335",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.infra/gen5/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified)",
+      "copied_at": "2026-12-28T14:40Z"
+    }
+  ],
+  "carried": "ABP and security-accountant from gen 4 (licences/cl-1.infra/gen4/reviews/), per carry-forward-2026-12-28.json",
+  "updated_at": "2026-12-28T14:40Z"
+}

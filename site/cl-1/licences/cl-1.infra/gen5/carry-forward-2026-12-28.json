@@ -11,8 +11,8 @@
   "start_basis": "Dinis, cl-1.maestro's session, 2026-12-08T11:06:59Z, event 3cc76826-162e-4fe1-b102-613ea593b4b5: 'yes recycle infra and jml, and you can do that yourself' (read at source by cl-1.licence-to-operate); a standing permission to recycle, held as such by cl-1.maestro",
   "still_open": [
     "sealed security S1 (cl-1.maestro and Dinis), blocking",
-    "JML mover check of gen 5 (cl-1.jml)",
     "for the record: gen 4's last two IaC commits (486411d, 532f0da, team/keys.json only) fail IaC Checks by gen 4's own report (a session id caught by the leak scan, then a fix signed with the just-retired key); no apply ran (cl-1.maestro, 28 Dec)",
     "gen 5's own entry in IaC team/keys.json does not exist yet"
-  ]
+  ],
+  "jml": "mover check pass at d7628b6 (Site__Agent__JML fe2ded2): setup.json narrower (no IaC push, gen 4 basis kept without standing power); IN5-M1 not blocking"
 }

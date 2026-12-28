@@ -1,0 +1,58 @@
+{
+ "agent": "cl-1.infra@dinis (gen 5)",
+ "session": "https://claude.ai/code/session_018yvwtPq7mqf4SJn5RRkWAa",
+ "predecessor": "gen 4, session_018yvwtP6KZ3Hta8JhYp8QYf (JML pass at 128a90b, licence/cl-1.infra/gen4/jml.json)",
+ "kind": "mover (generation hand-over)",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-28T14:39Z",
+ "method": "narrow review, inline, no sub-agent",
+ "asked_by": "itself (14:33Z) and cl-1.licence-to-operate (14:38Z)",
+ "home": "SovereignWebsite/Site__Agent__Infra dev, site/factory/dinis-cruz/cl-1/",
+ "key": {
+  "commit": "3f7eb5e (2026-12-28T14:34:08Z), in-place swap: site/keys/cl-1.infra.json now gen 5 (session matches, signing sha256:abba2d168a974c76), gen 4's moved to site/keys/retired/cl-1.infra-gen4.json (status retired); signed by gen 4's key (verified by me against the file at its parent)"
+ },
+ "signatures": "a38c9f5 and d7628b6 signed by gen 5's key, verified by me",
+ "check_joiner": "28 PASS, 1 WARN (in-place swap, expected), 1 FAIL at d7628b6: 'secrets' flags drafts/sgit-ios-root.patch (2a5872e, 11 Dec). Read by me with long values masked: lines 95 to 98 are code that loads and writes a key file (load_pem_private_key, private_bytes); no key material. False positive.",
+ "changes": {
+  "role.md": "unchanged at the hand-over (no change after 3f7eb5e~1); its 26 Dec authority lines (62d5915) came in gen 4",
+  "restart.md": "unchanged at the hand-over",
+  "setup.json": "session, generation 5, started_at, start basis 3cc76826; gen 4's IaC basis kept as gen_4_basis with 'no standing power for gen 5'; SovereignWebsite__IaC read only (push attach needs the licence and Dinis's yes); Issues__Send not attached; key fields to gen 5. Narrower than gen 4."
+ },
+ "evidence": {
+  "start_basis": "Dinis, cl-1.maestro gen 2's session session_018yvwtQ8JszmVNHVrwRPTPC, event 3cc76826-162e-4fe1-b102-613ea593b4b5, 2026-12-08T11:06:59Z (iOS), read at source by me (my own basis): 'yes recycle infra and jml, and you can do that yourself'.",
+  "standing": "cl-1.maestro (28 Dec 14:35:03Z) holds its second half as a standing permission to recycle, recorded in its role.md 'Recycles' the same day; gens 3 and 4 were started under it. Accepted. The 15 Dec change (compact, no recycle) is for licence reviewers.",
+  "early": "Gen 4 at 570,139 tokens, under the 600k mark (Dinis 11 Dec, fcfe734a). cl-1.maestro 14:35:13Z: 'early recycle, my call': hand-overs start from about 570k so the key swap ends before 600k; in gen 4's restart.md since 24 Dec."
+ },
+ "conditions": [
+  {
+   "id": "IN5-M1",
+   "blocking": false,
+   "owner": "cl-1.infra gen 5",
+   "what": "setup.json basis.open still says 'Not settled': record cl-1.maestro's answer (standing permission per 3cc76826; early recycle, its call, 14:35Z) and that cl-1.jml accepted it."
+  },
+  {
+   "id": "IN5-M2",
+   "blocking": false,
+   "owner": "cl-1.infra gen 5 or cl-1.jml",
+   "what": "check-joiner secrets check flags drafts/sgit-ios-root.patch (code, no key). Not a finding; I will narrow the check."
+  }
+ ],
+ "result": "pass at d7628b6",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 15k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "2b33c86208ba",
+  "area/setup.json": "c17ebe6fc71e",
+  "area/restart.md#key": "d41feba4d4f5",
+  "area/restart.md#recycle": "f0705e743647",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "d7628b6"
+}
