@@ -1,0 +1,17 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.send.skill",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "b3f4365f113f9ee7d302add144bf69be54b1c05e2560b8fd497ef11e5c4de710",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "36942aa1d8ae5a8e793ba70368634f96d4f2fa77",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.send.skill/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
+      "copied_at": "2026-12-28T14:37Z"
+    }
+  ],
+  "updated_at": "2026-12-28T14:37Z"
+}
