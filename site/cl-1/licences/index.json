@@ -645,6 +645,7 @@
         "licence.v2.draft.json",
         "manifest.json",
         "recheck-2026-12-22.json",
+        "recheck-2026-12-28.json",
         "reviews/abp.first.json",
         "reviews/abp.json",
         "reviews/jml.json",
@@ -857,7 +858,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "1c617a7",
+    "commit": "af29e6f",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

@@ -1,0 +1,19 @@
+{
+ "agent": "cl-1.send.pm@dinis",
+ "generation": 1,
+ "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+ "checked_at": "2026-12-28T15:05Z",
+ "of": "account C second look: ABP baf76a6 (PMA4 to PMA6), security scope 01c5cf4 (PM1 to PM4, A1)",
+ "source": "Site__Agent__Programme-Manager dev 7b6dfb8, 4d0aca5, 6b17249 (signatures verified against cl-1.send.pm's published key), area site/factory/dinis-cruz/cl-1/send-pm/",
+ "items": {
+  "PMA4": "met: role.md 'Where I write (one lane)', setup.json lane, agent.json role; owners of nearest work named",
+  "PMA5": "met: role.md Never, unattended 06:13 pass limits",
+  "PM3": "met: same lines",
+  "PM4": "met: the one daily wake (Dinis e72cf9d2) is named as the only exception to the router rule; repointing needs Dinis's yes",
+  "PMA6": "met: labels, milestones, issue forms, settings, others' comments and claims, closing with an open claim only with Dinis's yes",
+  "PM2": "met: others' words stay; dated lines or comments; nothing deleted",
+  "PM1": "met: each pass logged in now.md with reasons and links; conductor told",
+  "A1": "met: cost line from get_session in now.md (estimate) and cost per pass as an upper bound; weekly to its conductor"
+ },
+ "result": "all second-look items met; licence v2 stands unchanged"
+}
