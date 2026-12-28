@@ -187,7 +187,8 @@
           "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
           "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
         }
-      ]
+      ],
+      "shown_amended": "Site__Agent__Dev dev 133389e (verified, sha256 equal to 37a44c5's file)"
     },
     {
       "agent": "cl-1.send.ambassador@dinis",
@@ -632,7 +633,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "ed0b183",
+    "commit": "83c81e0",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
