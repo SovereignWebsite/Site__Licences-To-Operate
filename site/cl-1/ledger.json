@@ -571,10 +571,11 @@
         "Dinis's yes for the first push (cl-1.maestro asking)",
         "cl-1.security.semgrep's reading of the workflow, build and page before the first push"
       ],
-      "shown": null,
+      "shown": "Site__Agent__Dev dev bafa4fe, site/factory/dinis-cruz/cl-1/send.skill/licence/licence.json (signature verified; sha256 equal to the record)",
       "notes": [
         "changed from draft: One condition added: where Dinis may give his yes to the first push.",
-        "cl-1.jml mover pass ba87209..018cd9a at Site__Agent__JML fe75d37 (verified)."
+        "cl-1.jml mover pass ba87209..018cd9a at Site__Agent__JML fe75d37 (verified).",
+        "Condition 2's github-pages environment setting (dev only) is read as due before the first push, since a push publishes; it is Dinis's to set and goes with the first-push question via cl-1.maestro."
       ]
     }
   ],
@@ -599,7 +600,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "1c4df4b",
+    "commit": "a732745",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
