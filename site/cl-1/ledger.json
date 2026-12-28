@@ -573,7 +573,8 @@
       ],
       "shown": null,
       "notes": [
-        "changed from draft: One condition added: where Dinis may give his yes to the first push."
+        "changed from draft: One condition added: where Dinis may give his yes to the first push.",
+        "cl-1.jml mover pass ba87209..018cd9a at Site__Agent__JML fe75d37 (verified)."
       ]
     }
   ],
@@ -598,7 +599,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "67965ed",
+    "commit": "1c4df4b",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
