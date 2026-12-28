@@ -17,6 +17,12 @@
       "applies_to": "every licence, with no exception; in particular cl-1.infra@SovereignWebsite.dinis and any IaC keeper on account A",
       "rule": "as account C's ledger, condition 8.1 (site/factory/dinis-cruz/cl-3/licence-to-operate/ledger.json), by reference",
       "local_check": "bash checks/no-private-repos.sh"
+    },
+    {
+      "id": "send-dev-push-account-a-only",
+      "added_at": "2026-12-28T14:41Z",
+      "rule": "Push to dev on the SGit Send repositories (SovereignWebsite/Issues__Send, SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Skill__Send-as-Picture) is for account A's agents only; no other account's agent pushes to dev there. For account A's Send agents: on Issues__Send only once the agent's key is in rules/roles.json; on the Send site a push to dev is a release and needs Dinis's yes for that release.",
+      "basis": "Dinis, cl-1.maestro's session, 2026-12-28T14:38:58Z, event b3102796-5e7c-4859-99a9-66e0f892b887: \"yes let that designer (and the agents here) push to dev. in fact this is the ONLY account that should be able to do that (can you add this to the ABP that all accounts use)\" (read at source by cl-1.licence-to-operate); written as the last rule of Site__Agent__Maestro CLAUDE.md; scope read by cl-1.maestro as the SGit Send repositories only"
     }
   ],
   "round_order": [
@@ -413,7 +419,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "6041ba9",
+    "commit": "f237285",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
