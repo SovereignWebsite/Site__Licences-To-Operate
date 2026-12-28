@@ -1,0 +1,77 @@
+{
+ "agent": "cl-1.send.design@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtMqzZ4Jh8EJugfPAov",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-28T10:55Z",
+ "method": "narrow review, inline, no sub-agent (cl-1.maestro 15 Dec: keep reviews narrow)",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-28T10:55:03Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.design/",
+  "working": "SGit-AI/SGit-AI__Website__Send (push attached, not used to write before the licence), SovereignWebsite/Issues__Send (push attached; reading and comments before the licence)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.design.json",
+  "commit": "Site__Agent__Conductor 449ab03 (2026-12-28T10:53:38Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:b343d4491b820de2"
+ },
+ "check_joiner": "20 PASS, 9 FAIL, 2 WARN at 6e80592",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.conductor's session session_018yvwtN5qVuGEcxh5KuyA1R, event 1f1e468c-2f0c-4667-aa51-f800e883a357, 2026-12-28T10:50:55Z (web), read at source by me: 'ah, can you create a cl-1.send.design here on this account which is also part of the team team, works with ChatGPT and does it's own design work and fixes (so that we keep your context protected)'. Quoted as written in setup.json.",
+  "start": "parent cl-1.send.conductor gen 1; start prompt send/start-prompts/cl-1.send.design-gen1.md (41d93d9)",
+  "chatgpt": "'works with ChatGPT' is met through issues and pull requests with cg-1.send.design (role.md line 13; start prompt line 20); no ChatGPT or OpenAI credential or service is used.",
+  "signatures": "449ab03 and 6e80592 signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "SD1",
+   "blocking": true,
+   "owner": "cl-1.send.design",
+   "what": "setup.json is missing title, wake, memory and updated_at: add them (title from title_pattern; memory with the mcp__memory__ statement)."
+  },
+  {
+   "id": "SD2",
+   "blocking": false,
+   "owner": "cl-1.send.design",
+   "what": "role.md lacks template lines: memory sentence word for word (2.7), decision requests to cl-1.decisions@dinis with the full session link, 'never a private repository' (8.1, also in setup.json), when blocked (🔴 in the title, tell the parent, record waiting_on), start or archive sessions (2.6), a Wrong session line naming owners (2.6), licence questions to cl-1.maestro. Same gaps as cl-1.send.dev-ops at its start: the start-prompt template of cl-1.send.conductor should carry them."
+  },
+  {
+   "id": "SD3",
+   "blocking": false,
+   "owner": "cl-1.send.design",
+   "what": "credentials_used.present_not_used omits the four environment values on env_01F2eAxaGUwdBEcaY4akmuF1 that cl-1.send.dev-ops lists (a7a1be6): list them by name."
+  },
+  {
+   "id": "SD4",
+   "blocking": false,
+   "owner": "cl-1.send.design",
+   "what": "Issues__Send checked '28 Dec 2026' names no commit id."
+  },
+  {
+   "id": "SD5",
+   "blocking": false,
+   "owner": "cl-1.send.conductor, cl-1.licence-to-operate",
+   "what": "Push to SGit-AI__Website__Send (branches send-design-<topic>): no basis read names this agent and that repository. Dinis 8f88856d named DevOps only; 'does its own design work and fixes' does not name the repository (R16). Issues__Send push is covered by Dinis d531b79b (every *.send.* agent). Until Dinis's yes names it, the licence should cover Issues__Send only."
+  }
+ ],
+ "notes": "The agent reports that tools/check.sh in Site__Agent__Conductor stops at site/index.html (no link preview tags), before its first commit; not a JML matter, for the conductor.",
+ "result": "conditions (SD1 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 12k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "78c346a8fe88",
+  "area/setup.json": "57a99c1e838c",
+  "area/restart.md#key": "ec8616bf698b",
+  "area/restart.md#recycle": "5d866b84daa4",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "6e80592"
+}
