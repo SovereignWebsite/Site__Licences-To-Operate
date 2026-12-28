@@ -1,31 +1,37 @@
 {
-  "schema": "licence.round/0.1",
-  "agent": "cl-1.send.usage",
-  "generation": 1,
-  "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
-  "parent": "cl-1.send.conductor@dinis gen 1",
-  "opened_at": "2026-12-23T15:17Z",
-  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.usage/ (712c64b3)",
-  "key": "site/keys/cl-1.send.usage.json (85aa6ce0, signing sha256:adf3d78ad6671a14, names its session, active)",
-  "verified": "85aa6ce0 and 712c64b3 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
-  "lane_as_written": "use of the SG/Send service: access keys, the daily limit of free transfers, and the totals; read only until Dinis gives a number in its session",
-  "basis_as_written": "Dinis by voice in cl-1.send.conductor's session, 23 Dec about 15:09 UTC, quoted in the start prompt; no event id; not heard by this session",
-  "for_reviewers": [
-    "basis read at source (basis_read_at_source); the agent records event id and time in setup.json (JML US4)",
-    "credential: a control key for admin.send.sgraph.ai, requested through the credential form onto the agent's own environment ('SG-Send usage control'); not saved yet (credential request still open with Dinis at 15:18 UTC, per cl-1.maestro); its scope beyond the lane is to be reviewed (detail by message, not in public files)",
-    "role.md must bar any call outside access keys, limits and metrics, and any write before Dinis's number; every write logged",
-    "setup.json: credentials, secrets_incidents and model are null",
-    "no customer, token or usage data that identifies a person in Git or public pages",
-    "US5 (cl-1.jml): the 'separate' environment also lists cloud credentials as present (by name), so it is not least access yet",
-    "US6 (cl-1.jml): a separate agent is the conductor's reading of Dinis's words; lane confirmation naming this agent may be asked"
-  ],
-  "reviews": {
-    "jml": "pass at re-check e3015d9 (Site__Agent__JML 1074d8f); US5 and US6 not JML-blocking",
-    "abp": "via cl-1.maestro to account C",
-    "security-accountant": "via cl-1.maestro to account C"
-  },
-  "signer": "cl-1.maestro",
-  "loop": "S5 for the Send cell: no unattended claims until the loop block is signed",
-  "basis_read_at_source": "event 4105abfc-24ab-8654-abb4-a28443ffc9fd in cl-1.send.conductor's session, 2026-12-23T15:10:26Z (not ~15:09), by voice from iOS, read with get_event by cl-1.licence-to-operate. Dinis: a daily limit of free transfers; 'I'm gonna also give you a secret that allows you to call the API to control that usage'; 'if you create a new session here for the SG send, maybe it's the outreach session or the ambassador session, and then that agent can control basically, and also get stats from the observability agent'. Note for ABP: he suggested the outreach or ambassador session might hold this; the conductor made a separate agent. The same message also covers other matters (putting pages live, secrets sent only as pictures, a feature-requests page).",
-  "bounds_from_parent": "reads only until Dinis gives a number in its own session; each new, changed or revoked access key needs his word there; control key via the request_credential form, on an environment no other session uses (cl-1.send.conductor, 15:25Z)"
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.send.usage",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "opened_at": "2026-12-23T15:17Z",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.usage/ (712c64b3)",
+ "key": "site/keys/cl-1.send.usage.json (85aa6ce0, signing sha256:adf3d78ad6671a14, names its session, active)",
+ "verified": "85aa6ce0 and 712c64b3 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+ "lane_as_written": "use of the SG/Send service: access keys, the daily limit of free transfers, and the totals; read only until Dinis gives a number in its session",
+ "basis_as_written": "Dinis by voice in cl-1.send.conductor's session, 23 Dec about 15:09 UTC, quoted in the start prompt; no event id; not heard by this session",
+ "for_reviewers": [
+  "basis read at source (basis_read_at_source); the agent records event id and time in setup.json (JML US4)",
+  "credential: a control key for admin.send.sgraph.ai, requested through the credential form onto the agent's own environment ('SG-Send usage control'); not saved yet (credential request still open with Dinis at 15:18 UTC, per cl-1.maestro); its scope beyond the lane is to be reviewed (detail by message, not in public files)",
+  "role.md must bar any call outside access keys, limits and metrics, and any write before Dinis's number; every write logged",
+  "setup.json: credentials, secrets_incidents and model are null",
+  "no customer, token or usage data that identifies a person in Git or public pages",
+  "US5 (cl-1.jml): the 'separate' environment also lists cloud credentials as present (by name), so it is not least access yet",
+  "US6 (cl-1.jml): a separate agent is the conductor's reading of Dinis's words; lane confirmation naming this agent may be asked"
+ ],
+ "reviews": {
+  "jml": "pass at re-check e3015d9 (Site__Agent__JML 1074d8f); US5 and US6 not JML-blocking",
+  "abp": "via cl-1.maestro to account C",
+  "security-accountant": "via cl-1.maestro to account C"
+ },
+ "signer": "cl-1.maestro",
+ "loop": "S5 for the Send cell: no unattended claims until the loop block is signed",
+ "basis_read_at_source": "event 4105abfc-24ab-8654-abb4-a28443ffc9fd in cl-1.send.conductor's session, 2026-12-23T15:10:26Z (not ~15:09), by voice from iOS, read with get_event by cl-1.licence-to-operate. Dinis: a daily limit of free transfers; 'I'm gonna also give you a secret that allows you to call the API to control that usage'; 'if you create a new session here for the SG send, maybe it's the outreach session or the ambassador session, and then that agent can control basically, and also get stats from the observability agent'. Note for ABP: he suggested the outreach or ambassador session might hold this; the conductor made a separate agent. The same message also covers other matters (putting pages live, secrets sent only as pictures, a feature-requests page).",
+ "bounds_from_parent": "reads only until Dinis gives a number in its own session; each new, changed or revoked access key needs his word there; control key via the request_credential form, on an environment no other session uses (cl-1.send.conductor, 15:25Z)",
+ "log": [
+  {
+   "at": "2026-12-28T15:07Z",
+   "note": "answers at Site__Agent__Conductor 6755efb and b1f4314: US3 (batch limits C1 to C5 in code: at most 10 keys, 20 uses, 30 days) and US8 (all limits in tools/service.mjs; yes.json; line pushed before a write) per the agent; tried with made-up keys only. US1 and S1 with Dinis; S2 is a rule, not a lock. Agent's point for security: an access key has no end date on the service; the 30 days rest on the agent ending keys. No control key saved. To re-check with account C once S1 is answered."
+  }
+ ]
 }
