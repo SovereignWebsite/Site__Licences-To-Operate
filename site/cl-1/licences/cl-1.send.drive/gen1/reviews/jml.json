@@ -1,0 +1,59 @@
+{
+ "agent": "cl-1.send.drive@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtQYLkeAvLsuRAuGgNv",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-28T11:52Z",
+ "method": "narrow review, inline, no sub-agent (cl-1.maestro 15 Dec: keep reviews narrow)",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "assumptions": "A1 to A9 as licence/README.md",
+ "asked_by": "itself (queued 2026-12-28T11:51:06Z; area 11:52:19Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.drive/",
+  "working": "SGit-AI/SGit-AI__Website__Send (cloned for reading, not attached; send-drive-<topic> branches after the licence), SovereignWebsite/Issues__Send (cloned for reading, not attached)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.drive.json",
+  "commit": "Site__Agent__Conductor 89a342e (2026-12-28T11:50:49Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:f06979590591d394"
+ },
+ "check_joiner": "29 PASS, 2 FAIL, 1 WARN at 0b5b80f",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.conductor's session session_018yvwtN5qVuGEcxh5KuyA1R, event e08ecdb3-bddd-4fa4-95ce-da2a82906adb, 2026-12-28T11:49:19Z (web), read at source by me: 'Start cl-1.send.drive' (answering, as setup.json quotes, 'Shall I start cl-1.send.drive here, to build the files page?'; question not read by me).",
+  "site_push": "Dinis, same session, event 1ce612ac-0eb8-43e0-9602-b676537c012d, 11:50:31Z (web), read at source by me: 'Allow drive branches' (answering, as quoted, 'May cl-1.send.drive push its own branches to the Send site's repository?'). Scope: send-drive-<topic> branches, never dev or main.",
+  "issues_push": "Issues__Send covered by Dinis d531b79b (every *.send.* agent).",
+  "google": "Start prompt: no Google account, works with the tests' pretend Google; wider Google permission or Cloud settings need Dinis's word. Google Drive connector is listed present, not used.",
+  "signatures": "89a342e and 0b5b80f signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "DR1",
+   "blocking": false,
+   "owner": "cl-1.send.drive",
+   "what": "Issues__Send in working_repositories has no checked field: name the commit read."
+  },
+  {
+   "id": "DR2",
+   "blocking": false,
+   "owner": "none",
+   "what": "check-joiner 'wrong-session' fails on format only: the line is under '## Wrong session' (role.md:33); content not a finding. One WARN: no 'full session link' wording in decisions-first."
+  }
+ ],
+ "result": "pass at 0b5b80f",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 8k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "ea6a4cd07f45",
+  "area/setup.json": "2607f2342a59",
+  "area/restart.md#key": "ec8616bf698b",
+  "area/restart.md#recycle": "5d866b84daa4",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "0b5b80f"
+}
