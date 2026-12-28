@@ -1,0 +1,50 @@
+{
+ "agent": "cl-1.send.skill@dinis",
+ "session": "https://claude.ai/code/session_018yvwtQXVACgm5564kVGgks",
+ "generation": 1,
+ "parent": "cl-1.maestro@dinis gen 2",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-28T15:10Z, Site__Agent__Licence-to-Operate e0547e1",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Builds the public repository SGit-AI/SGit-AI__Skill__Send-as-Picture: a local kit and skill that make, read and check pictures carrying information, open first and locked only after a security reading. Not: SGit Send itself, its website or its format (cl-1.send.dev, cl-1.send.conductor); security reading of its own work (cl-1.security.semgrep); releases or pushes anywhere else.",
+ "r1": "Dinis, newsroom journalist's session, 2026-12-28T14:22:47Z, event b2b525fb: 'ask the maestro on this account to Create the repo for the kit and skill (and the agent to build it)'; and c0a0a55f 'Create it as public' (both read at source). The repository exists, created by Dinis.",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/send.skill/",
+  "push_covered": [
+   "SovereignWebsite/Site__Agent__Dev (own area)",
+   "SGit-AI/SGit-AI__Skill__Send-as-Picture dev, never main"
+  ]
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML ecd23d1 (pass at ba87209)",
+  "abp": "Site__Agent__Maestro 4299ba5 (conditions SS1 to SS4)",
+  "security-accountant": "Site__Agent__Maestro a3d8d69 (conditions K1 to K6, A1, A2; nothing blocking)"
+ },
+ "conditions": [
+  "A push to dev of SGit-AI__Skill__Send-as-Picture publishes (pages.yml). The first push waits for Dinis's yes in this session (asked by cl-1.maestro) and for cl-1.security.semgrep's reading of the workflow, the build (tools/build-page.mjs) and the page; or those are left out of it (SS3, K1).",
+  "Every later change under .github/ or to what the build copies into _site is read by cl-1.security.semgrep first and has Dinis's yes. Workflow: push to dev only; least permissions (contents read; pages write and id-token write in the deploy job only); actions pinned to a full commit; no repository secret, no pull_request_target; the github-pages environment deploys from dev only (SS3, K1).",
+  "Lock and open (K3): until cl-1.security.semgrep has read them they live on a branch, or behind a clear 'not for real secrets' banner in the README, the help text and SKILL.md; the encryption design is written down for that reading.",
+  "For strangers (SS4, K2): no network call or sending of data the README does not announce, no telemetry, no install or postinstall scripts, every dependency pinned with integrity and named in the README with why; never prints a private key. The README says what the tools do, that they send nothing, what they write and where (private keys, not encrypted, in ~/.send-as-picture or PICTURE_HOME), to run from a fresh clone with npm ci --ignore-scripts and check the tag, and that the repository is made by an AI agent. Releases tagged and signed, each on Dinis's yes.",
+  "SKILL.md (K5) stays limited to running the local program: it never tells an agent to fetch, send, install beyond npm ci --ignore-scripts, or read files outside the user's input and its key folder.",
+  "Examples and tests (K4): made-up names and values only; never a real person, file or key; no key material of its own in the repository.",
+  "Lane and records (SS1, SS2): setup.json lane names what it does not do and the nearest owners; secrets_incidents is a list (empty if none).",
+  "Yes-gates hold: money, a new service, a registry publish, a repository setting, a secret, a release, another repository, a new session: each needs Dinis's word in this session.",
+  "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; other accounts by pull request.",
+  "Least access (K6, R16): credentials present that it does not need are not used; any use is an incident for the issuer.",
+  "Cost (A1, A2): cost line in now.md with get_session figures; Pages and Actions on the free tier; any paid runner, registry or domain quoted first. No ids of scheduled tasks or environments in public files.",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+  "Dinis's yes to the first push counts in the agent's own session or in cl-1.maestro's, when it names this agent or its repository and the agent has read it at source."
+ ],
+ "open": [
+  "SS1, SS2, SS4 file fixes (setup.json lane and secrets_incidents; README wording)",
+  "Dinis's yes for the first push (cl-1.maestro asking)",
+  "cl-1.security.semgrep's reading of the workflow, build and page before the first push"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
+ "issued_at": "2026-12-28T15:11Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.skill/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "changed_from_draft": "One condition added: where Dinis may give his yes to the first push."
+}

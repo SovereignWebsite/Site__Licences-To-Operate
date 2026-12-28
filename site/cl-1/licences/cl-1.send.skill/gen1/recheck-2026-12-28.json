@@ -1,0 +1,19 @@
+{
+ "agent": "cl-1.send.skill@dinis",
+ "generation": 1,
+ "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+ "checked_at": "2026-12-28T15:12Z",
+ "of": "ABP 4299ba5 SS1, SS2, SS4 (file fixes)",
+ "source": "Site__Agent__Dev dev 018cd9a (signature verified against cl-1.send.skill's key)",
+ "items": {
+  "SS1": "met: setup.json lane says what is not in it and names cl-1.send.dev, cl-1.send.conductor, cl-1.security.semgrep",
+  "SS2": "met: secrets_incidents is an empty list",
+  "SS4": "met: README says it sends nothing, where private keys are written (not encrypted, ~/.send-as-picture or PICTURE_HOME), and that an AI agent makes it"
+ },
+ "still_open": [
+  "Dinis's yes to the first push (in its session or cl-1.maestro's, read at source)",
+  "cl-1.security.semgrep's reading of workflow, build and page before the first push",
+  "github-pages environment setting (owner)",
+  "cl-1.jml mover look at ba87209..018cd9a"
+ ]
+}
