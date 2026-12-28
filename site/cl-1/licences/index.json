@@ -256,6 +256,7 @@
       "folder": "/cl-1/licences/cl-1.infra/gen5/",
       "files": [
         "carry-forward-2026-12-28.json",
+        "licence.draft.json",
         "manifest.json",
         "reviews/jml.json",
         "round.json"
@@ -838,7 +839,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f237285",
+    "commit": "313b490",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
