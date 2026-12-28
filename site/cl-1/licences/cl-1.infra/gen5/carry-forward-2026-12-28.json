@@ -1,0 +1,10 @@
+{
+  "schema": "licence.carry-forward/0.1",
+  "agent": "cl-1.infra", "from_generation": 4, "to_generation": 5,
+  "checked_at": "2026-12-28T14:38Z", "checked_by": "cl-1.licence-to-operate@dinis gen 4",
+  "key_swap": "Site__Agent__Infra 3f7eb5e (gen 5 key in place, signed by gen 4 at its parent; verified); gen 5's first commit d7628b6 verified against the gen 5 key; site/keys/cl-1.infra.json now signing sha256:abba2d168a974c76, session session_018yvwtPq7mqf4SJn5RRkWAa",
+  "compared": "cfe5e03 (gen 4, after account C items) to d7628b6 (gen 5): role.md unchanged; setup.json: session, generation, start basis; gen 4's basis kept under gen_4_basis; restart.md: hand-over lines; settings and hook unchanged",
+  "result": "carries forward: lane, role and authority unchanged; the gen 4 reviews (JML 1c86971, account C ABP dca8318 and security-accountant 5b3f395 with items met at 16b7dfe and cfe5e03) apply to gen 5",
+  "start_basis": "Dinis, cl-1.maestro's session, 2026-12-08T11:06:59Z, event 3cc76826-162e-4fe1-b102-613ea593b4b5: 'yes recycle infra and jml, and you can do that yourself' (read at source by cl-1.licence-to-operate); a standing permission to recycle, held as such by cl-1.maestro",
+  "still_open": ["sealed security S1 (cl-1.maestro and Dinis), blocking", "JML mover check of gen 5 (cl-1.jml)", "for the record: gen 4's last two IaC commits (486411d, 532f0da, team/keys.json only) fail IaC Checks by gen 4's own report (a session id caught by the leak scan, then a fix signed with the just-retired key); no apply ran (cl-1.maestro, 28 Dec)"]
+}
