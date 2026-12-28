@@ -10,7 +10,7 @@
  "asked_by": "itself (queued 2026-12-28T14:35:59Z)",
  "repositories": {
   "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/send.skill/",
-  "workplace": "SGit-AI/SGit-AI__Skill__Send-as-Picture dev (does not exist yet; cl-1.infra creates it)",
+  "workplace": "SGit-AI/SGit-AI__Skill__Send-as-Picture dev (does not exist yet; Dinis creates it by hand, empty, as cl-1.maestro told the agent; corrected 14:37Z from 'cl-1.infra creates it')",
   "read": "SGit-AI/SGit-AI__Website__Send (3d55775), SGit-AI/SGit-AI__Website__Newsroom"
  },
  "key": {
@@ -22,7 +22,7 @@
  "evidence": {
   "basis": "Dinis in the newsroom journalist's session session_01Cgtti2EfE4ZFMxiERZYXXV, event b2b525fb-1e0c-4314-b831-e1c87e1b26ec, 2026-12-28T14:22:47Z (web), read at source by me: 'ask the maestro on this account to Create the repo for the kit and skill (and the agent to build it)'. And in cl-1.maestro's session session_018yvwtQ8JszmVNHVrwRPTPC, event c0a0a55f-affe-4a73-87c2-8e1ffd160b4c, 14:29:28Z (web), read at source by me: 'Create it as public' (answering, as the start prompt quotes, the question on SGit-AI/SGit-AI__Skill__Send-as-Picture and one agent; question not read by me).",
   "start": "parent cl-1.maestro gen 2; start prompt Site__Agent__Maestro__Claude__1 4c32cbf, site/factory/dinis-cruz/cl-1/starts/2026-12-28__cl-1.send.skill-gen1.md",
-  "repository": "Creation is cl-1.infra's (R14), on Dinis's 'Create it as public'; the agent creates none (role.md Never).",
+  "repository": "Creation is Dinis's own, by hand (as relayed by cl-1.maestro), on his 'Create it as public'; the agent creates none (role.md Never, R14).",
   "signatures": "fcb69d5 and a9682bc signed by its key, verified by me"
  },
  "conditions": [
@@ -30,28 +30,32 @@
    "id": "SK1",
    "blocking": true,
    "owner": "cl-1.send.skill",
-   "what": "setup.json title still holds the template placeholders '<health> <activity> 🖼️ ...': write the real title (as PD1, SO2)."
+   "what": "setup.json title still holds the template placeholders '<health> <activity> 🖼️ ...': write the real title (as PD1, SO2).",
+   "status": "Met at ba87209: title '🟢 ⏳ 🖼️ cl-1.send.skill@dinis (gen 1)'."
   },
   {
    "id": "SK2",
    "blocking": false,
    "owner": "cl-1.send.skill",
-   "what": "credentials_used.present_not_used omits the four environment values that hold values on env_01F2eAxaGUwdBEcaY4akmuF1 (OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN; cl-1.send.dev-ops a7a1be6 lists them): list by name, check with [ \"$VAR\" = proxy-injected ], never print."
+   "what": "credentials_used.present_not_used omits the four environment values that hold values on env_01F2eAxaGUwdBEcaY4akmuF1 (OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN; cl-1.send.dev-ops a7a1be6 lists them): list by name, check with [ \"$VAR\" = proxy-injected ], never print.",
+   "status": "Met at ba87209: the four names listed as holding values; AWS and gcloud names listed as placeholders."
   },
   {
    "id": "SK3",
    "blocking": false,
    "owner": "cl-1.send.skill",
-   "what": "setup.json basis names only b2b525fb: add c0a0a55f ('Create it as public'), the yes for the public workplace."
+   "what": "setup.json basis names only b2b525fb: add c0a0a55f ('Create it as public'), the yes for the public workplace.",
+   "status": "Met at ba87209: c0a0a55f inside basis under 'also'."
   },
   {
    "id": "SK4",
    "blocking": false,
    "owner": "cl-1.send.skill",
-   "what": "Workplace checked has no commit id (the repository does not exist yet): set it once cl-1.infra creates it. A mover check is not needed for that alone."
+   "what": "Workplace checked has no commit id (the repository does not exist yet): set it once cl-1.infra creates it. A mover check is not needed for that alone.",
+   "status": "Open, not blocking: until Dinis creates the repository."
   }
  ],
- "result": "conditions (SK1 blocking)",
+ "result": "pass at ba87209 (2026-12-28T14:37Z); open, not blocking: SK4 (workplace commit id once it exists). Earlier: conditions at a9682bc.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -67,5 +71,18 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "b2fbc82f76bb"
  },
- "hashed_at": "a9682bc (Site__Agent__Dev)"
+ "hashed_at": "a9682bc (Site__Agent__Dev)",
+ "recheck": {
+  "at": "2026-12-28T14:37Z",
+  "commit": "ba87209 (Site__Agent__Dev), signed by its key, verified by me",
+  "check_joiner": "30 PASS, 1 WARN (SK4)",
+  "hashed_files": {
+   "area/role.md": "1ea1852bddc4",
+   "area/setup.json": "8e3270902bc3",
+   "area/restart.md#key": "042d3614904a",
+   "area/restart.md#recycle": "b760f1547b25",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "b2fbc82f76bb"
+  }
+ }
 }

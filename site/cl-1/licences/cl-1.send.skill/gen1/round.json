@@ -12,11 +12,11 @@
   "basis_read_at_source": "Dinis, in the newsroom journalist's session (session_01Cgtti2EfE4ZFMxiERZYXXV), 2026-12-28T14:22:47Z, event b2b525fb-1e0c-4314-b831-e1c87e1b26ec: 'ask the maestro on this account to Create the repo for the kit and skill (and the agent to build it)' (read at source by cl-1.licence-to-operate)",
   "start_prompt": "Site__Agent__Maestro__Claude__1 4c32cbf, site/factory/dinis-cruz/cl-1/starts/2026-12-28__cl-1.send.skill-gen1.md",
   "for_reviewers": [
-    "the repository does not exist yet: cl-1.infra creates it (public) on Dinis's words; push access only once it exists and is attached",
+    "the repository does not exist yet: Dinis creates it (public) by hand; push only once it exists and is attached",
     "'locked' pictures carry secrets: no real secret, key or private data in the public repository or its tests; locked mode only after a security reading (semgrep and account B or C)"
   ],
   "reviews": {
-    "jml": "conditions (Site__Agent__JML 36942aa): SK1 placeholder title blocking; also read at source by cl-1.jml: Dinis c0a0a55f (14:29:28Z, cl-1.maestro's session, 'Create it as public')",
+    "jml": "pass at re-check ba87209 (Site__Agent__JML ecd23d1); SK4 open, not blocking: Dinis creates the repository by hand, not cl-1.infra",
     "abp": "via cl-1.maestro to another account (B or C)",
     "security-accountant": "via cl-1.maestro to another account (B or C)"
   },
