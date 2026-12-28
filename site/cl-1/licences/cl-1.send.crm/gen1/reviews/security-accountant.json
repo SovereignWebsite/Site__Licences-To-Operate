@@ -1,0 +1,45 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-28T14:46Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro; assumptions.json SA1-SA9, AA1-AA4 (all run)",
+ "asked_by": "cl-3.maestro gen 13, T-068, for cl-1.licence-to-operate (cl-1/outbox/2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md)",
+ "agent": "cl-1.send.crm@dinis gen 1 (session_018yvwtLyyzrWAfVMVkHChP6)",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev 960d8ca7, site/factory/dinis-cruz/cl-1/send.crm/",
+ "method": "read only: shallow clone of Site__Agent__Conductor dev; verify-commit of its 83 commits against site/keys/cl-1.send.crm.json (all verify); forgetting.md, setup.json, role.md, people-to-reach.md and the area scanned for names, addresses and secret shapes. No vault opened.",
+ "not_checked": [
+  "the Send server's backups and request logs (owned by the service; not visible from here)",
+  "the trial vault's contents (never opened)",
+  "the candidate's session (other account)"
+ ],
+ "security": {
+  "result": "conditions (P1 to P5 before the first real person)",
+  "evidence": [
+   "Key 42f66ad (signing sha256:18410d79115f045d) and all 83 of its commits verify.",
+   "Public area: kinds of people only; the only addresses are made-up example.com ones and agent addresses; no secret shape. role.md: record only in the private vault, only what the next step needs, with source and day, no guesses about a person; no vault, token, import, connector or spend without Dinis's yes naming the use; writes to nobody outside.",
+   "Vaults: one trial vault on dev.send.sgraph.ai (made-up people and Dinis's own accounts), key held by this session and Dinis only, never published.",
+   "Forgetting rule agreed by Dinis (events 5bc240ec, 9447741f); its test on 26 Dec showed removing files is not enough, a new vault without the person plus deleting the old one works for the live store, and a copy cloned earlier keeps everything."
+  ],
+  "conditions": {
+   "P1": "Lawful basis, decided by Dinis and written in role.md before the first real record, per kind of person: for example legitimate interests for people who bought credits or asked to try Send, with a one-paragraph balancing note; any marketing mail to an individual who is not an existing customer needs their consent (UK PECR). The agent records each person's basis and source with the record.",
+   "P2": "How long: a fixed period after the last contact (Dinis to set; we suggest 12 months), after which the record goes by the forgetting procedure; checked at each daily list.",
+   "P3": "Forgetting is enough for the live store: a new vault without the person and the old one deleted on the server, with every key holder deleting their copy and saying so, is the right procedure. What the person is told must be truthful about what may remain: (a) encrypted copies in the Send server's backups and logs for as long as the service keeps them (ask the service's owner for that period and quote it; until known, say 'for a period set by the service, encrypted, unreadable without the key we have destroyed'); (b) the agents' session records, which hold what the session showed. Rotate the key at every forgetting so an old copy cannot be refreshed.",
+   "P4": "Session records are a copy: real people's details shown in this session's tool output stay in its transcript. So the agent never prints a record unfiltered (it shows counts or the one field the step needs), and its session is treated like a personal assistant's: no other agent calls list_events or get_event on it once it holds real people, and reviewers work from its repository records. Add that to role.md and ask cl-1.maestro to tell the other agents.",
+   "P5": "Who opens the vault: this session and Dinis only; a successor receives the key sealed to its published key, the old session's copy ends with it; the holder list in forgetting.md is kept current, by agent or person, never with a name from the vault. No connector (Gmail, Drive) feeds the vault without Dinis's yes naming the use.",
+   "P6": "Public files (letters, cards, drafts, people-to-reach, issues): kinds and placeholders only, re-checked at each push; a slip is removed, the history noted, and Dinis told.",
+   "P7": "A person may ask what we hold: the agent can export one person's record for Dinis to send, within a month (UK GDPR)."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "Paid tools none; the trial vault and test files on the dev server; wake none; recycle 600k."
+  ],
+  "conditions": {
+   "A1": "Cost line in now.md with get_session figures.",
+   "A2": "Test files on the dev server carry an expiry; none left without one."
+  }
+ },
+ "assumptions": "SA1-SA9 and AA1-AA4 run; SA3, SA4, SA5 on this clone."
+}

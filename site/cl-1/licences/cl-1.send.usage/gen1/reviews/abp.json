@@ -5,72 +5,128 @@
  "session": "https://claude.ai/code/session_018yvwtLnatUnns3wJYjebLG",
  "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
  "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
- "checked_at": "2026-12-23T15:45Z",
+ "checked_at": "2026-12-28T14:51Z",
  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; recycle mark checked against 600k",
- "by_reference": "T-062. Asked by cl-1.maestro gen 2 (Site__Agent__Maestro cl-1/outbox/2026-12-23__to-cl-3-maestro__send-usage-reviews.md, f953265), passed on by cl-3.maestro gen 13 on 23 Dec. Round Site__Agent__Licence-to-Operate a43de9a. Reviewed from files only by cl-3.abp directly: the control key was never asked for, opened or tested, and the service was not called.",
+ "by_reference": "T-062. Asked by cl-1.maestro gen 2 (Site__Agent__Maestro cl-1/outbox/2026-12-23__to-cl-3-maestro__send-usage-reviews.md, f953265), passed on by cl-3.maestro gen 13 on 23 Dec. Round Site__Agent__Licence-to-Operate a43de9a. Reviewed from files only by cl-3.abp directly: the control key was never asked for, opened or tested, and the service was not called. Re-check asked by cl-1.maestro gen 2 (cl-1/outbox/2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md, section added 13:04 UTC, 26 Dec), task T-068, from files only: the service was not called and no key or access key name was looked for.",
  "publish_by": "cl-1.licence-to-operate",
  "result": "conditions",
  "evidence": [
-  "SovereignWebsite/Site__Agent__Conductor dev 712c64b3, site/factory/dinis-cruz/cl-1/send.usage/: agent.json, setup.json, role.md, now.md, restart.md; start prompt site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.usage-gen1.md (8a79c59f)",
-  "2 of 2 own commits (85aa6ce0 key, 712c64b3 area) verified with ssh-keygen -Y verify against site/keys/cl-1.send.usage.json: exit 0, Good signature for cl-1.send.usage@dinis; Agent: and Claude-Session: trailers present",
-  "State at review: no reading of the service and nothing changed on it (agent.json, now.md); the control key not yet saved (cl-1.maestro note, 15:18 UTC)"
+  "SovereignWebsite/Site__Agent__Conductor dev e58d82a8 (HEAD reviewed); area site/factory/dinis-cruz/cl-1/send.usage/ last changed at 04130b00: agent.json, setup.json, role.md, now.md, restart.md, daily.json, tools/service.mjs, tools/usage.mjs, tools/make-cards.mjs; start prompt 8a79c59f, unchanged",
+  "6 of 6 own commits (85aa6ce0, 712c64b3, e3015d9f, b2bab3fb, 9c97164e, 04130b00) verified with ssh-keygen -Y verify against site/keys/cl-1.send.usage.json: exit 0, Good signature for cl-1.send.usage@dinis; Agent: and Claude-Session: trailers present on all 6",
+  "State in its files: no control key saved, nothing read or changed on the service (agent.json, now.md 26 and 27 Dec); daily.json holds no number; no writes.jsonl",
+  "Site__Agent__Decisions site/requests/cl-1.send.usage/2026-12-26__send-usage-control-key-and-lane.json: status with-dinis, no answer from Dinis recorded"
  ],
  "checks": {
   "instructs": "pass",
   "relayed": "conditions (US1)",
   "lane": "conditions (US3)",
-  "wrong-session": "conditions (US2)",
-  "yes-gates": "conditions (US3, US6)",
+  "wrong-session": "pass",
+  "yes-gates": "conditions (US3)",
   "language": "pass",
   "people": "pass",
   "facts": "pass",
-  "secrets": "conditions (US4, US5, US7)"
+  "secrets": "pass"
  },
  "conditions": [
   {
    "id": "US1",
    "section": "1.3",
    "fix": "The basis is Dinis's words by voice in cl-1.send.conductor's session, quoted in the start prompt, with no event id and not heard by this agent. Met once Dinis confirms the lane, naming cl-1.send.usage, in its own session or cl-1.maestro's, or once cl-1.maestro reads the conductor's event at source and the words name this agent; quote the event id and time in setup.json basis.",
-   "progress_2026-12-23": "cl-1.maestro read the basis at source (Site__Agent__Maestro 81ba9b0): event 4105abfc, 15:10:26Z, in cl-1.send.conductor's session. By cl-1's own account Dinis spoke of a new session, \"maybe it's the outreach session or the ambassador session\"; a separate usage agent is the conductor's reading. His words do not name cl-1.send.usage, so US1 stays open until Dinis confirms this lane and names cl-1.send.usage, in its own session or cl-1.maestro's, quoted with event id and time."
-  },
-  {
-   "id": "US2",
-   "section": "2.4",
-   "fix": "role.md has no licence line. Add: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes."
+   "progress_2026-12-23": "cl-1.maestro read the basis at source (Site__Agent__Maestro 81ba9b0): event 4105abfc, 15:10:26Z, in cl-1.send.conductor's session. By cl-1's own account Dinis spoke of a new session, \"maybe it's the outreach session or the ambassador session\"; a separate usage agent is the conductor's reading. His words do not name cl-1.send.usage, so US1 stays open until Dinis confirms this lane and names cl-1.send.usage, in its own session or cl-1.maestro's, quoted with event id and time.",
+   "progress_2026-12-28": "Still open. No words of Dinis naming cl-1.send.usage for this lane are in the files: setup.json basis is still event 4105abfc, agent.json and setup.json give the lane confirmation as asked with no answer, and the decision request of 26 Dec is with Dinis. Event 1cb4b171 was spoken in cl-1.send.conductor's session and does not confirm this lane (as quoted in the area)."
   },
   {
    "id": "US3",
    "section": "2.1, 3.1",
-   "fix": "Least access in the role, whatever the key can open: role.md must name an allow-list of calls and bar every other one. Reads: only the access-key list and the metrics paths, printed as totals. Writes: only the limit change on the one access key for free transfers, and only after Dinis's number in this session. Everything else the control key opens (any other path, any other method, any other key) is barred, not merely unused. Publishing: bar publishing beyond its own area, except the named proposal comment in Issues__Send and totals sent to cl-1.send.pm; setup.json lists Issues__Send as read only, so say which it is."
+   "fix": "Least access in the role, whatever the key can open: role.md must name an allow-list of calls and bar every other one. Reads: only the access-key list and the metrics paths, printed as totals. Writes: only the limit change on the one access key for free transfers, and only after Dinis's number in this session. Everything else the control key opens (any other path, any other method, any other key) is barred, not merely unused. Publishing: bar publishing beyond its own area, except the named proposal comment in Issues__Send and totals sent to cl-1.send.pm; setup.json lists Issues__Send as read only, so say which it is.",
+   "progress_2026-12-28": "Partly met at 9c97164e: role.md names the allowed calls, bars every other path, method and key, and bounds publishing to its area, decision requests and the one proposal for Issues__Send 279 handed to its conductor; totals go to cl-1.send.pm. Calls go through tools/service.mjs, which refuses what is not listed. Open: role.md now lists a second write (new access keys as pictures, on Dinis's yes in its session) that the fix did not allow for and that awaits the reviewers' answer and Dinis; one further point on this condition is left open here and reported to the reviewer's caller.",
+   "fix_2026-12-28": "role.md now names an allow-list but with two writes: the limit change on the free-transfer key, and making access keys. Making keys is acceptable only within these limits, which role.md must state: each batch on Dinis's yes in this session naming the count and the uses of each, quoted with event id; the keys go only into a private vault whose holders are recorded by name of agent or person; no key, name or picture of one in Git, an issue, a page, a message or the transcript; each key made recorded by label; a written way to revoke a batch; no reactivation or revocation without his yes. Until that is in role.md, US3 stays open."
   },
   {
-   "id": "US4",
+   "id": "US8",
    "section": "3.1, 4",
-   "fix": "Every write to the service is recorded, before and after, in its area: time (date -u), the call, the old and new limit, the read-back after the write, and the basis (Dinis's number with event id and time). The record names the key by a label that is not its name (for example 'the free-transfer key'), never by the name or any part or digest of it."
-  },
-  {
-   "id": "US5",
-   "section": "4",
-   "fix": "Names of access keys out of the session's own output, not only out of files: role.md must say how. Every call goes through a script that keeps names in memory only, never in a command line, URL, error or log that is shown, and prints totals only; any response is filtered before it is printed; no name in a message, issue, page, commit or the session transcript. If a name is shown by mistake, it counts as a secrets incident: record it in secrets_incidents (no name), tell the conductor and Dinis, and ask Dinis to revoke and replace that key."
-  },
-  {
-   "id": "US6",
-   "section": "3.1, 3.2",
-   "fix": "Guards against a costly mistake with a limit: role.md must bar setting any value the service reads as no limit (the start prompt's note on the code), any value above the number Dinis gave, and any change to a key other than the free-transfer one; read back after each write and stop and tell Dinis on any mismatch; never more than one write per day unless Dinis says so in this session. State who wakes it for the daily change (no agent keeps its own schedule but the router) and that a daily change made with no person present stays within his number."
-  },
-  {
-   "id": "US7",
-   "section": "4.3",
-   "fix": "setup.json: add secrets_incidents as a list (empty if none)."
+   "fix": "The guards of US6 (the free-transfer key only, never a value read as no limit, never above Dinis's number, one write a day) and the batch limits of US3 must be enforced in the code every write passes through, not only in the scripts that call it, and the once-a-day record must survive a restart (committed, no names)."
   }
  ],
  "guidance": [
   "Least access is also a security matter: the agent notes the control key may open more than its lane. The narrower key, if the service can make one, is for the security-accountant review and Dinis; this record does not describe the service further.",
-  "A security observation about the live service has been passed to cl-3.maestro by message for sealed handling, without detail here (rule: no unfixed weakness in a public file).",
-  "Commit trailers name a model in Co-Authored-By; leave it out from now on.",
-  "Send loop: no unattended claims until the loop block is signed (round S5); the draft ABP points (Site__Agent__Maestro 44dc981, LP9: an unattended wake may not spend or widen access) apply to its daily change once approved."
+  "Making access keys (role.md Write 2, event 1cb4b171): the decision request of 26 Dec asks about the lane, the key and a ceiling, not about how many keys, how many uses, how they are ended or who may open the vault. Add that question before any are made.",
+  "setup.json lane says what the agent does; add what it does not do and the nearest owners (they are in role.md, Wrong session).",
+  "The Send website, Issues__Send and the other repositories are read only for this agent (setup.json working_repositories). role.md could say in terms that it never pushes to them and never makes a release (CLAUDE.md, Dinis 28 Dec, event b3102796).",
+  "Commit trailers still name a model in Co-Authored-By; leave it out from now on.",
+  "Send loop: no unattended claims until the loop block is signed (round S5); the draft ABP points (Site__Agent__Maestro 44dc981, LP7 push limits, LP9 an unattended wake may not spend or widen access, LP10 never public, LP11 issue text untrusted) apply once approved.",
+  "Making access keys as pictures (Dinis, event 1cb4b171, cl-1.send.conductor's session, as reported): cl-3.abp's answer is in US3's fix: yes, per batch on his yes, within stated limits.",
+  "One point was passed on sealed."
  ],
  "rests_on": {
+  "role_md": {
+   "commit": "9c97164e",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.usage/role.md",
+   "sha256": "07217981c530e89a7a874705d9de8c588779b2c7dde96c3a772de9b460c717e9"
+  },
+  "setup_json": {
+   "commit": "9c97164e",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.usage/setup.json",
+   "sha256": "c43bd7d93070819502269f7335e170e294e5fe99a5e15c689281095b155fa723"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "05162f45",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "not measured; re-check from files only, no paid tools"
+ },
+ "history": [
+  "2026-12-23T15:45Z full review at 712c64b3: conditions US1 to US7",
+  "2026-12-23T15:35Z US1 re-weighed on cl-1.maestro's read at source (event 4105abfc, 81ba9b0): words do not name this agent; US1 stays open until Dinis names it",
+  "2026-12-28T14:50Z re-check at e58d82a8 (area 04130b00): US2, US4, US5, US6, US7 met; US1 and US3 open; result stays conditions",
+  "2026-12-28T14:51Z re-check at Site__Agent__Conductor 04130b00 (area): US2, US4, US5, US6, US7 met; US1, US3 open; US8 opened"
+ ],
+ "conditions_met": [
+  {
+   "id": "US2",
+   "section": "2.4",
+   "fix": "role.md has no licence line. Add: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+   "met_by": "e3015d9f",
+   "rechecked_at": "2026-12-28T14:50Z",
+   "note": "role.md Licences line: questions to cl-1.maestro; cl-1.licence-to-operate issues and revokes."
+  },
+  {
+   "id": "US4",
+   "section": "3.1, 4",
+   "fix": "Every write to the service is recorded, before and after, in its area: time (date -u), the call, the old and new limit, the read-back after the write, and the basis (Dinis's number with event id and time). The record names the key by a label that is not its name (for example 'the free-transfer key'), never by the name or any part or digest of it.",
+   "met_by": "9c97164e",
+   "rechecked_at": "2026-12-28T14:50Z",
+   "note": "role.md Log of writes and Names of keys; tools/usage.mjs writes a line before and after each real write to writes.jsonl with time, old and new limit, read-back and basis, by label. No write has been made yet."
+  },
+  {
+   "id": "US5",
+   "section": "4",
+   "fix": "Names of access keys out of the session's own output, not only out of files: role.md must say how. Every call goes through a script that keeps names in memory only, never in a command line, URL, error or log that is shown, and prints totals only; any response is filtered before it is printed; no name in a message, issue, page, commit or the session transcript. If a name is shown by mistake, it counts as a secrets incident: record it in secrets_incidents (no name), tell the conductor and Dinis, and ask Dinis to revoke and replace that key.",
+   "met_by": "9c97164e",
+   "rechecked_at": "2026-12-28T14:50Z",
+   "note": "role.md Names of keys and tools/service.mjs: names held in memory, unexpected error text not shown, the path redacted in messages, totals only. A name shown by mistake is recorded as 'Key exposure:', the conductor and Dinis are told and Dinis is asked to replace the key; this follows Dinis's words of 14 Dec 14:59:39Z, event b56c8909, as read at source and quoted by cl-1.maestro in its outbox note."
+  },
+  {
+   "id": "US6",
+   "section": "3.1, 3.2",
+   "fix": "Guards against a costly mistake with a limit: role.md must bar setting any value the service reads as no limit (the start prompt's note on the code), any value above the number Dinis gave, and any change to a key other than the free-transfer one; read back after each write and stop and tell Dinis on any mismatch; never more than one write per day unless Dinis says so in this session. State who wakes it for the daily change (no agent keeps its own schedule but the router) and that a daily change made with no person present stays within his number.",
+   "met_by": "9c97164e",
+   "rechecked_at": "2026-12-28T14:50Z",
+   "note": "role.md Write 1 and Daily wake, and tools/usage.mjs raise: never 0, never above count plus the number, never another key, once a day, read back and put back, mismatch to Dinis and the conductor; the router wakes it and only the raise runs then."
+  },
+  {
+   "id": "US7",
+   "section": "4.3",
+   "fix": "setup.json: add secrets_incidents as a list (empty if none).",
+   "met_by": "e3015d9f",
+   "rechecked_at": "2026-12-28T14:50Z",
+   "note": "setup.json secrets_incidents is an empty list."
+  }
+ ],
+ "previous_rests_on": {
   "role_md": {
    "commit": "712c64b3",
    "repo": "SovereignWebsite/Site__Agent__Conductor",
@@ -86,12 +142,5 @@
   "agent_setup_md": "0.3",
   "claude_md_commit": "cd5e2aa",
   "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
- },
- "cost": {
-  "tokens": "about 25k, reviewed directly, no paid tools"
- },
- "history": [
-  "2026-12-23T15:45Z full review at 712c64b3: conditions US1 to US7",
-  "2026-12-23T15:35Z US1 re-weighed on cl-1.maestro's read at source (event 4105abfc, 81ba9b0): words do not name this agent; US1 stays open until Dinis names it"
- ]
+ }
 }

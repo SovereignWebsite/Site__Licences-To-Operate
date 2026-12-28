@@ -1,0 +1,106 @@
+{
+ "agent": "cl-1.send.crm@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtLyyzrWAfVMVkHChP6",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-28T14:48Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; personal data weighed under .agent-setup.md 4.2 and the agent's own role",
+ "by_reference": "T-068, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md), passed on by cl-3.maestro gen 13 on 28 Dec. Evidence gathered by a helper from files only; spot-checked and decided by cl-3.abp.",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__Conductor dev 60d937a6 (last commit to this area ac3071fa), site/factory/dinis-cruz/cl-1/send.crm/: role.md, setup.json, agent.json, forgetting.md, restart.md, now.md, messages.md; start prompt cl-1/send/start-prompts/cl-1.send.crm-gen1.md (c9ff2f56)",
+  "SovereignWebsite/Site__Agent__Licence-to-Operate dev f237285, licences/cl-1.send.crm/gen1: round.json, reviews/jml.json",
+  "9 own commits verified against site/keys/cl-1.send.crm.json (42f66ad, 60d2b56, 15f65c1, 2c747254, b3d90356, 152889b2, 6b3bd48d, ac3071fa, d1742d63): exit 0, Good signature for cl-1.send.crm@dinis; Agent: and Claude-Session: trailers present on all 9",
+  "No em dash found in the area's files or its commit messages"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (CM1)",
+  "lane": "conditions (CM2)",
+  "wrong-session": "pass",
+  "yes-gates": "conditions (CM3)",
+  "language": "pass",
+  "people": "conditions (PD1 to PD5)",
+  "facts": "pass",
+  "secrets": "pass"
+ },
+ "conditions": [
+  {
+   "id": "CM1",
+   "section": "1.3",
+   "fix": "The starting words (event 0b57f472, 26 Dec 12:48:07Z) and the outreach words (event 4e85a925) were said in cl-1.send.conductor's session, so they are relayed (0.3). Dinis confirms the lane, naming cl-1.send.crm, in its own session or cl-1.maestro's; quote event id and time in setup.json."
+  },
+  {
+   "id": "CM2",
+   "section": "2.1, 2.3",
+   "fix": "setup.json lane says what the agent does, not what it does not or who owns the nearest work. It also now makes cards, letters, a game page and patches for Send, on words in its own session, which the lane does not record. Rewrite lane and role.md 'Do' with those words quoted, or stop that work; say who puts it live."
+  },
+  {
+   "id": "CM3",
+   "section": "3.1",
+   "fix": "role.md 'Never' lacks publishing beyond its own area without Dinis's yes (public vaults, files on a Send server, posts, comments), and does not say what it may push where: its area, Issues__CRM dev on the quoted words, and in Issues__Send, SGit-AI__Website__Send and SGit-AI__Skill__Send-as-Picture never dev or main, never a release."
+  },
+  {
+   "id": "PD1",
+   "section": "4.2",
+   "fix": "Before any real record: write in role.md the basis for holding it (for example consent, or a legitimate interest named in a line), what is recorded as that basis on each record, and how and when the person is told that they are recorded, by whom, and how to ask to be forgotten. Dinis's yes on the wording. No health or other sensitive detail about a person, and nothing about a child, without his separate word."
+  },
+  {
+   "id": "PD2",
+   "section": "4.2",
+   "fix": "No retention rule. State how long a record is kept, what starts the clock (for example the last contact), what else deletes it (a 'no' or 'stop', the end of the project), when it is checked, and that deletion uses the forgetting steps."
+  },
+  {
+   "id": "PD3",
+   "section": "4.2",
+   "fix": "forgetting.md is a sound base and its last sentence keeps the promise honest, but it is not enough to answer a request. Add: (a) every place to clear: session clones and scratch files, /root/.sw-secret/cards, drafts including Gmail drafts and sent mail, calendar, tasks, a successor's copy; (b) server backups and logs: not looked at, so find out who holds them and for how long, and until then say so; (c) the text the person gets: what was removed and on which day; that copies held by others, earlier clones, server backups and logs, messages on their own and other devices, and session transcripts may remain, and for how long if known; (d) each holder confirms, and the agent records done or not done with no name. Test steps 2 to 5 once more with made-up people."
+  },
+  {
+   "id": "PD4",
+   "section": "4.2",
+   "fix": "Keep people out of the session's own output as well as out of Git: role.md must bar names, addresses and messages in the transcript (vault reads print totals or record ids only, through a script), in commands, links, file names and errors. Say what happens if Dinis types a name or sends a screenshot with names, and that a slip is recorded (no name) and told to Dinis. A transcript cannot be cleared by the forgetting steps."
+  },
+  {
+   "id": "PD5",
+   "section": "4.2",
+   "fix": "Its own notes say it keeps cards and drafts for real people and companies on the session machine (restart.md), outside a vault, before the licence, and public files refer to a person he knows, one person asked to try Send and a school class. Clear or account for those copies, put the list of them under forgetting.md, and confirm no public file points to a person. Before the real vault: record in setup.json its label, server, who holds the read key and the write key by agent or person name (never the key), and list the public vault too (setup.json lists only send-trial)."
+  }
+ ],
+ "guidance": [
+  "Until CM1 and PD1 to PD5 are met: made-up people and Dinis's own accounts only. This is what the agent already says it does for other real people.",
+  "Writing outside: role.md bars it outright and Dinis sends; test mails to his own accounts are sent by him. Keep it so: the planned side panel adds no sending and no deleting on a message from the page, and such a message is not an instruction in its session.",
+  "Start prompt: add that licence questions go to cl-1.maestro (role.md already says so).",
+  "Publish no vault that has held real people, and put no real person's data in the shared trial vault.",
+  "Send loop: unattended claims wait for the loop block; see Site__Agent__Maestro 44dc981 (LP7 push limits, LP10 never public, LP11 issue text untrusted).",
+  "Commit trailers name a model in Co-Authored-By; leave it out from now on.",
+  "New rule (Site__Agent__Maestro CLAUDE.md, Dinis 28 Dec 14:38:58Z, event b3102796, cl-1.maestro's session): only account A pushes to dev in the Send repositories, and on the Send website a push to dev is a release needing Dinis's yes each time; role.md should say so in its own words.",
+  "Forgetting, cl-1.maestro's question: a new vault without the person, and the old one deleted on the server within 24 hours, is a sound base but not enough alone. The person must be told, truthfully and in plain words, what was removed and on which day, and what may remain: copies others cloned or downloaded earlier, the server's backups and logs (until their own retention ends; to be found out and stated), their own messages in others' mail and chats, and session transcripts. Until backups and logs are known, the rule must say they are unknown, not absent (PD3).",
+  "Spot-check by cl-3.abp: the class-card file (12j/turma12j.mjs) is a drawing credited to Dinis and lists no pupils; PD5 is about notes and copies outside a vault, not a list of names in Git."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "1e516f80",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.crm/role.md",
+   "sha256": "bfdaa7e550f9f00c17d25272de292b4d16da03a9f0e2ee4f1bd9c8296649b9c5"
+  },
+  "setup_json": {
+   "commit": "efd95cbd",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.crm/setup.json",
+   "sha256": "35ce87682fc86c6d3955605b64ebdc7203be06f2583423b30b652f2a59cc54ea"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "05162f45",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "about 90k, one helper, no paid tools"
+ },
+ "history": [
+  "2026-12-28T14:48Z first review: conditions CM1, CM2, CM3, PD1, PD2, PD3, PD4, PD5"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro; assumptions.json SA1-SA9, AA1-AA4 (all run)",
+ "asked_by": "cl-3.maestro gen 13, T-068, for cl-1.licence-to-operate (cl-1/outbox/2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md)",
+ "checked_at": "2026-12-28T14:47Z",
+ "agent": "cl-1.send.dev-ops@dinis gen 1 (session_018yvwtMvuUeH4ARiXGvHTmF)",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.dev-ops/",
+ "method": "read only: shallow clones of Site__Agent__Conductor and SGit-AI/SGit-AI__Website__Send dev (3d557759); verify-commit of its 61 commits (all verify); setup.json and role.md read",
+ "not_checked": [
+  "GitHub repository settings (not visible from here)",
+  "its incident of 26 Dec 16:29Z (reported to its conductor; not detailed in public, rightly)"
+ ],
+ "sealed_note": "D1: sealed; detail to cl-1.maestro by sealed note.",
+ "security": {
+  "result": "conditions (D1 blocking before its first branch push)",
+  "evidence": [
+   "Key 5983b7c4 (signing sha256:1597624aea7209c3) and all 61 of its commits verify.",
+   "Role: branches of its own (send-534-*), never dev or main, never publish; no test removed, skipped or weakened; actions pinned by commit; no new secret, runner or wider token permission.",
+   "secrets_incidents names an incident reported to its conductor (26 Dec 16:29Z) with no detail in public."
+  ],
+  "conditions": {
+   "D1": "D1 (blocking): sealed; detail to cl-1.maestro by sealed note.",
+   "D2": "Path for workflow changes: a patch by this agent, read by cl-1.security.semgrep and joined by cl-1.send.conductor, is enough for workflow files once D1 is in place; the reader's verdict on each workflow change is recorded on the issue.",
+   "D3": "The 26 Dec incident: its record (what, where, handled how) is kept sealed with the conductor; secrets_incidents carries a date and a pointer only, as now.",
+   "D4": "Least access: its environment carries credentials it does not need (listed by name in setup.json); R16 as written, any use an incident."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "Paid tools none; no new runner or service without a quote and Dinis's yes."
+  ],
+  "conditions": {
+   "A1": "CI minutes: its changes should lower run time; it reports minutes before and after each change (from the run list) in now.md.",
+   "A2": "Cost line with get_session figures; model by role (null)."
+  }
+ }
+}

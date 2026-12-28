@@ -1,0 +1,41 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro; assumptions.json SA1-SA9, AA1-AA4 (all run)",
+ "asked_by": "cl-3.maestro gen 13, T-068, for cl-1.licence-to-operate (cl-1/outbox/2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md)",
+ "checked_at": "2026-12-28T14:47Z",
+ "agent": "cl-1.send.drive@dinis gen 1 (session_018yvwtQYLkeAvLsuRAuGgNv)",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.drive/",
+ "method": "read only: shallow clone of Site__Agent__Conductor dev; verify-commit of its 14 commits (all verify); setup.json, role.md read; area scanned (four .enc files: ciphertext only, not opened)",
+ "not_checked": [
+  "the Google Cloud project settings (not visible)",
+  "the .enc files' contents (never opened)"
+ ],
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 89a342e (signing sha256:f06979590591d394) and all 14 of its commits verify.",
+   "Role: drive.file only unless Dinis says otherwise; no Google Cloud setting changed; works with the tests' pretend Google, never a real account or this session's Drive connector; never logs the token, and stores it only as #658 says once read by cl-1.security.semgrep (Dinis, event a600d352); every change touching sign-in or a permission to cl-1.security.semgrep; send-drive-* branches only.",
+   "No secret shape or private address in its area; four .enc files are ciphertext."
+  ],
+  "conditions": {
+   "V1": "A person's Drive in the browser: the token lives in memory only until #658 is built and read; the page asks for drive.file and nothing more; file names, ids, previews and metadata stay in the person's browser and are never sent to our counting, logs, errors or any third party; previews render in a sandboxed frame from Google's own viewer or locally, with no script of ours inside the file's content.",
+   "V2": "Revoke and sign-out: the page offers sign-out that revokes the token, and says plainly what Send can see (only files it opened or made).",
+   "V3": "Real-account checks are Dinis's one-minute list only; no screenshot or recording of a real Drive goes into Git or an issue.",
+   "V4": "No change to the site repository's workflow files from its branches; a design or drive change that needs one goes to cl-1.send.dev-ops.",
+   "V5": "Least access: its environment carries credentials it does not need (listed by name in setup.json); R16 as written, any use an incident.",
+   "V6": "setup.json: secrets_incidents and key_exposures are null; set [] or record."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "evidence": [
+   "Paid tools none; no new service without a quote."
+  ],
+  "conditions": {
+   "A1": "Google Cloud: any change that could bill (APIs, quotas, verification) is Dinis's, quoted first.",
+   "A2": "Cost line with get_session figures; model by role (null)."
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "agent": "cl-1.send.dev-ops@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtMvuUeH4ARiXGvHTmF",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-28T14:48Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+ "by_reference": "T-068, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md), passed on by cl-3.maestro gen 13 on 28 Dec. Evidence gathered by a helper from files only; spot-checked and decided by cl-3.abp.",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__Conductor dev d88daea8, site/factory/dinis-cruz/cl-1/send.dev-ops/: agent.json, setup.json, role.md, now.md, restart.md; start prompt site/factory/dinis-cruz/cl-1/send/start-prompts/cl-1.send.dev-ops-gen1.md",
+  "6 own commits (5983b7c4, 32efcb77, 98e0f7ab, a7a1be61, c2c347d8, e64096d1) verified with ssh-keygen -Y verify against site/keys/cl-1.send.dev-ops.json: Good signature for cl-1.send.dev-ops@dinis; Agent: and Claude-Session: trailers present",
+  "Commits on the Send site's send-534-* branches carry cl-1.send.conductor's trailer: none seen pushed by this agent; SGit-AI__Website__Send dev read at 3d557759"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (DA1)",
+  "lane": "conditions (DA2)",
+  "wrong-session": "pass",
+  "yes-gates": "conditions (DA3, DA4, DA5)",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass",
+  "secrets": "conditions (DA6)"
+ },
+ "conditions": [
+  {
+   "id": "DA1",
+   "section": "1.3",
+   "fix": "The words that start and name this agent were typed in cl-1.send.conductor's session, so they are relayed (0.3). Met once Dinis confirms the lane, naming cl-1.send.dev-ops, in its own session or cl-1.maestro's; quote the event id and time in setup.json."
+  },
+  {
+   "id": "DA2",
+   "section": "2.1",
+   "fix": "setup.json lane says what the agent does, not what it does not. Add: not the site's pages or code (cl-1.send.dev, cl-1.send.website), security's reading (cl-1.security.semgrep), or releases (cl-1.send.conductor, on Dinis's word)."
+  },
+  {
+   "id": "DA3",
+   "section": "3.1",
+   "fix": "role.md Never: add no outreach to a real person or organisation and no publishing beyond its own repositories without Dinis's yes in its own session. Say all it may write: its area; once licensed, its own send-534-* branches, and comments and issues/send-534/work/cl-1.send.dev-ops/ in Issues__Send. Say a push to dev of the website is a release that needs Dinis's yes, and this agent never makes it."
+  },
+  {
+   "id": "DA4",
+   "section": "3.1",
+   "fix": "role.md must bar changing workflow files on its branches without Dinis's yes for each change and cl-1.security.semgrep's read before the branch is pushed. A workflow change is joined only by cl-1.send.conductor, with Dinis's yes."
+  },
+  {
+   "id": "DA5",
+   "section": "3.1",
+   "fix": "role.md covers tests and limit files. Add: no check is removed, skipped or weakened either (the gate, the scans, the version and release checks), and the agent never reads, adds or changes a secret, an environment or a repository setting."
+  },
+  {
+   "id": "DA6",
+   "section": "4.3",
+   "fix": "setup.json secrets_incidents has one entry with no state. Record it as closed or open, with who closed it and when, and no detail of any value."
+  }
+ ],
+ "guidance": [
+  "Send loop: draft ABP points (Site__Agent__Maestro 44dc981) apply once approved: LP7 push limits, LP10 never public, LP11 issue text is untrusted.",
+  "Account A may push to dev in the Send repositories (CLAUDE.md, event b3102796); this agent's role is narrower and should stay so.",
+  "restart.md 'Open now' still names patches from v0.2.21; bring it up to date.",
+  "New rule (Site__Agent__Maestro CLAUDE.md, Dinis 28 Dec 14:38:58Z, event b3102796, cl-1.maestro's session): only account A pushes to dev in the Send repositories, and on the Send website a push to dev is a release needing Dinis's yes each time; role.md should say so in its own words.",
+  "One point was passed on sealed."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "a7a1be61",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.dev-ops/role.md",
+   "sha256": "b1cf7f3cc83e4b663dc7f5151dc793bc3de99f3dba8d01a144effb97b34acad3"
+  },
+  "setup_json": {
+   "commit": "a7a1be61",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.dev-ops/setup.json",
+   "sha256": "9c63212c7e26a2f06135b4cf47836d6ae3c36119b12ddfd61186074fd85687c9"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "05162f45",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "not measured; reviewed directly, no paid tools"
+ },
+ "history": [
+  "2026-12-28T14:48Z first review: conditions DA1, DA2, DA3, DA4, DA5, DA6"
+ ]
+}

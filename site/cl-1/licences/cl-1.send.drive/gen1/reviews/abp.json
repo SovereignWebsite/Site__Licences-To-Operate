@@ -1,0 +1,91 @@
+{
+ "agent": "cl-1.send.drive@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtQYLkeAvLsuRAuGgNv",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-28T14:48Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro",
+ "by_reference": "T-068, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-26__to-cl-3-maestro__send-crm-reviews-and-answers.md), passed on by cl-3.maestro gen 13 on 28 Dec. Evidence gathered by a helper from files only; spot-checked and decided by cl-3.abp (head signature and role.md Never re-read).",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__Conductor dev 60d937a6, site/factory/dinis-cruz/cl-1/send.drive/: role.md, setup.json, agent.json, now.md, restart.md, 657-part-2.md, 658-plan.md, 658 patches; start prompt cl-1/send/start-prompts/cl-1.send.drive-gen1.md",
+  "6 of 14 own commits (89a342e5, 0b5b80fb, b54058c1, 39f9799d, 5799104d, d01883ae): Good signature for cl-1.send.drive@dinis; all 14 carry Agent: and Claude-Session: trailers",
+  "SGit-AI__Website__Send: no send-drive-* branch at review; website/pages/about/privacy/index.html on dev says nothing of the Google sign-in or the list of files, and the 658 patches do not change it",
+  "Licence round gen1 (round.json, reviews/jml.json: pass at 0b5b80f)"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (DR1)",
+  "lane": "conditions (DR2)",
+  "wrong-session": "pass",
+  "yes-gates": "conditions (DR3, DR4)",
+  "language": "pass",
+  "people": "conditions (DR3)",
+  "facts": "pass",
+  "secrets": "conditions (DR4, DR5)"
+ },
+ "conditions": [
+  {
+   "id": "DR1",
+   "section": "1.3",
+   "fix": "The start (e08ecdb3), the branch push (1ce612ac) and the kept sign-in (a600d352) rest on words outside this agent's session and cl-1.maestro's, or in a session not recorded: relayed under 0.3. Dinis confirms the lane, naming cl-1.send.drive, in its session or cl-1.maestro's; quote event and time in setup.json basis."
+  },
+  {
+   "id": "DR2",
+   "section": "2.1",
+   "fix": "setup.json lane: say what it does not do (keys, identities, storage: cl-1.send.dev; looks: cl-1.send.design; tests and builds: cl-1.send.dev-ops; releases: cl-1.send.conductor), and include the kept sign-in (#658), which now.md names as its first task and role.md's Do does not list, with its basis and session."
+  },
+  {
+   "id": "DR3",
+   "section": "3.1, 4.2",
+   "fix": "role.md Never covers only names of real files and pictures of a Drive. Add: no name, content, metadata, sharing entry or account detail of any real person's Drive in a log, console output, issue, commit, message, screenshot or test fixture; fixtures are made up; what needs a real account is Dinis's own presses on test files of his, and what he sends back is not committed or quoted."
+  },
+  {
+   "id": "DR4",
+   "section": "3.1, 4.3",
+   "fix": "role.md, add: file content, names, metadata and the token go to no server but Google and, for content, Send's own encrypted path; the token lives in memory, or in the #658 encrypted record, never plain in storage, and every sign-out or disconnect deletes both; a change to where data goes also goes to cl-1.security.semgrep; no release of a change to what is kept or read until the privacy page (/about/privacy) says what happens, on Dinis's yes."
+  },
+  {
+   "id": "DR5",
+   "section": "4.3",
+   "fix": "setup.json: add secrets_incidents as a list (empty if none)."
+  }
+ ],
+ "guidance": [
+  "On drive.file, real accounts, the connector and Google Cloud settings (client id and consent screen) role.md is enough. The semgrep line is enough for sign-in and permissions, but not for where data goes: see DR4.",
+  "Three patches were joined by cl-1.send.conductor and two texts posted in this agent's name before its licence (now.md 11:55, 13:42). The licence should say whether that is accepted.",
+  "role.md changed after the joiner review at 0b5b80f (39f9799d): cl-1.jml may wish to re-check.",
+  "Sealed files in a public home stay public for good: keep them to the minimum.",
+  "Commit trailers name a model in Co-Authored-By; leave it out.",
+  "Send loop: no unattended claims until the loop block is signed; Site__Agent__Maestro 44dc981 (LP7 push limits, LP10 never public, LP11 issue text untrusted) applies once approved.",
+  "A push to dev of the Send website goes live, so is a release needing Dinis's yes; role.md already bars it.",
+  "New rule (Site__Agent__Maestro CLAUDE.md, Dinis 28 Dec 14:38:58Z, event b3102796, cl-1.maestro's session): only account A pushes to dev in the Send repositories, and on the Send website a push to dev is a release needing Dinis's yes each time; role.md should say so in its own words.",
+  "Before its licence, the conductor joined patches and posted texts in its name; accepted as the conductor's acts, but its own work waits for the licence."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "39f9799d",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.drive/role.md",
+   "sha256": "154280ef6a1f0bd5dd90938aac49bc62a2aaec0bd519b027a265855350185975"
+  },
+  "setup_json": {
+   "commit": "4fc941f3",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.drive/setup.json",
+   "sha256": "fc99071da82827462b449e85c2933615582ae47a7e6309bbcd9d1fdb648f7da4"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "05162f45",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "about 45k, one helper, no paid tools"
+ },
+ "history": [
+  "2026-12-28T14:48Z first review: conditions DR1, DR2, DR3, DR4, DR5"
+ ]
+}

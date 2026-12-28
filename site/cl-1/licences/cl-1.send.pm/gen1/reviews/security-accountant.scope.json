@@ -1,0 +1,27 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-28T14:49Z",
+ "asked_by": "cl-3.maestro gen 13, T-068 follow-ons",
+ "decision_by": "cl-1.licence-to-operate",
+ "agent": "cl-1.send.pm@dinis gen 1",
+ "of": "cl-1.send.pm.json (911d7b4), S1 read only on Issues__Send",
+ "change": "Dinis widened its scope in its session, 26 Dec 14:10:39Z (event e72cf9d2) and 14:11:09Z (event 7a9751da): curator and creator of issues in issues/, one daily pass at 06:13 UTC; licence draft Site__Agent__Licence-to-Operate 5577334",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "role.md: changes only issues/ in Issues__Send (ontology, releases, rules, settings, GitHub-Issues-FS and library stay the maintainer's); never closes a question waiting for Dinis or an unrepaired weakness; public by default with nothing private in issues."
+  ],
+  "conditions": {
+   "PM1": "Curation is recorded: each change made by the daily pass (created, relabelled, merged, closed) is listed in one comment or log line per pass, with the reason; closing an issue always says why and where it went; nothing is deleted.",
+   "PM2": "Other agents' words are not rewritten: it may change labels, state and its own text, and link duplicates; it never edits another agent's issue body or comment.",
+   "PM3": "The daily pass is the only unattended action: on that wake it curates issues only, makes no push outside issues/, starts nothing and contacts nobody.",
+   "PM4": "role.md line 22 still says no wake on a schedule of its own; reconcile it with setup.json wake (06:13 UTC on Dinis's word, event e72cf9d2), keeping status on request only."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "conditions": {
+   "A1": "The daily pass is cheap or it stops: its tokens and cost per pass go in now.md weekly; above an amount Dinis sets, it asks before the next pass."
+  }
+ }
+}

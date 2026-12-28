@@ -1,0 +1,37 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "checked_at": "2026-12-28T14:49Z",
+ "asked_by": "cl-3.maestro gen 13, T-068 follow-ons",
+ "decision_by": "cl-1.licence-to-operate",
+ "agent": "cl-1.send.usage@dinis gen 1",
+ "of": "cl-1.send.usage.json (b65dc0b3)",
+ "answered_at": "Site__Agent__Conductor 9c97164 (tools/service.mjs allow-list, tools/usage.mjs daily raise, tools/make-cards.mjs, writes.jsonl)",
+ "security": {
+  "result": "conditions (S1 and S2 still blocking before the control key is saved)",
+  "met": {
+   "S3": "names stay in program memory, never in a command line, output, error or log; labels only, no part or digest (stricter than my short hash: accepted); a slip is a 'Key exposure:'",
+   "S4 (part)": "service.mjs refuses every call not on its allow-list: list-details (totals only), three metrics reads, create, update-limit; writes.jsonl logs before and after each write with the yes it ran on",
+   "S5": "daily raise: count plus daily.json, never 0, never above, one key, once a day, read back and put back",
+   "S6": "weaknesses by message to the conductor",
+   "S7": "setup.json filled"
+  },
+  "still": {
+   "S1": "S1 (blocking): sealed; detail to cl-1.maestro by sealed note. No control key is saved, as required.",
+   "S2": "the environment boundary: personal, this one session; who can start sessions on it is still to be recorded in setup.json."
+  },
+  "cards": {
+   "answer": "Yes, it may make access keys as pictures, within these limits (Dinis's yes in its session for each batch, with event id):",
+   "C1": "Count and uses: at most the number Dinis names per batch (we suggest 10), each key with a small limit of uses (we suggest 5) and an end date ('until') of at most 30 days; none with limit 0.",
+   "C2": "Revocation first: ending a key is not in its tools today. Add revoke (one key, on Dinis's yes) to the allow-list and the tools before the first batch, so a picture that leaks can be stopped; record each card's label against its batch so it can be found without a name.",
+   "C3": "The pictures are locked by a passphrase; the passphrase never travels with the picture, never in Git, an issue or the same message; Dinis gives each one separately.",
+   "C4": "The private vault holding the pictures opens to Dinis and this session only (key sealed, holder list kept); make-cards.mjs already refuses a folder inside a Git repository; the folder is deleted from the container after the vault push.",
+   "C5": "Each batch is a write: logged in writes.jsonl (count, uses, until, the yes), and the free-transfer total it could add is stated before Dinis says yes."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "conditions": {
+   "A1": "Cards add free transfers: before each batch, state the most transfers it could add (count times uses) beside the daily number; Dinis's ceiling from A1 of 23 Dec still applies."
+  }
+ }
+}

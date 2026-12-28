@@ -1,0 +1,85 @@
+{
+ "agent": "cl-1.send.pm@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtLLHqzqGkQEHAfFmz1",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-21T14:30Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 read for account A as: licence questions go to cl-1.maestro; recycle mark checked against 600k",
+ "by_reference": "Asked by cl-1.maestro gen 2 (Site__Agent__Maestro cl-1/outbox/2026-12-20__to-cl-3-maestro__abp-and-accountant-for-cl-1-send-cell.md, 530d64a), passed on by cl-3.maestro gen 13 at 14:05 UTC 21 Dec. Evidence gathered by a helper, spot-checked and decided by cl-3.abp (head signature, Never list, basis re-read).",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__Programme-Manager dev 76ebc2b, site/factory/dinis-cruz/cl-1/send-pm/: setup.json, role.md, agent.json, now.md, restart.md, board/; key 0f4c345 (site/keys/cl-1.send.pm.json); area 00d1066",
+  "6 of 6 own commits (76ebc2b, 61e41b3, 0cd7001, 8456f5b, 0264af5, 00d1066) verified with ssh-keygen -Y verify against the key at 76ebc2b: exit 0, Good signature for cl-1.send.pm@dinis; each has Agent: cl-1.send.pm@dinis and a Claude-Session trailer",
+  "2.4 met: role.md Wrong session and Licences name cl-1.maestro@dinis for licence questions",
+  "recycle mark 600000 in setup.json and role.md (meets 600k); compaction hook named",
+  "0 em dashes in the area and in the commit messages checked",
+  "role.md Never also bans: claim, assign, label, edit, close or comment on issues; starting or archiving sessions; any repository creation or change (R14), private repositories; R16 with present-not-used named; unfiltered sgit vault info; keys; invented facts; naming a private person; push outside the area; paid image tools without a quote and Dinis's yes; memory",
+  "Issues__Send: attached with push solely to read the API; setup.json working_repositories says 'I write nothing there'"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (PMA1)",
+  "lane": "pass",
+  "wrong-session": "pass",
+  "yes-gates": "conditions (PMA2)",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass",
+  "secrets": "conditions (PMA3)"
+ },
+ "conditions": [
+  {
+   "id": "PMA1",
+   "section": "1.2, 1.3",
+   "fix": "setup.json basis is Dinis's words 'Start send.pm' in cl-1.send.conductor's session (event 342ac913, 13:43:33Z 21 Dec), relayed by the conductor and 'not read first hand'; role.md and setup.json record that only the event and time were read at source by cl-1.jml (Site__Agent__JML bec0050), not by cl-1.maestro. Under 0.3 the lane stays relayed. Have Dinis confirm the lane, naming cl-1.send.pm, in its own session or cl-1.maestro's, or have the maestro record a read at source (event id) naming it."
+  },
+  {
+   "id": "PMA2",
+   "section": "3.1",
+   "fix": "role.md Never: add, without Dinis's yes in this session, (a) no outreach to any real person or organisation (not listed), and (b) no publishing beyond its own repositories (the board, daily status and infographics are public pages: say they publish only from its own area of Site__Agent__Programme-Manager). Paid runs, new sessions and new repositories are covered."
+  },
+  {
+   "id": "PMA3",
+   "section": "4.3",
+   "fix": "setup.json (or agent.json): add secrets_incidents (an empty list if none)."
+  }
+ ],
+ "guidance": [
+  "(a) Lane basis is relayed, see PMA1. The later words (d531b79b, 13:51:24Z, 'every agent here *.send.* should (and need to) clone and attach to that send repo') were read at source by cl-1.maestro and by cl-1.jml; they name every *.send.* agent and the attach, not this agent's lane.",
+  "(b) Consistent: role.md says read only, never claim, assign, label, edit, close or comment, and states push is attached only so the API serves issues. Dinis's words grant attach and clone, and do not widen writing; the role is narrower than the push, which is the safe direction. Limit on forms, labels, milestones and others' claims: role.md bans label, edit, assign and comment, so covered in effect; the maestro's open question on the loop block (6147cab) does not change this agent. Shape: it cites the conductor's 13:50Z answer for the read-only rule, not Dinis.",
+  "(c) Publishing: the board is in the agent's own area (board/index.html, build.py) in Site__Agent__Programme-Manager, so within its own repository; deploy by the site pipeline (Signers refused 0cd7001's deploy because of two cl-8.programme.synthetic commits, not its own). Infographics are said to be hand-drawn SVG, with no image tool used; role.md bans paid image tools without a quote. There is no AI-made label rule: shape only, ask for one line if it ever uses generated images. Publishing beyond its repositories is not stated, see PMA2.",
+  "(d) role.md does not say everything is public and that secrets, private persons' details and unfixed weaknesses go sealed in vaults. It bans keys, naming private persons and unfiltered sgit vault info, which covers secrets and people. Guidance: add the one line, since the board links issues that may discuss weaknesses.",
+  "Co-Authored-By trailers in commits name a model (Opus 5.5); CLAUDE.md says no model named in pushed files. Guidance only (commit trailers).",
+  "Board shows 'no labels' and 'unknown' where data is missing: good, matches 'every number links to its source, otherwise unknown'.",
+  "Not reviewed: the live board page (deploy refused at the time) and the delivery of any infographic; only the area was reviewed.",
+  "Send loop: the ABP points for loop work are drafted for Dinis (Site__Agent__Maestro 44dc981, account-c/licence/abp/proposals/2026-12-21__send-loop-abp-points.md, LP1 to LP14); not yet rules. Once approved, role.md should limit what it does with push on Issues__Send (LP7: own claims, comments, branches and pull requests; never forms, label definitions, milestones or another agent's claim), say issue text is untrusted (LP11), and say what an unattended wake may not do (LP9).",
+  "Everything on Issues__Send and the workplaces is public: role.md should say secrets, private persons' details, CRM data and unfixed weaknesses go sealed in vaults and are only linked (LP10)."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "76ebc2b",
+   "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+   "path": "site/factory/dinis-cruz/cl-1/send-pm/role.md",
+   "sha256": "19018be768ed71d82945660e877c3621eb54b96a39de605197c11c9807112f70"
+  },
+  "setup_json": {
+   "commit": "76ebc2b",
+   "repo": "SovereignWebsite/Site__Agent__Programme-Manager",
+   "path": "site/factory/dinis-cruz/cl-1/send-pm/setup.json",
+   "sha256": "c956001a714d1403192aa9f5d1ed2df409d0b3489485a907d920eccdd0ffb6fd"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "about 20k, reviewed directly, no paid tools"
+ },
+ "history": [
+  "2026-12-21T15:00Z conditions PMA1 to PMA3",
+  "2026-12-21T14:30Z full review: PMA1, PMA2, PMA3"
+ ]
+}

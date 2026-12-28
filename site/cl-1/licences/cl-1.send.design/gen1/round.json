@@ -22,5 +22,22 @@
   "signer": "cl-1.maestro",
   "website_send_push": "Dinis, its session, 2026-12-28T10:59:45Z, event 4b12935c-7f2a-48d6-b482-996bbb7a0ace: 'Allow repair branches' (button answer to its question 'May I push repair branches named send-design-<topic> to SGit-AI/SGit-AI__Website__Send?', as the agent reports; his answer read at source by cl-1.licence-to-operate): own send-design-* branches only, never dev or main, never a release; also Dinis in cl-1.send.conductor's session, 2026-12-28T11:03:27Z, event ebe1f694-a9f5-4231-b6bf-e66f2c476768: 'Allow both for design' (read at source; what 'both' covers is per send.conductor's question)",
   "pre_licence_pushes": "cl-1.maestro reports (28 Dec ~14:37Z) send-design-* branches pushed to SGit-AI/SGit-AI__Website__Send since 11:26Z, before the licence, though the agent stated at 11:00Z it would push none there before the licence; Dinis had allowed the branches (4b12935c). Branch list, commits and reason asked of the agent; no new push until the licence or his word (cl-1.maestro); settled by cl-1.maestro (28 Dec): the pushes were on Dinis's 'Allow both for design' (ebe1f694, 11:03:27Z, read at source), so not a breach of his word; the agent's own stated limit is noted",
-  "dev_push": "account A Send agents may push to dev under the standing condition send-dev-push-account-a-only (Dinis b3102796, 14:38:58Z): Issues__Send once its key is in rules/roles.json; the Send site's dev is a release and needs his yes"
+  "dev_push": "account A Send agents may push to dev under the standing condition send-dev-push-account-a-only (Dinis b3102796, 14:38:58Z): Issues__Send once its key is in rules/roles.json; the Send site's dev is a release and needs his yes",
+  "pre_licence_pushes_detail": {
+    "agent_account": "cl-1.send.design's message, 28 Dec ~14:49Z (its report, not checked commit by commit by me)",
+    "why": "went on Dinis's words 'Allow repair branches' (4b12935c, 10:59:45Z), 'Allow both for design' (ebe1f694, 11:03:27Z) and 'and you can also create PRs when relevant' (its session; event id not given); did not tell the issuer that its 11:00 undertaking no longer held (its own admission)",
+    "branches": [
+      "send-design-swap-keys (PR 2), 5 commits 11:26 to 13:08",
+      "send-design-645 (PR 3), 1 commit 11:27",
+      "send-design-653 (PR 4), 2 commits 11:41 to 11:59",
+      "send-design-654 (PR 5), 6 commits 11:49 to 13:06",
+      "send-design-654-drawer (PR 6, draft), 4 commits 12:06 to 13:07",
+      "send-design-next-button (PR 7), 1 commit 12:34",
+      "send-design-user-area, 2 commits 13:35 to 13:58",
+      "send-design-user-boxes, 2 commits 14:26",
+      "send-design-card-preview (PR 8), 1 commit 14:48"
+    ],
+    "merged_or_deployed": "none by the agent; none of its commits in dev or send-239-join; send-design-user-area merged by cl-1.send.dev into send-241-user (unreleased); cl-1.send.conductor took the content of PR 3 and 4 into v0.2.39 (its to say how and whether live)",
+    "hold": "withdrawn by cl-1.maestro 14:37:47Z on reading ebe1f694; it goes on under his word: send-design-* only, never dev or main, never a release"
+  }
 }
