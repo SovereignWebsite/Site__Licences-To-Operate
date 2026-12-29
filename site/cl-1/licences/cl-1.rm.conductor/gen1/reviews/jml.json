@@ -1,0 +1,70 @@
+{
+ "agent": "cl-1.rm.conductor@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-29T22:55Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R14; R16",
+ "asked_by": "itself (queued 2026-12-29T22:54:41Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/rm/",
+  "read": "Risk-Mandate/riskmandate.ai (0ca5891), SovereignWebsite/Issues__Send (00f8770), SovereignWeb-Site/Site__Delivery__F-0044__RiskMandate-In-Practice (4ed30ce); no push needed"
+ },
+ "key": {
+  "file": "site/keys/cl-1.rm.conductor.json",
+  "commit": "Site__Agent__Conductor da36617 (2026-12-29T22:49:16Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:e4582bd09c61b5f7"
+ },
+ "check_joiner": "19 PASS, 10 FAIL, 2 WARN at c691003",
+ "evidence": {
+  "basis": "Dinis in cl-1.maestro's session session_018yvwtQ8JszmVNHVrwRPTPC, both read at source by me: event bbd6c118-820c-8148-9723-387b2af660ae, 2026-12-29T22:44:38Z (iOS, dictated): 'Okay, can you create a new team and multi-account team, actually? ... for risk mandate, because I would like to completely redo the risk mandate ...'; event 639855c6-b517-8d0d-aab8-9505c6da62a0, 22:45:11Z (iOS): 'You can start with cl-1.rm.conductor'.",
+  "start": "parent cl-1.maestro gen 2; start prompt Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/starts/2026-12-29__cl-1.rm.conductor-gen1.md (208517c)",
+  "issues_repo": "Dinis asks that Infra do 'the issues creation'; any new repository is cl-1.infra's on his words (R14), not this agent's.",
+  "signatures": "da36617 and c691003 signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "JML-RM1",
+   "blocking": true,
+   "owner": "cl-1.rm.conductor",
+   "what": "setup.json lacks the licence, memory (with the mcp__memory__ statement) and updated_at fields, and the 8.1 no-private-repository statement (as cl-1.send.design SD1)."
+  },
+  {
+   "id": "JML-RM2",
+   "blocking": false,
+   "owner": "cl-1.rm.conductor",
+   "what": "role.md template lines missing: memory sentence word for word (2.7); decision requests to cl-1.decisions@dinis with the full session link; 'never a private repository' (8.1); when blocked (🔴, tell the parent, waiting_on); start or archive sessions (2.6; as a conductor say who starts its members); '**Wrong session:**' naming owners; licence questions to cl-1.maestro. cl-1.send.skill ba87209 (Site__Agent__Dev) has them."
+  },
+  {
+   "id": "JML-RM3",
+   "blocking": false,
+   "owner": "cl-1.rm.conductor",
+   "what": "credentials_used.present_not_used omits the environment values (OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN hold values; AWS and gcloud names are placeholders): list by name, never print."
+  },
+  {
+   "id": "JML-RM4",
+   "blocking": false,
+   "owner": "cl-1.rm.conductor",
+   "what": "basis is a list (two events), which check-joiner cannot read (basis.words, where, when reported missing), and recycle lacks successor_started_by. Content is right; either keep the first event as basis and the second under 'also' (as cl-1.send.skill), or tell me and I adapt the check."
+  }
+ ],
+ "notes": "Start prompt template is cl-1.maestro's (starts/); cl-1.send.skill from the same template had all lines, so this prompt or its use missed them.",
+ "result": "conditions (JML-RM1 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 10k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "51c6c193dc73",
+  "area/setup.json": "ea8f580234e8",
+  "area/restart.md#key": "927d32d2f344",
+  "area/restart.md#recycle": "5c9768971870",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "c691003"
+}
