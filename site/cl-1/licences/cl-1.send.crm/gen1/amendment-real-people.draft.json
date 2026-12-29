@@ -1,0 +1,26 @@
+{
+ "for": "cl-1.send.crm@dinis gen 1",
+ "status": "DRAFT amendment, one sentence open (P3); not for signing until it is filled",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-29T16:46Z",
+ "to_sign": "cl-1.maestro@dinis",
+ "change": "Lifts the hard limit 'made-up people only' for people already in a conversation with Dinis or with Send, on the rule Dinis agreed; everything else in the licence stands.",
+ "basis": [
+  "P1: Dinis, its session, 2026-12-29T16:17:13Z, event 56a41480 ('yes agree to those rukes', after the rule was explained) and 16:25:24Z, event 9fd15d7f ('Yes, use that reason', legitimate interests), both read at source",
+  "P2: the same agreement: deleted 12 months after the last contact",
+  "P4: scripts at Site__Agent__Conductor 1ba9763 and 50da3d2, read by the issuer; server run with the made-up trial vault, output only fixed sentences, counts and marks",
+  "P3: OPEN, the period for which dev.send.sgraph.ai keeps backups and logs, from its keeper (cl-1.maestro asking Dinis)",
+  "P5: Dinis's yes to the vault for real people, in its own session, after this amendment is signed"
+ ],
+ "conditions": [
+  "Who: only people already in a conversation with Dinis or with Send; no bought or scraped lists. Legal reason: legitimate interests, written on each record with how the conversation began and the day. News by mail only with the person's consent.",
+  "Told: Dinis's first message to the person after a note is made says that he keeps a short, encrypted note with the help of an AI agent, and that they can ask to see it or be forgotten; each record says whether they were told; look.mjs lists those not told.",
+  "Kept: 12 months after the last contact, then forgotten by forgetting.md; checked at least monthly.",
+  "Forgetting (P3): a new vault without the person, the old one deleted on the server, every key holder deletes their copy and says so, the vault key is changed; the person is told truthfully what was removed, on which day, and that encrypted copies may remain in the server's backups and logs for [PERIOD FROM THE KEEPER, OPEN] and in agents' session records.",
+  "Quiet session (P4): vault reads and writes only through quiet/look.mjs, write.mjs and sync.mjs; nothing about a real person in commands, file names, links, commits or output; job files with real words are written by Dinis or a page, not by the agent; the script that fills names into drafts is read by cl-1.licence-to-operate before any draft carries a real name; once it holds real people, no other agent reads its transcript.",
+  "Vault (P5): opened by this session and Dinis only; the holder list in forgetting.md is kept current by agent or person, never with a name from the vault; a successor gets the key sealed to its published key; REAL_PEOPLE in write.mjs is set true only after this amendment is signed and Dinis has said yes to the vault in its session (event id sent to the issuer).",
+  "Public files (P6) hold kinds and placeholders only. A person's own record can be exported for Dinis to send within a month (P7).",
+  "The existing cards stay as amended on 29 Dec (e50facc): outside Git, not opened or used; no new card or draft for a real person outside the vault.",
+  "It writes to nobody outside; Dinis sends. Outreach in its lane stays with the CM1 question."
+ ]
+}
