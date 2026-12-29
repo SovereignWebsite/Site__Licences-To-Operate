@@ -639,8 +639,8 @@
       "issued_at": "2026-12-29T15:10Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.infra/license.json",
-      "record_commit": "8f45c07",
-      "record_sha256": "88725f6b8dea1b22e0fe637f00958bf9dc6cb01b5c4765237076258f8905c027",
+      "record_commit": "a772e49",
+      "record_sha256": "67ec6a725e012303fd363f64495a0a3ac7eb10613bdc05430920b8393a31ccf3",
       "copy": "licences/cl-1.infra/gen5/licence.json",
       "result": "licensed with conditions (narrow scope)",
       "reviews": {
@@ -664,7 +664,7 @@
       "open": [
         "the wider scope (IaC push and repository authority) by amendment only"
       ],
-      "shown": "Site__Agent__Infra dev e7e3553, site/factory/dinis-cruz/cl-1/licence/licence.json (the amended file 8f45c07; signature verified; sha256 equal to the record). Agent reports the one IaC job done.",
+      "shown": null,
       "notes": [
         "Narrow scope as drafted (313b490): home only, no push to or attach of the IaC repository. Account C did not object (cl-1.maestro)."
       ],
@@ -681,6 +681,18 @@
             "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
           },
           "basis_read_at_source": "Dinis, cl-1.infra gen 5's session, 2026-12-29T15:10:55Z, event e2b2552d: 'yes please create those repos and wire in the dns records'"
+        },
+        {
+          "record_commit_before": "8f45c07",
+          "record_sha256_before": "88725f6b8dea1b22e0fe637f00958bf9dc6cb01b5c4765237076258f8905c027",
+          "amended": {
+            "at": "2026-12-29T22:44Z",
+            "by": "cl-1.maestro@dinis (gen 2)",
+            "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for one push only: the two changes in Site__Agent__Infra 47ead11 drafts/tool-home.patch (SHA-256 492996ef852276a2aaa10c631faa59676d99d7cfec5a1a15dfa241299e8557dc): one line in build/requests.mjs (NO_GROUP, tool) and requests/2026-12-29__tool/site.json, which make the repository Site__Tool and the site tool.sovereignweb.site; then reading the runs, and a certificate nudge for this one host if it is late.",
+            "basis": "Dinis, cl-1.infra's session, 2026-12-29T22:43:00Z, event 48548c27-77d4-8ba7-9640-69d88462ece5: 'Yes create a home repo and site for all tools' (read at source). The patch was read by cl-1.maestro and its SHA-256 checked.",
+            "condition": "Valid only once cl-1.security.semgrep has said yes to this exact text. If dev has moved, the same two changes go on top and nothing else; if either change has to differ, both semgrep and cl-1.maestro read it again.",
+            "limits": "No other push there, and no change to any other line of build/, .github/ or policy/. The next one needs Dinis's yes and an amendment first."
+          }
         }
       ]
     },
@@ -693,8 +705,8 @@
       "issued_at": "2026-12-29T15:23Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.tools/license.json",
-      "record_commit": "9146cc1",
-      "record_sha256": "20695e44c594709d79ff196327d02a1a329252a910cc1c3c12b3776f43fbe5d5",
+      "record_commit": "1fc3eb0",
+      "record_sha256": "5f970644c77de02a4d77f89d5a31028f12a71b1f7f5eed904f481b08ffdbf2a2",
       "copy": "licences/cl-1.send.tools/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -713,6 +725,7 @@
         "T5: tests only with pictures it makes; no real person's face, document or file in tests, issues or examples.",
         "Six Site__Tool__* repositories: a version published under /v<version>/ never changes; code that other sites will load is read by cl-1.security.semgrep before its first publication and at each new version; nothing published there before that reading (cl-1.maestro, 29 Dec).",
         "Nothing under .github/ in any repository; never main. One exception: in the six Site__Tool__* repositories, .github/ci/build.mjs, share-check.mjs and axe.mjs, only to the exact text that cl-1.infra has tried and cl-1.security.semgrep has said yes to, with that commit named in its now.md. No workflow file, and no check made weaker outside the folders of a fixed release.",
+        "Site__Tool: the same conditions as the six Site__Tool__* repositories. It links to the other tools' sites and loads no code from them, so that one keeper's fault cannot run on the page of all. The tools of other keepers are listed there, and not changed.",
         "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes for that release; Issues__Send only once its key is in rules/roles.json.",
         "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
         "TL5: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
@@ -727,7 +740,7 @@
         "account C's answer on the wider scope (six repositories): any new condition comes as an amendment",
         "its key in Issues__Send rules/roles.json before pushing there"
       ],
-      "shown": "Site__Agent__Conductor dev 386a4a0f, site/factory/dinis-cruz/cl-1/send.tools/licence/licence.json (amended file 9146cc1; signature verified; sha256 equal to the record)",
+      "shown": null,
       "notes": [
         "changed from draft: \"The exception for three build files in the six repositories; where one quotation comes from.\"",
         "Read at source: Dinis in its own session, 2026-12-29T14:03:22Z, event 435ce2f3: 'yes I agree with Site__Tool__* so let's create all those repos (ask infra) and put all these tools (including the ones that you have been creating) in repos (although we don't need a repo per mini-tool, for example we could have a tool (with a skill inside it) for images manipulation)'; also 'it's okay for a tool to use modules from other tools ... we publish on latest and on specific versions, and then we let each website pin the version that they want to use'.",
@@ -747,6 +760,16 @@
             "by": "cl-1.maestro@dinis (gen 2)",
             "change": "T1: a Site__Tool__* page may load code from fixed versions of other Site__Tool__* sites, with an integrity hash; the source of one quotation",
             "basis": "Dinis, cl-1.send.tools's session, 2026-12-29T14:03:22Z, event 435ce2f3-3f70-449a-849f-eac822f25205: 'we publish on latest and on specific versions, and then we let each website pin the version that they want to use'"
+          }
+        },
+        {
+          "record_commit_before": "9146cc1",
+          "record_sha256_before": "20695e44c594709d79ff196327d02a1a329252a910cc1c3c12b3776f43fbe5d5",
+          "amended": {
+            "at": "2026-12-29T22:49Z",
+            "by": "cl-1.maestro@dinis (gen 2)",
+            "change": "adds SovereignWebsite/Site__Tool dev, as keeper, with the condition on it above",
+            "basis": "Dinis, cl-1.infra's session, 2026-12-29T22:43:00Z, event 48548c27-77d4-8ba7-9640-69d88462ece5: 'Yes create a home repo and site for all tools' (read at source); proposal of cl-1.licence-to-operate, licences/cl-1.send.tools/gen1/amendment-proposal-site-tool.json"
           }
         }
       ]
@@ -773,7 +796,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "10224f2",
+    "commit": "3f2fa00",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
