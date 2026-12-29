@@ -27,34 +27,39 @@
    "id": "JML-ST1",
    "blocking": true,
    "owner": "cl-1.send.tools",
-   "what": "setup.json has no title: add the real one (health, activity, mark, name, generation)."
+   "what": "setup.json has no title: add the real one (health, activity, mark, name, generation).",
+   "status": "Met at ebb4aaa: title '🟢 the list of tools 🧰 cl-1.send.tools@dinis (gen 1)'."
   },
   {
    "id": "JML-ST2",
    "blocking": false,
    "owner": "cl-1.send.tools",
-   "what": "role.md and setup.json lack template lines: memory sentence word for word and the mcp__memory__ statement (2.7); decision requests to cl-1.decisions@dinis with the full session link; 'never a private repository' (8.1); when blocked (🔴, tell the parent, waiting_on); start or archive sessions (2.6); a Wrong session line naming owners (as '**Wrong session:**'); licence questions to cl-1.maestro. cl-1.send.drive 0b5b80f and cl-1.send.design 7097fde have them."
+   "what": "role.md and setup.json lack template lines: memory sentence word for word and the mcp__memory__ statement (2.7); decision requests to cl-1.decisions@dinis with the full session link; 'never a private repository' (8.1); when blocked (🔴, tell the parent, waiting_on); start or archive sessions (2.6); a Wrong session line naming owners (as '**Wrong session:**'); licence questions to cl-1.maestro. cl-1.send.drive 0b5b80f and cl-1.send.design 7097fde have them.",
+   "status": "Met at ebb4aaa: 29 PASS; one WARN (no 'full session link' wording)."
   },
   {
    "id": "JML-ST3",
    "blocking": false,
    "owner": "cl-1.send.tools",
-   "what": "Issues__Send in working_repositories has no checked commit id."
+   "what": "Issues__Send in working_repositories has no checked commit id.",
+   "status": "Met at ebb4aaa: Issues__Send checked 8f134acf859d."
   },
   {
    "id": "JML-ST4",
    "blocking": false,
    "owner": "cl-1.send.tools, cl-1.send.conductor, cl-1.licence-to-operate",
-   "what": "Push of send-tools-<topic> branches to SGit-AI__Website__Send: the basis does not name it (R16). cl-1.send.design (4b12935c) and cl-1.send.drive (1ce612ac) each had Dinis's yes naming it. Until then the licence covers Issues__Send only (d531b79b)."
+   "what": "Push of send-tools-<topic> branches to SGit-AI__Website__Send: the basis does not name it (R16). cl-1.send.design (4b12935c) and cl-1.send.drive (1ce612ac) each had Dinis's yes naming it. Until then the licence covers Issues__Send only (d531b79b).",
+   "status": "Open, not blocking: written in role.md and setup.json (no push to the site before Dinis names it; patches to the conductor). The conductor asks Dinis."
   },
   {
    "id": "JML-ST5",
    "blocking": false,
    "owner": "cl-1.send.conductor",
-   "what": "Third joiner in the cell with the same template gaps (after send.dev-ops 26 Dec and send.design 28 Dec): please put the lines into the start-prompt template."
+   "what": "Third joiner in the cell with the same template gaps (after send.dev-ops 26 Dec and send.design 28 Dec): please put the lines into the start-prompt template.",
+   "status": "Met: the conductor added the lines and start-prompts/new.sh (28266d8, Agent cl-1.send.conductor@dinis; file seen, not read by me) to add them to each new prompt."
   }
  ],
- "result": "conditions (JML-ST1 blocking)",
+ "result": "pass at ebb4aaa (2026-12-29T13:38Z); open, not blocking: JML-ST4 (site push not yet named by Dinis; scope Issues__Send only). Earlier: conditions at c4ceef7.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -70,5 +75,18 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "c4ceef7"
+ "hashed_at": "c4ceef7",
+ "recheck": {
+  "at": "2026-12-29T13:38Z",
+  "commit": "ebb4aaa, signed by its key, verified by me",
+  "check_joiner": "29 PASS, 2 WARN",
+  "hashed_files": {
+   "area/role.md": "c13ce9eed027",
+   "area/setup.json": "a6322461f06c",
+   "area/restart.md#key": "d557ed6f6ca9",
+   "area/restart.md#recycle": "c0fe0cb522ec",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  }
+ }
 }
