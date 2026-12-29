@@ -674,8 +674,8 @@
       "issued_at": "2026-12-29T15:23Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.tools/license.json",
-      "record_commit": "892d864",
-      "record_sha256": "1b5babdf46f6ab42e9a24e3f7183cabcfbc3fc32ff8eb57b0a3f793f023bf6ef",
+      "record_commit": "9146cc1",
+      "record_sha256": "20695e44c594709d79ff196327d02a1a329252a910cc1c3c12b3776f43fbe5d5",
       "copy": "licences/cl-1.send.tools/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -686,7 +686,7 @@
       "state": "issued",
       "valid_until": "end of this session (gen 1)",
       "conditions": [
-        "T1 (outside libraries, in full): Outside libraries in a 'nothing is uploaded' page: kept in the repository at a pinned version, with its sha256 and licence file beside it and listed in one manifest; never a CDN; each tool page carries a content security policy that allows no connection beyond its own origin; a test loads each tool page with the network watched and fails on any request outside the page's own files, and on any request at all once a file is chosen.",
+        "T1 (outside libraries, in full): Outside libraries in a 'nothing is uploaded' page: kept in the repository at a pinned version, with its sha256 and licence file beside it and listed in one manifest; never a CDN; each tool page carries a content security policy that allows no connection beyond its own origin, and for a Site__Tool__* page also the fixed /v<version>/ addresses of other Site__Tool__* origins, only to load code, each file with an integrity hash that the browser enforces; a test loads each tool page with the network watched and fails on any request outside the page's own files and those fixed addresses, and on any request at all once a file is chosen.",
         "T2 (remove or cover, in full): Tools that remove or cover: the output is a new file encoded from pixels, so metadata (EXIF, GPS, XMP, ICC profiles, comments) and embedded thumbnails are gone; covering is an opaque fill of the area, never blur or pixelation, and a blur tool, if any, says it does not hide; cropping drops the pixels, not only the view; each promise has a test that reads the output with a second, independent reader and checks the metadata, the thumbnail and the covered pixels.",
         "T3 (words, in full): Words: each tool says what it removed or covered and what it did not (for example text in the picture itself, or other copies), never 'safe', 'anonymous' or 'secure'.",
         "TL4: a tool that removes or covers something in a picture does not promise more than it proves; each such page says plainly what it does and what it does not do (for example hidden data in the file, thumbnails, earlier copies, other layers); each claim is proven on the output file with a second program; a page that cannot prove a claim leaves it out.",
@@ -715,7 +715,20 @@
         "TL1: the issuer reads 435ce2f3 and a6056008 (both in its own session, about this lane) as meeting TL1 for the Site__Tool__* lane; passed to cl-1.maestro to close with account C. The Send site branches rest on b3102796.",
         "File fixes at Site__Agent__Conductor 4874e8e (TL3 to TL5, T1 to T5 in role.md, per the agent).",
         "T4: send-crypto left out of Kit v0.1.0 until Dinis decides; if it comes in, Kit is the one place and others load it pinned, read by cl-1.security.semgrep.",
-        "T1 amendment proposed to cl-1.maestro: own origin plus fixed /v<version>/ addresses of other Site__Tool__* origins (on 435ce2f3), with integrity hashes. Until amended, T1 as signed holds."
+        "T1 amendment proposed to cl-1.maestro: own origin plus fixed /v<version>/ addresses of other Site__Tool__* origins (on 435ce2f3), with integrity hashes. Until amended, T1 as signed holds.",
+        "Issues__Send roles.json: cl-1.send.conductor adds a key only on Dinis's word naming the agent (a key there allows all of issues/); cl-1.send.tools added to its decisions page with send.dev, drive, dev-ops, crm. Until then it comments with its own access and hands in files by pull request adding only to issues/send-<n>/work/cl-1.send.tools/."
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "892d864",
+          "record_sha256_before": "1b5babdf46f6ab42e9a24e3f7183cabcfbc3fc32ff8eb57b0a3f793f023bf6ef",
+          "amended": {
+            "at": "2026-12-29T15:26Z",
+            "by": "cl-1.maestro@dinis (gen 2)",
+            "change": "T1: a Site__Tool__* page may load code from fixed versions of other Site__Tool__* sites, with an integrity hash; the source of one quotation",
+            "basis": "Dinis, cl-1.send.tools's session, 2026-12-29T14:03:22Z, event 435ce2f3-3f70-449a-849f-eac822f25205: 'we publish on latest and on specific versions, and then we let each website pin the version that they want to use'"
+          }
+        }
       ]
     }
   ],
@@ -740,7 +753,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "56f9b45",
+    "commit": "55c080d",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

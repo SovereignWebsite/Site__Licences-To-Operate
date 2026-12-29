@@ -8,7 +8,7 @@
  "valid_until": "end of this session (gen 1)",
  "result": "licensed with conditions",
  "lane": "The tools of SGit Send: the web pages under /tools/ of the Send site and the six Site__Tool__* repositories (Kit, Video-Recorder, Images, Transcribe, LLM, Narrated-Review), and their issues. Not: the skill, its repository and its picture format (cl-1.send.skill); the site outside /tools/ (cl-1.send.dev, cl-1.send.design); releases (Dinis, with cl-1.send.conductor). #822 goes to one of cl-1.send.tools or cl-1.send.skill by name, on cl-1.send.conductor's word (TL3, T4).",
- "r1": "Dinis, cl-1.send.design's session, 2026-12-29T13:17:51Z, event 3d4dfbf5: 'I think we should have a tools agent, ask the conductor to create one' (read at source); in its own session, 14:49:06Z, event a6056008: 'Create all six' (read at source); and, as the agent quotes him in its request files (Site__Agent__Conductor d266f19; event id to be added), 'yes I agree with Site__Tool__* so let's create all those repos (ask infra)'. A confirmation naming cl-1.send.tools and its lane is still open (TL1), with DR1, DS1 and CM1.",
+ "r1": "Dinis, cl-1.send.design's session, 2026-12-29T13:17:51Z, event 3d4dfbf5: 'I think we should have a tools agent, ask the conductor to create one' (read at source); in its own session, 14:49:06Z, event a6056008: 'Create all six' (read at source); and, in its own session, 14:03:22Z, event 435ce2f3-3f70-449a-849f-eac822f25205 (read at source): 'yes I agree with Site__Tool__* so let's create all those repos (ask infra)'. A confirmation naming cl-1.send.tools and its lane is still open (TL1), with DR1, DS1 and CM1.",
  "push_basis": {
   "Send site branches": "Dinis b3102796, cl-1.maestro's session, 2026-12-28T14:38:58Z: 'yes let that designer (and the agents here) push to dev. in fact this is the ONLY account that should be able to do that' (read at source; cl-1.maestro's group reading, agreed by cl-1.jml 42a6a59)",
   "six Site__Tool__* repositories": "Dinis a6056008 'Create all six' with the request files naming cl-1.send.tools as keeper (IaC fe5e200), confirmed by cl-1.maestro 29 Dec 15:21Z"
@@ -29,7 +29,7 @@
   "security-accountant": "Site__Agent__Maestro fca7c0e (T1 to T6, A1 to A3; nothing blocking)"
  },
  "conditions": [
-  "T1 (outside libraries, in full): Outside libraries in a 'nothing is uploaded' page: kept in the repository at a pinned version, with its sha256 and licence file beside it and listed in one manifest; never a CDN; each tool page carries a content security policy that allows no connection beyond its own origin; a test loads each tool page with the network watched and fails on any request outside the page's own files, and on any request at all once a file is chosen.",
+  "T1 (outside libraries, in full): Outside libraries in a 'nothing is uploaded' page: kept in the repository at a pinned version, with its sha256 and licence file beside it and listed in one manifest; never a CDN; each tool page carries a content security policy that allows no connection beyond its own origin, and for a Site__Tool__* page also the fixed /v<version>/ addresses of other Site__Tool__* origins, only to load code, each file with an integrity hash that the browser enforces; a test loads each tool page with the network watched and fails on any request outside the page's own files and those fixed addresses, and on any request at all once a file is chosen.",
   "T2 (remove or cover, in full): Tools that remove or cover: the output is a new file encoded from pixels, so metadata (EXIF, GPS, XMP, ICC profiles, comments) and embedded thumbnails are gone; covering is an opaque fill of the area, never blur or pixelation, and a blur tool, if any, says it does not hide; cropping drops the pixels, not only the view; each promise has a test that reads the output with a second, independent reader and checks the metadata, the thumbnail and the covered pixels.",
   "T3 (words, in full): Words: each tool says what it removed or covered and what it did not (for example text in the picture itself, or other copies), never 'safe', 'anonymous' or 'secure'.",
   "TL4: a tool that removes or covers something in a picture does not promise more than it proves; each such page says plainly what it does and what it does not do (for example hidden data in the file, thumbnails, earlier copies, other layers); each claim is proven on the output file with a second program; a page that cannot prove a claim leaves it out.",
@@ -56,5 +56,13 @@
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.tools/license.json",
  "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
- "changed_from_draft": "The exception for three build files in the six repositories; where one quotation comes from."
+ "changed_from_draft": "The exception for three build files in the six repositories; where one quotation comes from.",
+ "amended": [
+  {
+   "at": "2026-12-29T15:26Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "T1: a Site__Tool__* page may load code from fixed versions of other Site__Tool__* sites, with an integrity hash; the source of one quotation",
+   "basis": "Dinis, cl-1.send.tools's session, 2026-12-29T14:03:22Z, event 435ce2f3-3f70-449a-849f-eac822f25205: 'we publish on latest and on specific versions, and then we let each website pin the version that they want to use'"
+  }
+ ]
 }
