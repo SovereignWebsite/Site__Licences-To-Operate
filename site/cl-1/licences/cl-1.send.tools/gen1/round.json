@@ -30,6 +30,10 @@
   {
    "at": "2026-12-29T13:38Z",
    "note": "JML-ST1 to ST3 fixed by the agent at Site__Agent__Conductor ebb4aaa (per the agent; cl-1.jml re-check asked); role.md 'Where my work ends' (send.skill, journalist); secrets_incidents empty list; cost line in now.md. Agent keeps to Issues__Send only."
+  },
+  {
+   "at": "2026-12-29T13:39Z",
+   "note": "JML-ST4: cl-1.maestro reads Dinis's b3102796 (28 Dec 14:38:58Z, 'yes let that designer (and the agents here) push to dev. in fact this is the ONLY account that should be able to do that') as covering send-tools-<topic> branches on SGit-AI__Website__Send for the Send agents of account A as a group; licence to carry them with the usual limits (never dev except a release Dinis has said yes to, never main, nothing under .github/). Told to cl-1.jml and account C's reviewers; if either reads it otherwise, cl-1.maestro asks Dinis. Nothing pushed there before the licence is signed."
   }
  ]
 }
