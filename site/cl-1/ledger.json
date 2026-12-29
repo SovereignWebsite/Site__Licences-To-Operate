@@ -645,7 +645,7 @@
       "open": [
         "the wider scope (IaC push and repository authority) by amendment only"
       ],
-      "shown": null,
+      "shown": "Site__Agent__Infra dev e7e3553, site/factory/dinis-cruz/cl-1/licence/licence.json (the amended file 8f45c07; signature verified; sha256 equal to the record). Agent reports the one IaC job done.",
       "notes": [
         "Narrow scope as drafted (313b490): home only, no push to or attach of the IaC repository. Account C did not object (cl-1.maestro)."
       ],
@@ -687,7 +687,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "059efc9",
+    "commit": "640e4ab",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
