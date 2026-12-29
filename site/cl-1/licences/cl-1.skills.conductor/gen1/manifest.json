@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.skills.conductor",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "bec1a863fd47f0cfe64cac7017bbca8f920c353b30db0c47e62e3cd595b403c5",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "1605e3234c7b62a8e80c99aa3474932927a3b873",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.skills.conductor/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
+      "copied_at": "2026-12-29T23:58Z",
+      "supersedes": "pass at 831b4e0; not blocking: role.md 8.1 line; credential names listed are placeholders"
+    }
+  ],
+  "updated_at": "2026-12-29T23:58Z"
+}
