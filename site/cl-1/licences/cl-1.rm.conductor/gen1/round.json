@@ -1,0 +1,40 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.rm.conductor",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+ "parent": "cl-1.maestro@dinis gen 2",
+ "opened_at": "2026-12-29T22:55Z",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/rm/ (c691003)",
+ "key": "site/keys/cl-1.rm.conductor.json (da36617, signing sha256:e4582bd09c61b5f7, names its session, active)",
+ "verified": "da36617 and c691003 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+ "asked_for": [
+  "lead the RiskMandate cell",
+  "push to its own area",
+  "push to SovereignWebsite/Issues__RiskMandate once it exists"
+ ],
+ "not_asked_for": [
+  "riskmandate.ai",
+  "money",
+  "new agents",
+  "anything sent outside"
+ ],
+ "basis_read_at_source": [
+  "Dinis, cl-1.maestro's session, 2026-12-29T22:44:38Z, event bbd6c118: 'can you create a new team and multi-account team, actually? ... I think we might need to also do the issues creation. So let's ask Infra for that, for risk mandate, because I would like to completely redo the risk mandate ... aligned with the idea of putting risk mandate inside images'",
+  "Dinis, cl-1.maestro's session, 2026-12-29T22:45:11Z, event 639855c6: 'You can start with cl-1.rm.conductor' (names the agent: R1)",
+  "Dinis, cl-1.maestro's session, 2026-12-29T22:47:09Z, event 4ac27a5e: 'I believe We will need a new repo for rm issues'"
+ ],
+ "for_reviewers": [
+  "R1 met by 639855c6 (names cl-1.rm.conductor in cl-1.maestro's session)",
+  "Issues__RiskMandate does not exist yet; cl-1.infra's amendment 019cee3 waits for Dinis to confirm its name and that it is public",
+  "a multi-account team: twins on other accounts work by GitHub and vault lanes; only account A's licence is issued here",
+  "policy work 'inside images' touches cl-1.send.skill and cl-1.send.tools: lane borders to state",
+  "riskmandate.ai is the contact site (agent@riskmandate.ai is the only monitored address): nothing on it under this licence"
+ ],
+ "reviews_wanted": {
+  "jml": "asked of cl-1.jml by the agent",
+  "abp": "another account, via cl-1.maestro",
+  "security-accountant": "another account, via cl-1.maestro"
+ },
+ "until_licensed": "reads and plans; pushes only to its own area"
+}
