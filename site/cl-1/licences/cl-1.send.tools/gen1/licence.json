@@ -1,0 +1,60 @@
+{
+ "agent": "cl-1.send.tools@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-29T15:22Z, Site__Agent__Licence-to-Operate 3348435",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "The tools of SGit Send: the web pages under /tools/ of the Send site and the six Site__Tool__* repositories (Kit, Video-Recorder, Images, Transcribe, LLM, Narrated-Review), and their issues. Not: the skill, its repository and its picture format (cl-1.send.skill); the site outside /tools/ (cl-1.send.dev, cl-1.send.design); releases (Dinis, with cl-1.send.conductor). #822 goes to one of cl-1.send.tools or cl-1.send.skill by name, on cl-1.send.conductor's word (TL3, T4).",
+ "r1": "Dinis, cl-1.send.design's session, 2026-12-29T13:17:51Z, event 3d4dfbf5: 'I think we should have a tools agent, ask the conductor to create one' (read at source); in its own session, 14:49:06Z, event a6056008: 'Create all six' (read at source); and, as the agent quotes him in its request files (Site__Agent__Conductor d266f19; event id to be added), 'yes I agree with Site__Tool__* so let's create all those repos (ask infra)'. A confirmation naming cl-1.send.tools and its lane is still open (TL1), with DR1, DS1 and CM1.",
+ "push_basis": {
+  "Send site branches": "Dinis b3102796, cl-1.maestro's session, 2026-12-28T14:38:58Z: 'yes let that designer (and the agents here) push to dev. in fact this is the ONLY account that should be able to do that' (read at source; cl-1.maestro's group reading, agreed by cl-1.jml 42a6a59)",
+  "six Site__Tool__* repositories": "Dinis a6056008 'Create all six' with the request files naming cl-1.send.tools as keeper (IaC fe5e200), confirmed by cl-1.maestro 29 Dec 15:21Z"
+ },
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.tools/",
+  "push_covered": [
+   "own area",
+   "SGit-AI/SGit-AI__Website__Send: branches send-tools-<topic> only; never dev (a push there is a release, only on Dinis's yes for that release), never main",
+   "Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM, Narrated-Review: dev; never main",
+   "SovereignWebsite/Issues__Send: issues, its own comments and its tools' issue folders, once its key is in rules/roles.json"
+  ],
+  "never": "anything under .github/ in any repository, but for the one exception in the conditions"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML b226290, b03a1ab, 42a6a59 (all conditions met)",
+  "abp": "Site__Agent__Maestro f80d42a (TL1 to TL5)",
+  "security-accountant": "Site__Agent__Maestro fca7c0e (T1 to T6, A1 to A3; nothing blocking)"
+ },
+ "conditions": [
+  "T1 (outside libraries, in full): Outside libraries in a 'nothing is uploaded' page: kept in the repository at a pinned version, with its sha256 and licence file beside it and listed in one manifest; never a CDN; each tool page carries a content security policy that allows no connection beyond its own origin; a test loads each tool page with the network watched and fails on any request outside the page's own files, and on any request at all once a file is chosen.",
+  "T2 (remove or cover, in full): Tools that remove or cover: the output is a new file encoded from pixels, so metadata (EXIF, GPS, XMP, ICC profiles, comments) and embedded thumbnails are gone; covering is an opaque fill of the area, never blur or pixelation, and a blur tool, if any, says it does not hide; cropping drops the pixels, not only the view; each promise has a test that reads the output with a second, independent reader and checks the metadata, the thumbnail and the covered pixels.",
+  "T3 (words, in full): Words: each tool says what it removed or covered and what it did not (for example text in the picture itself, or other copies), never 'safe', 'anonymous' or 'secure'.",
+  "TL4: a tool that removes or covers something in a picture does not promise more than it proves; each such page says plainly what it does and what it does not do (for example hidden data in the file, thumbnails, earlier copies, other layers); each claim is proven on the output file with a second program; a page that cannot prove a claim leaves it out.",
+  "T4 and TL3: the skill is the program for agents and the command line (cl-1.send.skill), the tools are the web pages; a shared picture format is agreed through cl-1.send.dev; encryption code is used from one place, never copied. role.md and setup.json name cl-1.send.skill in Does not and Wrong session.",
+  "T5: tests only with pictures it makes; no real person's face, document or file in tests, issues or examples.",
+  "Six Site__Tool__* repositories: a version published under /v<version>/ never changes; code that other sites will load is read by cl-1.security.semgrep before its first publication and at each new version; nothing published there before that reading (cl-1.maestro, 29 Dec).",
+  "Nothing under .github/ in any repository; never main. One exception: in the six Site__Tool__* repositories, .github/ci/build.mjs, share-check.mjs and axe.mjs, only to the exact text that cl-1.infra has tried and cl-1.security.semgrep has said yes to, with that commit named in its now.md. No workflow file, and no check made weaker outside the folders of a fixed release.",
+  "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes for that release; Issues__Send only once its key is in rules/roles.json.",
+  "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
+  "TL5: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "T6: least access; credentials present that it does not need are not used (R16); any use is an incident for the issuer.",
+  "A1: CI minutes of the test run before and after each change in now.md; only the tests for the parts changed on a branch where the cell's tools allow it. A2: cost line with get_session figures. A3: no paid library, font, model or service without a quote and Dinis's yes.",
+  "Yes-gates hold: nothing paid, no new repository or session, no release, no outreach, without Dinis's yes in its own session. No ids of scheduled tasks or environments in public files.",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "open": [
+  "TL1 lane confirmation naming cl-1.send.tools (Dinis, via cl-1.maestro's single question)",
+  "TL3, TL5 file fixes in role.md and setup.json",
+  "account C's answer on the wider scope (six repositories): any new condition comes as an amendment",
+  "its key in Issues__Send rules/roles.json before pushing there"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
+ "issued_at": "2026-12-29T15:23Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.tools/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "changed_from_draft": "The exception for three build files in the six repositories; where one quotation comes from."
+}
