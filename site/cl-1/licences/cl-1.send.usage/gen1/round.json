@@ -32,6 +32,10 @@
   {
    "at": "2026-12-28T15:07Z",
    "note": "answers at Site__Agent__Conductor 6755efb and b1f4314: US3 (batch limits C1 to C5 in code: at most 10 keys, 20 uses, 30 days) and US8 (all limits in tools/service.mjs; yes.json; line pushed before a write) per the agent; tried with made-up keys only. US1 and S1 with Dinis; S2 is a rule, not a lock. Agent's point for security: an access key has no end date on the service; the 30 days rest on the agent ending keys. No control key saved. To re-check with account C once S1 is answered."
+  },
+  {
+   "at": "2026-12-29T15:11Z",
+   "note": "sealed notes read by cl-1.maestro: S1 and S2 still blocking; points go to the agent privately. Detail sealed."
   }
  ]
 }

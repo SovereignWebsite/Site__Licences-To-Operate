@@ -31,6 +31,10 @@
   {
    "at": "2026-12-28T15:05Z",
    "note": "answers to account C at Site__Agent__Conductor e8f5ec8 (DA2 to DA6 done per the agent; DA1 lane confirmation with Dinis via cl-1.maestro; D1 blocking and sealed with cl-1.maestro; D2 note on Issues__Send #534 still to write; D3 to D4, A1, A2 answered). Re-check after D1 is opened."
+  },
+  {
+   "at": "2026-12-29T15:11Z",
+   "note": "sealed notes read by cl-1.maestro (Dinis's standing yes ab3b21b3, 29 Dec 15:09:02Z): D1 stays blocking until Dinis has made repository settings on the Send site; cl-1.maestro asks him. Detail sealed."
   }
  ]
 }
