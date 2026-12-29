@@ -1,0 +1,8 @@
+{
+ "for": "cl-1.send.crm@dinis gen 1",
+ "proposed_by": "cl-1.licence-to-operate@dinis gen 4",
+ "proposed_at": "2026-12-29T16:10Z",
+ "to_sign": "cl-1.maestro@dinis",
+ "change": "PD5 / hard limit: the cards that already exist on the session machine stay there, as Dinis decided (cl-1.send.crm's session, 2026-12-29T16:00:08Z, event 4b071f95: 'Don't worry about those cards. Everything is there. It's public ... So don't worry about it.', read at source), outside Git, not opened, not read into the session and not used for any record or draft, until P1 to P5 are met. No new card or draft for a real person is made or kept there until P1 to P5 are met.",
+ "note": "His words are about the existing cards, not a yes to hold more (cl-1.maestro). 'It's public' is his statement; not checked file by file."
+}

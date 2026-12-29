@@ -562,6 +562,7 @@
       "generation": "gen1",
       "folder": "/cl-1/licences/cl-1.send.crm/gen1/",
       "files": [
+        "amendment-proposal-2026-12-29.json",
         "licence.draft.json",
         "licence.json",
         "manifest.json",
@@ -880,7 +881,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "7d01b8b",
+    "commit": "6fc9939",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
