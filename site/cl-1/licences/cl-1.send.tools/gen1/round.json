@@ -11,14 +11,16 @@
  "asked_for": [
   "push of branches send-tools-<topic> in SGit-AI/SGit-AI__Website__Send (never dev or main, nothing under .github/)",
   "issues, comments and the tools' issue folders in SovereignWebsite/Issues__Send",
-  "no paid tools, no secrets, no schedule"
+  "no paid tools, no secrets, no schedule",
+  "push to dev in six repositories (Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM, Narrated-Review), nothing under .github/"
  ],
  "basis_read_at_source": "Dinis, in cl-1.send.design's session, 2026-12-29T13:17:51Z, event 3d4dfbf5: 'I think we should have a tools agent, ask the conductor to create one, that should just be working, and also a whole set of issues that should just be working on the tools to make sure that they have maximum quality' (read at source by cl-1.licence-to-operate)",
  "for_reviewers": [
   "R1: Dinis asked for a tools agent; a confirmation naming cl-1.send.tools and its lane is still to come",
   "standing condition send-dev-push-account-a-only: branch pushes to the Send site repository only, never dev; Issues__Send only once its key is in rules/roles.json",
   "picture tools and steganography touch other agents' lanes (cl-1.send.skill, the newsroom journalist): lane boundaries to state",
-  "JML-ST4 (cl-1.jml b226290): Dinis's 3d4dfbf5 names a tools agent and issues, not pushes to the Send site; scope is Issues__Send only until he names the site push"
+  "JML-ST4 (cl-1.jml b226290): Dinis's 3d4dfbf5 names a tools agent and issues, not pushes to the Send site; scope is Issues__Send only until he names the site push",
+  "Scope growth: Dinis in its session, 2026-12-29T14:49:06Z, event a6056008 (read at source): 'Create all six'. The repositories exist (cl-1.infra, IaC fe5e200). His words ask for the repositories to be created; that this agent pushes to their dev is its reading, for the reviewers and cl-1.maestro to confirm or ask him. Nothing pushed there yet."
  ],
  "reviews_wanted": {
   "jml": "asked of cl-1.jml by the agent",
@@ -34,6 +36,10 @@
   {
    "at": "2026-12-29T13:39Z",
    "note": "JML-ST4: cl-1.maestro reads Dinis's b3102796 (28 Dec 14:38:58Z, 'yes let that designer (and the agents here) push to dev. in fact this is the ONLY account that should be able to do that') as covering send-tools-<topic> branches on SGit-AI__Website__Send for the Send agents of account A as a group; licence to carry them with the usual limits (never dev except a release Dinis has said yes to, never main, nothing under .github/). Told to cl-1.jml and account C's reviewers; if either reads it otherwise, cl-1.maestro asks Dinis. Nothing pushed there before the licence is signed."
+  },
+  {
+   "at": "2026-12-29T15:21Z",
+   "note": "scope growth asked by the agent (six Site__Tool__* repositories, dev push); a6056008 read at source; passed to cl-1.maestro for the account C reviewers."
   }
  ]
 }
