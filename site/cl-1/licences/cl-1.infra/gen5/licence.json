@@ -57,6 +57,14 @@
    "basis": "Dinis, cl-1.infra's session, 2026-12-29T22:43:00Z, event 48548c27-77d4-8ba7-9640-69d88462ece5: 'Yes create a home repo and site for all tools' (read at source). The patch was read by cl-1.maestro and its SHA-256 checked.",
    "condition": "Valid only once cl-1.security.semgrep has said yes to this exact text. If dev has moved, the same two changes go on top and nothing else; if either change has to differ, both semgrep and cl-1.maestro read it again.",
    "limits": "No other push there, and no change to any other line of build/, .github/ or policy/. The next one needs Dinis's yes and an amendment first."
+  },
+  {
+   "at": "2026-12-29T22:50Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for one push only: Site__Agent__Infra a680116 drafts/issues-riskmandate.patch (SHA-256 ac013987d7a762eefc1f40a00870b64a5c97ab095d8d6b3d1a7e3320d1629a9b), one entry in org/repos.json that makes the repository Issues__RiskMandate; then reading its runs.",
+   "basis": "Dinis: cl-1.maestro's session, 2026-12-29T22:47:09Z, event 4ac27a5e-6ddf-84cf-92f0-70ee40d49bf3, 'I believe We will need a new repo for rm issues'; cl-1.infra's session, 2026-12-29T22:48:14Z, event aa62736f-2bf2-89a8-99a3-89614b4307aa, 'When asked please create the repos for the new rm (risk mandate) multi account team we are setting up' (both read at source). The patch was read by cl-1.maestro and its SHA-256 checked.",
+   "condition": "Valid only once Dinis has confirmed, in cl-1.maestro's or cl-1.infra's session, the name Issues__RiskMandate and that it is public. Another name or a private repository needs a new text and a new reading. If dev has moved, the same entry goes on top and nothing else.",
+   "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
   }
  ]
 }
