@@ -1,0 +1,31 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.skills.conductor",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8",
+ "parent": "cl-1.maestro@dinis gen 2",
+ "opened_at": "2026-12-29T23:57Z",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/skills/ (2b81dd6)",
+ "key": "site/keys/cl-1.skills.conductor.json (139ff45, signing sha256:7daeeeaad8cb94cd, names its session, active)",
+ "verified": "139ff45 and 2b81dd6 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+ "asked_for": [
+  "conductor of the Skills cell",
+  "its own area",
+  "Site__Skills dev, taking over from cl-1.send.tools with the same listing condition; first push on Dinis's yes in its session",
+  "Issues__Skills and AgileCell__Service__Skills dev once they exist",
+  "never main"
+ ],
+ "basis_read_at_source": "Dinis, cl-1.maestro's session, 2026-12-29T23:48:04Z, event 304bef7b: 'Yes start those conductor agents, and can you also brief the other maestro on the other accounts to replicate this set up there and start working on the RM and Skills issues'",
+ "for_reviewers": [
+  "R1: 'those conductor agents' refers to cl-1.maestro's proposal; a confirmation naming cl-1.skills.conductor and its lane is still to come (or the proposal's text quoted with its event)",
+  "Site__Skills keeper moves from cl-1.send.tools (amended 02e8af7): needs an amendment to send.tools' licence so that only one keeper holds it",
+  "the listing condition on Site__Skills carries over, with the issuer's three suggestions (what a skill may reach; exact version by hash, links not copies; Send-as-Picture stays cl-1.send.skill's)",
+  "Issues__Skills and AgileCell__Service__Skills do not exist; creating them is cl-1.infra's with Dinis's yes"
+ ],
+ "reviews_wanted": {
+  "jml": "asked of cl-1.jml by the agent",
+  "abp": "another account, via cl-1.maestro",
+  "security-accountant": "another account, via cl-1.maestro"
+ },
+ "until_licensed": "reads and plans; pushes only to its own area"
+}
