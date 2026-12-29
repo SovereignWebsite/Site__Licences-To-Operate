@@ -1,0 +1,16 @@
+{
+ "for": "cl-1.send.tools@dinis gen 1",
+ "proposed_by": "cl-1.licence-to-operate@dinis gen 4",
+ "proposed_at": "2026-12-29T22:45Z",
+ "to_sign": "cl-1.maestro@dinis",
+ "change": "Adds SovereignWebsite/Site__Tool dev (tool.sovereignweb.site, the home page of all the tools), as its keeper, with the same conditions as the six Site__Tool__* repositories.",
+ "basis": [
+  "Dinis, cl-1.infra's session, 2026-12-29T22:43:00Z, event 48548c27: 'Yes create a home repo and site for all tools' (read at source); the request file names cl-1.send.tools as keeper (Site__Agent__Infra 47ead11, patch read and passed by cl-1.security.semgrep)",
+  "Dinis, cl-1.send.tools' session, 2026-12-29T16:14:23Z, event 34d38862: 'I'm not sure if we have a main tools page ... So we need that. We need a URL at the top, and we need to have a UX there so I can navigate and go back and forth to the tools that we already have supported' (read at source)"
+ ],
+ "added_conditions": [
+  "Site__Tool links to the other tools' sites and loads no code from them (cl-1.security.semgrep's note, 22:44Z), so one keeper's fault cannot run on the page of all of them.",
+  "Same as the six: never main; nothing under .github/ except the three named .github/ci/ scripts at the exact text cl-1.infra tried and cl-1.security.semgrep passed; a version under /v<version>/ never changes; T1 as amended."
+ ],
+ "note": "No push there until the repository exists and the amendment is signed. Creating the repository is cl-1.infra's; its own IaC licence allows one job only, so that needs its own amendment."
+}
