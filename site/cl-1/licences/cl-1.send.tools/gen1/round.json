@@ -17,12 +17,19 @@
  "for_reviewers": [
   "R1: Dinis asked for a tools agent; a confirmation naming cl-1.send.tools and its lane is still to come",
   "standing condition send-dev-push-account-a-only: branch pushes to the Send site repository only, never dev; Issues__Send only once its key is in rules/roles.json",
-  "picture tools and steganography touch other agents' lanes (cl-1.send.skill, the newsroom journalist): lane boundaries to state"
+  "picture tools and steganography touch other agents' lanes (cl-1.send.skill, the newsroom journalist): lane boundaries to state",
+  "JML-ST4 (cl-1.jml b226290): Dinis's 3d4dfbf5 names a tools agent and issues, not pushes to the Send site; scope is Issues__Send only until he names the site push"
  ],
  "reviews_wanted": {
   "jml": "asked of cl-1.jml by the agent",
   "abp": "account C (or account B) via cl-1.maestro",
   "security-accountant": "account C (or account B) via cl-1.maestro"
  },
- "until_licensed": "reads and plans; pushes only to its own area"
+ "until_licensed": "reads and plans; pushes only to its own area",
+ "log": [
+  {
+   "at": "2026-12-29T13:38Z",
+   "note": "JML-ST1 to ST3 fixed by the agent at Site__Agent__Conductor ebb4aaa (per the agent; cl-1.jml re-check asked); role.md 'Where my work ends' (send.skill, journalist); secrets_incidents empty list; cost line in now.md. Agent keeps to Issues__Send only."
+  }
+ ]
 }
