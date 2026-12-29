@@ -563,7 +563,9 @@
         "Signed from draft 830e69d; P3 (backups and logs told truthfully, key rotated at each forgetting) and P4 (no other agent reads its transcript once it holds real people) at account C's full wording (draft 3f1a330) are to come as an amendment; the made-up-people limit covers them until then.",
         "For the amendment and CM1: the signed lane says 'Not: outreach'. Dinis, 26 Dec 13:02:28Z, event 4e85a925, cl-1.send.conductor's session (read at source): 'the CRM fundamentally is the one that is going to focus and manage the sort of contacts and the outreach'; 'all the outreach, all the Sherpa, all that work that we want to do goes to the CRM, and then the CRM is the one that actually has the ability to send emails'. CM1 to ask Dinis to confirm the lane with outreach in it, and whether sending mail stays behind his yes per mail. Until then the signed text holds: it writes to nobody outside.",
         "Read at source: Dinis in its session, 2026-12-29T16:00:08Z, event 4b071f95: 'Don't worry about those cards. Everything is there. It's public, right? So it's okay, right? Everything is there. It's public. So don't worry about it.' (answering which card files he still needs). Amendment text proposed to cl-1.maestro to sign.",
-        "P1/P2 (29 Dec): Dinis in its session, 16:17:13Z, event 56a41480: 'yes agree to those rukes' (read at source), after the rule was explained to him (16:16:46Z: short encrypted notes on people already talking about Send, they are told and can be forgotten, deleted 12 months after last contact); first 'I agree to the rule' ee232b55 (16:15:52Z) came before the explanation. Issuer's reading: P2 met (12 months; a monthly check is enough). P1 met for who, notice and consent for news by mail; the named lawful basis (legitimate interests, written on each record) was not shown to him and needs his word. Still open: P3 (backup and log period, with cl-8), P4 (script), P5 (vault, his yes)."
+        "P1/P2 (29 Dec): Dinis in its session, 16:17:13Z, event 56a41480: 'yes agree to those rukes' (read at source), after the rule was explained to him (16:16:46Z: short encrypted notes on people already talking about Send, they are told and can be forgotten, deleted 12 months after last contact); first 'I agree to the rule' ee232b55 (16:15:52Z) came before the explanation. Issuer's reading: P2 met (12 months; a monthly check is enough). P1 met for who, notice and consent for news by mail; the named lawful basis (legitimate interests, written on each record) was not shown to him and needs his word. Still open: P3 (backup and log period, with cl-8), P4 (script), P5 (vault, his yes).",
+        "P4 first half (29 Dec): quiet/look.mjs and try.mjs at Site__Agent__Conductor 1ba9763 (signature verified). Issuer read look.mjs: prints counts, fixed stage names and HMAC marks of ids only; error text never printed; flags P2 (over 12 months) and P1 (no reason) by mark. To keep: the mark key file outside Git and out of output. Still to come: writing a record, quiet output of sgit clone and pull.",
+        "P1 met (29 Dec): Dinis in its session, 16:25:24Z, event 9fd15d7f: 'Yes, use that reason' (read at source), to the question (per the agent) whether 'legitimate interests' is the legal reason for notes on people already talking about Send; news by mail stays with consent; role.md at Site__Agent__Conductor d46df15. P1 and P2 met; P3 (backup and log period) and P4 second half open; P5 after the re-check."
       ],
       "amendments": [
         {
@@ -768,7 +770,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "65c8495",
+    "commit": "6ee141b",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
