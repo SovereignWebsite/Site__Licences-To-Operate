@@ -1,0 +1,28 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.send.tools",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ",
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "opened_at": "2026-12-29T13:33Z",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.tools/ (c4ceef7)",
+ "key": "site/keys/cl-1.send.tools.json (9413ba8, signing sha256:7ba5f9555606e595, names its session, active)",
+ "verified": "9413ba8 and c4ceef7 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+ "asked_for": [
+  "push of branches send-tools-<topic> in SGit-AI/SGit-AI__Website__Send (never dev or main, nothing under .github/)",
+  "issues, comments and the tools' issue folders in SovereignWebsite/Issues__Send",
+  "no paid tools, no secrets, no schedule"
+ ],
+ "basis_read_at_source": "Dinis, in cl-1.send.design's session, 2026-12-29T13:17:51Z, event 3d4dfbf5: 'I think we should have a tools agent, ask the conductor to create one, that should just be working, and also a whole set of issues that should just be working on the tools to make sure that they have maximum quality' (read at source by cl-1.licence-to-operate)",
+ "for_reviewers": [
+  "R1: Dinis asked for a tools agent; a confirmation naming cl-1.send.tools and its lane is still to come",
+  "standing condition send-dev-push-account-a-only: branch pushes to the Send site repository only, never dev; Issues__Send only once its key is in rules/roles.json",
+  "picture tools and steganography touch other agents' lanes (cl-1.send.skill, the newsroom journalist): lane boundaries to state"
+ ],
+ "reviews_wanted": {
+  "jml": "asked of cl-1.jml by the agent",
+  "abp": "account C (or account B) via cl-1.maestro",
+  "security-accountant": "account C (or account B) via cl-1.maestro"
+ },
+ "until_licensed": "reads and plans; pushes only to its own area"
+}
