@@ -36,5 +36,11 @@
   "abp": "another account, via cl-1.maestro",
   "security-accountant": "another account, via cl-1.maestro"
  },
- "until_licensed": "reads and plans; pushes only to its own area"
+ "until_licensed": "reads and plans; pushes only to its own area",
+ "log": [
+  {
+   "at": "2026-12-29T22:57Z",
+   "note": "agent's fixes at Site__Agent__Conductor d2a4ffe (role.md borders with send.skill and send.tools; nothing on riskmandate.ai or outside without Dinis's word; secrets_incidents empty; cost line, get_session shows no figures yet) and 8e66187 (JML-RM1 answers; cl-1.jml re-check asked). Per the agent; not re-checked by the issuer yet."
+  }
+ ]
 }
