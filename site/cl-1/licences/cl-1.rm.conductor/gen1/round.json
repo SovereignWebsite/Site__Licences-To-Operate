@@ -45,6 +45,13 @@
   {
    "at": "2026-12-29T22:58Z",
    "note": "JML pass moved to 789280c (Site__Agent__JML 177d028); start prompt corrected by cl-1.maestro at 0232aac (decisions-first). ABP and security-accountant asked of account C by outbox (review-of-cl-1-rm-conductor)."
+  },
+  {
+   "at": "2026-12-29T23:33Z",
+   "note": "Issues__RiskMandate exists (IaC 7f5f4f9, 23:27Z, per cl-1.maestro)."
   }
+ ],
+ "draft_conditions_from_parent": [
+  "Exception to 'nothing under .github/': in Issues__RiskMandate only, the two workflow files of Issues__Send, with nothing changed but the repository's name and address, at the exact text that cl-1.security.semgrep has said yes to, with that yes named in its now.md. Any later change there takes the same road (cl-1.maestro, 29 Dec 23:33Z)."
  ]
 }

@@ -20,6 +20,7 @@
    "SGit-AI/SGit-AI__Website__Send: branches send-tools-<topic> only; never dev (a push there is a release, only on Dinis's yes for that release), never main",
    "Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM, Narrated-Review: dev; never main",
    "Site__Tool (tool.sovereignweb.site, the home page of all the tools), as its keeper: dev; never main",
+   "Site__Skills (skills.sovereignweb.site, the general home of skills for agents), as its keeper: dev; never main",
    "SovereignWebsite/Issues__Send: issues, its own comments and its tools' issue folders, once its key is in rules/roles.json"
   ],
   "never": "anything under .github/ in any repository, but for the one exception in the conditions"
@@ -39,6 +40,7 @@
   "Six Site__Tool__* repositories: a version published under /v<version>/ never changes; code that other sites will load is read by cl-1.security.semgrep before its first publication and at each new version; nothing published there before that reading (cl-1.maestro, 29 Dec).",
   "Nothing under .github/ in any repository; never main. One exception: in the six Site__Tool__* repositories, .github/ci/build.mjs, share-check.mjs and axe.mjs, only to the exact text that cl-1.infra has tried and cl-1.security.semgrep has said yes to, with that commit named in its now.md. No workflow file, and no check made weaker outside the folders of a fixed release.",
   "Site__Tool: the same conditions as the six Site__Tool__* repositories. It links to the other tools' sites and loads no code from them, so that one keeper's fault cannot run on the page of all. The tools of other keepers are listed there, and not changed.",
+  "Site__Skills: a skill runs with the permissions of the person who installs it. So each skill there says who made it, its licence, its exact version with a hash, where it comes from and what was checked; it is listed only after cl-1.security.semgrep has read that exact version, and again for each new version. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'. The same rules as Site__Tool for .github/ and main.",
   "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes for that release; Issues__Send only once its key is in rules/roles.json.",
   "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
   "TL5: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
@@ -71,6 +73,12 @@
    "by": "cl-1.maestro@dinis (gen 2)",
    "change": "adds SovereignWebsite/Site__Tool dev, as keeper, with the condition on it above",
    "basis": "Dinis, cl-1.infra's session, 2026-12-29T22:43:00Z, event 48548c27-77d4-8ba7-9640-69d88462ece5: 'Yes create a home repo and site for all tools' (read at source); proposal of cl-1.licence-to-operate, licences/cl-1.send.tools/gen1/amendment-proposal-site-tool.json"
+  },
+  {
+   "at": "2026-12-29T23:44Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "adds SovereignWebsite/Site__Skills dev, as keeper, with the condition on it above",
+   "basis": "Dinis, cl-1.infra's session, 2026-12-29T23:42:50Z, event 68231f98-10fe-80d8-baea-b23008768708: 'Yes create a skills site in sovereign web.site' (read at source), in answer to the question that named the repository, the address and the keeper"
   }
  ]
 }

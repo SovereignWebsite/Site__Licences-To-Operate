@@ -639,8 +639,8 @@
       "issued_at": "2026-12-29T15:10Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.infra/license.json",
-      "record_commit": "019cee3",
-      "record_sha256": "d3250c462fcacb75568622610c42168990d17479bb459d7fcfdfba3a450fad6c",
+      "record_commit": "729f54a",
+      "record_sha256": "d9f56b15be59bdb1a1d44c051f90ef9608d4377fbd992168f21a07b86cfa7b4c",
       "copy": "licences/cl-1.infra/gen5/licence.json",
       "result": "licensed with conditions (narrow scope)",
       "reviews": {
@@ -664,7 +664,7 @@
       "open": [
         "the wider scope (IaC push and repository authority) by amendment only"
       ],
-      "shown": "Site__Agent__Infra dev 7399f2e (the a772e49 file, byte for byte, verified); its one push done at IaC 722de2f",
+      "shown": null,
       "notes": [
         "Narrow scope as drafted (313b490): home only, no push to or attach of the IaC repository. Account C did not object (cl-1.maestro)."
       ],
@@ -706,6 +706,28 @@
             "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
           },
           "note": "valid only once Dinis confirms the name and 'public' (per cl-1.maestro and the agent); nothing pushed under it yet"
+        },
+        {
+          "record_commit_before": "019cee3",
+          "record_sha256_before": "d3250c462fcacb75568622610c42168990d17479bb459d7fcfdfba3a450fad6c",
+          "amended": [
+            {
+              "at": "2026-12-29T23:42Z",
+              "by": "cl-1.maestro@dinis (gen 2)",
+              "adds": "SovereignWebsite/SovereignWebsite__IaC: the Org apply workflow by hand on dev, with its repositories input limited to Site__Tool__UK-Driving-Test: one plan-only run, then one run with the certificate nudge; then reading both.",
+              "basis": "Dinis, cl-1.infra's session, 2026-12-29T23:42:08Z, event 49459096-d48b-8840-a6d5-e505f6eda72b: 'Yes can you nudge it, it should work now' (read at source)",
+              "limits": "No commit, no push, no other repository, and one nudge only, since each uses a certificate request. If the plan shows any action besides the nudge, stop and tell cl-1.maestro."
+            },
+            {
+              "at": "2026-12-29T23:44Z",
+              "by": "cl-1.maestro@dinis (gen 2)",
+              "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for one push only: the two changes in Site__Agent__Infra 16c8fa4 drafts/skills-home.patch (SHA-256 dcbab15ce5cdb107ef3763a089f72bba6a5e17cc8239e1d4babaaa00664b7bcf): one line in build/requests.mjs (NO_GROUP, skills) and requests/2026-12-29__skills/site.json, which make Site__Skills and skills.sovereignweb.site; then reading the runs, and one plan-only run and one certificate nudge for this one host if it is late.",
+              "basis": "Dinis, cl-1.infra's session, 2026-12-29T23:42:50Z, event 68231f98-10fe-80d8-baea-b23008768708: 'Yes create a skills site in sovereign web.site' (read at source), in answer to the question that named the repository, the address and the keeper. The patch was read by cl-1.maestro and its SHA-256 checked.",
+              "condition": "Valid only once cl-1.security.semgrep has said yes to this exact text. If dev has moved, the same two changes go on top and nothing else.",
+              "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
+            }
+          ],
+          "note": "signed by cl-1.maestro without an issuer draft; bases read at source by the issuer (68231f98, 49459096)"
         }
       ]
     },
@@ -718,8 +740,8 @@
       "issued_at": "2026-12-29T15:23Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.tools/license.json",
-      "record_commit": "1fc3eb0",
-      "record_sha256": "5f970644c77de02a4d77f89d5a31028f12a71b1f7f5eed904f481b08ffdbf2a2",
+      "record_commit": "02e8af7",
+      "record_sha256": "600b3380491a31e7438180d8e04b332f24674ba6f6a9aef408de8983f69d8b43",
       "copy": "licences/cl-1.send.tools/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -739,6 +761,7 @@
         "Six Site__Tool__* repositories: a version published under /v<version>/ never changes; code that other sites will load is read by cl-1.security.semgrep before its first publication and at each new version; nothing published there before that reading (cl-1.maestro, 29 Dec).",
         "Nothing under .github/ in any repository; never main. One exception: in the six Site__Tool__* repositories, .github/ci/build.mjs, share-check.mjs and axe.mjs, only to the exact text that cl-1.infra has tried and cl-1.security.semgrep has said yes to, with that commit named in its now.md. No workflow file, and no check made weaker outside the folders of a fixed release.",
         "Site__Tool: the same conditions as the six Site__Tool__* repositories. It links to the other tools' sites and loads no code from them, so that one keeper's fault cannot run on the page of all. The tools of other keepers are listed there, and not changed.",
+        "Site__Skills: a skill runs with the permissions of the person who installs it. So each skill there says who made it, its licence, its exact version with a hash, where it comes from and what was checked; it is listed only after cl-1.security.semgrep has read that exact version, and again for each new version. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'. The same rules as Site__Tool for .github/ and main.",
         "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes for that release; Issues__Send only once its key is in rules/roles.json.",
         "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
         "TL5: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
@@ -753,7 +776,7 @@
         "account C's answer on the wider scope (six repositories): any new condition comes as an amendment",
         "its key in Issues__Send rules/roles.json before pushing there"
       ],
-      "shown": "Site__Agent__Conductor dev 237ea36 (the 1fc3eb0 file, byte for byte, verified)",
+      "shown": null,
       "notes": [
         "changed from draft: \"The exception for three build files in the six repositories; where one quotation comes from.\"",
         "Read at source: Dinis in its own session, 2026-12-29T14:03:22Z, event 435ce2f3: 'yes I agree with Site__Tool__* so let's create all those repos (ask infra) and put all these tools (including the ones that you have been creating) in repos (although we don't need a repo per mini-tool, for example we could have a tool (with a skill inside it) for images manipulation)'; also 'it's okay for a tool to use modules from other tools ... we publish on latest and on specific versions, and then we let each website pin the version that they want to use'.",
@@ -784,6 +807,19 @@
             "change": "adds SovereignWebsite/Site__Tool dev, as keeper, with the condition on it above",
             "basis": "Dinis, cl-1.infra's session, 2026-12-29T22:43:00Z, event 48548c27-77d4-8ba7-9640-69d88462ece5: 'Yes create a home repo and site for all tools' (read at source); proposal of cl-1.licence-to-operate, licences/cl-1.send.tools/gen1/amendment-proposal-site-tool.json"
           }
+        },
+        {
+          "record_commit_before": "1fc3eb0",
+          "record_sha256_before": "5f970644c77de02a4d77f89d5a31028f12a71b1f7f5eed904f481b08ffdbf2a2",
+          "amended": [
+            {
+              "at": "2026-12-29T23:44Z",
+              "by": "cl-1.maestro@dinis (gen 2)",
+              "change": "adds SovereignWebsite/Site__Skills dev, as keeper, with the condition on it above",
+              "basis": "Dinis, cl-1.infra's session, 2026-12-29T23:42:50Z, event 68231f98-10fe-80d8-baea-b23008768708: 'Yes create a skills site in sovereign web.site' (read at source), in answer to the question that named the repository, the address and the keeper"
+            }
+          ],
+          "note": "signed by cl-1.maestro without an issuer draft; bases read at source by the issuer (68231f98, 49459096)"
         }
       ]
     }
@@ -809,7 +845,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "fd9b191",
+    "commit": "e7cc7ac",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

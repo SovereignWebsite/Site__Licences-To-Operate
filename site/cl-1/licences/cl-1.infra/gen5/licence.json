@@ -65,6 +65,21 @@
    "basis": "Dinis: cl-1.maestro's session, 2026-12-29T22:47:09Z, event 4ac27a5e-6ddf-84cf-92f0-70ee40d49bf3, 'I believe We will need a new repo for rm issues'; cl-1.infra's session, 2026-12-29T22:48:14Z, event aa62736f-2bf2-89a8-99a3-89614b4307aa, 'When asked please create the repos for the new rm (risk mandate) multi account team we are setting up' (both read at source). The patch was read by cl-1.maestro and its SHA-256 checked.",
    "condition": "Valid only once Dinis has confirmed, in cl-1.maestro's or cl-1.infra's session, the name Issues__RiskMandate and that it is public. Another name or a private repository needs a new text and a new reading. If dev has moved, the same entry goes on top and nothing else.",
    "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
+  },
+  {
+   "at": "2026-12-29T23:42Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC: the Org apply workflow by hand on dev, with its repositories input limited to Site__Tool__UK-Driving-Test: one plan-only run, then one run with the certificate nudge; then reading both.",
+   "basis": "Dinis, cl-1.infra's session, 2026-12-29T23:42:08Z, event 49459096-d48b-8840-a6d5-e505f6eda72b: 'Yes can you nudge it, it should work now' (read at source)",
+   "limits": "No commit, no push, no other repository, and one nudge only, since each uses a certificate request. If the plan shows any action besides the nudge, stop and tell cl-1.maestro."
+  },
+  {
+   "at": "2026-12-29T23:44Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for one push only: the two changes in Site__Agent__Infra 16c8fa4 drafts/skills-home.patch (SHA-256 dcbab15ce5cdb107ef3763a089f72bba6a5e17cc8239e1d4babaaa00664b7bcf): one line in build/requests.mjs (NO_GROUP, skills) and requests/2026-12-29__skills/site.json, which make Site__Skills and skills.sovereignweb.site; then reading the runs, and one plan-only run and one certificate nudge for this one host if it is late.",
+   "basis": "Dinis, cl-1.infra's session, 2026-12-29T23:42:50Z, event 68231f98-10fe-80d8-baea-b23008768708: 'Yes create a skills site in sovereign web.site' (read at source), in answer to the question that named the repository, the address and the keeper. The patch was read by cl-1.maestro and its SHA-256 checked.",
+   "condition": "Valid only once cl-1.security.semgrep has said yes to this exact text. If dev has moved, the same two changes go on top and nothing else.",
+   "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
   }
  ]
 }
