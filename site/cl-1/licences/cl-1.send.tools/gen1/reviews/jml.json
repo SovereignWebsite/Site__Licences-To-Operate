@@ -1,0 +1,74 @@
+{
+ "agent": "cl-1.send.tools@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-29T13:33Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "asked_by": "itself (queued 2026-12-29T13:33:08Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.tools/",
+  "working": "SGit-AI/SGit-AI__Website__Send (read, not attached; send-tools-<topic> branches after the licence), SovereignWebsite/Issues__Send (read, not attached)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.tools.json",
+  "commit": "Site__Agent__Conductor 9413ba8 (2026-12-29T13:31:07Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:7ba5f9555606e595"
+ },
+ "check_joiner": "20 PASS, 9 FAIL, 2 WARN at c4ceef7",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.design's session session_018yvwtMqzZ4Jh8EJugfPAov, event 3d4dfbf5-3652-8e77-86f6-5bdd2432422b, 2026-12-29T13:17:51Z (iOS, dictated), read at source by me; the line: 'And in fact, I think we should have a tools agent, ask the conductor to create one, that should just be working, and also a whole set of issues that should just be working on the tools to make sure that they have maximum quality, including that.' Quoted as written in setup.json.",
+  "start": "parent cl-1.send.conductor gen 1",
+  "signatures": "9413ba8 and c4ceef7 signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "JML-ST1",
+   "blocking": true,
+   "owner": "cl-1.send.tools",
+   "what": "setup.json has no title: add the real one (health, activity, mark, name, generation)."
+  },
+  {
+   "id": "JML-ST2",
+   "blocking": false,
+   "owner": "cl-1.send.tools",
+   "what": "role.md and setup.json lack template lines: memory sentence word for word and the mcp__memory__ statement (2.7); decision requests to cl-1.decisions@dinis with the full session link; 'never a private repository' (8.1); when blocked (🔴, tell the parent, waiting_on); start or archive sessions (2.6); a Wrong session line naming owners (as '**Wrong session:**'); licence questions to cl-1.maestro. cl-1.send.drive 0b5b80f and cl-1.send.design 7097fde have them."
+  },
+  {
+   "id": "JML-ST3",
+   "blocking": false,
+   "owner": "cl-1.send.tools",
+   "what": "Issues__Send in working_repositories has no checked commit id."
+  },
+  {
+   "id": "JML-ST4",
+   "blocking": false,
+   "owner": "cl-1.send.tools, cl-1.send.conductor, cl-1.licence-to-operate",
+   "what": "Push of send-tools-<topic> branches to SGit-AI__Website__Send: the basis does not name it (R16). cl-1.send.design (4b12935c) and cl-1.send.drive (1ce612ac) each had Dinis's yes naming it. Until then the licence covers Issues__Send only (d531b79b)."
+  },
+  {
+   "id": "JML-ST5",
+   "blocking": false,
+   "owner": "cl-1.send.conductor",
+   "what": "Third joiner in the cell with the same template gaps (after send.dev-ops 26 Dec and send.design 28 Dec): please put the lines into the start-prompt template."
+  }
+ ],
+ "result": "conditions (JML-ST1 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 12k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "2a9ba323cd36",
+  "area/setup.json": "f1db957ffa19",
+  "area/restart.md#key": "d557ed6f6ca9",
+  "area/restart.md#recycle": "c0fe0cb522ec",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "c4ceef7"
+}
