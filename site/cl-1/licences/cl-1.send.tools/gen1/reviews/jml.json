@@ -49,7 +49,7 @@
    "blocking": false,
    "owner": "cl-1.send.tools, cl-1.send.conductor, cl-1.licence-to-operate",
    "what": "Push of send-tools-<topic> branches to SGit-AI__Website__Send: the basis does not name it (R16). cl-1.send.design (4b12935c) and cl-1.send.drive (1ce612ac) each had Dinis's yes naming it. Until then the licence covers Issues__Send only (d531b79b).",
-   "status": "Open, not blocking: written in role.md and setup.json (no push to the site before Dinis names it; patches to the conductor). The conductor asks Dinis."
+   "status": "Met 2026-12-29T13:40Z: Dinis in cl-1.maestro's session, event b3102796-5e7c-4859-99a9-66e0f892b887, 2026-12-28T14:38:58Z (web), read at source by me: 'yes let that designer (and the agents here) push to dev. in fact this is the ONLY account that should be able to do that (can you add this to the ABP that all accounts use)'. 'the agents here' covers account A's agents as a group (cl-1.maestro's reading, which I accept on reading the words); own send-tools-<topic> branches are less than what it allows. The agent's own rules stay narrower (never dev or main)."
   },
   {
    "id": "JML-ST5",
@@ -59,7 +59,7 @@
    "status": "Met: the conductor added the lines and start-prompts/new.sh (28266d8, Agent cl-1.send.conductor@dinis; file seen, not read by me) to add them to each new prompt."
   }
  ],
- "result": "pass at ebb4aaa (2026-12-29T13:38Z); open, not blocking: JML-ST4 (site push not yet named by Dinis; scope Issues__Send only). Earlier: conditions at c4ceef7.",
+ "result": "pass at ebb4aaa (2026-12-29T13:38Z); all JML conditions met (JML-ST4 at 13:40Z). Earlier: conditions at c4ceef7.",
  "cost": {
   "parent": {
    "gen": 9,
