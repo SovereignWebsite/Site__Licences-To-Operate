@@ -40,5 +40,15 @@
  "issued_at": "2026-12-29T15:10Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.infra/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "amended": [
+  {
+   "at": "2026-12-29T15:15Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for one job only: its own key entry in team/keys.json (f30148d) and the six request files for Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM and Narrated-Review (fe5e200); then reading their runs, and a certificate nudge for these six if one is late.",
+   "basis": "Dinis, cl-1.infra's session, 2026-12-29T15:10:55Z, event e2b2552d-75a2-45b2-87bd-322c8911b68c: 'yes please create those repos and wire in the dns records' (read at source)",
+   "exception": "Both pushes were made before this amendment, against the text of the licence and, for fe5e200, after cl-1.maestro had asked it to wait. The agent reported this itself at once. They rested on Dinis's direct word, touched only the files named, and nothing under .github/, build/ or policy/. Recorded; no further action.",
+   "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
+  }
+ ]
 }

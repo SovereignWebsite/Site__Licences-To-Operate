@@ -36,6 +36,10 @@
   {
    "at": "2026-12-29T15:11Z",
    "note": "sealed notes read by cl-1.maestro: S1 and S2 still blocking; points go to the agent privately. Detail sealed."
+  },
+  {
+   "at": "2026-12-29T15:11Z",
+   "note": "agent reports the three points passed on by cl-1.maestro done at Site__Agent__Conductor 6755efb, b1f4314, 98bfa62 (made-up keys only); no control key saved; S1, S2, US1 open."
   }
  ]
 }
