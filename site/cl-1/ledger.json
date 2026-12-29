@@ -566,7 +566,8 @@
         "P1/P2 (29 Dec): Dinis in its session, 16:17:13Z, event 56a41480: 'yes agree to those rukes' (read at source), after the rule was explained to him (16:16:46Z: short encrypted notes on people already talking about Send, they are told and can be forgotten, deleted 12 months after last contact); first 'I agree to the rule' ee232b55 (16:15:52Z) came before the explanation. Issuer's reading: P2 met (12 months; a monthly check is enough). P1 met for who, notice and consent for news by mail; the named lawful basis (legitimate interests, written on each record) was not shown to him and needs his word. Still open: P3 (backup and log period, with cl-8), P4 (script), P5 (vault, his yes).",
         "P4 first half (29 Dec): quiet/look.mjs and try.mjs at Site__Agent__Conductor 1ba9763 (signature verified). Issuer read look.mjs: prints counts, fixed stage names and HMAC marks of ids only; error text never printed; flags P2 (over 12 months) and P1 (no reason) by mark. To keep: the mark key file outside Git and out of output. Still to come: writing a record, quiet output of sgit clone and pull.",
         "P1 met (29 Dec): Dinis in its session, 16:25:24Z, event 9fd15d7f: 'Yes, use that reason' (read at source), to the question (per the agent) whether 'legitimate interests' is the legal reason for notes on people already talking about Send; news by mail stays with consent; role.md at Site__Agent__Conductor d46df15. P1 and P2 met; P3 (backup and log period) and P4 second half open; P5 after the re-check.",
-        "P4 second half (29 Dec): quiet/write.mjs, sync.mjs, try-write.mjs at Site__Agent__Conductor 50da3d2 (signature verified). Issuer read: words about a person only from a job file, only marks and fixed sentences printed, random ids, REAL_PEOPLE=false gate, vault key to sgit by pipe, sgit output captured. Issuer's reading: P4 met in design; before the amendment, one run against the real server with the made-up trial vault. For the amendment: REAL_PEOPLE only after it and Dinis's yes to the vault; job files with real words written by Dinis or a page, not the agent; the draft-filling script reviewed before any draft carries a real name."
+        "P4 second half (29 Dec): quiet/write.mjs, sync.mjs, try-write.mjs at Site__Agent__Conductor 50da3d2 (signature verified). Issuer read: words about a person only from a job file, only marks and fixed sentences printed, random ids, REAL_PEOPLE=false gate, vault key to sgit by pipe, sgit output captured. Issuer's reading: P4 met in design; before the amendment, one run against the real server with the made-up trial vault. For the amendment: REAL_PEOPLE only after it and Dinis's yes to the vault; job files with real words written by Dinis or a page, not the agent; the draft-filling script reviewed before any draft carries a real name.",
+        "P4 met (29 Dec): server run on dev.send.sgraph.ai with the made-up trial vault, before 16:45Z (agent wrote 'about 16:46Z'; its message was queued 16:45:20Z): output only fixed sentences, counts and marks; 0 hits for the made-up name and address; test person removed, clones deleted. Remaining before the amendment: P3 (backup and log period); then the re-check, the amendment, and Dinis's yes to the vault (P5)."
       ],
       "amendments": [
         {
@@ -771,7 +772,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "d1f9dfb",
+    "commit": "135cb0a",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
