@@ -526,8 +526,8 @@
       "issued_at": "2026-12-28T15:02Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.crm/license.json",
-      "record_commit": "2419c92",
-      "record_sha256": "66f09eebf2f6b3f2c99c56b80f84aaa3f175bf19ecd5c17e28a6f2d5196342af",
+      "record_commit": "e50facc",
+      "record_sha256": "9438a9833fa37301cb7b80ea1ebe9ecf61f754bc26c04ccbbe6d9fb50b151107",
       "copy": "licences/cl-1.send.crm/gen1/licence.json",
       "result": "licensed with conditions: MADE-UP PEOPLE ONLY until P1 to P5 are met",
       "reviews": {
@@ -538,7 +538,7 @@
       "state": "issued",
       "valid_until": "end of this session (gen 1)",
       "conditions": [
-        "HARD LIMIT: made-up people and Dinis's own accounts only. No real person's name, address, message or any detail is held anywhere (vault, session machine, drafts, cards) until P1 to P5 are met, re-checked by cl-1.licence-to-operate and the licence amended. Cards and drafts for real people or companies already on the session machine are deleted or moved into Dinis's hands now (PD5).",
+        "HARD LIMIT: made-up people and Dinis's own accounts only. No real person's name, address, message or any detail is held anywhere (vault, session machine, drafts, cards) until P1 to P5 are met, re-checked by cl-1.licence-to-operate and the licence amended. The cards that already exist on the session machine stay there, as Dinis decided (event 4b071f95), outside Git, not opened, not read into the session and not used for any record or draft, until P1 to P5 are met. No new card or draft for a real person is made or kept there until P1 to P5 are met (PD5).",
         "P1: before the first real record, Dinis decides and role.md records the lawful basis per kind of person, what is recorded on each record as that basis, and how and when the person is told.",
         "P2: a fixed retention period after the last contact, set by Dinis; then the forgetting procedure; checked at each daily list.",
         "P3: forgetting by forgetting.md (Site__Agent__Conductor 15f65c1, agreed by Dinis 5bc240ec and 9447741f): a new vault without the person, the old one deleted on the server, every key holder deletes their copy and says so; the person is told truthfully what was removed, on which day, and what may remain; every place to clear is listed (session clones, scratch files, cards, drafts).",
@@ -558,11 +558,23 @@
         "P1 lawful basis and P2 retention period: Dinis's decisions",
         "re-check of P1 to P5, then an amendment lifts the made-up-people limit"
       ],
-      "shown": "Site__Agent__Conductor dev 93241c7, site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (signature verified; sha256 equal to the record)",
+      "shown": null,
       "notes": [
         "Signed from draft 830e69d; P3 (backups and logs told truthfully, key rotated at each forgetting) and P4 (no other agent reads its transcript once it holds real people) at account C's full wording (draft 3f1a330) are to come as an amendment; the made-up-people limit covers them until then.",
         "For the amendment and CM1: the signed lane says 'Not: outreach'. Dinis, 26 Dec 13:02:28Z, event 4e85a925, cl-1.send.conductor's session (read at source): 'the CRM fundamentally is the one that is going to focus and manage the sort of contacts and the outreach'; 'all the outreach, all the Sherpa, all that work that we want to do goes to the CRM, and then the CRM is the one that actually has the ability to send emails'. CM1 to ask Dinis to confirm the lane with outreach in it, and whether sending mail stays behind his yes per mail. Until then the signed text holds: it writes to nobody outside.",
         "Read at source: Dinis in its session, 2026-12-29T16:00:08Z, event 4b071f95: 'Don't worry about those cards. Everything is there. It's public, right? So it's okay, right? Everything is there. It's public. So don't worry about it.' (answering which card files he still needs). Amendment text proposed to cl-1.maestro to sign."
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "2419c92",
+          "record_sha256_before": "66f09eebf2f6b3f2c99c56b80f84aaa3f175bf19ecd5c17e28a6f2d5196342af",
+          "amended": {
+            "at": "2026-12-29T16:10Z",
+            "by": "cl-1.maestro@dinis (gen 2)",
+            "change": "PD5: the existing cards stay, unused; no new ones",
+            "basis": "Dinis, cl-1.send.crm's session, 2026-12-29T16:00:08Z, event 4b071f95-ab4d-4db9-8fcf-5c0e7059750b: \"Don't worry about those cards.\" (read at source by cl-1.licence-to-operate)"
+          }
+        }
       ]
     },
     {
@@ -755,7 +767,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "6fc9939",
+    "commit": "2beb742",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

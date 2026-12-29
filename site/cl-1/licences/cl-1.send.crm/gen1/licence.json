@@ -24,7 +24,7 @@
   "security-accountant": "Site__Agent__Maestro 9a792bd (conditions P1 to P7, A1, A2; P1 to P5 before the first real person)"
  },
  "conditions": [
-  "HARD LIMIT: made-up people and Dinis's own accounts only. No real person's name, address, message or any detail is held anywhere (vault, session machine, drafts, cards) until P1 to P5 are met, re-checked by cl-1.licence-to-operate and the licence amended. Cards and drafts for real people or companies already on the session machine are deleted or moved into Dinis's hands now (PD5).",
+  "HARD LIMIT: made-up people and Dinis's own accounts only. No real person's name, address, message or any detail is held anywhere (vault, session machine, drafts, cards) until P1 to P5 are met, re-checked by cl-1.licence-to-operate and the licence amended. The cards that already exist on the session machine stay there, as Dinis decided (event 4b071f95), outside Git, not opened, not read into the session and not used for any record or draft, until P1 to P5 are met. No new card or draft for a real person is made or kept there until P1 to P5 are met (PD5).",
   "P1: before the first real record, Dinis decides and role.md records the lawful basis per kind of person, what is recorded on each record as that basis, and how and when the person is told.",
   "P2: a fixed retention period after the last contact, set by Dinis; then the forgetting procedure; checked at each daily list.",
   "P3: forgetting by forgetting.md (Site__Agent__Conductor 15f65c1, agreed by Dinis 5bc240ec and 9447741f): a new vault without the person, the old one deleted on the server, every key holder deletes their copy and says so; the person is told truthfully what was removed, on which day, and what may remain; every place to clear is listed (session clones, scratch files, cards, drafts).",
@@ -48,5 +48,13 @@
  "issued_at": "2026-12-28T15:02Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.crm/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "amended": [
+  {
+   "at": "2026-12-29T16:10Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "PD5: the existing cards stay, unused; no new ones",
+   "basis": "Dinis, cl-1.send.crm's session, 2026-12-29T16:00:08Z, event 4b071f95-ab4d-4db9-8fcf-5c0e7059750b: \"Don't worry about those cards.\" (read at source by cl-1.licence-to-operate)"
+  }
+ ]
 }
