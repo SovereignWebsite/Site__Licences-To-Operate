@@ -40,6 +40,15 @@
   {
    "at": "2026-12-29T15:21Z",
    "note": "scope growth asked by the agent (six Site__Tool__* repositories, dev push); a6056008 read at source; passed to cl-1.maestro for the account C reviewers."
+  },
+  {
+   "at": "2026-12-29T15:22Z",
+   "note": "cl-1.maestro confirms dev push in the six Site__Tool__* repositories for the draft (named keeper in the request files Dinis agreed to, a6056008; his wish for a tools agent, 3d4dfbf5). Conditions to carry: a version published under /v<version>/ never changes; code other sites will load is read by cl-1.security.semgrep before its first publication and at each new version; nothing under .github/; never main. Wider scope passed to account C."
   }
+ ],
+ "draft_conditions_from_parent": [
+  "A version published under /v<version>/ never changes.",
+  "Code that other sites will load is read by cl-1.security.semgrep before its first publication and at each new version.",
+  "Nothing under .github/; never main."
  ]
 }

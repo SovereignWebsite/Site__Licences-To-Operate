@@ -1,0 +1,38 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-29T13:36Z",
+ "asked_by": "cl-3.maestro gen 13, T-070, for cl-1.licence-to-operate (cl-1/outbox/2026-12-29__to-cl-3-maestro__review-of-cl-1-send-tools.md, d62de19)",
+ "decision_by": "cl-1.licence-to-operate",
+ "rules": "CLAUDE.md of Site__Agent__Maestro (only account A pushes to dev in the Send project); assumptions.json (all run)",
+ "agent": "cl-1.send.tools@dinis gen 1",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.tools/ (c4ceef7)",
+ "method": "read only, no helpers: shallow clone of Site__Agent__Conductor dev; verify-commit of its 2 commits (both verify); role.md and setup.json read",
+ "not_checked": [
+  "the /tools/ pages and their code (the lane's work, not yet started by this agent)",
+  "the basis event at source (read by cl-1.licence-to-operate)"
+ ],
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 9413ba8 (signing sha256:7ba5f9555606e595) and both of its commits verify.",
+   "role.md: nothing uploaded; proves each promise on the output file read again with another program; covering writes over the dots; no outside library without semgrep's yes and a fitting licence; no code loaded from outside at run time; no address the policy and privacy page do not name; tests only with pictures it makes itself; nothing under .github/; no test or limit weakened."
+  ],
+  "conditions": {
+   "T1": "Outside libraries in a 'nothing is uploaded' page: kept in the repository at a pinned version, with its sha256 and licence file beside it and listed in one manifest; never a CDN; each tool page carries a content security policy that allows no connection beyond its own origin; a test loads each tool page with the network watched and fails on any request outside the page's own files, and on any request at all once a file is chosen.",
+   "T2": "Tools that remove or cover: the output is a new file encoded from pixels, so metadata (EXIF, GPS, XMP, ICC profiles, comments) and embedded thumbnails are gone; covering is an opaque fill of the area, never blur or pixelation, and a blur tool, if any, says it does not hide; cropping drops the pixels, not only the view; each promise has a test that reads the output with a second, independent reader and checks the metadata, the thumbnail and the covered pixels.",
+   "T3": "Words: each tool says what it removed or covered and what it did not (for example text in the picture itself, or other copies), never 'safe', 'anonymous' or 'secure'.",
+   "T4": "Border with cl-1.send.skill: the skill is the program for agents and the command line, the tools are the web pages; a shared picture format is agreed through cl-1.send.dev, and encryption code is used from one place, never copied.",
+   "T5": "Test only with pictures it makes; no real person's face, document or file, in tests, issues or examples.",
+   "T6": "Least access: present credentials unused (R16)."
+  }
+ },
+ "accountant": {
+  "result": "conditions",
+  "conditions": {
+   "A1": "CI minutes: browser tests are the heaviest part; report the minutes of the test run before and after each change in now.md, and run only the tests for the parts changed on a branch where the cell's tools allow it.",
+   "A2": "Cost line with get_session figures; model by role (null).",
+   "A3": "No paid library, font, model or service without a quote and Dinis's yes."
+  }
+ }
+}
