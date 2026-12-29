@@ -22,7 +22,7 @@
    "Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM, Narrated-Review: dev; never main",
    "SovereignWebsite/Issues__Send: issues, its own comments and its tools' issue folders, once its key is in rules/roles.json"
   ],
-  "never": "anything under .github/ in any repository"
+  "never": "anything under .github/ in any repository, except the three .github/ci/ scripts in the six Site__Tool__* repositories as in the conditions"
  },
  "reviews": {
   "jml": "Site__Agent__JML b226290, b03a1ab, 42a6a59 (all conditions met)",
@@ -37,7 +37,7 @@
   "T4 and TL3: the skill is the program for agents and the command line (cl-1.send.skill), the tools are the web pages; a shared picture format is agreed through cl-1.send.dev; encryption code is used from one place, never copied. role.md and setup.json name cl-1.send.skill in Does not and Wrong session.",
   "T5: tests only with pictures it makes; no real person's face, document or file in tests, issues or examples.",
   "Six Site__Tool__* repositories: a version published under /v<version>/ never changes; code that other sites will load is read by cl-1.security.semgrep before its first publication and at each new version; nothing published there before that reading (cl-1.maestro, 29 Dec).",
-  "Nothing under .github/ in any repository; never main.",
+  "Nothing under .github/ in any repository; never main. One exception (cl-1.maestro, 29 Dec 15:22Z): in the six Site__Tool__* repositories it may change .github/ci/build.mjs, share-check.mjs and axe.mjs, only to the exact text that cl-1.infra has tried and cl-1.security.semgrep has said yes to (the commit named in cl-1.infra's now.md), so that a folder of a fixed release is published byte for byte. No workflow file, no other repository, and no check made weaker outside the release folders.",
   "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes for that release; Issues__Send only once its key is in rules/roles.json.",
   "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
   "TL5: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
