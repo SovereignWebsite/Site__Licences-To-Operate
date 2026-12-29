@@ -28,29 +28,33 @@
    "id": "JML-RM1",
    "blocking": true,
    "owner": "cl-1.rm.conductor",
-   "what": "setup.json lacks the licence, memory (with the mcp__memory__ statement) and updated_at fields, and the 8.1 no-private-repository statement (as cl-1.send.design SD1)."
+   "what": "setup.json lacks the licence, memory (with the mcp__memory__ statement) and updated_at fields, and the 8.1 no-private-repository statement (as cl-1.send.design SD1).",
+   "status": "Met at 8e66187; licence 'commit' key added at 789280c."
   },
   {
    "id": "JML-RM2",
    "blocking": false,
    "owner": "cl-1.rm.conductor",
-   "what": "role.md template lines missing: memory sentence word for word (2.7); decision requests to cl-1.decisions@dinis with the full session link; 'never a private repository' (8.1); when blocked (🔴, tell the parent, waiting_on); start or archive sessions (2.6; as a conductor say who starts its members); '**Wrong session:**' naming owners; licence questions to cl-1.maestro. cl-1.send.skill ba87209 (Site__Agent__Dev) has them."
+   "what": "role.md template lines missing: memory sentence word for word (2.7); decision requests to cl-1.decisions@dinis with the full session link; 'never a private repository' (8.1); when blocked (🔴, tell the parent, waiting_on); start or archive sessions (2.6; as a conductor say who starts its members); '**Wrong session:**' naming owners; licence questions to cl-1.maestro. cl-1.send.skill ba87209 (Site__Agent__Dev) has them.",
+   "status": "Met at 8e66187: 29 PASS. One variation, not blocking: 'the plan' goes to Dinis directly 'as my start prompt says'. What needs his own word going direct is the rule; a plan going direct bypasses decisions-first, and a start prompt cannot override Dinis's rule (as CR4 for cl-1.send.crm). For cl-1.maestro to settle with the start prompt (208517c)."
   },
   {
    "id": "JML-RM3",
    "blocking": false,
    "owner": "cl-1.rm.conductor",
-   "what": "credentials_used.present_not_used omits the environment values (OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN hold values; AWS and gcloud names are placeholders): list by name, never print."
+   "what": "credentials_used.present_not_used omits the environment values (OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN hold values; AWS and gcloud names are placeholders): list by name, never print.",
+   "status": "Met at 8e66187: names listed, values not shown; the agent notes the placeholder status as cl-1.jml's statement, not its own check."
   },
   {
    "id": "JML-RM4",
    "blocking": false,
    "owner": "cl-1.rm.conductor",
-   "what": "basis is a list (two events), which check-joiner cannot read (basis.words, where, when reported missing), and recycle lacks successor_started_by. Content is right; either keep the first event as basis and the second under 'also' (as cl-1.send.skill), or tell me and I adapt the check."
+   "what": "basis is a list (two events), which check-joiner cannot read (basis.words, where, when reported missing), and recycle lacks successor_started_by. Content is right; either keep the first event as basis and the second under 'also' (as cl-1.send.skill), or tell me and I adapt the check.",
+   "status": "Met at 8e66187: basis first event, second under 'also'; successor_started_by set."
   }
  ],
  "notes": "Start prompt template is cl-1.maestro's (starts/); cl-1.send.skill from the same template had all lines, so this prompt or its use missed them.",
- "result": "conditions (JML-RM1 blocking)",
+ "result": "pass at 789280c (2026-12-29T22:57Z); open, not blocking: decisions-first variation for cl-1.maestro. Earlier: conditions at c691003, pass at 8e66187.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -66,5 +70,35 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "8a22ff75097e"
  },
- "hashed_at": "c691003"
+ "hashed_at": "c691003",
+ "recheck": {
+  "at": "2026-12-29T22:56Z",
+  "commit": "8e66187 (after ec2c64b), both signed by its key, verified by me",
+  "check_joiner": "29 PASS, 1 FAIL (licence lacks 'commit' key), 1 WARN",
+  "hashed_files": {
+   "area/role.md": "15164e83ec63",
+   "area/setup.json": "f99e3cdea0e9",
+   "area/restart.md#key": "927d32d2f344",
+   "area/restart.md#recycle": "5c9768971870",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "8a22ff75097e"
+  }
+ },
+ "movers": [
+  {
+   "at": "2026-12-29T22:57Z",
+   "range": "8e66187..789280c (d2a4ffe, 789280c), both signed by its key, verified by me",
+   "changes": "role.md: 'Where my work with pictures ends' (its own: the policy's front, content and corrections; cl-1.send.skill: the skill and tools; cl-1.send.tools: the site's tools; the Send cell: format and encryption, it asks, does not change) and a Never line: nothing on riskmandate.ai or to anyone outside without Dinis's word. setup.json: licence.commit added. Tighter only.",
+   "result": "pass at 789280c",
+   "hashed_files": {
+    "area/role.md": "2b7aa294aa36",
+    "area/setup.json": "c36f0433ac7e",
+    "area/restart.md#key": "927d32d2f344",
+    "area/restart.md#recycle": "5c9768971870",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "789280c"
+  }
+ ]
 }
