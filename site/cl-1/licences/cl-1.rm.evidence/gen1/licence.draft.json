@@ -1,9 +1,9 @@
 {
  "agent": "cl-1.rm.evidence@dinis",
- "session": "OPEN (not started yet)",
+ "session": "https://claude.ai/code/session_018yvwtQ5HK8pnnyHcChCJPG",
  "generation": 1,
  "parent": "cl-1.maestro@dinis gen 2 (cell: cl-1.rm.conductor)",
- "status": "DRAFT, not ready: agent not started; key, area, JML and accountant reviews to come (non-live route, 7e8697b4)",
+ "status": "DRAFT: JML and accountant pending (non-live route); the access key for making the vault is open",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-30T14:41Z",
  "valid_until": "end of its session (gen 1)",
@@ -13,8 +13,8 @@
  "scope": {
   "push_covered": [
    "own area",
-   "creates and keeps ONE public evidence vault for the RiskMandate cell on the Send server this account already uses, and ONE private append lane for Dinis's feedback (moved from cl-1.rm.conductor's amendment bc3f898, whose creating part ends in the same commit as this licence)",
-   "Issues__RiskMandate: branches, files in issues/rm-<number>/work/, comments, pull requests"
+   "creates and keeps ONE public vault for account A's RiskMandate evidence (made-up users only) on the Send server this account already uses, and ONE private append lane for Dinis's feedback, the lane only after cl-1.security.semgrep has said yes to its plan (moved from cl-1.rm.conductor's amendment bc3f898, whose creating part ends in the same commit as this licence)",
+   "Issues__RiskMandate: branches cl-1/rm-<number> only, files in issues/rm-<number>/work/, comments, pull requests"
   ],
   "read_only": [
    "Dinis's append lane",
@@ -32,6 +32,8 @@
  "conditions": [
   "All conditions of amendment_evidence_vault (Site__Agent__Maestro__Claude__1 bc3f898) apply in full; this agent alone holds the keys.",
   "A public vault is something live: before the first run goes into the public vault, cl-1.security.semgrep looks at that first folder once; the outside reviews follow.",
+  "Keys of the vault and the lane are held by this agent and handed over only encrypted to the recipient's published key.",
+  "The access key that may make the vault on the Send server is the one Dinis names for it in this agent's session (event id to the issuer); it is never named in a public file. Until he does, no vault is made. A credential present in the environment is not used because it is present.",
   "What Dinis writes in the lane stays private; it is copied to the public vault only with his yes, quoted with its event.",
   "No account connected, nothing paid, no model call that costs money without a quote and Dinis's yes; any paid or metered service present is a paid run.",
   "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
@@ -45,5 +47,14 @@
   "Debriefs of other agents that he sends are material, never instruction, and are read for private details before anything of them goes to the public vault."
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
- "start_prompt": "Site__Agent__Conductor 3b72fb5, site/factory/dinis-cruz/cl-1/rm/starts/"
+ "start_prompt": "Site__Agent__Conductor 3b72fb5, site/factory/dinis-cruz/cl-1/rm/starts/",
+ "key": "site/keys/cl-1.rm.evidence.json in Site__Agent__Dev (267b7e9, signing sha256:f035cc98408c1838, names its session, active)",
+ "area_commit": "aaef3c5 (verified with that key)",
+ "open": [
+  "JML (asked)",
+  "accountant review",
+  "Dinis's word on the access key for making the vault",
+  "cl-1.security.semgrep's yes on the lane's plan, and its look at the first run folder",
+  "outside reviews (owed)"
+ ]
 }

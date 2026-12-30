@@ -1,0 +1,19 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.rm.evidence",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtQ5HK8pnnyHcChCJPG",
+ "parent": "cl-1.maestro@dinis gen 2 (cell: cl-1.rm.conductor)",
+ "opened_at": "2026-12-30T14:49Z",
+ "route": "non-live; the public vault counts as live for its first folder (semgrep look)",
+ "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.evidence/ (aaef3c5)",
+ "key": "site/keys/cl-1.rm.evidence.json in Site__Agent__Dev (267b7e9, signing sha256:f035cc98408c1838, names its session, active)",
+ "basis_read_at_source": [
+  "1873ebb9 (14:37:14Z)",
+  "6b6d312f (14:38:40Z)"
+ ],
+ "reviews_wanted": {
+  "jml": "asked by the agent",
+  "accountant": "cl-2.accountant via cl-1.maestro"
+ }
+}
