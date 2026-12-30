@@ -1,0 +1,28 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-30T14:50Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-075 (cl-1/outbox/2026-12-29__to-cl-3-maestro__review-of-cl-1-rm-conductor.md, with the scope added 30 Dec 00:00 UTC); accountant side by account B",
+ "agent": "cl-1.rm.conductor@dinis gen 1",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/rm/",
+ "scope": "its area; SovereignWebsite/Issues__RiskMandate; AgileCell__Product__RiskMandate dev (nothing under .github/); nothing on riskmandate.ai and nothing sent outside without Dinis's word",
+ "method": "read only, no helpers: shallow clone of Site__Agent__Conductor dev; verify-commit of its 96 commits (all verify); role.md, site-plan.md and assess/ read; area scanned for secret shapes and addresses; sealed/ listed by name only",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key da36617 (signing sha256:e4582bd09c61b5f7) and all 96 of its commits verify.",
+   "role.md: Dinis's word for money, prices, anything sent outside, a release, a change on riskmandate.ai, a new agent, or a push beyond its area and Issues__RiskMandate; customers' details in vaults only; no unfixed weakness in public; no second picture format.",
+   "No secret shape or real address in its area (one made-up .example address); the vault write key is in sealed/ only, as two .enc files.",
+   "Gmail connector assessment: a test mailbox on one of Dinis's accounts, with a stop if anything real appears, no mail beyond that mailbox and settings put back (assess/gmail-connector-test.md, event c2078daf)."
+  ],
+  "conditions": {
+   "RM1": "Before anything goes public on riskmandate.ai: Dinis's yes for that change in its session; every claim with its source and day (facts.md); no customer, partner or private person named without consent on record; any contact uses agent@riskmandate.ai, 'Contact us'.",
+   "RM2": "Counting on riskmandate.ai (site-plan.md, sg-obs sessions): the privacy page today says there is no analytics; it changes in the same commit as the counter, saying what is counted, the random id and its 30 days, how long rows are kept, and how to switch it off; DNT and GPC honoured; the observability conditions (S1, S2 of cl-1.observability) apply.",
+   "RM3": "Answers from readers (encrypted in the browser) are personal data once a person writes: they go to a vault opened by named holders only, with the retention and forgetting rule of cl-1.send.crm (P1 to P3) before the first one is read.",
+   "RM4": "Assessments of outside products (Gmail connector, Claude Code web) report what was seen in a test account, with provenance, and no unfixed weakness of an outside product in public before its maker is told on Dinis's word.",
+   "RM5": "The cell repository and Issues__RiskMandate are public: no key, vault id with key, customer detail or price not set by Dinis there; nothing under .github/."
+  }
+ },
+ "accountant": "done by account B, not repeated"
+}

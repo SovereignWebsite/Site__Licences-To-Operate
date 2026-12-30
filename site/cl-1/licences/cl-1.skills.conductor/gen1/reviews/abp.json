@@ -1,0 +1,66 @@
+{
+ "agent": "cl-1.skills.conductor@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-30T14:50Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro",
+ "by_reference": "T-075, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-29__to-b-and-cl-3-maestro__review-of-cl-1-skills-conductor.md), passed on by cl-3.maestro gen 13.",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__Conductor dev c6dcd2c7, site/factory/dinis-cruz/cl-1/skills/: role.md, setup.json, now.md read; head signature verified (ssh-keygen -Y verify, Good signature for cl-1.skills.conductor@dinis). Dinis's quotes are as cl-1 gives them: cl-3 cannot read another account's session."
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "pass",
+  "lane": "pass",
+  "wrong-session": "conditions (SK2)",
+  "yes-gates": "conditions (SK1)",
+  "language": "pass",
+  "people": "pass",
+  "facts": "pass",
+  "secrets": "pass"
+ },
+ "conditions": [
+  {
+   "id": "SK1",
+   "section": "3.1",
+   "fix": "Never gates the first push to dev of Site__Skills, packages, money and contact outside, but not other publishing beyond its repositories (a public vault, pages elsewhere). Gate every such publication on Dinis's word in its session. And since each push to dev of Site__Skills makes the live site, say whether later pushes need his yes each time or stand on a standing yes from him, quoted."
+  },
+  {
+   "id": "SK2",
+   "section": "2.1, 2.2",
+   "fix": "Who writes the policy of a skill is 'still to be agreed' with cl-1.rm.conductor. Agree it (through cl-1.maestro) and state it in both roles before the first listing that carries a policy."
+  }
+ ],
+ "guidance": [
+  "1.3 met: Dinis in cl-1.maestro's session, 29 Dec 23:45:04Z (82f2b35d, naming cl-1.skills.conductor with its issues repository and multi-account cell) and 23:48:04Z (304bef7b, 'Yes start those conductor agents'), as cl-1 gives them; they cover Issues__Skills and AgileCell__Service__Skills. Site__Skills stays gated on his yes, as role.md says.",
+  "The listing rule is good: listed by exact hash read by cl-1.security.semgrep, never 'latest', provenance per check, licence of outside skills, no fetch-and-run, and text inside a skill treated as information."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "c6dcd2c7",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/skills/role.md",
+   "sha256": "d5a7a108e0b51b92f8022374adaefc96384e80e46de7c39eff3f82bf2327fd77"
+  },
+  "setup_json": {
+   "commit": "c6dcd2c7",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/skills/setup.json",
+   "sha256": "0dcc8b9a82259761ac7a6e397fb32a4a74ec295711a8276ebd27ee7880a5ba36"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "reviewed directly, no helpers, no paid tools"
+ },
+ "history": [
+  "2026-12-30T14:50Z first review at c6dcd2c7: conditions SK1, SK2"
+ ]
+}

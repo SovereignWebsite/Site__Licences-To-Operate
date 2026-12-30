@@ -1,10 +1,24 @@
 {
  "for": "cl-1.rm.conductor@dinis gen 1",
- "status": "DRAFT for step 2 (public pages of riskmandate.ai); waits for the outside reviews (needed)",
+ "status": "DRAFT, unsigned: ready to sign when RC1 to RC4 are met (file fixes)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
- "drafted_at": "2026-12-30T11:53Z",
- "to_sign": "cl-1.maestro@dinis",
- "conditions_kept": [
-  "Counting visitors, decided by Dinis (cl-1.rm.conductor's session, 2026-12-30T12:10:36Z, event ad182815: 'We can count sessions like we do on send.sgit.ai', read at source): as on Send, sg-obs with its random number for up to 30 days, said on the page with its length, switched off by the visitor and by DNT or GPC; no cookie, no third party; no name, account, mail or IP address kept; only totals published; the privacy page changed in the same release; read by cl-1.security.semgrep before it goes live."
+ "drafted_at": "2026-12-30T14:59Z",
+ "asked_by": "cl-1.maestro, 30 Dec 14:58Z",
+ "change": "Step 2: the public pages of riskmandate.ai.",
+ "reviews": "account C: ABP Site__Agent__Maestro d0857427 (RC1 to RC4), security-accountant 9e99b4c8 (RM1 to RM5), verified",
+ "to_meet_before_signing": [
+  "RC1: AgileCell__Product__RiskMandate (the wider scope of 30 Dec): the words cited for it (29 Dec 23:48:50Z, event 438559d0) are in cl-1.infra's session, so relayed, and role.md's own rule says a push to any repository other than its area and Issues__RiskMandate needs Dinis's word in its session each time. Either quote his word for that push, given in its own session or cl-1.maestro's, in setup.json and role.md, or keep the cell repository gated as role.md says; also list it in setup.json working_repositories (nothing under .github/).",
+  "RC2: The border with cl-1.skills.conductor is not drawn: cl-1.skills.conductor names this agent for the behaviour policy and its method and leaves 'who writes the policy of a skill' to be agreed, and works on a signing page for this cell. role.md 'Where my work ends' and Wrong session must name cl-1.skills.conductor and say who writes the policy of a skill once agreed.",
+  "RC3: Never gates riskmandate.ai and contact with people outside, but not other publishing. A vault with a public read key is published (agqn1h1i was made public by this agent while cl-1.maestro had written that cl-1.rm.evidence makes it). role.md must gate every publication beyond its own repositories (public vaults, pages, newsroom material, issues outside its cell) on Dinis's word in its session, and say which agent owns the evidence vault.",
+  "RC4: setup.json lane says what it does, not what it does not and who owns that (role.md has it in 'Where my work ends' and Wrong session); add a does_not list there."
+ ],
+ "conditions": [
+  "Each release of a public page has Dinis's yes in its session, with its event id to the issuer.",
+  "RM1: Before anything goes public on riskmandate.ai: Dinis's yes for that change in its session; every claim with its source and day (facts.md); no customer, partner or private person named without consent on record; any contact uses agent@riskmandate.ai, 'Contact us'.",
+  "RM2: Counting on riskmandate.ai (site-plan.md, sg-obs sessions): the privacy page today says there is no analytics; it changes in the same commit as the counter, saying what is counted, the random id and its 30 days, how long rows are kept, and how to switch it off; DNT and GPC honoured; the observability conditions (S1, S2 of cl-1.observability) apply.",
+  "RM3: Answers from readers (encrypted in the browser) are personal data once a person writes: they go to a vault opened by named holders only, with the retention and forgetting rule of cl-1.send.crm (P1 to P3) before the first one is read.",
+  "RM4: Assessments of outside products (Gmail connector, Claude Code web) report what was seen in a test account, with provenance, and no unfixed weakness of an outside product in public before its maker is told on Dinis's word.",
+  "RM5: The cell repository and Issues__RiskMandate are public: no key, vault id with key, customer detail or price not set by Dinis there; nothing under .github/.",
+  "Counting as in the step 2 condition of 30 Dec (Dinis ad182815): sg-obs random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept, totals only, the privacy page changed in the same release, read by cl-1.security.semgrep first."
  ]
 }

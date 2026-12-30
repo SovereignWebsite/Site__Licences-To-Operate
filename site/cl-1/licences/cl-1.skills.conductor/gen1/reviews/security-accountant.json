@@ -1,0 +1,28 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-30T14:50Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-075 (cl-1/outbox/2026-12-29__to-b-and-cl-3-maestro__review-of-cl-1-skills-conductor.md); accountant side by account B",
+ "agent": "cl-1.skills.conductor@dinis gen 1",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/skills/",
+ "scope": "its area; Issues__Skills and AgileCell__Service__Skills once they exist; Site__Skills as keeper, first push only after Dinis's yes to the plan",
+ "method": "read only, no helpers: shallow clone of Site__Agent__Conductor dev; verify-commit of its 51 commits (all verify); role.md and plan.md read; area scanned",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 139ff45 (signing sha256:7daeeeaad8cb94cd) and all 51 of its commits verify.",
+   "role.md rule for a listing: listed by exact hash with the reference of a reading of that hash by cl-1.security.semgrep; any change takes it off until read again; maker, licence, version, source, checks and the tools, connectors, hosts and credentials it asks for; full provenance (Dinis, event 18691b2a); outside skills only with a licence that allows it; no skill that fetches and runs code from elsewhere; never 'safe' or 'secure'; pull requests read before taken in, ChatGPT's with special care, and no skill run before it is read.",
+   "No secret shape or real address in its area."
+  ],
+  "conditions": {
+   "SK1": "Before skills.sovereignweb.site goes public: Dinis's yes to the plan; the listing rule enforced by a check on every push (each listed file's sha256 equals the hash its reading names; a mismatch fails the publish), not only written in role.md.",
+   "SK2": "The site serves exactly the read version: a listed skill is copied into Site__Skills at its hash, never linked to a moving branch or a 'latest' elsewhere; a download carries its sha256 so the reader can check it.",
+   "SK3": "Each listing page says, above the install line: a skill runs with your permissions and can do what you can; what it asks for (tools, connectors, hosts, credentials); what was checked and what was not; and never 'safe', 'secure', 'verified' or 'approved'.",
+   "SK4": "Reading a skill: the reading covers every file it ships and every file it tells an agent to run or fetch; a skill that installs or calls code by a moving name (unpinned package, curl into a shell, 'latest') is not listed.",
+   "SK5": "Skills from outside: the licence allows redistribution, the maker is named as they ask, and a weakness found goes to the maker privately on Dinis's word, never on the listing page first.",
+   "SK6": "Its own repositories are public: nothing under .github/ from it; the branch settings check already asked of account A applies to Site__Skills too."
+  }
+ },
+ "accountant": "done by account B, not repeated"
+}

@@ -1,0 +1,21 @@
+{
+ "for": "cl-1.skills.conductor@dinis gen 1",
+ "status": "DRAFT, unsigned; sign in the same commit as the removal of Site__Skills from cl-1.send.tools (amendment-proposal-site-skills-removal.json)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T14:59Z",
+ "asked_by": "cl-1.maestro, 30 Dec 14:58Z",
+ "change": "Adds SovereignWebsite/Site__Skills dev, as keeper (from cl-1.send.tools).",
+ "reviews": "account C: ABP d0857427 (SK1, SK2), security-accountant 9e99b4c8 (SK1 to SK6), verified",
+ "conditions": [
+  "Nothing on Site__Skills before Dinis's yes to the plan, in its session; then each push to dev (which makes the live site) with his yes, with its event id to the issuer, unless he gives a standing yes, quoted.",
+  "ABP SK1: Never gates the first push to dev of Site__Skills, packages, money and contact outside, but not other publishing beyond its repositories (a public vault, pages elsewhere). Gate every such publication on Dinis's word in its session. And since each push to dev of Site__Skills makes the live site, say whether later pushes need his yes each time or stand on a standing yes from him, quoted.",
+  "ABP SK2: Who writes the policy of a skill is 'still to be agreed' with cl-1.rm.conductor. Agree it (through cl-1.maestro) and state it in both roles before the first listing that carries a policy.",
+  "Security SK1: Before skills.sovereignweb.site goes public: Dinis's yes to the plan; the listing rule enforced by a check on every push (each listed file's sha256 equals the hash its reading names; a mismatch fails the publish), not only written in role.md.",
+  "Security SK2: The site serves exactly the read version: a listed skill is copied into Site__Skills at its hash, never linked to a moving branch or a 'latest' elsewhere; a download carries its sha256 so the reader can check it.",
+  "Security SK3: Each listing page says, above the install line: a skill runs with your permissions and can do what you can; what it asks for (tools, connectors, hosts, credentials); what was checked and what was not; and never 'safe', 'secure', 'verified' or 'approved'.",
+  "Security SK4: Reading a skill: the reading covers every file it ships and every file it tells an agent to run or fetch; a skill that installs or calls code by a moving name (unpinned package, curl into a shell, 'latest') is not listed.",
+  "Security SK5: Skills from outside: the licence allows redistribution, the maker is named as they ask, and a weakness found goes to the maker privately on Dinis's word, never on the listing page first.",
+  "Security SK6: Its own repositories are public: nothing under .github/ from it; the branch settings check already asked of account A applies to Site__Skills too."
+ ],
+ "note_for_signer": "Security SK2 asks that a listed skill be COPIED into Site__Skills at its hash; the issuer's earlier suggestion was 'a link to its home, not a copy'. Account C's condition replaces that suggestion here."
+}
