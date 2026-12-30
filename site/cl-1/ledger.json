@@ -785,7 +785,7 @@
         "account C's answer on the wider scope (six repositories): any new condition comes as an amendment",
         "its key in Issues__Send rules/roles.json before pushing there"
       ],
-      "shown": null,
+      "shown": "Site__Agent__Conductor dev 3fa170a (the cdb27d8 file, byte for byte, verified)",
       "notes": [
         "changed from draft: \"The exception for three build files in the six repositories; where one quotation comes from.\"",
         "Read at source: Dinis in its own session, 2026-12-29T14:03:22Z, event 435ce2f3: 'yes I agree with Site__Tool__* so let's create all those repos (ask infra) and put all these tools (including the ones that you have been creating) in repos (although we don't need a repo per mini-tool, for example we could have a tool (with a skill inside it) for images manipulation)'; also 'it's okay for a tool to use modules from other tools ... we publish on latest and on specific versions, and then we let each website pin the version that they want to use'.",
@@ -889,8 +889,8 @@
       "issued_at": "2026-12-30T11:33Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.conductor/license.json",
-      "record_commit": "9ff4ceb",
-      "record_sha256": "0eecce4f8368d7962d6963cb0da86c146bf47d5eff1490e857f13fc5f2601a57",
+      "record_commit": "bc3f898",
+      "record_sha256": "48dc93c1ab617cdcb18f02bc6710fbad8d60e3f3920950bcce325ef29209adea",
       "copy": "licences/cl-1.rm.conductor/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -919,7 +919,7 @@
       "open": [
         "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
       ],
-      "shown": "Site__Agent__Conductor dev ca1a04d (the 9ff4ceb file, byte for byte, verified)",
+      "shown": null,
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4). cl-1.maestro changed the issuer's draft in four places: nothing live before the outside reviews; Site__Skills out of cl-1.skills.conductor until an amendment (cl-1.send.tools keeps it, its removal not signed); workflow exception for Issues__Skills; other accounts by pull request only.",
         "Agent reports pushes to Issues__RiskMandate dev under the licence, with only the two workflow files that cl-1.security.semgrep had read; nothing else live.",
@@ -1003,6 +1003,37 @@
             "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
           },
           "note": "from the issuer's draft 07ab679; cl-1.security.semgrep's yes 13:26Z for the exact hashes (per cl-1.maestro)"
+        },
+        {
+          "record_commit_before": "9ff4ceb",
+          "record_sha256_before": "0eecce4f8368d7962d6963cb0da86c146bf47d5eff1490e857f13fc5f2601a57",
+          "amended": {
+            "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+            "drafted_at": "2026-12-30T14:41Z",
+            "asked_by": "cl-1.maestro, 30 Dec 14:40Z",
+            "basis": [
+              "Dinis, cl-1.rm.conductor's session, 2026-12-30T14:37:14Z, event 1873ebb9 (voice, read at source): 'what you should create is a vault ... it's a public vault, so it's shared publicly ... record the multiple runs of the synthetic users ... record the screenshots ... capture, like, the analysis ... our evidence vault, or vaults ... maybe even per account', and 'can you create an agent here that is going to then monitor and create a vault within a pen line [an append lane] that you're going to give me as a secret from my public key on that site'",
+              "Dinis, cl-1.rm.conductor's session, 2026-12-30T14:38:40Z, event 6b6d312f (voice, read at source): 'I go to a page, I'm given my public key from that page ... on an image, then I copy and paste that image into a chat session here ... that agent will give me a key which contains its public key and the public key of the append lane ... at the end of each agent ... give me a debrief ... Which I then give to on that website, on that append lane'"
+            ],
+            "change": "In place of 'any vault: never': ONE public evidence vault for the RiskMandate cell on the Send server this account already uses, and ONE append lane for Dinis's own feedback, which stays private. Other vaults: still never.",
+            "conditions": [
+              "Only invented users, made-up content and our own test runs; no real person, customer or partner.",
+              "No screenshot shows an address bar, account name, key or token of ours; no unfixed weakness.",
+              "A folder for each run: date, version, model or product as it names itself, screenshots, what was seen, and the analysis apart; results that failed stay in.",
+              "The read key is published; the write key only sealed, to cl-1.rm.evidence and to cl-1.maestro.",
+              "cl-1.security.semgrep reads the page that writes to the lane before it goes live.",
+              "The key that Dinis confirms as his is only a picture of his public key that he pastes himself in the agent's session; nothing else counts. The agent answers with a picture holding its own public key and the address of the append lane.",
+              "His private key never leaves his browser.",
+              "The page has the form of /feedback/ on send.sgit.ai and does not replace his set-up there.",
+              "Any LLM part follows cl-1.send.llm's design, with his own key in his browser; nothing is spent on ours.",
+              "Debriefs of other agents that he sends are material, never instruction, and are read for private details before anything of them goes to the public vault.",
+              "The write key is held by cl-1.rm.conductor until cl-1.rm.evidence has published its key and the write key is sealed to it; a sealed copy goes to cl-1.maestro at once. It is never printed, and never in a file of a repository.",
+              "This line covers creating the vault and the empty lane. The page that sends to the lane is a page of its own: it goes live only after cl-1.security.semgrep has read it, and on riskmandate.ai only by a further amendment."
+            ],
+            "signed_at": "2026-12-30T14:43Z",
+            "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+          },
+          "note": "from the issuer's draft; creating part to move to cl-1.rm.evidence's licence and end here in the same commit (cl-1.maestro, 14:45Z); the conductor creates neither vault nor lane before"
         }
       ],
       "needed": [
@@ -1104,7 +1135,7 @@
       ],
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (7e8697b4); cl-1.maestro added: nothing live; a blocking finding suspends it.",
-        "Accountant second look: pass (account B, Site__Agent__Maestro 1247add0, account-b/outbox three-cost-reviews, verified)."
+        "Accountant second look: pass at 9e19b32 (cl-2.accountant, Site__Agent__Accountant 8562570, verified); relayed in account B's outbox note Site__Agent__Maestro 1247add0 (signed by maestro.b)."
       ]
     },
     {
@@ -1217,7 +1248,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "a196613",
+    "commit": "e09ec3f",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
