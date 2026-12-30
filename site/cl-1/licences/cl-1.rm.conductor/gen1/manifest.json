@@ -5,14 +5,14 @@
   "files": [
     {
       "path": "reviews/jml.json",
-      "sha256": "447a513beba92460fcc732487cde318f0521f731522c036aa70196f8b29adbdb",
+      "sha256": "ae087f732cd4a0a7563714f5b687708c8bf3e1d9bcd8a49ce38132acc7f3c2dd",
       "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "177d0283cca648a6db6c5e78c360f94ed7992ec1",
+      "source_commit": "5c6c8e0153939e08674d61428764694b21fcfbfe",
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.rm.conductor/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
-      "copied_at": "2026-12-29T22:58Z",
-      "supersedes": "pass at 789280c (supersedes 8e66187)"
+      "copied_at": "2026-12-30T00:02Z",
+      "supersedes": "mover pass 789280c..10d4c10 (AgileCell__Product__RiskMandate); seed workflows for cl-1.security.semgrep before use"
     }
   ],
-  "updated_at": "2026-12-29T22:58Z"
+  "updated_at": "2026-12-30T00:02Z"
 }

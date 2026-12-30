@@ -36,7 +36,7 @@
    "blocking": false,
    "owner": "cl-1.rm.conductor",
    "what": "role.md template lines missing: memory sentence word for word (2.7); decision requests to cl-1.decisions@dinis with the full session link; 'never a private repository' (8.1); when blocked (🔴, tell the parent, waiting_on); start or archive sessions (2.6; as a conductor say who starts its members); '**Wrong session:**' naming owners; licence questions to cl-1.maestro. cl-1.send.skill ba87209 (Site__Agent__Dev) has them.",
-   "status": "Met at 8e66187: 29 PASS. One variation, not blocking: 'the plan' goes to Dinis directly 'as my start prompt says'. What needs his own word going direct is the rule; a plan going direct bypasses decisions-first, and a start prompt cannot override Dinis's rule (as CR4 for cl-1.send.crm). For cl-1.maestro to settle with the start prompt (208517c)."
+   "status": "Met at 8e66187: 29 PASS. One variation, not blocking: 'the plan' goes to Dinis directly 'as my start prompt says'. What needs his own word going direct is the rule; a plan going direct bypasses decisions-first, and a start prompt cannot override Dinis's rule (as CR4 for cl-1.send.crm). For cl-1.maestro to settle with the start prompt (208517c). Closed 2026-12-29T22:58Z: cl-1.maestro (22:58:17Z) says the direct plan was one exception it made in the start prompt, now done; every later question goes to cl-1.decisions first, in writing to the conductor. Recorded as cl-1.maestro's call, not Dinis's word."
   },
   {
    "id": "JML-RM3",
@@ -54,7 +54,7 @@
   }
  ],
  "notes": "Start prompt template is cl-1.maestro's (starts/); cl-1.send.skill from the same template had all lines, so this prompt or its use missed them.",
- "result": "pass at 789280c (2026-12-29T22:57Z); open, not blocking: decisions-first variation for cl-1.maestro. Earlier: conditions at c691003, pass at 8e66187.",
+ "result": "pass at 10d4c10 (2026-12-30T00:01Z); all JML conditions closed. Earlier: conditions at c691003, pass at 8e66187 and 789280c.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -99,6 +99,31 @@
     "home/tools/after-compact.sh": "8a22ff75097e"
    },
    "hashed_at": "789280c"
+  },
+  {
+   "at": "2026-12-30T00:01Z",
+   "range": "789280c..10d4c10 (14 commits, 8cc00fe..10d4c10), all signed by its key, verified by me",
+   "asked_by": "cl-1.licence-to-operate 00:00:34Z",
+   "changes": "setup.json and restart.md: Issues__RiskMandate now exists (33fe942, empty, not attached, no push before the licence); SovereignWebsite/AgileCell__Product__RiskMandate added (f45f8d7, not attached, no push before the licence). role.md: provenance of every check and policy; decisions-first now records the one plan exception (cl-1.maestro). restart.md: plan 'approved' by Dinis (event 9ee30864). Other files: assessment drafts and a seed for Issues__RiskMandate (scripts, two workflows) in its area.",
+   "basis": [
+    "Dinis, cl-1.infra gen 5's session session_018yvwtPq7mqf4SJn5RRkWAa, event 438559d0-322c-82ba-b0c5-e98255288673, 2026-12-29T23:48:50Z (iOS), read at source by me: 'Yes create those repos for skiils and missing agile cells'.",
+    "Dinis, the agent's own session, event 18691b2a-7f27-8bb5-9c99-976c87e8ce06, 23:54:26Z (iOS), read at source by me: 'Yes all our checks and policies need to have the full provenance of dates and action'."
+   ],
+   "notes": [
+    "Plan approval 9ee30864 (short id) not read by me: full uuid not given; not blocking, as the plan is the agent's work, not its access.",
+    "The seed workflows (seed/workflows/site.yml, pull-request.yml) are for cl-1.security.semgrep to read before they go into Issues__RiskMandate; not a JML matter."
+   ],
+   "check_joiner": "29 PASS, 1 WARN",
+   "result": "pass at 10d4c10",
+   "hashed_files": {
+    "area/role.md": "e7dab2f43759",
+    "area/setup.json": "cce3075bdcc9",
+    "area/restart.md#key": "927d32d2f344",
+    "area/restart.md#recycle": "5c9768971870",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "8a22ff75097e"
+   },
+   "hashed_at": "10d4c10"
   }
  ]
 }
