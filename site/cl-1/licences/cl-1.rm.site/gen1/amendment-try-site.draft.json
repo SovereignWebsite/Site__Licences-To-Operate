@@ -26,21 +26,26 @@
  "before_signing": [
   "ABP SI1: Dinis names cl-1.rm.site as keeper of both sites (abp.sgit.ai and this one), in its own session or cl-1.maestro's (asked)."
  ],
- "updated_at": "2026-12-30T19:23Z",
- "updated_for": "cl-1.maestro, 30 Dec 19:21Z: first release, policy.patch, SI4",
+ "updated_at": "2026-12-30T19:24Z",
+ "updated_for": "cl-1.maestro, 30 Dec 19:21Z and 19:23:51Z: first release, policy.patch, SI4; newer hashes and the wording of the first release",
  "first_release": {
-  "patch": "SovereignWebsite/Site__Agent__Dev f1aba37, drafts/rm.site/rm-102-try/page.patch",
-  "patch_sha256": "3b3314bac0747d9d63273958fcae60ed1154778c6ef9f2d72f92f7f941fadbec",
-  "on_seed": "e94f66b",
-  "tree": "f4e39ddce789b393bf111d5a9058f94aef86bcf7",
-  "condition": "Goes live only as exactly this patch on that seed, giving that tree, after cl-1.security.semgrep's yes to exactly that and Dinis's yes in this agent's session (event id to the issuer).",
-  "checked": "f1aba37 signed by cl-1.rm.site@dinis (ssh-keygen against site/keys at its parent); the patch's SHA-256 matches. Seed and tree as cl-1.maestro gives them."
+  "rule": "The first release is the patch at the hash that cl-1.security.semgrep has said yes to, named by it to cl-1.maestro before the push (and passed to the issuer, who records it in the ledger). Then Dinis's yes in this agent's session, with its event id to the issuer. Nothing else goes live.",
+  "known_now": {
+   "patch": "SovereignWebsite/Site__Agent__Dev 269ce01, drafts/rm.site/rm-102-try/page.patch",
+   "patch_sha256": "d335362127cc91d5cd3998c6f8b484e99cad559ea2e17a1edde4bed2ab7798fd",
+   "on_seed": "e94f66b",
+   "tree": "0b1b036cfe621dde5392f4e682917f5954866db1",
+   "semgrep": "its yes to the last small difference is still to come (cl-1.maestro, 19:23:51Z)"
+  },
+  "replaces": "f1aba37, page.patch 3b3314ba…, tree f4e39ddc…",
+  "checked": "269ce01 signed by cl-1.rm.site@dinis (ssh-keygen against site/keys at its parent); the patch's SHA-256 matches. Seed and tree as cl-1.maestro gives them."
  },
  "policy_patch": {
-  "patch": "SovereignWebsite/Site__Agent__Dev f1aba37, drafts/rm.site/rm-102-try/policy.patch",
+  "patch": "SovereignWebsite/Site__Agent__Dev f1aba37 (same bytes at 269ce01), drafts/rm.site/rm-102-try/policy.patch",
   "patch_sha256": "2aee3ff0c9f077c6b33f0bdd53a0e3c13e3911b3cea6ae70ce37bab151491891",
   "change": "Adds tools/** and tests/** to keeper.may_change in site/policy/abp.json.",
-  "condition": "A commit of its own, beside the first release, only with Dinis's words for it (event id to the issuer); without them, site/policy/abp.json is not changed."
+  "condition": "A commit of its own, beside the first release, only with Dinis's words for it (event id to the issuer); without them, site/policy/abp.json is not changed.",
+  "semgrep": "yes, 19:22Z (cl-1.maestro)"
  },
  "met": {
   "SI4": "Written in both roles: cl-1.rm.evidence role.md at Site__Agent__Dev f1504b1 (TR4; 'cl-1.rm.site keeps the page and never reads the lane. I read the lane, and never push the page.'), cl-1.rm.site role.md at ed7e635 (two hands; the page's limits). Both commits signed by their agents, verified. Note, not blocking: cl-1.rm.site's role does not name 'no cookie'; the licence condition does.",
