@@ -1,0 +1,51 @@
+{
+ "agent": "cl-1.send.llm@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-30T11:32Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "asked_by": "itself (queued 2026-12-30T11:31:43Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.llm/",
+  "working": "Issues__Send (011e5f5), SGit-AI__Website__Send (5eb998a), Site__Tool__LLM: all read, not attached; site pushes only after Dinis names them"
+ },
+ "key": {
+  "file": "site/keys/cl-1.send.llm.json",
+  "commit": "Site__Agent__Conductor c96087b (2026-12-30T11:30:19Z), only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:50a97f2629c2a0d5"
+ },
+ "check_joiner": "29 PASS, 2 WARN at fd879d5",
+ "evidence": {
+  "basis": "Dinis in cl-1.send.conductor's session session_018yvwtN5qVuGEcxh5KuyA1R, event a36ca0d9-43df-4407-b75f-1ca8003e9045, 2026-12-30T11:26:57Z (web), read at source by me: 'also I think we need a cl-1.send.llm@dinis dedicated agent , just to focus on the llm workflows and UIs'.",
+  "model_use": "role.md: no paid model call without a quote and Dinis's yes in its session, and whose key and bill is his to decide; no key or credential used because present; tests against a made-up server. Fits R16 and the least-access rule.",
+  "credentials": "Present credentials asked by message on 2026-12-30 (account A rule of 30 Dec: names only what is used).",
+  "signatures": "c96087b and fd879d5 signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "JML-LL1",
+   "blocking": false,
+   "owner": "cl-1.send.llm",
+   "what": "credentials_used: from 30 Dec name only what is used, and of the rest the one sentence of the template (sent by message)."
+  }
+ ],
+ "result": "pass at fd879d5",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 8k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "41c2640d2572",
+  "area/setup.json": "a6f36807a86c",
+  "area/restart.md#key": "d557ed6f6ca9",
+  "area/restart.md#recycle": "077bb13d226c",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "fd879d5"
+}
