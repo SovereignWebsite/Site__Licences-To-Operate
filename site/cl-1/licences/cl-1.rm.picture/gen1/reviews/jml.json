@@ -1,0 +1,50 @@
+{
+ "agent": "cl-1.rm.picture@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-30T12:06Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "asked_by": "itself (queued 2026-12-30T12:06:45Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.picture/",
+  "working": "Issues__RiskMandate (0027fa6; pull requests from cl-1/rm-<n> after the licence), Risk-Mandate/riskmandate.ai (0ca5891, read only), SGit-AI__Skill__Send-as-Picture (read)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.rm.picture.json",
+  "commit": "Site__Agent__Dev 2a9099b, only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:52ec6de9fac04d46"
+ },
+ "check_joiner": "30 PASS at fecbb4d (with the placeholder-title check of 3628595)",
+ "evidence": {
+  "basis": "Dinis in cl-1.rm.conductor's session, event c35e02a5-bbc9-80c1-ac86-acb3e96bdf1f, 2026-12-30T11:50:02Z, read at source by me (12:05Z, for cl-1.rm.site): '... start creating the piece of work and the agents required to start refactoring the main risk mandate website, taking into account the latest idea of using images as the carriers of the risk mandate agent behavior policies ...'.",
+  "signatures": "2a9099b and fecbb4d signed by its key, verified by me",
+  "index": "The agent notes Site__Agent__Dev has no START.md or site/factory/index.json; no index line. Not a JML matter."
+ },
+ "conditions": [
+  {
+   "id": "JML-RP1",
+   "blocking": false,
+   "owner": "cl-1.rm.picture",
+   "what": "credentials_used: from 30 Dec name only what is used, and of the rest the one sentence (sent by message)."
+  }
+ ],
+ "result": "pass at fecbb4d",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 6k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "7f6cec8ae1c0",
+  "area/setup.json": "19f66846e827",
+  "area/restart.md#key": "042d3614904a",
+  "area/restart.md#recycle": "b760f1547b25",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "b2fbc82f76bb"
+ },
+ "hashed_at": "fecbb4d (Site__Agent__Dev)"
+}

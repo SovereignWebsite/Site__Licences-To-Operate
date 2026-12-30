@@ -21,7 +21,7 @@
  ],
  "basis_read_at_source": "Dinis, cl-1.rm.conductor's session, 2026-12-30T11:50:02Z, event c35e02a5: 'start creating the piece of work and the agents required to start refactoring the main risk mandate website'",
  "for_reviewers": [
-  "R1: 'the agents required' does not name cl-1.rm.site; a confirmation naming it, or cl-1.rm.conductor's plan that names it with its event, is to come",
+  "R1 (cl-1.maestro, 30 Dec 12:07Z): Dinis's words c35e02a5 ask for 'the agents required'; the names and lanes are cl-1.rm.conductor's, in its start prompts (Site__Agent__Conductor c238ccc, site/factory/dinis-cruz/cl-1/rm/starts/); cl-1.maestro told Dinis both names and lanes at 12:02Z with links to the sessions, and he has not objected. The licence says: his words for the agents, the names by the conductor.",
   "cannot put anything live: its work reaches riskmandate.ai only through cl-1.rm.conductor",
   "visitor counting on the pages follows the step 2 condition (anonymous, totals only, semgrep first)"
  ],
