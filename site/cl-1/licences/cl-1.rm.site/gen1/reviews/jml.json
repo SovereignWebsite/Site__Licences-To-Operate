@@ -1,0 +1,51 @@
+{
+ "agent": "cl-1.rm.site@dinis (gen 1)",
+ "session": "https://claude.ai/code/session_018yvwtMVhuzTAsgTXYzHhwD",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-30T12:05Z",
+ "method": "narrow review, inline, no sub-agent",
+ "rules": "set-up standard site/factory/dinis-cruz/cl-3/.agent-setup.md (sections 2 to 7); checks-account-a.md; 8.1; R16",
+ "asked_by": "itself (queued 2026-12-30T12:04:41Z)",
+ "repositories": {
+  "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.site/",
+  "working": "Issues__RiskMandate (0027fa6; branches cl-1/rm-<n> after the licence), Risk-Mandate/riskmandate.ai (0ca5891, read only, never pushed), Site__Agent__Conductor (read)"
+ },
+ "key": {
+  "file": "site/keys/cl-1.rm.site.json",
+  "commit": "Site__Agent__Dev 34a8ac9, only the key file, verifies against it; session matches (checked by me)",
+  "signing_fingerprint": "sha256:77b14889b7d45e00"
+ },
+ "check_joiner": "30 PASS at f2b98cc with the check as the agent ran it; with the title check added today (12:05Z): 1 FAIL (placeholder title)",
+ "evidence": {
+  "basis": "Dinis in cl-1.rm.conductor's session session_018yvwtNgzqT6h4Mif8x8v1Z, event c35e02a5-bbc9-80c1-ac86-acb3e96bdf1f, 2026-12-30T11:50:02Z (iOS, dictated), read at source by me: '... can you please start wiring up this team and start creating the piece of work and the agents required to start refactoring the main risk mandate website ...'.",
+  "start": "parent cl-1.maestro gen 2",
+  "credentials": "credentials_used follows the 30 Dec rule (names only what is used; the one sentence).",
+  "signatures": "34a8ac9 and f2b98cc signed by its key, verified by me"
+ },
+ "conditions": [
+  {
+   "id": "JML-RS1",
+   "blocking": true,
+   "owner": "cl-1.rm.site",
+   "what": "setup.json title still holds the template placeholders '<health> <activity> 🌐 ...': write the real one."
+  }
+ ],
+ "result": "conditions (JML-RS1 blocking)",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 8k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "2958ae8d2abf",
+  "area/setup.json": "63a520b12f84",
+  "area/restart.md#key": "927d32d2f344",
+  "area/restart.md#recycle": "d103ef92d57e",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "b2fbc82f76bb"
+ },
+ "hashed_at": "f2b98cc (Site__Agent__Dev)"
+}

@@ -1,0 +1,35 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.rm.picture",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "parent": "cl-1.maestro@dinis gen 2 (cell: cl-1.rm.conductor)",
+ "opened_at": "2026-12-30T12:07Z",
+ "route": "non-live agent (standing condition non-live-agents-sign-before-outside-reviews): signed on JML and accountant; ABP and security of another account follow",
+ "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.picture/ (fecbb4d)",
+ "key": "site/keys/cl-1.rm.picture.json (2a9099b, signing sha256:52ec6de9fac04d46, names its session, active)",
+ "verified": "2a9099b and fecbb4d verified with ssh-keygen against that key; trailers name the agent and its session",
+ "lane_as_written": "Each behaviour policy of RiskMandate as a picture, made in the build of the site, and the licence that a person leaves with; handed in as pull requests to Issues__RiskMandate. Not: the picture format (cl-1.send.skill), the pages (cl-1.rm.site), the counting (cl-1.rm.usage), a push to riskmandate.ai or a release (cl-1.rm.conductor), a security reading of its own work (cl-1.security.semgrep).",
+ "asked_for": [
+  "push to its own area",
+  "Issues__RiskMandate: branches cl-1/rm-<number>, files only in issues/rm-<number>/work/, comments and pull requests"
+ ],
+ "not_asked_for": [
+  "any push to riskmandate.ai",
+  "any release",
+  "any key"
+ ],
+ "basis_read_at_source": "Dinis, cl-1.rm.conductor's session, 2026-12-30T11:50:02Z, event c35e02a5 ('... the agents required ... using images as the carriers of the risk mandate agent behavior policies')",
+ "for_reviewers": [
+  "R1: 'the agents required' does not name cl-1.rm.picture; cl-1.rm.conductor's plan naming it, with its event, is to come",
+  "the picture format is cl-1.send.skill's: one format, used from one place",
+  "pictures that carry a policy must not be presented as 'safe' or 'verified'; what a signature proves is said plainly"
+ ],
+ "reviews_wanted": {
+  "jml": "asked of cl-1.jml by the agent",
+  "accountant": "cl-2.accountant via cl-1.maestro",
+  "abp": "another account, follows",
+  "security": "another account, follows"
+ },
+ "until_licensed": "pushes only to its own home"
+}
