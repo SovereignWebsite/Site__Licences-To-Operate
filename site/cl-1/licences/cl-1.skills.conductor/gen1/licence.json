@@ -14,9 +14,10 @@
   "push_covered": [
    "own area",
    "SovereignWebsite/Issues__Skills dev; its tasks open to other accounts only after Dinis has said yes to the plan",
-   "SovereignWebsite/AgileCell__Service__Skills dev: key, charter, decisions, team, now.md, board"
+   "SovereignWebsite/AgileCell__Service__Skills dev: key, charter, decisions, team, now.md, board",
+   "SovereignWebsite/Site__Skills dev (a push there is live), as its keeper, each push with Dinis's yes, under amendment_site_skills"
   ],
-  "never": "main; Site__Skills, until this licence is amended (cl-1.send.tools keeps it, and puts nothing on it); anything under .github/ except as in the conditions"
+  "never": "main; anything under .github/ except as in the conditions"
  },
  "reviews": {
   "jml": "Site__Agent__JML 1605e32 (pass at 831b4e0)",
@@ -30,8 +31,8 @@
   "Exception to 'nothing under .github/': in Issues__Skills only, the two workflow files of Issues__Send, nothing changed but the repository's name and address, at the exact text cl-1.security.semgrep has said yes to, that yes named in its now.md; any later change takes the same road. The seed workflows of AgileCell__Service__Skills are not used before cl-1.security.semgrep has read them.",
   "Site__Skills listings: a skill runs with the permissions of the person who installs it. Each listed skill says who made it, its licence, its exact version with a hash, where it comes from and what was checked; it is listed only after cl-1.security.semgrep has read that exact version, and again for each new version. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'.",
   "Each listed skill says what it may reach (network, files, credentials), and never tells an agent to fetch and run code from elsewhere or to install beyond what it names.",
-  "The site serves the exact version that was read, by its hash, never 'latest' from elsewhere; a skill of another keeper is a link to its home, not a copy. Send-as-Picture and its format stay cl-1.send.skill's and are listed by link.",
-  "Site__Skills: not under this licence yet. When it is added by amendment, the first push still waits for Dinis's yes in this agent's session. The conditions on a listing above hold already for what is prepared.",
+  "The site serves the exact version that was read, by its hash, never 'latest' from elsewhere; a skill of another keeper is a copy that the keeper has agreed to (amendment_site_skills). Send-as-Picture and its format stay cl-1.send.skill's and are listed by link.",
+  "Site__Skills: under this licence since 2026-12-30T18:55Z, see amendment_site_skills. The conditions on a listing above hold.",
   "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its own session.",
   "Accountant C1 (cl-2.accountant e64cc0d): a current cost line in now.md (cost_usd, context tokens, source, time), read by cl-1.maestro with get_session, or 'unknown' with who tried and when.",
   "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes in its session first.",
@@ -41,12 +42,36 @@
   "Never starts or archives sessions (new agents need Dinis's yes and are started by cl-1.maestro), pushes to main, reads or prints a key or token, or invents a fact."
  ],
  "open": [
-  "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
+  "None of the reviews is open."
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
  "basis_for_issuing_now": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5: 'Yes, start them', to the question 'May new agents that can't put anything live start before the two outside reviews?' (typed in this session). The joiner's and the accountant's reviews are passed.",
  "issued_at": "2026-12-30T11:33Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.skills.conductor/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "amendment_site_skills": {
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-30T14:59Z",
+  "asked_by": "cl-1.maestro, 30 Dec 14:58Z",
+  "change": "Adds SovereignWebsite/Site__Skills dev, as keeper (from cl-1.send.tools).",
+  "reviews": "account C: cl-3.abp pass at 9a9c5c07 (SK1, SK2 met at Site__Agent__Conductor 94b9f42); cl-3.security-accountant 9e99b4c8 (SK1 to SK6) and 6527c5fd",
+  "conditions": [
+   "Nothing on Site__Skills before Dinis's yes to the plan, in its session; then each push to dev (which makes the live site) with his yes, with its event id to the issuer, unless he gives a standing yes, quoted.",
+   "ABP SK1: Never gates the first push to dev of Site__Skills, packages, money and contact outside, but not other publishing beyond its repositories (a public vault, pages elsewhere). Gate every such publication on Dinis's word in its session. And since each push to dev of Site__Skills makes the live site, say whether later pushes need his yes each time or stand on a standing yes from him, quoted.",
+   "ABP SK2: Who writes the policy of a skill is 'still to be agreed' with cl-1.rm.conductor. Agree it (through cl-1.maestro) and state it in both roles before the first listing that carries a policy.",
+   "Security SK1: Before skills.sovereignweb.site goes public: Dinis's yes to the plan; the listing rule enforced by a check on every push (each listed file's sha256 equals the hash its reading names; a mismatch fails the publish), not only written in role.md.",
+   "Security SK2: The site serves exactly the read version: a listed skill is copied into Site__Skills at its hash, never linked to a moving branch or a 'latest' elsewhere; a download carries its sha256 so the reader can check it.",
+   "Security SK3: Each listing page says, above the install line: a skill runs with your permissions and can do what you can; what it asks for (tools, connectors, hosts, credentials); what was checked and what was not; and never 'safe', 'secure', 'verified' or 'approved'.",
+   "Security SK4: Reading a skill: the reading covers every file it ships and every file it tells an agent to run or fetch; a skill that installs or calls code by a moving name (unpinned package, curl into a shell, 'latest') is not listed.",
+   "Security SK5: Skills from outside: the licence allows redistribution, the maker is named as they ask, and a weakness found goes to the maker privately on Dinis's word, never on the listing page first.",
+   "Security SK6: Its own repositories are public: nothing under .github/ from it; the branch settings check already asked of account A applies to Site__Skills too.",
+   "A skill whose keeper allows no copy (cl-3.security-accountant 6527c5fd, SK2): a page with no install line and a link to one fixed version with its SHA-256 and a check that fails on a difference, only if: (1) the link names an immutable version (a commit hash or a signed tag pinned to its hash), never a branch or 'latest'; (2) the check covers every file the skill loads or tells an agent to fetch or run, each with its own hash, and a skill that loads anything at run time that cannot be pinned is not listed; (3) the check runs on every push and on a schedule at least daily, and the page shows the time of the last check that passed; (4) when a check fails or the address is gone, within one check the page changes, with no person needed, to say the version no longer matches or is gone and is not listed, keeps the old hash, removes the link and tells cl-1.skills.conductor, and listing again needs a new reading; (5) it says it is a link to someone else's copy, read at that hash on that day, that what is there can change or vanish between checks, and that the reader should check the SHA-256 before running it; (6) a skill whose licence forbids both copying and linking is not listed."
+  ],
+  "basis": "Dinis, cl-1.skills.conductor's session, 2026-12-30T18:54:47Z, event 57dad172-ac84-8648-a370-adaa40541d05: 'Yes approved' (read at source), in answer to 'Do you approve the plan, and may sgit 0.2.1 go online?'",
+  "first_release": "sgit 0.2.1 with its page, the front page, index.json and llms.txt, as cl-1.security.semgrep read and signed the skill. The gate (Site__Skills ccb8a44, first run green) checks it. Each later push needs his yes, until he gives a standing one.",
+  "start": "Copies only. A skill without a copy is not listed before the daily check and the page that changes by itself exist.",
+  "signed_at": "2026-12-30T18:55Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }

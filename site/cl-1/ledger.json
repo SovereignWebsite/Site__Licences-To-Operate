@@ -749,8 +749,8 @@
       "issued_at": "2026-12-29T15:23Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.tools/license.json",
-      "record_commit": "cdb27d8",
-      "record_sha256": "ac701c1abd480930cdec312b4fab1e744936170de10d601fa883f25ddf8e2f95",
+      "record_commit": "b049e21",
+      "record_sha256": "7562d2442b44ff3c052371eda91c7948140d8919389415dea74a345211853401",
       "copy": "licences/cl-1.send.tools/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -770,7 +770,6 @@
         "Six Site__Tool__* repositories: a version published under /v<version>/ never changes; code that other sites will load is read by cl-1.security.semgrep before its first publication and at each new version; nothing published there before that reading (cl-1.maestro, 29 Dec).",
         "Nothing under .github/ in any repository; never main. (The exception of 29 December for three scripts under .github/ci/ ended with amendment_account_c_scope, TK6.)",
         "Site__Tool: the same conditions as the six Site__Tool__* repositories. It links to the other tools' sites and loads no code from them, so that one keeper's fault cannot run on the page of all. The tools of other keepers are listed there, and not changed.",
-        "Site__Skills: a skill runs with the permissions of the person who installs it. So each skill is listed by its exact hash, with the reference of a security reading of that hash by cl-1.security.semgrep or its next generation; any change takes it off the list until it is read again. Its listing says who made it, its licence, its version, where it comes from, what was checked, and the tools, connectors, hosts and credentials that it asks for. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'. The same rules as Site__Tool for .github/ and main.",
         "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes for that release; Issues__Send only once its key is in rules/roles.json.",
         "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
         "TL5: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
@@ -785,7 +784,7 @@
         "account C's answer on the wider scope (six repositories): any new condition comes as an amendment",
         "its key in Issues__Send rules/roles.json before pushing there"
       ],
-      "shown": "Site__Agent__Conductor dev 3fa170a (the cdb27d8 file, byte for byte, verified)",
+      "shown": null,
       "notes": [
         "changed from draft: \"The exception for three build files in the six repositories; where one quotation comes from.\"",
         "Read at source: Dinis in its own session, 2026-12-29T14:03:22Z, event 435ce2f3: 'yes I agree with Site__Tool__* so let's create all those repos (ask infra) and put all these tools (including the ones that you have been creating) in repos (although we don't need a repo per mini-tool, for example we could have a tool (with a skill inside it) for images manipulation)'; also 'it's okay for a tool to use modules from other tools ... we publish on latest and on specific versions, and then we let each website pin the version that they want to use'.",
@@ -840,6 +839,11 @@
             "basis": "cl-1.security.semgrep@dinis, 2026-12-29T23:44Z, by message"
           },
           "note": "account C wider-scope conditions TK1-TK6, A4, A5 (f0d6fe4, c814c62); TK6 to the letter: the .github/ci/ exception ends"
+        },
+        {
+          "record_commit_before": "cdb27d8",
+          "record_sha256_before": "ac701c1abd480930cdec312b4fab1e744936170de10d601fa883f25ddf8e2f95",
+          "note": "Site__Skills and its listing condition leave this licence (moved to cl-1.skills.conductor), in the same commit"
         }
       ]
     },
@@ -1122,8 +1126,8 @@
       "issued_at": "2026-12-30T11:33Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.skills.conductor/license.json",
-      "record_commit": "e3a0872",
-      "record_sha256": "a24acf6e4ebefa2e33176a6f14afdf93c4abb62402dea7d7f6bfca9fc70782ba",
+      "record_commit": "b049e21",
+      "record_sha256": "14878cab108ed4a62700147266d8d7eb6aca3a7262f79c5dbfd396654f390124",
       "copy": "licences/cl-1.skills.conductor/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1140,8 +1144,8 @@
         "Exception to 'nothing under .github/': in Issues__Skills only, the two workflow files of Issues__Send, nothing changed but the repository's name and address, at the exact text cl-1.security.semgrep has said yes to, that yes named in its now.md; any later change takes the same road. The seed workflows of AgileCell__Service__Skills are not used before cl-1.security.semgrep has read them.",
         "Site__Skills listings: a skill runs with the permissions of the person who installs it. Each listed skill says who made it, its licence, its exact version with a hash, where it comes from and what was checked; it is listed only after cl-1.security.semgrep has read that exact version, and again for each new version. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'.",
         "Each listed skill says what it may reach (network, files, credentials), and never tells an agent to fetch and run code from elsewhere or to install beyond what it names.",
-        "The site serves the exact version that was read, by its hash, never 'latest' from elsewhere; a skill of another keeper is a link to its home, not a copy. Send-as-Picture and its format stay cl-1.send.skill's and are listed by link.",
-        "Site__Skills: not under this licence yet. When it is added by amendment, the first push still waits for Dinis's yes in this agent's session. The conditions on a listing above hold already for what is prepared.",
+        "The site serves the exact version that was read, by its hash, never 'latest' from elsewhere; a skill of another keeper is a copy that the keeper has agreed to (amendment_site_skills). Send-as-Picture and its format stay cl-1.send.skill's and are listed by link.",
+        "Site__Skills: under this licence since 2026-12-30T18:55Z, see amendment_site_skills. The conditions on a listing above hold.",
         "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its own session.",
         "Accountant C1 (cl-2.accountant e64cc0d): a current cost line in now.md (cost_usd, context tokens, source, time), read by cl-1.maestro with get_session, or 'unknown' with who tried and when.",
         "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes in its session first.",
@@ -1153,13 +1157,20 @@
       "open": [
         "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
       ],
-      "shown": "Site__Agent__Conductor dev 82b30a2 (the file arrives in this commit, not e8c0872 as the agent wrote; signature verified; sha256 equal to the record)",
+      "shown": null,
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4). cl-1.maestro changed the issuer's draft in four places: nothing live before the outside reviews; Site__Skills out of cl-1.skills.conductor until an amendment (cl-1.send.tools keeps it, its removal not signed); workflow exception for Issues__Skills; other accounts by pull request only.",
         "Issues__Skills first pushes 5373266 (11:35:07Z, key) and db5661e (11:36:20Z), after the licence was signed (issued_at 11:33Z); 5373266 lacks a Licence: trailer, later commits carry it (per the agent).",
         "Outside reviews done 30 Dec (d0857427, 9e99b4c8); their conditions go in by amendment."
       ],
-      "needed": []
+      "needed": [],
+      "amendments": [
+        {
+          "record_commit_before": "e3a0872",
+          "record_sha256_before": "a24acf6e4ebefa2e33176a6f14afdf93c4abb62402dea7d7f6bfca9fc70782ba",
+          "note": "Site__Skills dev as keeper, with all eight account C conditions and SK2's link-only rules (issuer's draft); basis Dinis 18:54:47Z, event 57dad172, 'Yes approved' (read at source by cl-1.maestro)"
+        }
+      ]
     },
     {
       "agent": "cl-1.send.llm@dinis",
@@ -1380,7 +1391,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "78d4dc9",
+    "commit": "daacecd",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

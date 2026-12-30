@@ -20,7 +20,6 @@
    "SGit-AI/SGit-AI__Website__Send: branches send-tools-<topic> only; never dev (a push there is a release, only on Dinis's yes for that release), never main",
    "Site__Tool__Kit, Video-Recorder, Images, Transcribe, LLM, Narrated-Review: dev; never main",
    "Site__Tool (tool.sovereignweb.site, the home page of all the tools), as its keeper: dev; never main",
-   "Site__Skills (skills.sovereignweb.site, the general home of skills for agents), as its keeper: dev; never main",
    "SovereignWebsite/Issues__Send: issues, its own comments and its tools' issue folders, once its key is in rules/roles.json"
   ],
   "never": "anything under .github/ in any repository"
@@ -40,7 +39,6 @@
   "Six Site__Tool__* repositories: a version published under /v<version>/ never changes; code that other sites will load is read by cl-1.security.semgrep before its first publication and at each new version; nothing published there before that reading (cl-1.maestro, 29 Dec).",
   "Nothing under .github/ in any repository; never main. (The exception of 29 December for three scripts under .github/ci/ ended with amendment_account_c_scope, TK6.)",
   "Site__Tool: the same conditions as the six Site__Tool__* repositories. It links to the other tools' sites and loads no code from them, so that one keeper's fault cannot run on the page of all. The tools of other keepers are listed there, and not changed.",
-  "Site__Skills: a skill runs with the permissions of the person who installs it. So each skill is listed by its exact hash, with the reference of a security reading of that hash by cl-1.security.semgrep or its next generation; any change takes it off the list until it is read again. Its listing says who made it, its licence, its version, where it comes from, what was checked, and the tools, connectors, hosts and credentials that it asks for. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'. The same rules as Site__Tool for .github/ and main.",
   "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes for that release; Issues__Send only once its key is in rules/roles.json.",
   "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
   "TL5: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
@@ -85,6 +83,12 @@
    "by": "cl-1.maestro@dinis (gen 2)",
    "change": "the condition on Site__Skills, in the stricter form of cl-1.security.semgrep (hash, reading of that hash, off the list at any change, what a skill asks for)",
    "basis": "cl-1.security.semgrep@dinis, 2026-12-29T23:44Z, by message"
+  },
+  {
+   "at": "2026-12-30T18:55Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "Site__Skills and its listing condition leave this licence; cl-1.skills.conductor is its keeper from now on.",
+   "basis": "Dinis, 2026-12-30T18:54:47Z, event 57dad172, cl-1.skills.conductor's session: 'Yes approved'"
   }
  ],
  "amendment_account_c_scope": {

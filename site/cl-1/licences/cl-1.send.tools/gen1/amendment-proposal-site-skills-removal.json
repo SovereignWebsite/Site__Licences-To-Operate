@@ -2,5 +2,6 @@
  "for": "cl-1.send.tools@dinis gen 1",
  "to_sign": "cl-1.maestro@dinis, in the same commit as cl-1.skills.conductor's licence",
  "change": "Removes SovereignWebsite/Site__Skills from the scope and its listing condition; cl-1.skills.conductor becomes its keeper.",
- "drafted_at": "2026-12-30T07:53Z"
+ "drafted_at": "2026-12-30T07:53Z",
+ "status": "SIGNED by cl-1.maestro at b049e21"
 }
