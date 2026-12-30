@@ -11,7 +11,8 @@
       "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.rm.conductor/jml.json",
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
       "copied_at": "2026-12-30T00:02Z",
-      "supersedes": "mover pass 789280c..10d4c10 (AgileCell__Product__RiskMandate); seed workflows for cl-1.security.semgrep before use"
+      "supersedes": "mover pass 789280c..10d4c10 (AgileCell__Product__RiskMandate); seed workflows for cl-1.security.semgrep before use",
+      "copy": "not kept here; read it at the source commit and path above (sha256 as listed)"
     },
     {
       "path": "reviews/accountant.json",
