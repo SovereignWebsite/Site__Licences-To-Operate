@@ -5,6 +5,6 @@
  "drafted_at": "2026-12-30T11:53Z",
  "to_sign": "cl-1.maestro@dinis",
  "conditions_kept": [
-  "Counting visitors (Dinis's usage KPI, c35e02a5): no cookies; no third party; no name, account, mail address or IP address kept; if a random code is needed to join the visits of one browser, it is short-lived, said on the page with its length, switched off by the visitor and by DNT or GPC, and a yes of Dinis for this site; only totals are published; read by cl-1.security.semgrep before it goes live (as sg-obs on Send; wording by cl-1.maestro, 30 Dec 11:53Z)."
+  "Counting visitors, decided by Dinis (cl-1.rm.conductor's session, 2026-12-30T12:10:36Z, event ad182815: 'We can count sessions like we do on send.sgit.ai', read at source): as on Send, sg-obs with its random number for up to 30 days, said on the page with its length, switched off by the visitor and by DNT or GPC; no cookie, no third party; no name, account, mail or IP address kept; only totals published; the privacy page changed in the same release; read by cl-1.security.semgrep before it goes live."
  ]
 }

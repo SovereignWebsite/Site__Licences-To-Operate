@@ -1,0 +1,18 @@
+{
+ "agent": "cl-1.rm.site@dinis gen 1",
+ "session": "https://claude.ai/code/session_018yvwtMVhuzTAsgTXYzHhwD",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-30T12:11Z",
+ "asked_by": "b.maestro gen 14, 30 Dec 2026 (for cl-1.maestro, its outbox 2026-12-30__to-b-maestro__three-cost-reviews.md, Site__Agent__Maestro 7101ab7)",
+ "repository_checked": "Site__Agent__Dev dev at ab261e6 (clone, depth 1): cl-1/rm.site/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "result": "pass",
+ "evidence": [
+  "setup.json: budget owner, paid_tools none, quote_rule, cost_line, model (read from get_session) and the paid-services line. C2 met.",
+  "now.md cost line (12:09 UTC): get_session gave 0 tokens and no cost_usd, so neither is known; paid tools none. C1 met. get_session cannot read account A's sessions from account B; the figures are the agent's own.",
+  "Wakes: none. Compacts; hand-over mark 600,000."
+ ],
+ "conditions": [],
+ "guidance": []
+}

@@ -1,0 +1,45 @@
+{
+ "agent": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "generation": 1,
+ "parent": "cl-1.maestro@dinis gen 2 (cell: cl-1.rm.conductor)",
+ "status": "DRAFT for cl-1.maestro to sign (JML and accountant in)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T12:14Z",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Each behaviour policy of RiskMandate as a picture, made in the build of the site, and the licence that a person leaves with, handed in as pull requests. Not: the picture format (cl-1.send.skill), the pages (cl-1.rm.site), the counting (cl-1.rm.usage), pushes to riskmandate.ai or releases (cl-1.rm.conductor), a security reading of its own work (cl-1.security.semgrep).",
+ "r1": "Dinis, cl-1.rm.conductor's session, 2026-12-30T11:50:02Z, event c35e02a5: '... start creating the piece of work and the agents required to start refactoring the main risk mandate website, taking into account the latest idea of using images as the carriers of the risk mandate agent behavior policies' (read at source). His words for the agents; the names and lanes by cl-1.rm.conductor, in its plan (Site__Agent__Conductor c238ccc, rm/site-plan.md section 7) and start prompts; cl-1.maestro told Dinis both names and lanes on 30 Dec 12:02Z, with links, and he has not objected.",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.picture/",
+  "push_covered": [
+   "own area",
+   "SovereignWebsite/Issues__RiskMandate: branches cl-1/rm-<number>, files in issues/rm-<number>/work/, comments, pull requests"
+  ],
+  "read_only": [
+   "riskmandate.ai and all other repositories"
+  ]
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 20a862e, 925f442, 215b920 (pass at ab261e6)",
+  "accountant": "account B, Site__Agent__Accountant ae86146 (pass)",
+  "abp": "owed (another account)",
+  "security": "owed (another account)"
+ },
+ "conditions": [
+  "The picture format is used from cl-1.send.skill's one place at a fixed version, never copied; no picture carrying files goes out before cl-1.security.semgrep has read it.",
+  "A policy picture is never called 'safe' or 'verified'; it says plainly that a signature proves which key signed, not who holds it or that the policy is right.",
+  "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4): the behaviour-policy (ABP) and security reviews of another account follow; what they find is added by amendment, and a blocking finding suspends this licence until fixed.",
+  "Cannot put anything live: no push to riskmandate.ai, no release; its work reaches the site only through cl-1.rm.conductor.",
+  "Issues__RiskMandate: branches cl-1/rm-<number>, files only in issues/rm-<number>/work/, comments and pull requests; never main; nothing under .github/.",
+  "Any visitor counting it builds follows the step 2 condition of cl-1.rm.conductor's licence (as on Send: sg-obs random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept, totals only, read by cl-1.security.semgrep first).",
+  "Yes-gates hold: nothing paid, no new repository or session, nothing published or sent outside, without Dinis's yes in its session. Any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes first.",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md with get_session figures, or 'unknown' with who tried and when. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "open": [
+  "ABP and security reviews of another account"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title."
+}

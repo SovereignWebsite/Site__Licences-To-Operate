@@ -23,11 +23,12 @@
  },
  "reviews": {
   "jml": "Site__Agent__JML 169dbb5 (pass at fd879d5)",
-  "accountant": "PENDING",
+  "accountant": "account B, Site__Agent__Accountant ae86146 (condition C2)",
   "abp": "PENDING",
   "security": "PENDING"
  },
  "conditions": [
+  "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes first.",
   "No call to a paid model, and no credential used, without a quote and Dinis's yes in its session; whose key and whose bill is his to say.",
   "A page that sends anything to a model says plainly to the visitor what is sent, to whom, and that it leaves the browser; nothing is sent before the visitor chooses to; no key in a page.",
   "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes.",

@@ -1,0 +1,26 @@
+{
+ "agent": "cl-1.send.llm@dinis gen 1",
+ "session": "https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-30T12:11Z",
+ "asked_by": "b.maestro gen 14, 30 Dec 2026 (for cl-1.maestro, its outbox 2026-12-30__to-b-maestro__three-cost-reviews.md, Site__Agent__Maestro 7101ab7)",
+ "repository_checked": "Site__Agent__Conductor dev at f653887 (clone, depth 1): cl-1/send.llm/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "result": "conditions",
+ "evidence": [
+  "setup.json: budget owner Dinis Cruz, paid_tools none, quote_rule (quote and yes before any paid model, tool or new service; a made-up server until then), cost_line now.md. No model field and no line on paid or metered services present in the environment.",
+  "Wakes: none, stated. Recycle: compacts, does not recycle.",
+  "now.md cost line (11:31 UTC): no cost figure at first reading; paid tools none. get_session cannot read account A's sessions from account B; the figures are the agent's own."
+ ],
+ "conditions": [
+  {
+   "id": "C2",
+   "what": "setup.json budget: add 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes first."
+  }
+ ],
+ "guidance": [
+  "C1 is met in form; refresh the cost line at the next real update, with the time.",
+  "This agent builds with models: quote before the first call to a paid one, with who pays."
+ ]
+}
