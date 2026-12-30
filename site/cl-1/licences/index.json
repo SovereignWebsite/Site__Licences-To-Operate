@@ -569,6 +569,7 @@
       "folder": "/cl-1/licences/cl-1.rm.site/gen1/",
       "files": [
         "amendment-abp-site.draft.json",
+        "amendment-try-site.draft.json",
         "licence.draft.json",
         "licence.json",
         "manifest.json",
@@ -1008,7 +1009,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "daacecd",
+    "commit": "6f4b958",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

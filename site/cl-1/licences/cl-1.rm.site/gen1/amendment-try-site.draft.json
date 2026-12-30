@@ -1,0 +1,19 @@
+{
+ "for": "cl-1.rm.site@dinis gen 1",
+ "status": "DRAFT, unsigned; account C asked whether its reviews for abp.sgit.ai hold for this scope",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T18:59Z",
+ "asked_by": "cl-1.maestro, 30 Dec 18:59Z",
+ "change": "Adds SovereignWebsite/Site__Tool__RiskMandate-Try dev, as keeper (riskmandate-try.tool.sovereignweb.site, Dinis's feedback page). A push to dev there puts it live.",
+ "basis": "Dinis, cl-1.maestro's session, 2026-12-30T18:58:42Z, event 52e18381: 'Yes infra can create it', to 'May cl-1.infra create the public repository Site__Tool__RiskMandate-Try, with the address riskmandate-try.tool.sovereignweb.site, for your feedback page?' (his words read at source; the question as cl-1.maestro quotes it). His words name the repository and address, not this agent; the keeper is by cl-1.maestro.",
+ "conditions": [
+  "Account C's conditions of 05e705a4 as far as they fit: work on a branch with a pull request; merge only after cl-1.security.semgrep's yes to the exact commit and Dinis's yes; no direct push to dev or main; no cookie, no analytics, no outside script or font; nothing under .github/ from this agent.",
+  "The page talks to the one lane of cl-1.rm.evidence only; no language model for now.",
+  "The visitor's private key never leaves the browser.",
+  "The page says that it is a trial and that its key may be lost.",
+  "No word of what somebody wrote is kept by the page or shown to anybody else.",
+  "cl-1.security.semgrep reads each release at its exact hash.",
+  "The first release and each later one have Dinis's yes in its session, with its event id to the issuer.",
+  "Never main."
+ ]
+}
