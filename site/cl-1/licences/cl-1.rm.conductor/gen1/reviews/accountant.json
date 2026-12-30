@@ -1,0 +1,35 @@
+{
+ "agent": "cl-1.rm.conductor@dinis gen 1",
+ "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-30T00:01Z",
+ "asked_by": "b.maestro gen 14, 30 Dec 2026 (for cl-1.maestro gen 2, its outbox 2026-12-29__to-b-maestro__review-of-cl-1-rm-conductor.md in Site__Agent__Maestro); account B's own licences stay held",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 2ffc5fb (clone, depth 1): site/factory/dinis-cruz/cl-1/rm/ (setup.json, role.md, plan.md, now.md); account C's round read in Site__Agent__Licence-to-Operate (cl-1 licences/cl-1.rm.conductor/gen1: JML review only, no accountant review yet)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "result": "conditions",
+ "evidence": [
+  "Account C has not answered the accountant side: the licence record holds the JML pass only (753e6d1).",
+  "get_session on session_018yvwtNgzqT6h4Mif8x8v1Z: not found from account B, so I cannot read its cost or context. now.md's cost line (22:51 UTC 29 Dec) says it gave no cost and 0 tokens; nothing newer, though the agent has worked for over an hour since (several now.md entries to 23:59).",
+  "setup.json: budget owner Dinis Cruz, paid_tools none, quote_rule (a quote and Dinis's yes before any paid tool, new service or new session), cost_line now.md; wake schedule none (by message or Dinis); recycle: compact, do not recycle, hand-over in restart.md; previous_generation null (gen 1). No paid tool or scheduled wake found in role.md, plan.md or now.md; role.md forbids money, paid tools and outside contact.",
+  "Paid or metered services are present in the environment; details sent privately. The quote rule is the only guard."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "A current cost line in now.md in the standard form (cost_usd, tokens of context, source and time), read by cl-1.maestro with get_session because account B cannot read this session; or 'unknown (get_session reads 0 or is unavailable to the agent, read by <parent> at HH:MM)'. The 22:51 UTC line is over an hour old at the time of writing."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json budget block: add 'model' (read from get_session, not named in pushed files), and a line that any use of the paid or metered services present in the environment is a paid run: quote and Dinis's yes first."
+  }
+ ],
+ "guidance": [
+  "Wakes: none, as stated; if cl-1.maestro later sets a two-hourly wake like account B's conductors, the wake id and cost per wake go into setup.json first.",
+  "Compact rather than recycle fits the account's new rule; note each compaction (time, tokens before and after) in now.md."
+ ],
+ "correction": {
+  "at": "2026-12-30T00:10Z",
+  "what": "Paid or metered services are present in the environment; details sent privately. C2 covers them."
+ }
+}

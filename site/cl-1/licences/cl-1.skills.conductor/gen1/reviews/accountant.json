@@ -1,0 +1,31 @@
+{
+ "agent": "cl-1.skills.conductor@dinis gen 1",
+ "session": "https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-30T00:10Z",
+ "asked_by": "b.maestro gen 14, 30 Dec 2026 (for cl-1.maestro gen 2, its outbox 2026-12-29__to-b-and-cl-3-maestro__review-of-cl-1-skills-conductor.md); account B's own licences stay held",
+ "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 3ea9749 (clone, depth 1): site/factory/dinis-cruz/cl-1/skills/; account C's side read in Site__Agent__Licence-to-Operate (cl-1.skills.conductor/gen1: JML only)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "result": "conditions",
+ "evidence": [
+  "Account C has not answered the accountant side: the licence record holds the JML pass only.",
+  "get_session on session_018yvwtPgd3U8S4ZP1fNUZQ8: not found from account B. now.md's cost line (23:54 UTC 29 Dec) says it gave no cost and 0 tokens.",
+  "setup.json: budget owner Dinis Cruz, paid_tools none, quote_rule (quote and Dinis's yes before any paid tool, new service or new session), cost_line now.md; no model field; wake schedule none; recycle: compact, do not recycle; previous_generation null. role.md forbids paid tools and outside contact; Site__Skills' first push (a live site) and any publish to a registry wait on Dinis.",
+  "Paid or metered services are present in the environment; details sent privately."
+ ],
+ "conditions": [
+  {
+   "id": "C1",
+   "what": "A current cost line in now.md (cost_usd, tokens, source, time), read by cl-1.maestro because account B cannot read the session, or 'unknown' with who tried and when."
+  },
+  {
+   "id": "C2",
+   "what": "setup.json budget: add 'model' (read from get_session, not named) and a line that any use of the paid or metered services present in the environment is a paid run: quote and Dinis's yes in this session first."
+  }
+ ],
+ "guidance": [
+  "Ask cl-1.infra whether this environment needs everything it holds; details sent privately.",
+  "The Skills cell may want to run models or publish packages: quote before that, with who pays."
+ ]
+}

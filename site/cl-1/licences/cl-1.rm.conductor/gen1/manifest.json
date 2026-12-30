@@ -12,6 +12,15 @@
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
       "copied_at": "2026-12-30T00:02Z",
       "supersedes": "mover pass 789280c..10d4c10 (AgileCell__Product__RiskMandate); seed workflows for cl-1.security.semgrep before use"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "bd28627059407e4a592d4a31778bae1d35bb85dbb42d5a605b6dea28ebfefbc1",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "e64cc0d",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-1.rm.conductor/gen1/accountant.json",
+      "source_signed_by": "cl-2.accountant@dinis (account B; verified with ssh-keygen against site/keys at the commit's parent)",
+      "copied_at": "2026-12-30T07:52Z"
     }
   ],
   "updated_at": "2026-12-30T00:02Z"

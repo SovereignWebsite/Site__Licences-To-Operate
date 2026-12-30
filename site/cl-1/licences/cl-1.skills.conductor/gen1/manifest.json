@@ -12,6 +12,15 @@
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
       "copied_at": "2026-12-29T23:58Z",
       "supersedes": "pass at 831b4e0; not blocking: role.md 8.1 line; credential names listed are placeholders"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "cb4b5f8b894c08645675596ee7cfdf10edd87dcab4b7101b7644fe1cde565a47",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "e64cc0d",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-1.skills.conductor/gen1/accountant.json",
+      "source_signed_by": "cl-2.accountant@dinis (account B; verified with ssh-keygen against site/keys at the commit's parent)",
+      "copied_at": "2026-12-30T07:52Z"
     }
   ],
   "updated_at": "2026-12-29T23:58Z"

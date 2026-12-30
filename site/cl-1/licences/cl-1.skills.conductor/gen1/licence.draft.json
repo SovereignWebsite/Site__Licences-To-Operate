@@ -1,0 +1,46 @@
+{
+ "agent": "cl-1.skills.conductor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPgd3U8S4ZP1fNUZQ8",
+ "generation": 1,
+ "parent": "cl-1.maestro@dinis gen 2",
+ "status": "DRAFT, not ready to sign: PENDING: conditions from the behaviour-policy (ABP) and security reviews, asked of account B (waiting for Dinis's yes in its two sessions) or account C; added before signing. Signed in the same commit as the amendment that takes Site__Skills out of cl-1.send.tools.",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T07:53Z",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Conductor of the Skills cell and keeper of Site__Skills (skills.sovereignweb.site), the general home of skills for agents. Not: Send-as-Picture and its format (cl-1.send.skill, listed by link); tool pages (cl-1.send.tools).",
+ "r1": "Dinis, cl-1.maestro's session, 2026-12-29T23:45:04Z (82f2b35d, names cl-1.skills.conductor), completed by 23:48:04Z (304bef7b); infra's session 23:42:50Z (68231f98) and 23:48:50Z (438559d0); all read at source.",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/skills/",
+  "push_covered": [
+   "own area",
+   "SovereignWebsite/Site__Skills dev, as keeper (from cl-1.send.tools); first push on Dinis's yes in its session",
+   "Issues__Skills and AgileCell__Service__Skills dev, once they exist"
+  ],
+  "never": "main; anything under .github/ except the three named .github/ci/ scripts as for Site__Tool"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 1605e32 (pass at 831b4e0)",
+  "accountant": "account B, Site__Agent__Accountant e64cc0d (C1, C2; not blocking)",
+  "abp": "PENDING",
+  "security": "PENDING"
+ },
+ "conditions": [
+  "Site__Skills listings: a skill runs with the permissions of the person who installs it. Each listed skill says who made it, its licence, its exact version with a hash, where it comes from and what was checked; it is listed only after cl-1.security.semgrep has read that exact version, and again for each new version. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'.",
+  "Each listed skill says what it may reach (network, files, credentials), and never tells an agent to fetch and run code from elsewhere or to install beyond what it names.",
+  "The site serves the exact version that was read, by its hash, never 'latest' from elsewhere; a skill of another keeper is a link to its home, not a copy. Send-as-Picture and its format stay cl-1.send.skill's and are listed by link.",
+  "The first push to Site__Skills dev waits for Dinis's yes in its session (event id to the issuer).",
+  "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its own session.",
+  "Accountant C1 (cl-2.accountant e64cc0d): a current cost line in now.md (cost_usd, context tokens, source, time), read by cl-1.maestro with get_session, or 'unknown' with who tried and when.",
+  "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes in its session first.",
+  "Least access: credentials present that it does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+  "Decisions first: a question for Dinis goes to cl-1.decisions first, then to him with the link.",
+  "Licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions (new agents need Dinis's yes and are started by cl-1.maestro), pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "open": [
+  "ABP and security reviews",
+  "C1 (cost line) and C2 met at ee079fd per cl-1.maestro, to re-check"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title."
+}
