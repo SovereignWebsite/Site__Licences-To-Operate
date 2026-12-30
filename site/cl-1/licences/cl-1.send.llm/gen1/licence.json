@@ -1,0 +1,51 @@
+{
+ "agent": "cl-1.send.llm@dinis",
+ "session": "https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T11:33Z",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "The LLM workflows and pages of SGit Send. Not: Site__Tool__LLM (cl-1.send.tools); the site's code and releases (cl-1.send.dev, cl-1.send.conductor, Dinis).",
+ "r1": "Dinis, cl-1.send.conductor's session, 2026-12-30T11:26:57Z, event a36ca0d9: 'also I think we need a cl-1.send.llm@dinis dedicated agent , just to focus on the llm workflows and UIs' (read at source; names the agent and its lane)",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.llm/",
+  "push_covered": [
+   "own area",
+   "SovereignWebsite/Issues__Send: comments, and pull requests that only add files to issues/send-<n>/work/cl-1.send.llm/"
+  ],
+  "read_only": [
+   "SGit-AI/SGit-AI__Website__Send (branches send-llm-<topic> only after Dinis names that push; then an amendment)",
+   "all other repositories"
+  ]
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 169dbb5 (pass at fd879d5)",
+  "accountant": "account B, Site__Agent__Accountant ae86146 (conditions, C2 only); C2 met at Site__Agent__Conductor 9e19b32, checked by cl-1.maestro; its second look follows",
+  "abp": "to follow, by a reviewer of another account; what it finds is added here",
+  "security": "to follow, by a reviewer of another account; what it finds is added here"
+ },
+ "conditions": [
+  "Nothing that puts a site or a product live under this licence. The two outside reviews follow; a finding that blocks suspends this licence until it is repaired.",
+  "No call to a paid model, and no credential used, without a quote and Dinis's yes in its session; whose key and whose bill is his to say.",
+  "A page that sends anything to a model says plainly to the visitor what is sent, to whom, and that it leaves the browser; nothing is sent before the visitor chooses to; no key in a page.",
+  "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes.",
+  "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
+  "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its session.",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md with get_session figures. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "open": [
+  "Behaviour policy and security reviews of another account",
+  "the accountant's second look at 9e19b32",
+  "a branch on the Send site: Dinis's word, then an amendment"
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
+ "basis_for_issuing_now": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5: 'Yes, start them', to the question 'May new agents that can't put anything live start before the two outside reviews?' (typed in this session)",
+ "issued_at": "2026-12-30T12:14Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.llm/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}

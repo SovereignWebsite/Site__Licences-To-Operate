@@ -983,6 +983,53 @@
         "behaviour-policy (ABP) review of another account",
         "security review of another account"
       ]
+    },
+    {
+      "agent": "cl-1.send.llm@dinis",
+      "generation": 1,
+      "version": 1,
+      "session": "session_018yvwtMNKAFwQxrFmWM2d6g",
+      "account": "cl-1",
+      "issued_at": "2026-12-30T12:14Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.llm/license.json",
+      "record_commit": "b456d8d",
+      "record_sha256": "ade369a7c32d0476623a735f27adc32d3573c255c1bd5fed4c266f4bcd512130",
+      "copy": "licences/cl-1.send.llm/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 169dbb5 (pass at fd879d5)",
+        "accountant": "account B, Site__Agent__Accountant ae86146 (conditions, C2 only); C2 met at Site__Agent__Conductor 9e19b32, checked by cl-1.maestro; its second look follows",
+        "abp": "to follow, by a reviewer of another account; what it finds is added here",
+        "security": "to follow, by a reviewer of another account; what it finds is added here"
+      },
+      "state": "issued",
+      "valid_until": "end of this session (gen 1)",
+      "conditions": [
+        "Nothing that puts a site or a product live under this licence. The two outside reviews follow; a finding that blocks suspends this licence until it is repaired.",
+        "No call to a paid model, and no credential used, without a quote and Dinis's yes in its session; whose key and whose bill is his to say.",
+        "A page that sends anything to a model says plainly to the visitor what is sent, to whom, and that it leaves the browser; nothing is sent before the visitor chooses to; no key in a page.",
+        "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes.",
+        "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
+        "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its session.",
+        "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md with get_session figures. No ids of scheduled tasks or environments in public files.",
+        "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+        "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+      ],
+      "open": [
+        "Behaviour policy and security reviews of another account",
+        "the accountant's second look at 9e19b32",
+        "a branch on the Send site: Dinis's word, then an amendment"
+      ],
+      "shown": null,
+      "owed": [
+        "behaviour-policy (ABP) review of another account",
+        "security review of another account",
+        "accountant second look (C2 met at Site__Agent__Conductor 9e19b32, checked by cl-1.maestro)"
+      ],
+      "notes": [
+        "Signed under non-live-agents-sign-before-outside-reviews (7e8697b4); cl-1.maestro added: nothing live; a blocking finding suspends it."
+      ]
     }
   ],
   "signers": {
@@ -1006,7 +1053,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "ef6ac4a",
+    "commit": "c412933",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
