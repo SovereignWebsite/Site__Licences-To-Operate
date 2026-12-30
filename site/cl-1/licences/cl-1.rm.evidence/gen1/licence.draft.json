@@ -8,19 +8,19 @@
  "drafted_at": "2026-12-30T14:41Z",
  "valid_until": "end of its session (gen 1)",
  "result": "licensed with conditions",
- "lane": "Keeps the RiskMandate cell's public evidence vault, reads Dinis's append lane, and writes the analysis of each synthetic-user run; hands in work by pull request to Issues__RiskMandate. Not: riskmandate.ai (cl-1.rm.conductor), other vaults, the pictures (cl-1.rm.picture), the pages (cl-1.rm.site).",
+ "lane": "Creates and reads Dinis's ONE private append lane for the RiskMandate cell's evidence work, writes the analysis of each run, and hands in runs by pull request to Issues__RiskMandate. Not: the public evidence vault agqn1h1i (kept and written by cl-1.rm.conductor under bc3f898), riskmandate.ai, other vaults, the pictures (cl-1.rm.picture), the pages (cl-1.rm.site).",
  "r1": "Dinis, cl-1.rm.conductor's session, 2026-12-30T14:37:14Z, event 1873ebb9 (voice, read at source): 'what you should create is a vault ... it's a public vault, so it's shared publicly ... record the multiple runs of the synthetic users ... record the screenshots ... capture, like, the analysis ... our evidence vault, or vaults ... maybe even per account', and 'can you create an agent here that is going to then monitor and create a vault within a pen line [an append lane] that you're going to give me as a secret from my public key on that site'; the agent's name by cl-1.maestro, its start prompt by cl-1.rm.conductor.; Dinis, cl-1.rm.conductor's session, 2026-12-30T14:38:40Z, event 6b6d312f (voice, read at source): 'I go to a page, I'm given my public key from that page ... on an image, then I copy and paste that image into a chat session here ... that agent will give me a key which contains its public key and the public key of the append lane ... at the end of each agent ... give me a debrief ... Which I then give to on that website, on that append lane'",
  "scope": {
   "push_covered": [
    "own area",
-   "KEEPS the RiskMandate cell's public evidence vault (made by cl-1.rm.conductor at 14:45Z under bc3f898; made-up users only), and creates and keeps ONE private append lane for Dinis's feedback, only after cl-1.security.semgrep has said yes to its plan. The creating part of cl-1.rm.conductor's amendment bc3f898 ends in the same commit as this licence.",
+   "creates and reads ONE private append lane for Dinis's feedback, only after cl-1.security.semgrep has said yes to its plan; it holds no key of the public vault and never writes it (only the lane part of cl-1.rm.conductor's amendment bc3f898 ends in the same commit as this licence)",
    "Issues__RiskMandate: branches cl-1/rm-<number> only, files in issues/rm-<number>/work/, comments, pull requests"
   ],
   "read_only": [
    "Dinis's append lane",
    "riskmandate.ai and all other repositories"
   ],
-  "never": "riskmandate.ai; any other vault; main; anything under .github/",
+  "never": "the public vault agqn1h1i (no key, no write); riskmandate.ai; any other vault; main; anything under .github/",
   "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.evidence/"
  },
  "reviews": {
@@ -30,10 +30,12 @@
   "security": "owed (another account)"
  },
  "conditions": [
-  "All conditions of amendment_evidence_vault (Site__Agent__Maestro__Claude__1 bc3f898) apply in full; this agent alone holds the keys.",
-  "A public vault is something live: before the first run goes into the public vault, cl-1.security.semgrep looks at that first folder once; the outside reviews follow.",
-  "Keys of the vault and the lane are held by this agent and handed over only encrypted to the recipient's published key.",
-  "Access: the Send access of this account that the environment's proxy adds to requests to the vault server, used for this vault and this lane only, never seen or printed (cl-1.maestro, 30 Dec 14:49Z; JML-RE3, basis 1873ebb9). No other credential is used.",
+  "The lane conditions of amendment_evidence_vault (Site__Agent__Maestro__Claude__1 bc3f898) apply in full.",
+  "Nothing from the lane goes into a pull request, an issue, a file or a message to another agent before Dinis has said yes, in its session, to the exact words (event id to the issuer).",
+  "What it hands in for the public vault goes by pull request to cl-1.rm.conductor, who writes the vault; before the first run goes in, cl-1.security.semgrep looks at that first folder once; the outside reviews follow.",
+  "The lane's keys are handed over only encrypted to the recipient's published key.",
+  "Keys: the public vault's writing key is held and used by cl-1.rm.conductor, with a sealed spare at cl-1.maestro; the lane's reading key is held and used by this agent alone, with a sealed spare at cl-1.maestro that is never used (cl-1.maestro, 30 Dec 14:54Z). The reader of the lane never holds a key that writes the public vault (cl-1.security.semgrep's condition).",
+  "Access: the Send access that this account already uses for its vaults, added by the environment's proxy, for the one lane only; the agent never holds, sees or prints it (cl-1.maestro, 30 Dec; Dinis asked for the lane himself, 6b6d312f). No other credential is used.",
   "What Dinis writes in the lane stays private; it is copied to the public vault only with his yes, quoted with its event.",
   "No account connected, nothing paid, no model call that costs money without a quote and Dinis's yes; any paid or metered service present is a paid run.",
   "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
@@ -51,8 +53,8 @@
  "key": "site/keys/cl-1.rm.evidence.json in Site__Agent__Dev (267b7e9, signing sha256:f035cc98408c1838, names its session, active)",
  "area_commit": "aaef3c5 (verified with that key)",
  "open": [
-  "accountant review",
-  "cl-1.security.semgrep's yes on the lane's plan, and its look at the first run folder",
+  "accountant review (account B has the older, wider draft; this scope is smaller)",
+  "cl-1.security.semgrep's yes on the lane's plan",
   "outside reviews (owed)"
  ]
 }
