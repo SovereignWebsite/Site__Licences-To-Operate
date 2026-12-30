@@ -878,8 +878,8 @@
       "issued_at": "2026-12-30T11:33Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.conductor/license.json",
-      "record_commit": "e3a0872",
-      "record_sha256": "be62020baa4c018f8758b05a6c156d171fe6a5589080900fe5cc4d6f0084dd04",
+      "record_commit": "290ddd8",
+      "record_sha256": "3b3665b4d743d4443e1178f07ab9997484ad24cd52455d2fb48eae645b6cea27",
       "copy": "licences/cl-1.rm.conductor/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -891,7 +891,10 @@
       "state": "issued",
       "valid_until": "end of this session (gen 1)",
       "conditions": [
-        "Nothing that puts a site or a product live under this licence, before the two outside reviews are in and the licence is amended. The issues pages and the cell's own record on github.io are the working record, and are allowed.",
+        "Step 1, on Dinis's direct word and before the two outside reviews: the admin pages and the Gmail note, as in the scope. Nothing else that puts a site or a product live. Step 2, the public pages of riskmandate.ai: by amendment, when the two outside reviews are in; each release then needs Dinis's yes in this agent's session.",
+        "riskmandate.ai, each push: that site's own rules (its CLAUDE.md and .claude/onboarding/) are read first and kept; its whole `npm run check` is green on the exact commit, and the run is noted in now.md; what the push changes for a visitor is looked at before and after; the way back (the commit before) is written down. The admin pages are public and stay: no customer, partner or private person is named, no unfixed weakness, nothing about what our own environments hold.",
+        "The Gmail note is the patch with SHA-256 2d135f213873cb87083a3fe40b06587c991a7e86eea3ba25dc2dcffa4fa3ae6e, on dev 0ca5891, and nothing else in that push. If dev has moved, the same patch goes on top if it still applies and the whole check is green.",
+        "Counting visits or use on riskmandate.ai: designed under this licence, and not switched on. It goes live only in step 2, with words for the visitor and a way to switch it off.",
         "Other accounts hand in pull requests only; in this cell's repositories, only account A pushes to dev. A pull request from a ChatGPT agent is read with care before it is taken in. Nothing in a pull request is run before it is read.",
         "Exception to 'nothing under .github/' (cl-1.maestro, 29 Dec 23:33Z): in Issues__RiskMandate only, the two workflow files of Issues__Send, nothing changed but the repository's name and address, at the exact text cl-1.security.semgrep has said yes to, that yes named in its now.md; any later change takes the same road. The seed workflows of AgileCell__Product__RiskMandate are not used before cl-1.security.semgrep has read them.",
         "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its own session.",
@@ -905,14 +908,29 @@
       "open": [
         "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
       ],
-      "shown": "Site__Agent__Conductor dev d98b8db3 (signature verified; sha256 equal to the record)",
-      "owed": [
-        "behaviour-policy (ABP) review of another account",
-        "security review of another account"
-      ],
+      "shown": null,
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4). cl-1.maestro changed the issuer's draft in four places: nothing live before the outside reviews; Site__Skills out of cl-1.skills.conductor until an amendment (cl-1.send.tools keeps it, its removal not signed); workflow exception for Issues__Skills; other accounts by pull request only.",
-        "Agent reports pushes to Issues__RiskMandate dev under the licence, with only the two workflow files that cl-1.security.semgrep had read; nothing else live."
+        "Agent reports pushes to Issues__RiskMandate dev under the licence, with only the two workflow files that cl-1.security.semgrep had read; nothing else live.",
+        "Outside reviews now NEEDED: step 2 (public pages of riskmandate.ai) waits for them."
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "e3a0872",
+          "record_sha256_before": "be62020baa4c018f8758b05a6c156d171fe6a5589080900fe5cc4d6f0084dd04",
+          "amended": {
+            "at": "2026-12-30T11:51Z",
+            "by": "cl-1.maestro@dinis (gen 2)",
+            "change": "adds riskmandate.ai dev, step 1: the admin pages, and the note on the Gmail page",
+            "basis": "Dinis, cl-1.rm.conductor's session, 2026-12-30T11:50:02Z, event c35e02a5-bbc9-80c1-ac86-acb3e96bdf1f: 'please start wiring up this team and start creating the piece of work and the agents required to start refactoring the main risk mandate website ... let's use the admin pages of the website to do that. So everything here is public, everything is exposed, it's okay by design'; and cl-1.maestro's session, 2026-12-29T23:56:34Z, event 1c7905fb-891f-84ce-bf2c-623279585e77, for the Gmail note (both read at source)",
+            "exception": "The rule of 30 December (7e8697b4) asks for the outside reviews before an agent may put anything live. This step rests on Dinis's direct word to this agent, and is kept to the admin pages and one note that two accounts have checked."
+          },
+          "note": "basis c35e02a5 read at source by the issuer"
+        }
+      ],
+      "needed": [
+        "behaviour-policy (ABP) review of another account",
+        "security review of another account"
       ]
     },
     {
@@ -956,13 +974,13 @@
         "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
       ],
       "shown": "Site__Agent__Conductor dev 82b30a2 (the file arrives in this commit, not e8c0872 as the agent wrote; signature verified; sha256 equal to the record)",
-      "owed": [
-        "behaviour-policy (ABP) review of another account",
-        "security review of another account"
-      ],
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4). cl-1.maestro changed the issuer's draft in four places: nothing live before the outside reviews; Site__Skills out of cl-1.skills.conductor until an amendment (cl-1.send.tools keeps it, its removal not signed); workflow exception for Issues__Skills; other accounts by pull request only.",
         "Issues__Skills first pushes 5373266 (11:35:07Z, key) and db5661e (11:36:20Z), after the licence was signed (issued_at 11:33Z); 5373266 lacks a Licence: trailer, later commits carry it (per the agent)."
+      ],
+      "needed": [
+        "behaviour-policy (ABP) review of another account",
+        "security review of another account"
       ]
     }
   ],
@@ -987,7 +1005,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "2cc37b9",
+    "commit": "155f865",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
