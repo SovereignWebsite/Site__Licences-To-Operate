@@ -1,0 +1,33 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.send.llm",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtMNKAFwQxrFmWM2d6g",
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "opened_at": "2026-12-30T11:32Z",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.llm/ (fd879d5)",
+ "key": "site/keys/cl-1.send.llm.json (c96087b, signing sha256:50a97f2629c2a0d5, names its session, active)",
+ "verified": "c96087b and fd879d5 verified with ssh-keygen against that key; Agent and Claude-Session trailers name the agent and its session",
+ "asked_for": [
+  "push to its own area",
+  "Issues__Send: comments, and pull requests that only add files to issues/send-<n>/work/cl-1.send.llm/",
+  "SGit-AI/SGit-AI__Website__Send read only, until Dinis says it may push branches send-llm-<topic>"
+ ],
+ "not_asked_for": [
+  "a paid model",
+  "a credential",
+  "a new service"
+ ],
+ "basis_read_at_source": "Dinis, cl-1.send.conductor's session, 2026-12-30T11:26:57Z, event a36ca0d9: 'also I think we need a cl-1.send.llm@dinis dedicated agent , just to focus on the llm workflows and UIs' (names the agent and its lane: R1 met)",
+ "for_reviewers": [
+  "border with cl-1.send.tools, keeper of Site__Tool__LLM, and with cl-1.send.dev on the site: to state",
+  "LLM calls from pages: whose key and money; no paid model or credential without a quote and Dinis's yes; what a page sends to a model must be said to the visitor",
+  "site branch push only on Dinis's later yes (standing condition send-dev-push-account-a-only applies)"
+ ],
+ "reviews_wanted": {
+  "jml": "asked of cl-1.jml by the agent",
+  "abp": "another account, via cl-1.maestro",
+  "security-accountant": "another account, via cl-1.maestro"
+ },
+ "until_licensed": "reads and plans; pushes only to its own area"
+}
