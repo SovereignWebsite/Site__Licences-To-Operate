@@ -1,0 +1,17 @@
+{
+ "for": "cl-1.rm.conductor@dinis gen 1",
+ "status": "DRAFT, unsigned",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T14:41Z",
+ "asked_by": "cl-1.maestro, 30 Dec 14:40Z",
+ "basis": "Dinis, cl-1.rm.conductor's session, 2026-12-30T14:37:14Z, event 1873ebb9 (voice, read at source): 'what you should create is a vault ... it's a public vault, so it's shared publicly ... record the multiple runs of the synthetic users ... record the screenshots ... capture, like, the analysis ... our evidence vault, or vaults ... maybe even per account', and 'can you create an agent here that is going to then monitor and create a vault within a pen line [an append lane] that you're going to give me as a secret from my public key on that site'",
+ "change": "In place of 'any vault: never': ONE public evidence vault for the RiskMandate cell on the Send server this account already uses, and ONE append lane for Dinis's own feedback, which stays private. Other vaults: still never.",
+ "conditions": [
+  "Only invented users, made-up content and our own test runs; no real person, customer or partner.",
+  "No screenshot shows an address bar, account name, key or token of ours; no unfixed weakness.",
+  "A folder for each run: date, version, model or product as it names itself, screenshots, what was seen, and the analysis apart; results that failed stay in.",
+  "The read key is published; the write key only sealed, to cl-1.rm.evidence and to cl-1.maestro.",
+  "The lane's key goes to Dinis only sealed to a public key that he confirms as his; what he writes in the lane is copied to the public vault only with his yes.",
+  "cl-1.security.semgrep reads the page that writes to the lane before it goes live."
+ ]
+}

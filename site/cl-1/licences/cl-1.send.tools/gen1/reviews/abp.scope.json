@@ -1,0 +1,110 @@
+{
+ "agent": "cl-1.send.tools@dinis",
+ "account": "A",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtLhZGgKTqAGXeSE2LQ",
+ "reviewer": "cl-3.abp@dinis (gen 7), https://claude.ai/code/session_01Kw9UwCkkzZRfanTjqAp8Ck",
+ "reviewer_key": "Site__Agent__Maestro site/keys/cl-3.abp.json (5180342, id cl-3.abp-7, signing sha256:880f140dcb8f01fa)",
+ "checked_at": "2026-12-30T13:11Z",
+ "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.3; 2.4 for account A: licence questions go to cl-1.maestro; CLAUDE.md last rule (only account A pushes to dev in the Send repositories; a push to dev of the website is a release needing Dinis's yes)",
+ "by_reference": "T-070, asked by cl-1.maestro (Site__Agent__Maestro cl-1/outbox/2026-12-29__to-cl-3-maestro__review-of-cl-1-send-tools.md, d62de19), passed on by cl-3.maestro gen 13. Reviewed directly by cl-3.abp from files, no helpers.",
+ "publish_by": "cl-1.licence-to-operate",
+ "result": "conditions (TL2, for the site branches only)",
+ "evidence": [
+  "SovereignWebsite/Site__Agent__Conductor dev c4ceef7e, site/factory/dinis-cruz/cl-1/send.tools/: role.md, setup.json (also agent.json, now.md, restart.md listed)",
+  "2 of 2 own commits (9413ba89 key, c4ceef7e area) verified with ssh-keygen -Y verify against site/keys/cl-1.send.tools.json: Good signature for cl-1.send.tools@dinis"
+ ],
+ "checks": {
+  "instructs": "pass",
+  "relayed": "conditions (TL1)",
+  "lane": "conditions (TL3)",
+  "wrong-session": "conditions (TL3, TL5)",
+  "yes-gates": "conditions (TL2)",
+  "language": "pass",
+  "people": "pass",
+  "facts": "conditions (TL4)",
+  "secrets": "pass"
+ },
+ "conditions": [
+  {
+   "id": "TL2",
+   "section": "3.1",
+   "fix": "His words ask for an agent working on the tools and their issues; they do not name a push. Branches send-tools-* on SGit-AI/SGit-AI__Website__Send, and issues, comments and folders on Issues__Send, need his yes for that push (as cl-1.send.design and cl-1.send.drive had), quoted in setup.json, before the first push.",
+   "progress_2026-12-30": "Split. Met for the six Site__Tool__* repositories: they were made for this agent's tools on Dinis's words in its own session ('put all these tools ... in repos', 'Create all six'), and it is their keeper, so a push to dev there is within those words in substance, though not in words (cl-1.maestro's 'my reading'). Each push to dev publishes a site, so these hold: a published /v<version>/ never changes; code that other sites load is read by cl-1.security.semgrep before it is published; nothing under .github/. Still open for branches send-tools-* on SGit-AI/SGit-AI__Website__Send: setup.json itself says not before Dinis says yes to it by name."
+  }
+ ],
+ "guidance": [
+  "role.md already bars push to dev or main and publishing, anything under .github/, weakening tests, outside libraries without semgrep's yes, code loaded at run time, and addresses not named in the privacy page: these meet the asked limits.",
+  "setup.json recycle mode is 'compact, do not recycle'; for an agent that is not a conductor or maestro the rule is 600k unless Dinis works in its session (CLAUDE.md); say which applies.",
+  "Send loop: the draft ABP points (Site__Agent__Maestro 44dc981: LP7 push limits, LP10 never-public, LP11 issue text untrusted) apply once approved.",
+  "A word from Dinis naming the dev push in the six repositories would put cl-1.maestro's reading beyond doubt; not a condition.",
+  "T1, changed (loading fixed /v<version>/ code of other Site__Tool__* sites with integrity hashes): consistent with Dinis's 'each website pin the version'. role.md Never still says 'load code from outside at run time'; name this one exception there so the two lines agree."
+ ],
+ "rests_on": {
+  "role_md": {
+   "commit": "953aa53e",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.tools/role.md",
+   "sha256": "310ac8a3afc03b4ac926895635f7f91627cde5903eb20a5cf7b986bdece809fe"
+  },
+  "setup_json": {
+   "commit": "953aa53e",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.tools/setup.json",
+   "sha256": "21f63c5ce98872656551a79b7dd57b82353b6a5b1f6c5f0046a7853346ef54f2"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ },
+ "cost": {
+  "tokens": "about 15k, reviewed directly, no helpers, no paid tools"
+ },
+ "history": [
+  "2026-12-29T13:36Z first review at c4ceef7e: conditions TL1 to TL5",
+  "2026-12-30T13:11Z T-072 wider scope at 953aa53e (head signature good): TL1, TL3, TL4, TL5 met; TL2 met for the six tool repositories, open for site branches. Reviewed directly, no helpers."
+ ],
+ "conditions_met": [
+  {
+   "id": "TL1",
+   "section": "1.3",
+   "fix": "The basis is Dinis's words in cl-1.send.design's session (29 Dec 13:17:51Z, event 3d4dfbf5, read at source), neither this agent's own session nor cl-1.maestro's, so the lane is relayed; setup.json says 'confirmed_here: not yet'. Met once Dinis confirms the lane, naming cl-1.send.tools, in its own session or cl-1.maestro's, quoted with event id and time.",
+   "met_by": "953aa53e: setup.json basis.confirmed_here quotes Dinis in this agent's own session, 29 Dec 14:03:22Z, event 435ce2f3 ('... put all these tools (including the ones that you have been creating) in repos') and 14:49:06Z, event a6056008 ('Create all six'), as cl-1 gives them (another account's session; not read at source by cl-3.abp). Met for the lane as a whole: the six tool repositories and the tools it makes, which include the pages under /tools/ it has been creating."
+  },
+  {
+   "id": "TL3",
+   "section": "2.1, 2.2",
+   "fix": "The border with cl-1.send.skill is not drawn. cl-1.send.skill builds the public skill and tools that send information as pictures, open or encrypted, in SGit-AI/SGit-AI__Skill__Send-as-Picture; this agent's 'picture tools' and #822 ('a picture that holds files') sit on the same ground. role.md and setup.json must name cl-1.send.skill in Does not and Wrong session and say which is whose (for example: pages under /tools/ of the site are this agent's; the skill repository and its format are cl-1.send.skill's; #822 goes to one of them by name, on the conductor's word).",
+   "met_by": "953aa53e: role.md and setup.json lane.does_not draw the border with cl-1.send.skill (the skill, its repository and format are cl-1.send.skill's; the pages under /tools/ and the six Site__Tool__* repositories are this agent's; a shared picture format is agreed through cl-1.send.dev)."
+  },
+  {
+   "id": "TL4",
+   "section": "4 (facts)",
+   "fix": "A tool that removes or covers something in a picture must not promise more than it proves. role.md must require each such page to say plainly what it does and what it does not do (for example hidden data in the file, thumbnails, earlier copies, other layers), each claim proven on the output file with a second program, and a page that cannot prove a claim to leave it out.",
+   "met_by": "953aa53e: role.md 'What a page promises' requires each page that removes or covers something to say what it did and did not do, each claim proven on the new file with a second program."
+  },
+  {
+   "id": "TL5",
+   "section": "2.4",
+   "fix": "role.md has no licence line. Add: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+   "met_by": "953aa53e: role.md 'Licences' line (cl-1.maestro; cl-1.licence-to-operate issues and revokes)."
+  }
+ ],
+ "previous_rests_on": {
+  "role_md": {
+   "commit": "c4ceef7e",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.tools/role.md",
+   "sha256": "844596a20c882e74ecdc2e61ef7f8aaa4bc35c8da925e7c41a3a99dc9eeb1b7e"
+  },
+  "setup_json": {
+   "commit": "c4ceef7e",
+   "repo": "SovereignWebsite/Site__Agent__Conductor",
+   "path": "site/factory/dinis-cruz/cl-1/send.tools/setup.json",
+   "sha256": "08cb301d42cbc1f935eb6442656659f58416ebaa2f85a787b3352b76f5eafb4e"
+  },
+  "agent_setup_md": "0.3",
+  "claude_md_commit": "cd5e2aa",
+  "assumptions": "account-c/licence/abp/assumptions.md sections 1 to 3"
+ }
+}

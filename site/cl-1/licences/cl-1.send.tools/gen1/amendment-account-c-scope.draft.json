@@ -1,0 +1,19 @@
+{
+ "for": "cl-1.send.tools@dinis gen 1",
+ "status": "DRAFT, unsigned",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T14:41Z",
+ "asked_by": "cl-1.maestro, 30 Dec 14:40Z",
+ "reviews": "account C, wider scope (six Site__Tool__* repositories): ABP Site__Agent__Maestro f0d6fe4 (TL2 met for the six repositories); security-accountant c814c62 (TK1 to TK6, A4, A5)",
+ "conditions": [
+  "TK1: Reading before publishing: new or changed code in a Site__Tool__* repository is written on a branch send-tools-*, read by cl-1.security.semgrep, and only then pushed to dev; the reading is recorded on the issue with the commit it read, and the commit pushed to dev is that commit.",
+  "TK2: A published version never changes, enforced: each repository has a check, run on every push to dev, that fails if any file under an existing /v<version>/ path changed or was removed since the last published commit (a manifest of sha256 per published file, committed and compared); a failing check stops the publish. Versions are also tagged. 'latest' may change; no other site may load 'latest'.",
+  "TK3: Pages that load another tool's code: every script and module is listed in one allow-list of exact URLs (origin and /v<version>/ path) with its sha256; the page's content security policy names only those origins; the T1 test fails on any request not on that list. Module imports inside a loaded module need integrity too: by an import map with integrity entries, or by copying the module into the page's own repository at its pinned version; a module graph whose inner imports are not hashed is not allowed.",
+  "TK4: Tools that use the camera, microphone or screen (Video-Recorder, Narrated-Review) ask only when the person presses, show that they are recording, and keep the recording in the browser unless the person chooses to send it.",
+  "TK5: Tools that send to an outside service (LLM, Transcribe): a page that does so does not say 'nothing is uploaded'; it says what goes where before the person presses; it never holds or asks for our keys; a provider and its address are named in the policy and on /about/privacy/ before the first use, on Dinis's word.",
+  "TK6: The six repositories: nothing under .github/ from this agent, as asked; their workflows set up by infra; the branch settings check already asked of account A for the Send site applies to these repositories too.",
+  "A4: Six more sites: Actions minutes and storage of every published version grow; report per repository monthly in now.md. Large files (models, weights, media) are not published in Pages without a quote and Dinis's yes.",
+  "A5: An LLM or transcription tool that calls a paid service needs a quote and Dinis's yes before its first call, and a cap per day."
+ ],
+ "note_for_signer": "TK6 says nothing under .github/ from this agent in the six repositories; the signed licence (cl-1.maestro, 29 Dec) allows one exception: the three .github/ci/ scripts at the exact text cl-1.infra tried and cl-1.security.semgrep passed. Keep the exception (TK6's 'workflows set up by infra' is met by that text), or drop it to follow TK6 to the letter: cl-1.maestro's call."
+}

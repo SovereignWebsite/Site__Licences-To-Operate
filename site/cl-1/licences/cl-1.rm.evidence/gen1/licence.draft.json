@@ -1,0 +1,41 @@
+{
+ "agent": "cl-1.rm.evidence@dinis",
+ "session": "OPEN (not started yet)",
+ "generation": 1,
+ "parent": "cl-1.maestro@dinis gen 2 (cell: cl-1.rm.conductor)",
+ "status": "DRAFT, not ready: agent not started; key, area, JML and accountant reviews to come (non-live route, 7e8697b4)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T14:41Z",
+ "valid_until": "end of its session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Keeps the RiskMandate cell's public evidence vault, reads Dinis's append lane, and writes the analysis of each synthetic-user run; hands in work by pull request to Issues__RiskMandate. Not: riskmandate.ai (cl-1.rm.conductor), other vaults, the pictures (cl-1.rm.picture), the pages (cl-1.rm.site).",
+ "r1": "Dinis, cl-1.rm.conductor's session, 2026-12-30T14:37:14Z, event 1873ebb9 (voice, read at source): 'what you should create is a vault ... it's a public vault, so it's shared publicly ... record the multiple runs of the synthetic users ... record the screenshots ... capture, like, the analysis ... our evidence vault, or vaults ... maybe even per account', and 'can you create an agent here that is going to then monitor and create a vault within a pen line [an append lane] that you're going to give me as a secret from my public key on that site'; the agent's name by cl-1.maestro, its start prompt by cl-1.rm.conductor.",
+ "scope": {
+  "push_covered": [
+   "own area (to come)",
+   "the cell's public evidence vault (write key sealed to it)",
+   "Issues__RiskMandate: branches, files in issues/rm-<number>/work/, comments, pull requests"
+  ],
+  "read_only": [
+   "Dinis's append lane",
+   "riskmandate.ai and all other repositories"
+  ],
+  "never": "riskmandate.ai; any other vault; main; anything under .github/"
+ },
+ "reviews": {
+  "jml": "PENDING",
+  "accountant": "PENDING",
+  "abp": "owed (another account)",
+  "security": "owed (another account)"
+ },
+ "conditions": [
+  "The evidence-vault conditions of cl-1.rm.conductor's amendment apply in full (invented users only, no address bar, account, key or token in screenshots, a folder per run with failed results kept, analysis apart).",
+  "What Dinis writes in the lane stays private; it is copied to the public vault only with his yes, quoted with its event.",
+  "No account connected, nothing paid, no model call that costs money without a quote and Dinis's yes; any paid or metered service present is a paid run.",
+  "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
+  "Least access: credentials present that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title."
+}

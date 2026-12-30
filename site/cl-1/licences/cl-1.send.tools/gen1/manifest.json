@@ -30,6 +30,22 @@
       "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.send.tools.json",
       "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against site/keys at the commit's parent)",
       "copied_at": "2026-12-29T15:22Z"
+    },
+    {
+      "path": "reviews/abp.scope.json",
+      "sha256": "9f0aff031c706f0b8119b92658c2170f91a2f3c27b196b5771aed8fb2639b845",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "f0d6fe463",
+      "source_signed_by": "cl-3.abp@dinis (verified)",
+      "copied_at": "2026-12-30T14:41Z"
+    },
+    {
+      "path": "reviews/security-accountant.scope.json",
+      "sha256": "7b4e168b51581971ec831648a87f473fbdee7d36fb098436aac771c09ac44f59",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "c814c62e7",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified)",
+      "copied_at": "2026-12-30T14:41Z"
     }
   ],
   "updated_at": "2026-12-29T15:22Z"
