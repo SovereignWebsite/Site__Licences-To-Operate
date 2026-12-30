@@ -14,6 +14,9 @@
   "No words of Dinis, or of an agent that he tried, without his yes to the exact words.",
   "Nothing under .github/; never main.",
   "The attach with push only after his yes in its session.",
-  "Account C's behaviour-policy and security reviews for this scope come first."
+  "Account C's behaviour-policy and security reviews for this scope come first.",
+  "(Its own proposals) Work goes by a branch and a pull request to dev, merged only after cl-1.security.semgrep's yes to the exact commit and Dinis's yes in its session; never main, which puts the site live too, and without a tag.",
+  "Nothing changed under data/contributed/ or data/upstream/ except new files, each with its hash.",
+  "An agent's own list of what it can do stays marked 'not measured'."
  ]
 }

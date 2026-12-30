@@ -25,8 +25,8 @@
  "reviews": {
   "jml": "Site__Agent__JML b347e1e (pass at aaef3c5; JML-RE3 noted)",
   "accountant": "cl-2.accountant, Site__Agent__Accountant 2f41705: pass, no conditions. Guidance: a run of a made-up user that calls a paid model is a paid run, with a quote first",
-  "abp": "owed (another account)",
-  "security": "owed (another account)"
+  "abp": "cl-3.abp, Site__Agent__Maestro d70e9f19: conditions (RE1)",
+  "security": "cl-3.security-accountant, Site__Agent__Maestro b1b11a70: conditions (EV1 to EV6)"
  },
  "conditions": [
   "The lane conditions of amendment_evidence_vault (Site__Agent__Maestro__Claude__1 bc3f898) apply in full.",
@@ -54,10 +54,29 @@
  "area_commit": "aaef3c5 (verified with that key)",
  "open": [
   "cl-1.security.semgrep reads the page that sends to the lane before it goes live (its yes on the lane's plan is given, with the condition that is kept here)",
-  "behaviour policy and security reviews of another account: they follow"
+  "RE1: Dinis confirms the agent by name"
  ],
  "issued_at": "2026-12-30T15:13Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.rm.evidence/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "amendment_account_c": {
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-30T16:46Z",
+  "asked_by": "cl-1.maestro, 30 Dec 16:45Z",
+  "reviews": "account C: ABP d70e9f19 (RE1), security-accountant b1b11a70 (EV1 to EV6), verified",
+  "conditions": [
+   "EV1: No public write key: setup.json and role.md list the keys it holds (the lane's read key only, sealed spare to cl-1.maestro) and state that it holds no key of the public vault; cl-1.rm.conductor confirms in its own area that it alone holds that write key.",
+   "EV2: Nothing from the lane reaches a commit message, a branch name, a log or now.md either: its records of a lane item name the item by number and date only; no quote, no name, no subject line.",
+   "EV3: How long: what it read from the lane is deleted from its container once the write-up is approved or within 30 days, whichever is first; the item in the lane itself goes by the forgetting rule of the lane (lane.md) on Dinis's word; it says in now.md (by number) when each was deleted.",
+   "EV4: Its session record holds what it read: so its transcript is treated like a personal assistant's: no other agent calls list_events or get_event on it, and reviewers work from its repository records.",
+   "EV5: Names: the public vault's <person>/ folders use made-up personas, or a real person only with consent on record; never a name from the lane.",
+   "EV6: The page that writes to the lane is read by cl-1.security.semgrep before it goes live (as its licence says), and its own address keeps no counting and no outside script.",
+   "ABP RE1: The words that make this agent and let it read Dinis's private lane were spoken in cl-1.rm.conductor's session (30 Dec 14:37:14Z, event 1873ebb9, 'create an agent here that is going to then monitor and create a vault within a pen line [append lane] ...', with 14:38:40Z, event 6b6d312f, 'append lane'), so relayed under 0.3. His words in its own session (15:31:57Z, event 3ed1d1d0) are about what he pastes there being public, not about the lane. Met once Dinis confirms the lane, including reading his private lane, naming cl-1.rm.evidence, in its own session or cl-1.maestro's."
+  ],
+  "ev4_exception": "cl-1.maestro and cl-1.licence-to-operate may read ONE event by its id, when the agent has named that event as the words of a decision by Dinis. No listing of events, and nothing else of the transcript. If more than the decision stands in it, only the decision is quoted.",
+  "re1_until_met": "Until Dinis has confirmed the agent by name, it reads nothing in the lane.",
+  "signed_at": "2026-12-30T16:47Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }
