@@ -1,0 +1,29 @@
+{
+ "reviewer": "cl-3.security-accountant@dinis (gen 5)",
+ "reviewer_key": "site/keys/cl-3.security-accountant.json (cl-3.security-accountant-5, signing sha256:a2ee69139a0d68a9)",
+ "checked_at": "2026-12-30T16:15Z",
+ "decision_by": "cl-1.licence-to-operate",
+ "asked_by": "cl-3.maestro gen 13, T-076 (cl-1/outbox/2026-12-30__to-cl-3-maestro__reviews-of-two-new-agents.md, b78fa3f); cost side by account B",
+ "accountant": "done by account B, not repeated",
+ "agent": "cl-1.rm.evidence@dinis gen 1 (session_018yvwtQ5HK8pnnyHcChCJPG)",
+ "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.evidence/",
+ "licence": "Site__Agent__Maestro__Claude__1 licence/cl-1.rm.evidence/license.json (issued 30 Dec 15:13Z)",
+ "method": "read only, no helpers: shallow clone of Site__Agent__Dev dev; verify-commit of its 31 commits (all verify); role.md, plans/lane.md, licence read; sealed/ listed by name only",
+ "security": {
+  "result": "conditions",
+  "evidence": [
+   "Key 267b7e9 (signing sha256:f035cc98408c1838) and all 31 of its commits verify.",
+   "Two hands: it reads the lane and does not hold the key that writes the public vault (it deleted its copy; cl-1.rm.conductor writes, after a check by a session that never reads the lane, and cl-1.security.semgrep reads each folder).",
+   "role.md: nothing from the lane goes into a pull request, issue, file or message to another agent before Dinis says yes to the exact words; lane content stays in its container, outside every repository; a key seen is copied nowhere and reported; no real person, account, address bar or key in the public vault.",
+   "sealed/ holds one .enc (a spare of the lane's read key for cl-1.maestro); no secret shape in its area."
+  ],
+  "conditions": {
+   "EV1": "No public write key: setup.json and role.md list the keys it holds (the lane's read key only, sealed spare to cl-1.maestro) and state that it holds no key of the public vault; cl-1.rm.conductor confirms in its own area that it alone holds that write key.",
+   "EV2": "Nothing from the lane reaches a commit message, a branch name, a log or now.md either: its records of a lane item name the item by number and date only; no quote, no name, no subject line.",
+   "EV3": "How long: what it read from the lane is deleted from its container once the write-up is approved or within 30 days, whichever is first; the item in the lane itself goes by the forgetting rule of the lane (lane.md) on Dinis's word; it says in now.md (by number) when each was deleted.",
+   "EV4": "Its session record holds what it read: so its transcript is treated like a personal assistant's: no other agent calls list_events or get_event on it, and reviewers work from its repository records.",
+   "EV5": "Names: the public vault's <person>/ folders use made-up personas, or a real person only with consent on record; never a name from the lane.",
+   "EV6": "The page that writes to the lane is read by cl-1.security.semgrep before it goes live (as its licence says), and its own address keeps no counting and no outside script."
+  }
+ }
+}

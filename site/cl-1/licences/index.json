@@ -535,11 +535,14 @@
       "generation": "gen1",
       "folder": "/cl-1/licences/cl-1.rm.evidence/gen1/",
       "files": [
+        "amendment-account-c.draft.json",
         "licence.draft.json",
         "licence.json",
         "manifest.json",
+        "reviews/abp.json",
         "reviews/accountant.json",
         "reviews/jml.json",
+        "reviews/security-accountant.json",
         "round.json"
       ],
       "decided": false,
@@ -565,6 +568,7 @@
       "generation": "gen1",
       "folder": "/cl-1/licences/cl-1.rm.site/gen1/",
       "files": [
+        "amendment-abp-site.draft.json",
         "licence.draft.json",
         "licence.json",
         "manifest.json",
@@ -727,8 +731,10 @@
         "licence.draft.json",
         "licence.json",
         "manifest.json",
+        "reviews/abp.json",
         "reviews/accountant.json",
         "reviews/jml.json",
+        "reviews/security-accountant.json",
         "round.json"
       ],
       "decided": false,
@@ -1002,7 +1008,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "4f17ff7",
+    "commit": "cc9d865",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

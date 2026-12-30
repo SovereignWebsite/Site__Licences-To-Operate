@@ -1,0 +1,19 @@
+{
+ "for": "cl-1.rm.site@dinis gen 1",
+ "status": "DRAFT, unsigned; account C's two reviews come first (it can put something live)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T16:46Z",
+ "asked_by": "cl-1.maestro, 30 Dec 16:45Z",
+ "change": "Adds SGit-AI/SGit-AI__Website__ABP dev, as keeper of abp.sgit.ai.",
+ "basis": "Dinis, cl-1.rm.evidence's session, 2026-12-30T16:43:49Z, event 861935a8: 'Yes, RiskMandate owns it' (read at source). His words name the cell, not this agent; the keeper is by cl-1.maestro.",
+ "conditions": [
+  "A push to dev is a release: each has cl-1.security.semgrep's reading of the exact hash and Dinis's yes in its session, with its event id to the issuer.",
+  "That site's own rules and checks are kept.",
+  "No score on the site.",
+  "Nobody named.",
+  "No words of Dinis, or of an agent that he tried, without his yes to the exact words.",
+  "Nothing under .github/; never main.",
+  "The attach with push only after his yes in its session.",
+  "Account C's behaviour-policy and security reviews for this scope come first."
+ ]
+}

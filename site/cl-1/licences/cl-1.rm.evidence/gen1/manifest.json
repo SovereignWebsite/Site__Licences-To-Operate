@@ -21,6 +21,24 @@
       "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-1.rm.evidence/gen1/accountant.json",
       "source_signed_by": "cl-2.accountant@dinis (verified)",
       "copied_at": "2026-12-30T15:14Z"
+    },
+    {
+      "path": "reviews/abp.json",
+      "sha256": "041f35474b474bd06487dc9158c16c9870242b6125028af96db2c2bf209f94f1",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "d70e9f19",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.rm.evidence.json",
+      "source_signed_by": "cl-3.abp@dinis (verified)",
+      "copied_at": "2026-12-30T16:46Z"
+    },
+    {
+      "path": "reviews/security-accountant.json",
+      "sha256": "aa0f00e7229e22d87cc208ce87422129293ef1087c78c6e790761f2799fe84b6",
+      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+      "source_commit": "b1b11a70",
+      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.rm.evidence.json",
+      "source_signed_by": "cl-3.security-accountant@dinis (verified)",
+      "copied_at": "2026-12-30T16:46Z"
     }
   ],
   "updated_at": "2026-12-30T14:50Z"
