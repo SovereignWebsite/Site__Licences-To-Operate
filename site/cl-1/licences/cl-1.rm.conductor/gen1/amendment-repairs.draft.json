@@ -1,7 +1,7 @@
 {
  "for": "cl-1.rm.conductor@dinis gen 1",
  "on_top_of": "Site__Agent__Maestro__Claude__1 290ddd8",
- "status": "DRAFT, unsigned: Dinis has not said yes; cl-1.maestro signs only after his words",
+ "status": "CLOSED: repairs of live pages are releases under step 2 (18a5287)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-30T12:31Z",
  "asked_by": "cl-1.maestro@dinis gen 2, 30 Dec 12:30Z",

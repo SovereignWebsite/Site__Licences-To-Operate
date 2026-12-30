@@ -889,8 +889,8 @@
       "issued_at": "2026-12-30T11:33Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.conductor/license.json",
-      "record_commit": "68fc66a",
-      "record_sha256": "78e66fda384adbf55d357eda2f38f35ac2965c3acaff0d873cdc14248fd6de18",
+      "record_commit": "18a5287",
+      "record_sha256": "052d0e7a2b29123533ae4dd1697ebe7274961d8ffafa9c5a2ca6870852542779",
       "copy": "licences/cl-1.rm.conductor/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1074,6 +1074,35 @@
             ]
           },
           "note": "one new vault in place of agqn1h1i, with a new writing key (the old one had been opened by cl-1.rm.evidence and its sealed copy is in git history)"
+        },
+        {
+          "record_commit_before": "68fc66a",
+          "record_sha256_before": "78e66fda384adbf55d357eda2f38f35ac2965c3acaff0d873cdc14248fd6de18",
+          "amended": {
+            "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+            "drafted_at": "2026-12-30T14:59Z",
+            "asked_by": "cl-1.maestro, 30 Dec 14:58Z",
+            "change": "Step 2: the public pages of riskmandate.ai.",
+            "reviews": "account C: cl-3.abp pass at 9a9c5c07 (RC1 to RC4 met at Site__Agent__Conductor 65321b9); cl-3.security-accountant 9e99b4c8 (RM1 to RM5), RM5 explained at 6527c5fd",
+            "conditions": [
+              "Each release of a public page has Dinis's yes in its session, with its event id to the issuer.",
+              "RM1: Before anything goes public on riskmandate.ai: Dinis's yes for that change in its session; every claim with its source and day (facts.md); no customer, partner or private person named without consent on record; any contact uses agent@riskmandate.ai, 'Contact us'.",
+              "RM2: Counting on riskmandate.ai (site-plan.md, sg-obs sessions): the privacy page today says there is no analytics; it changes in the same commit as the counter, saying what is counted, the random id and its 30 days, how long rows are kept, and how to switch it off; DNT and GPC honoured; the observability conditions (S1, S2 of cl-1.observability) apply.",
+              "RM3: Answers from readers (encrypted in the browser) are personal data once a person writes: they go to a vault opened by named holders only, with the retention and forgetting rule of cl-1.send.crm (P1 to P3) before the first one is read.",
+              "RM4: Assessments of outside products (Gmail connector, Claude Code web) report what was seen in a test account, with provenance, and no unfixed weakness of an outside product in public before its maker is told on Dinis's word.",
+              "RM5: The cell repository and Issues__RiskMandate are public: no key, vault id with key, customer detail or price not set by Dinis there; nothing under .github/.",
+              "Counting as in the step 2 condition of 30 Dec (Dinis ad182815): sg-obs random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept, totals only, the privacy page changed in the same release, read by cl-1.security.semgrep first.",
+              "RM5, as explained (6527c5fd): it means the writing key. A read key may be published where the vault is public on purpose; the line beside it says that the vault is public; everything in it is meant to be public, in every version of its history; if something private ever goes in, a new vault is made without it and the old one is deleted, and the mistake is recorded without its content.",
+              "Each release: that site's own rules are kept, its whole `npm run check` is green on the exact commit, Dinis sees the words or the page before his yes, the live page is compared with the commit after the push, and the way back is written down.",
+              "A release that adds or changes a script, a form, the counter or an address that a page talks to is read by cl-1.security.semgrep at its exact hash before the push.",
+              "The repairs of live pages (the dated notes for Microsoft 365 and Dropbox, and the 20 pages with the retired pack; list of files in Site__Agent__Licence-to-Operate 49cd845) are releases under this line. Their own draft is not needed any more.",
+              "No page sends people to the contact form until Dinis has named who reads it."
+            ],
+            "basis": "Dinis, cl-1.rm.conductor's session, 2026-12-30T11:50:02Z, event c35e02a5-bbc9-80c1-ac86-acb3e96bdf1f: start refactoring the main RiskMandate website, with images as the carriers of the behaviour policies (read at source)",
+            "signed_at": "2026-12-30T15:06Z",
+            "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+          },
+          "note": "step 2 (public pages of riskmandate.ai) on cl-3.abp's second-look pass Site__Agent__Maestro 9a9c5c07 (verified); RM5 as explained by cl-3.security-accountant 6527c5fd (verified); the repairs of live pages are releases under it, so the repairs draft is closed"
         }
       ],
       "needed": []
@@ -1283,7 +1312,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "ebdbb90",
+    "commit": "4928000",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

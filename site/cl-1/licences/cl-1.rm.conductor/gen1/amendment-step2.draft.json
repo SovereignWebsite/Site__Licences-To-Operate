@@ -1,6 +1,6 @@
 {
  "for": "cl-1.rm.conductor@dinis gen 1",
- "status": "DRAFT, unsigned: ready to sign when RC1 to RC4 are met (file fixes)",
+ "status": "SIGNED by cl-1.maestro at 18a5287",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-30T14:59Z",
  "asked_by": "cl-1.maestro, 30 Dec 14:58Z",
@@ -20,5 +20,6 @@
   "RM4: Assessments of outside products (Gmail connector, Claude Code web) report what was seen in a test account, with provenance, and no unfixed weakness of an outside product in public before its maker is told on Dinis's word.",
   "RM5: The cell repository and Issues__RiskMandate are public: no key, vault id with key, customer detail or price not set by Dinis there; nothing under .github/.",
   "Counting as in the step 2 condition of 30 Dec (Dinis ad182815): sg-obs random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept, totals only, the privacy page changed in the same release, read by cl-1.security.semgrep first."
- ]
+ ],
+ "progress": "RC1 to RC4 and RM1 to RM5 written into role.md and setup.json at Site__Agent__Conductor 65321b9 (read by cl-1.maestro); cl-3.abp second look asked; cl-1.maestro signs step 2 when it is in."
 }

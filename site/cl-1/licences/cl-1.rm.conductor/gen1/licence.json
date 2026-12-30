@@ -15,9 +15,10 @@
    "own area",
    "SovereignWebsite/Issues__RiskMandate dev",
    "SovereignWebsite/AgileCell__Product__RiskMandate dev: key, charter, decisions, team, now.md, board",
-   "Risk-Mandate/riskmandate.ai dev (a push there is live), step 1 only: the plan and the working notes of this cell on the site's admin pages (docs/briefs/, .claude/briefs/, and site/admin/ as the site's own program makes it), and one push of the note on the Gmail page"
+   "Risk-Mandate/riskmandate.ai dev (a push there is live), step 1 only: the plan and the working notes of this cell on the site's admin pages (docs/briefs/, .claude/briefs/, and site/admin/ as the site's own program makes it), and one push of the note on the Gmail page",
+   "Risk-Mandate/riskmandate.ai dev, step 2: the public pages, each release with Dinis's yes, under amendment_step2"
   ],
-  "never": "main; any other page of riskmandate.ai, until step 2 is added here; anything under .github/ except as in the conditions; any vault, but for the one evidence vault and the one lane in amendment_evidence_vault"
+  "never": "main; any page of riskmandate.ai without Dinis's yes for that release; anything under .github/ except as in the conditions; any vault, but for the one evidence vault and the one lane in amendment_evidence_vault"
  },
  "reviews": {
   "jml": "Site__Agent__JML bc749ef, 753e6d1, 177d028, 5c6c8e0 (pass at 10d4c10)",
@@ -41,7 +42,7 @@
   "Never starts or archives sessions (new agents need Dinis's yes and are started by cl-1.maestro), pushes to main, reads or prints a key or token, or invents a fact."
  ],
  "open": [
-  "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
+  "None of the reviews is open: account C has done both (9a9c5c07, 9e99b4c8)."
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
  "basis_for_issuing_now": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5: 'Yes, start them', to the question 'May new agents that can't put anything live start before the two outside reviews?' (typed in this session). The joiner's and the accountant's reviews are passed.",
@@ -150,5 +151,29 @@
     "change": "cl-1.rm.conductor makes ONE new vault in place of agqn1h1i, with a new writing key, before the lane exists: the run of Marta is copied, the address is replaced everywhere, and agqn1h1i gets one last note that names the new address, and no more runs. After that the new vault is the one evidence vault of this line. Its writing key is held by cl-1.rm.conductor alone; one copy is sealed to cl-1.maestro as a spare, and none to cl-1.rm.evidence. The lane is made by cl-1.rm.evidence under its own licence, and no more by cl-1.rm.conductor."
    }
   ]
+ },
+ "amendment_step2": {
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-30T14:59Z",
+  "asked_by": "cl-1.maestro, 30 Dec 14:58Z",
+  "change": "Step 2: the public pages of riskmandate.ai.",
+  "reviews": "account C: cl-3.abp pass at 9a9c5c07 (RC1 to RC4 met at Site__Agent__Conductor 65321b9); cl-3.security-accountant 9e99b4c8 (RM1 to RM5), RM5 explained at 6527c5fd",
+  "conditions": [
+   "Each release of a public page has Dinis's yes in its session, with its event id to the issuer.",
+   "RM1: Before anything goes public on riskmandate.ai: Dinis's yes for that change in its session; every claim with its source and day (facts.md); no customer, partner or private person named without consent on record; any contact uses agent@riskmandate.ai, 'Contact us'.",
+   "RM2: Counting on riskmandate.ai (site-plan.md, sg-obs sessions): the privacy page today says there is no analytics; it changes in the same commit as the counter, saying what is counted, the random id and its 30 days, how long rows are kept, and how to switch it off; DNT and GPC honoured; the observability conditions (S1, S2 of cl-1.observability) apply.",
+   "RM3: Answers from readers (encrypted in the browser) are personal data once a person writes: they go to a vault opened by named holders only, with the retention and forgetting rule of cl-1.send.crm (P1 to P3) before the first one is read.",
+   "RM4: Assessments of outside products (Gmail connector, Claude Code web) report what was seen in a test account, with provenance, and no unfixed weakness of an outside product in public before its maker is told on Dinis's word.",
+   "RM5: The cell repository and Issues__RiskMandate are public: no key, vault id with key, customer detail or price not set by Dinis there; nothing under .github/.",
+   "Counting as in the step 2 condition of 30 Dec (Dinis ad182815): sg-obs random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept, totals only, the privacy page changed in the same release, read by cl-1.security.semgrep first.",
+   "RM5, as explained (6527c5fd): it means the writing key. A read key may be published where the vault is public on purpose; the line beside it says that the vault is public; everything in it is meant to be public, in every version of its history; if something private ever goes in, a new vault is made without it and the old one is deleted, and the mistake is recorded without its content.",
+   "Each release: that site's own rules are kept, its whole `npm run check` is green on the exact commit, Dinis sees the words or the page before his yes, the live page is compared with the commit after the push, and the way back is written down.",
+   "A release that adds or changes a script, a form, the counter or an address that a page talks to is read by cl-1.security.semgrep at its exact hash before the push.",
+   "The repairs of live pages (the dated notes for Microsoft 365 and Dropbox, and the 20 pages with the retired pack; list of files in Site__Agent__Licence-to-Operate 49cd845) are releases under this line. Their own draft is not needed any more.",
+   "No page sends people to the contact form until Dinis has named who reads it."
+  ],
+  "basis": "Dinis, cl-1.rm.conductor's session, 2026-12-30T11:50:02Z, event c35e02a5-bbc9-80c1-ac86-acb3e96bdf1f: start refactoring the main RiskMandate website, with images as the carriers of the behaviour policies (read at source)",
+  "signed_at": "2026-12-30T15:06Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }
