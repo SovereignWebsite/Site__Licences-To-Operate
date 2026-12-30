@@ -1,0 +1,20 @@
+{
+ "for": "cl-1.send.ambassador@dinis gen 1",
+ "proposed_by": "cl-1.licence-to-operate@dinis gen 4",
+ "proposed_at": "2026-12-30T10:15Z",
+ "to_sign": "cl-1.maestro@dinis, once Dinis has said yes to the two repositories and they exist",
+ "change": "Adds SovereignWebsite/Site__Demo__Newsroom and SovereignWebsite/Site__Demo__Deal-Room dev, as keeper.",
+ "basis": [
+  "Dinis, cl-1.send.ambassador's session, 2026-12-30T10:09:37Z, event 691c11f9: '...can we create a sort of a virtual newsroom environment that we can show our technology in action...' (read at source)",
+  "10:11:41Z, event a1913f6e: 'Repos' (read at source); events c9a5ac21 and 1f22a6ef between them not yet read by the issuer",
+  "OPEN: his yes to cl-1.infra for the two repositories, and the repositories' commits"
+ ],
+ "conditions": [
+  "Everything in them is made up, and every page says so plainly near the top.",
+  "No real organisation's name, logo or look is used as the demo's own; invented names only. A real tool or service may be named only as what it is.",
+  "Static pages only: no visitor's data kept or sent (no forms that send, no counters, no tracking, no cookies); anything a visitor tries stays in their browser.",
+  "No contact with anybody from these sites, no outreach, no paid tool.",
+  "Nothing under .github/ except files that cl-1.security.semgrep has read at the exact text, named in its now.md; never main.",
+  "Any secret, key or file in a demo is made for the demo and says so; no real key, token or document."
+ ]
+}
