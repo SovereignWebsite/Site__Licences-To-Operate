@@ -8,7 +8,7 @@
  "basis": "Dinis, cl-1.rm.conductor's session, 2026-12-30T13:03:38Z, event e6f7b784: 'Can you build it , but as a side page (ie on the site but not on the home page, just yet)' (read at source by cl-1.maestro and by the issuer)",
  "change": "ONE new page on Risk-Mandate/riskmandate.ai dev: what-can-your-agent-do.html and its .md, and only what the site's own programs change because of it: site/pages.json, the sitemap, llms.txt, the menu data without a menu entry, the release number.",
  "not_in_scope": [
-  "the words of index.html",
+  "the words of index.html (only its release number changes)",
   "the menu (no menu entry)",
   "any link from the home page",
   "a visitor counter",
@@ -17,15 +17,36 @@
   "anything under .github/",
   "main"
  ],
- "files": "OPEN: the exact list of files, named before signing",
- "patch_sha256": "OPEN",
- "starter_picture_sha256": "OPEN (the repaired picture)",
+ "files": {
+  "from": "cl-1.maestro, 30 Dec 13:13Z, read from Issues__RiskMandate pull request 95 (issues/rm-28/work/site/README.md, base 0f8de7e)",
+  "base_commit": "0f8de7e",
+  "list": [
+   "site/what-can-your-agent-do.html",
+   "site/what-can-your-agent-do.md",
+   "scripts/site/build-starter.mjs (new)",
+   "tests/site/test_starter.mjs (new)",
+   "site/assets/starter/riskmandate-starter.png (new)",
+   "site/pages.json",
+   "sitemap.xml",
+   "llms.txt",
+   "404.html",
+   ".well-known/agent-content.json",
+   ".claude/onboarding/01-map.md",
+   "site/admin/agents/01-map/ (its page)",
+   "site/team/ index, conductor and publisher pages (number of tests only)",
+   "release 1.41.25: a version note, its entry in the index, the number on each page",
+   "index.html: the release number only"
+  ]
+ },
+ "patch_sha256": "OPEN (final patches about 13:30Z)",
+ "starter_picture_sha256": "8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a",
  "conditions": [
   "Only the files on the list, from the patch with the SHA-256 named here; nothing else changes.",
   "The site's full npm run check is green on the exact commit.",
   "cl-1.security.semgrep has read the patch and said yes; the page sends nothing that a visitor presses or writes anywhere.",
   "The starter picture on it is the repaired one, named by its SHA-256.",
   "The page says plainly that the agent shown is made up.",
-  "Every other public page of step 2 still waits for the outside behaviour-policy and security reviews."
+  "Every other public page of step 2 still waits for the outside behaviour-policy and security reviews.",
+  "The new build script and its test are read by cl-1.security.semgrep with the patch; the script runs only in the site's build and fetches nothing."
  ]
 }
