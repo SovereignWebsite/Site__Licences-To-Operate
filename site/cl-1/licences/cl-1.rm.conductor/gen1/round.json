@@ -11,7 +11,8 @@
  "asked_for": [
   "lead the RiskMandate cell",
   "push to its own area",
-  "push to SovereignWebsite/Issues__RiskMandate once it exists"
+  "push to SovereignWebsite/Issues__RiskMandate once it exists",
+  "SovereignWebsite/AgileCell__Product__RiskMandate dev (f45f8d7, public): its key, charter, decisions, team, now.md, board; nothing under .github/"
  ],
  "not_asked_for": [
   "riskmandate.ai",
@@ -22,7 +23,8 @@
  "basis_read_at_source": [
   "Dinis, cl-1.maestro's session, 2026-12-29T22:44:38Z, event bbd6c118: 'can you create a new team and multi-account team, actually? ... I think we might need to also do the issues creation. So let's ask Infra for that, for risk mandate, because I would like to completely redo the risk mandate ... aligned with the idea of putting risk mandate inside images'",
   "Dinis, cl-1.maestro's session, 2026-12-29T22:45:11Z, event 639855c6: 'You can start with cl-1.rm.conductor' (names the agent: R1)",
-  "Dinis, cl-1.maestro's session, 2026-12-29T22:47:09Z, event 4ac27a5e: 'I believe We will need a new repo for rm issues'"
+  "Dinis, cl-1.maestro's session, 2026-12-29T22:47:09Z, event 4ac27a5e: 'I believe We will need a new repo for rm issues'",
+  "Dinis, cl-1.infra's session, 2026-12-29T23:48:50Z, event 438559d0: 'Yes create those repos for skiils and missing agile cells'"
  ],
  "for_reviewers": [
   "R1 met by 639855c6 (names cl-1.rm.conductor in cl-1.maestro's session)",
@@ -49,6 +51,10 @@
   {
    "at": "2026-12-29T23:33Z",
    "note": "Issues__RiskMandate exists (IaC 7f5f4f9, 23:27Z, per cl-1.maestro)."
+  },
+  {
+   "at": "2026-12-30T00:00Z",
+   "note": "scope growth: AgileCell__Product__RiskMandate (basis 438559d0 read at source). setup.json and restart.md changed after JML pass 789280c: mover look asked of cl-1.jml. Passed to cl-1.maestro for the reviewers."
   }
  ],
  "draft_conditions_from_parent": [
