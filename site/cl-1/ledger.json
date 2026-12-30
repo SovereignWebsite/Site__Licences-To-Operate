@@ -1030,6 +1030,94 @@
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (7e8697b4); cl-1.maestro added: nothing live; a blocking finding suspends it."
       ]
+    },
+    {
+      "agent": "cl-1.rm.site@dinis",
+      "generation": 1,
+      "version": 1,
+      "session": "session_018yvwtMVhuzTAsgTXYzHhwD",
+      "account": "cl-1",
+      "issued_at": "2026-12-30T12:14Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.site/license.json",
+      "record_commit": "7a42902",
+      "record_sha256": "cfce040be056c92d96f37a48879adf7768452d873547d403da9639978cea7eb2",
+      "copy": "licences/cl-1.rm.site/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 3628595, 925f442 (pass at e47ea0e)",
+        "accountant": "account B, Site__Agent__Accountant ae86146 (pass)",
+        "abp": "owed (another account)",
+        "security": "owed (another account)"
+      },
+      "state": "issued",
+      "valid_until": "end of this session (gen 1)",
+      "conditions": [
+        "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4): the behaviour-policy (ABP) and security reviews of another account follow; what they find is added by amendment, and a blocking finding suspends this licence until fixed.",
+        "Cannot put anything live: no push to riskmandate.ai, no release; its work reaches the site only through cl-1.rm.conductor.",
+        "Issues__RiskMandate: branches cl-1/rm-<number>, files only in issues/rm-<number>/work/, comments and pull requests; never main; nothing under .github/.",
+        "Any visitor counting it builds follows the step 2 condition of cl-1.rm.conductor's licence (as on Send: sg-obs random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept, totals only, read by cl-1.security.semgrep first).",
+        "Yes-gates hold: nothing paid, no new repository or session, nothing published or sent outside, without Dinis's yes in its session. Any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes first.",
+        "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md with get_session figures, or 'unknown' with who tried and when. No ids of scheduled tasks or environments in public files.",
+        "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+        "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+      ],
+      "open": [
+        "ABP and security reviews of another account"
+      ],
+      "shown": null,
+      "owed": [
+        "behaviour-policy (ABP) review of another account",
+        "security review of another account"
+      ],
+      "notes": [
+        "Signed under non-live-agents-sign-before-outside-reviews (7e8697b4). Changed from draft: own area plus drafts/rm.site/ in Site__Agent__Dev (rm-28 stands there)."
+      ]
+    },
+    {
+      "agent": "cl-1.rm.picture@dinis",
+      "generation": 1,
+      "version": 1,
+      "session": "session_018yvwtLhtsGpPjvxUUXek67",
+      "account": "cl-1",
+      "issued_at": "2026-12-30T12:14Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.picture/license.json",
+      "record_commit": "7a42902",
+      "record_sha256": "250e2e67390615607b4a6194a17e39fafb25111e5256243a51b1c4c679f16c55",
+      "copy": "licences/cl-1.rm.picture/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 20a862e, 925f442, 215b920 (pass at ab261e6)",
+        "accountant": "account B, Site__Agent__Accountant ae86146 (pass)",
+        "abp": "owed (another account)",
+        "security": "owed (another account)"
+      },
+      "state": "issued",
+      "valid_until": "end of this session (gen 1)",
+      "conditions": [
+        "The picture format is used from cl-1.send.skill's one place at a fixed version, never copied; no picture carrying files goes out before cl-1.security.semgrep has read it.",
+        "A policy picture is never called 'safe' or 'verified'; it says plainly that a signature proves which key signed, not who holds it or that the policy is right.",
+        "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4): the behaviour-policy (ABP) and security reviews of another account follow; what they find is added by amendment, and a blocking finding suspends this licence until fixed.",
+        "Cannot put anything live: no push to riskmandate.ai, no release; its work reaches the site only through cl-1.rm.conductor.",
+        "Issues__RiskMandate: branches cl-1/rm-<number>, files only in issues/rm-<number>/work/, comments and pull requests; never main; nothing under .github/.",
+        "Any visitor counting it builds follows the step 2 condition of cl-1.rm.conductor's licence (as on Send: sg-obs random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept, totals only, read by cl-1.security.semgrep first).",
+        "Yes-gates hold: nothing paid, no new repository or session, nothing published or sent outside, without Dinis's yes in its session. Any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes first.",
+        "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md with get_session figures, or 'unknown' with who tried and when. No ids of scheduled tasks or environments in public files.",
+        "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+        "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+      ],
+      "open": [
+        "ABP and security reviews of another account"
+      ],
+      "shown": null,
+      "owed": [
+        "behaviour-policy (ABP) review of another account",
+        "security review of another account"
+      ],
+      "notes": [
+        "Signed under non-live-agents-sign-before-outside-reviews (7e8697b4). Changed from draft: own area plus drafts/rm.picture/ in Site__Agent__Dev (rm-28 stands there)."
+      ]
     }
   ],
   "signers": {
@@ -1053,7 +1141,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "c412933",
+    "commit": "15a176b",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
