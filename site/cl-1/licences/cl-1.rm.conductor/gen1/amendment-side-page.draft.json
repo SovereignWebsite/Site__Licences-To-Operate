@@ -1,0 +1,31 @@
+{
+ "for": "cl-1.rm.conductor@dinis gen 1",
+ "on_top_of": "Site__Agent__Maestro__Claude__1 290ddd8 (apart from the repairs draft)",
+ "status": "DRAFT, unsigned; patch and picture hashes open",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T13:05Z",
+ "asked_by": "cl-1.maestro@dinis gen 2, 30 Dec 13:04Z",
+ "basis": "Dinis, cl-1.rm.conductor's session, 2026-12-30T13:03:38Z, event e6f7b784: 'Can you build it , but as a side page (ie on the site but not on the home page, just yet)' (read at source by cl-1.maestro and by the issuer)",
+ "change": "ONE new page on Risk-Mandate/riskmandate.ai dev: what-can-your-agent-do.html and its .md, and only what the site's own programs change because of it: site/pages.json, the sitemap, llms.txt, the menu data without a menu entry, the release number.",
+ "not_in_scope": [
+  "the words of index.html",
+  "the menu (no menu entry)",
+  "any link from the home page",
+  "a visitor counter",
+  "any form",
+  "any vault",
+  "anything under .github/",
+  "main"
+ ],
+ "files": "OPEN: the exact list of files, named before signing",
+ "patch_sha256": "OPEN",
+ "starter_picture_sha256": "OPEN (the repaired picture)",
+ "conditions": [
+  "Only the files on the list, from the patch with the SHA-256 named here; nothing else changes.",
+  "The site's full npm run check is green on the exact commit.",
+  "cl-1.security.semgrep has read the patch and said yes; the page sends nothing that a visitor presses or writes anywhere.",
+  "The starter picture on it is the repaired one, named by its SHA-256.",
+  "The page says plainly that the agent shown is made up.",
+  "Every other public page of step 2 still waits for the outside behaviour-policy and security reviews."
+ ]
+}
