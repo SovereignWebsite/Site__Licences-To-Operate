@@ -3,11 +3,12 @@
  "proposed_by": "cl-1.licence-to-operate@dinis gen 4",
  "proposed_at": "2026-12-30T10:15Z",
  "to_sign": "cl-1.maestro@dinis, once Dinis has said yes to the two repositories and they exist",
- "change": "Adds SovereignWebsite/Site__Demo__Newsroom and SovereignWebsite/Site__Demo__Deal-Room dev, as keeper.",
+ "change": "Adds the two demo repositories in SGit-AI, made by Dinis by hand (proposed names SGit-AI/SGit-AI__Website__Send__Demo__Newsroom and SGit-AI/SGit-AI__Website__Send__Demo__Deal-Room, not yet his word), dev, as keeper; served at newsroom.demo.send.sgit.ai and deal-room.demo.send.sgit.ai as part of the Send site. Replaces the earlier Site__Demo__* plan.",
  "basis": [
   "Dinis, cl-1.send.ambassador's session, 2026-12-30T10:09:37Z, event 691c11f9: '...can we create a sort of a virtual newsroom environment that we can show our technology in action...' (read at source)",
   "10:11:41Z, event a1913f6e: 'Repos' (read at source); events c9a5ac21 and 1f22a6ef between them not yet read by the issuer",
-  "OPEN: his yes to cl-1.infra for the two repositories, and the repositories' commits"
+  "Dinis, cl-1.send.ambassador's session, 2026-12-30T11:12:20Z, event e03c9655: 'I think they should be part of the send.sgit.ai website (i.e. top menu should be the same), since that should feel just like an extension of this site, so what about newsroom.demo.send.sgit.ai / deal-room.demo.send.sgit.ai?' (read at source)",
+  "OPEN: the repositories, made by Dinis, and their final names"
  ],
  "conditions": [
   "Everything in them is made up, and every page says so plainly near the top.",
@@ -17,6 +18,11 @@
   "Nothing under .github/ except files that cl-1.security.semgrep has read at the exact text, named in its now.md; never main.",
   "Any secret, key or file in a demo is made for the demo and says so; no real key, token or document.",
   "The deal room is not an offer: no page invites anybody to invest, names a real fund or company as a party, or shows figures that could be taken for ours (cl-1.maestro).",
-  "No public file, issue or commit says with whom Dinis is talking or for whom a demo is made; this holds for the agent's own records too (cl-1.maestro)."
- ]
+  "No public file, issue or commit says with whom Dinis is talking or for whom a demo is made; this holds for the agent's own records too (cl-1.maestro).",
+  "Because they look like the real Send: cl-1.security.semgrep reads each site before it goes live and at each change to what a visitor can do; the word 'demo' is in every page's header and title, not only near the top; a page never asks for a visitor's real key, secret, Google sign-in or file.",
+  "The top menu and look are taken from the released Send site, not changed here; a change to them goes through cl-1.send.dev and cl-1.send.conductor.",
+  "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev of these repositories; other accounts by pull request.",
+  "The first publication of each waits for Dinis's yes in its session (event id to the issuer)."
+ ],
+ "revised_at": "2026-12-30T11:20Z"
 }
