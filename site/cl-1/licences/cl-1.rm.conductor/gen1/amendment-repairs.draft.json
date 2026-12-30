@@ -6,7 +6,65 @@
  "drafted_at": "2026-12-30T12:31Z",
  "asked_by": "cl-1.maestro@dinis gen 2, 30 Dec 12:30Z",
  "change": "Repairs on live pages of riskmandate.ai only: (a) a dated note on the Microsoft 365 and Dropbox policy pages, in the way the Gmail note was done (0f8de7e); (b) the 20 pages that still carry the retired pack.",
- "files": "OPEN: the exact list of files, with the commit, from cl-1.rm.conductor",
+ "files": {
+  "repository": "Risk-Mandate/riskmandate.ai dev",
+  "base_commit": "0f8de7e (or a5605b7 if the admin-pages plan goes first; same files)",
+  "a_dated_notes": [
+   "scripts/site/abp-page-notes.json",
+   "site/abp-vault-claude-m365-connector.html",
+   "site/abp-vault-claude-m365-connector.md",
+   "site/abp-vault-dropbox-mcp.html",
+   "site/abp-vault-dropbox-mcp.md"
+  ],
+  "b_retired_pack": [
+   "scripts/site/build-abp-pages.mjs",
+   "site/about.html",
+   "site/about.md",
+   "site/article-what-is-an-abp.html",
+   "site/article-what-is-an-abp.md",
+   "site/insure-a-program.html",
+   "site/insure-a-program.md",
+   "site/try-it.html",
+   "site/try-it.md",
+   "site/abp-vault-browser-extension.html",
+   "site/abp-vault-browser-extension.md",
+   "site/abp-vault-chatgpt-web.html",
+   "site/abp-vault-chatgpt-web.md",
+   "site/abp-vault-claude-code-cli.html",
+   "site/abp-vault-claude-code-cli.md",
+   "site/abp-vault-claude-code-cli-confirmations-off.html",
+   "site/abp-vault-claude-code-cli-confirmations-off.md",
+   "site/abp-vault-claude-code-web.html",
+   "site/abp-vault-claude-code-web.md",
+   "site/abp-vault-claude-desktop.html",
+   "site/abp-vault-claude-desktop.md",
+   "site/abp-vault-claude-gmail-connector.html",
+   "site/abp-vault-claude-gmail-connector.md",
+   "site/abp-vault-claude-m365-connector.html",
+   "site/abp-vault-claude-m365-connector.md",
+   "site/abp-vault-claude-web-connectors.html",
+   "site/abp-vault-claude-web-connectors.md",
+   "site/abp-vault-dropbox-mcp.html",
+   "site/abp-vault-dropbox-mcp.md",
+   "site/abp-vault-github-actions.html",
+   "site/abp-vault-github-actions.md",
+   "site/abp-vault-gmail-readonly.html",
+   "site/abp-vault-gmail-readonly.md",
+   "site/abp-vault-google-drive-readonly.html",
+   "site/abp-vault-google-drive-readonly.md",
+   "site/abp-vault-google-workspace-mcp.html",
+   "site/abp-vault-google-workspace-mcp.md",
+   "site/abp-vault-n8n-owner-api-key.html",
+   "site/abp-vault-n8n-owner-api-key.md",
+   "site/abp-vault-scheduled-job.html",
+   "site/abp-vault-scheduled-job.md"
+  ],
+  "counts": {
+   "a": 5,
+   "b": 41
+  },
+  "from": "cl-1.rm.conductor, 30 Dec 12:32Z (found by a discarded trial; nothing prepared or pushed)"
+ },
  "basis": "OPEN: Dinis's yes, with its event id, for this repair",
  "conditions": [
   "Only the files named in the list, at the exact commit given; nothing else changes.",
@@ -14,6 +72,8 @@
   "Each release has Dinis's own yes in its session, with its event id sent to the issuer.",
   "Every note says what was checked and when, by whom, as his provenance rule asks.",
   "Nothing new on the public pages; any visitor counting stays as in step 2; step 2 still waits for both outside reviews.",
-  "Nothing under .github/; never main."
+  "Nothing under .github/; never main.",
+  "Two pushes, (a) and (b) apart, text changes only; the words of both go to Dinis before the push.",
+  "No release number for these (it would restamp every page), as for the Gmail note."
  ]
 }
