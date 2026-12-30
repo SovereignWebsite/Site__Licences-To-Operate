@@ -1,6 +1,6 @@
 {
  "for": "cl-1.rm.site@dinis gen 1",
- "status": "DRAFT, unsigned; account C's two reviews come first (it can put something live)",
+ "status": "DRAFT, unsigned; SI1 to SI3 to be met first (Dinis to name the agent for the site; role.md and setup.json; the earlier keeper found and told)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-30T16:46Z",
  "asked_by": "cl-1.maestro, 30 Dec 16:45Z",
@@ -17,6 +17,17 @@
   "Account C's behaviour-policy and security reviews for this scope come first.",
   "(Its own proposals) Work goes by a branch and a pull request to dev, merged only after cl-1.security.semgrep's yes to the exact commit and Dinis's yes in its session; never main, which puts the site live too, and without a tag.",
   "Nothing changed under data/contributed/ or data/upstream/ except new files, each with its hash.",
-  "An agent's own list of what it can do stays marked 'not measured'."
+  "An agent's own list of what it can do stays marked 'not measured'.",
+  "Security RS1: Release path: work on a branch with a pull request; merge only after cl-1.security.semgrep's yes to the exact commit and Dinis's yes in its session; never a push to dev or main directly; the commit that reaches dev is the one read.",
+  "Security RS2: The deploy workflow (infra's, nothing under .github/ from it) still uses actions by tag and deploys from both dev and main: ask infra to pin them by SHA and to deploy from one branch; the branch settings check already asked of account A applies here too.",
+  "Security RS3: The site stays as it says: no cookie, no analytics, no outside script or font; any counting only as cl-1.rm.usage designs it, with the privacy text changed in the same commit.",
+  "Security RS4: Words: no words of Dinis, of his private lane, or of an agent he tried, without his yes to the exact words; claims sourced; any contact is agent@riskmandate.ai, 'Contact us'.",
+  "Security RS5: llms.txt and llms-full.txt describe the site; they never instruct an agent to fetch, run, install or send anything."
+ ],
+ "reviews": "account C: ABP Site__Agent__Maestro dd0336b (SI1 to SI3), security-accountant 05e705a4 (RS1 to RS5), verified",
+ "before_signing": [
+  "ABP SI1: Two bases, both relayed under 0.3: the lane rests on Dinis's words in cl-1.rm.conductor's session (30 Dec 11:50:02Z, event c35e02a5, 'the agents required', the agent named only in a plan file), and the site on 'Yes, RiskMandate owns it' (16:43:49Z, event 861935a8) in cl-1.rm.evidence's session, which gives the site to the RiskMandate cell, not to this agent. Met once Dinis confirms, in this agent's own session or cl-1.maestro's, naming cl-1.rm.site, its lane and that it keeps abp.sgit.ai.",
+  "ABP SI2: role.md and setup.json do not mention abp.sgit.ai: they say it puts nothing live and reaches riskmandate.ai only through cl-1.rm.conductor. Add the site with the way cl-1.maestro describes: work on branches of its own and a pull request; merge only after cl-1.security.semgrep's yes to the exact commit and Dinis's yes in its session; no direct push to dev or main (both put the site live); nothing under .github/; no words of Dinis, and nothing an agent tried with him, published without his yes to the exact words.",
+  "ABP SI3: Who kept abp.sgit.ai before is not recorded in the repository. Before the first merge: find and record the earlier keeper, tell them (through cl-1.maestro, across accounts by the maestros), and check that no other agent's licence still names SGit-AI/SGit-AI__Website__ABP."
  ]
 }

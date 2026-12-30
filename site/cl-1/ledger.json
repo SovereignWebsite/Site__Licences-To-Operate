@@ -1341,12 +1341,14 @@
         "cl-1.security.semgrep reads the page that sends to the lane before it goes live (its yes on the lane's plan is given, with the condition that is kept here)",
         "behaviour policy and security reviews of another account: they follow"
       ],
-      "shown": null,
+      "shown": "Site__Agent__Dev dev bb8ddef (the 7ae0e7d file, byte for byte, verified)",
       "owed": [],
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews; JML b347e1e, accountant cl-2.accountant 2f41705 (pass, verified). The lane part of cl-1.rm.conductor's amendment_evidence_vault ends in the same commit.",
         "Lane conditions met in order (per the agent, 15:21Z): cl-1.rm.conductor's message queued 14:57:01Z said the new vault exists with a key only it holds and the lane may go ahead; cl-1.security.semgrep's yes to the plan 14:52Z and to the changed text 14:54:57Z; licence signed 15:13Z; lane made between 15:14Z and 15:17Z and tried with a made-up message, deleted again.",
-        "Issuer's one get_event on this session at 16:45Z (event 861935a8, Dinis's decision) was before EV4 and fits its exception (cl-1.maestro, 16:48Z)."
+        "Issuer's one get_event on this session at 16:45Z (event 861935a8, Dinis's decision) was before EV4 and fits its exception (cl-1.maestro, 16:48Z).",
+        "For the text (agent, 16:49Z): EV1 says 'the lane's read key only', but it holds three keys of the lane (the one that lists, the token that adds, the key of the lane's own vault that sets the token and deletes); none opens the public vault. Wording fix for cl-1.maestro at the next amendment.",
+        "Account C (05e705a4, dd0336b): EV1 met; the EV4 exception accepted narrowly: get_event only, one event, decision words only, and the reader records that it read it."
       ],
       "amendments": [
         {
@@ -1378,7 +1380,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "307982e",
+    "commit": "c13cd15",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

@@ -19,10 +19,11 @@
   "LL6: A push to dev of the Ask Send site publishes it: so each push there is a release, with Dinis's yes first (CLAUDE.md, the Send rule of 28 Dec); until then it works on branches and patches only, as its licence says.",
   "LL7: The key's lifetime: the plan relies on OpenRouter's end date and limit for a key; the page refuses a pasted key it cannot read a limit for, or says plainly that it has none, and never stores more than the tab."
  ],
- "first_commit": "the new form: Site__Agent__Conductor 185ad61, tree cf19964e; with account C for the second look and cl-1.security.semgrep for its reading; to be named with semgrep's yes",
+ "first_commit": "Site__Agent__Conductor 185ad61, tree cf19964e (read by account C, 05e705a4)",
  "reviews": "account C: ABP d70e9f19 (LL1: Dinis names the agent), security-accountant b1b11a70 (LL1 sealed; LL2 to LL7)",
  "before_live": [
-  "Security LL1: met, as confirmed by the reviewer (sealed).",
+  "Security LL1: met, as confirmed by the reviewer (05e705a4); two further tests named by the reviewer come with the step with a model.",
   "ABP LL1: Dinis confirms the lane, naming cl-1.send.llm, in its own session or cl-1.maestro's."
- ]
+ ],
+ "recheck": "account C 05e705a4: LL2, LL3 and LL6 met for this page; LL4, LL5 and LL7 stay as conditions for the step with a model (pointer only; the recheck file is not copied here)"
 }
