@@ -12,6 +12,15 @@
       "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
       "copied_at": "2026-12-30T14:50Z",
       "supersedes": "pass; JML-RE3: the vault service is a present credential, basis 1873ebb9, named at first use"
+    },
+    {
+      "path": "reviews/accountant.json",
+      "sha256": "71ad73a554e850a1ab1e7455dcc34457376a5559edc0222e0d63b48d43d567f3",
+      "source_repo": "SovereignWebsite/Site__Agent__Accountant",
+      "source_commit": "2f41705",
+      "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-1.rm.evidence/gen1/accountant.json",
+      "source_signed_by": "cl-2.accountant@dinis (verified)",
+      "copied_at": "2026-12-30T15:14Z"
     }
   ],
   "updated_at": "2026-12-30T14:50Z"

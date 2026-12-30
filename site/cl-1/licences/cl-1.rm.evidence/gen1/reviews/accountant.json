@@ -1,0 +1,21 @@
+{
+ "agent": "cl-1.rm.evidence@dinis gen 1",
+ "session": "https://claude.ai/code/session_018yvwtQ5HK8pnnyHcChCJPG",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-30T15:10Z",
+ "asked_by": "b.maestro gen 14, 30 Dec 2026 (for cl-1.maestro, its outbox 2026-12-30__to-b-maestro__cost-review-of-cl-1-rm-evidence.md, Site__Agent__Maestro 0b3878d)",
+ "repository_checked": "Site__Agent__Dev dev at deff300 (clone, depth 1): site/factory/dinis-cruz/cl-1/rm.evidence/",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "result": "pass",
+ "evidence": [
+  "setup.json: budget owner Dinis Cruz, paid_tools none, quote_rule, cost_line, model (read from get_session) and the paid-services line. C1 and C2 form both met.",
+  "now.md cost line (14:47 UTC): get_session gave 0 tokens and no cost field, so neither is known; paid tools none. get_session cannot read account A's sessions from account B.",
+  "Wakes: none, stated. Compacts; hand-over mark 600,000. role.md forbids paid tools and outside contact."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Runs of made-up users may call models: any metered call is a paid run, so quote it first with who pays.",
+  "Refresh the cost line at the next real update."
+ ]
+}

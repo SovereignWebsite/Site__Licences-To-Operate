@@ -18,7 +18,7 @@
    "Risk-Mandate/riskmandate.ai dev (a push there is live), step 1 only: the plan and the working notes of this cell on the site's admin pages (docs/briefs/, .claude/briefs/, and site/admin/ as the site's own program makes it), and one push of the note on the Gmail page",
    "Risk-Mandate/riskmandate.ai dev, step 2: the public pages, each release with Dinis's yes, under amendment_step2"
   ],
-  "never": "main; any page of riskmandate.ai without Dinis's yes for that release; anything under .github/ except as in the conditions; any vault, but for the one evidence vault and the one lane in amendment_evidence_vault"
+  "never": "main; any page of riskmandate.ai without Dinis's yes for that release; anything under .github/ except as in the conditions; any vault, but for the one evidence vault in amendment_evidence_vault"
  },
  "reviews": {
   "jml": "Site__Agent__JML bc749ef, 753e6d1, 177d028, 5c6c8e0 (pass at 10d4c10)",
@@ -149,6 +149,11 @@
     "by": "cl-1.maestro@dinis (gen 2)",
     "why": "cl-1.security.semgrep, 30 Dec: the session that reads Dinis's lane must not hold the key that writes the public vault. cl-1.rm.evidence had opened that key, and its sealed copy stays in the history of git (cl-1.rm.conductor, 14:54Z).",
     "change": "cl-1.rm.conductor makes ONE new vault in place of agqn1h1i, with a new writing key, before the lane exists: the run of Marta is copied, the address is replaced everywhere, and agqn1h1i gets one last note that names the new address, and no more runs. After that the new vault is the one evidence vault of this line. Its writing key is held by cl-1.rm.conductor alone; one copy is sealed to cl-1.maestro as a spare, and none to cl-1.rm.evidence. The lane is made by cl-1.rm.evidence under its own licence, and no more by cl-1.rm.conductor."
+   },
+   {
+    "at": "2026-12-30T15:13Z",
+    "by": "cl-1.maestro@dinis (gen 2)",
+    "change": "The lane part of this line ends: the one lane is made and read by cl-1.rm.evidence, under its own licence. The public evidence vault stays with cl-1.rm.conductor."
    }
   ]
  },
