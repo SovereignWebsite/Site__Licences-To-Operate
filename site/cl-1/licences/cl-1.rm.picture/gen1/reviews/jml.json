@@ -31,7 +31,7 @@
    "status": "Met at 9003a09 (signed, verified by me)."
   }
  ],
- "result": "pass at 9003a09 (2026-12-30T12:09Z); all JML conditions met. Earlier: pass at fecbb4d.",
+ "result": "pass at ab261e6 (2026-12-30T12:11Z); all JML conditions met. Earlier: pass at fecbb4d and 9003a09.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -61,5 +61,24 @@
    "home/.claude/settings.json": "adf32eda2493",
    "home/tools/after-compact.sh": "b2fbc82f76bb"
   }
- }
+ },
+ "movers": [
+  {
+   "at": "2026-12-30T12:11Z",
+   "range": "9003a09..ab261e6 (Site__Agent__Dev), signed by its key, verified by me",
+   "asked_by": "cl-1.licence-to-operate 12:11:28Z",
+   "changes": "role.md Never lines only, tighter: use cl-1.send.skill's format from one place at a fixed version; no picture that is also a ZIP before cl-1.security.semgrep reads it; a signature says which key signed, not that the content is right; 'verified' added to the forbidden words.",
+   "check_joiner": "30 PASS",
+   "result": "pass at ab261e6",
+   "hashed_files": {
+    "area/role.md": "4cfdfd35a339",
+    "area/setup.json": "3922e842f30b",
+    "area/restart.md#key": "042d3614904a",
+    "area/restart.md#recycle": "b760f1547b25",
+    "home/.claude/settings.json": "adf32eda2493",
+    "home/tools/after-compact.sh": "b2fbc82f76bb"
+   },
+   "hashed_at": "ab261e6"
+  }
+ ]
 }

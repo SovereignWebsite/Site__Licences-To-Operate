@@ -31,5 +31,11 @@
   "abp": "another account, follows",
   "security": "another account, follows"
  },
- "until_licensed": "pushes only to its own home"
+ "until_licensed": "pushes only to its own home",
+ "log": [
+  {
+   "at": "2026-12-30T12:11Z",
+   "note": "role.md additions at Site__Agent__Dev ab261e6 (after JML pass 9003a09): format from one place, no 'safe'/'verified', what a signature proves, secrets_incidents empty; cost line 'not known'. Plan naming it: Site__Agent__Conductor c709bb0 / c238ccc, rm/site-plan.md section 7. Mover look asked of cl-1.jml."
+  }
+ ]
 }
