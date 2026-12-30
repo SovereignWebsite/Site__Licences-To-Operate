@@ -1,0 +1,17 @@
+{
+ "for": "cl-1.send.llm@dinis gen 1",
+ "status": "DRAFT, unsigned",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T16:13Z",
+ "asked_by": "cl-1.maestro, 30 Dec 16:12Z",
+ "change": "Adds SGit-AI/SGit-AI__Website__Send__Ask dev, as keeper of ask.send.sgit.ai, once Dinis has created the repository.",
+ "basis": "Dinis, the newsroom journalist's session, 2026-12-30T14:49:14Z, event 74b30f05 (voice, read at source): 'Yes. Let's put that ask sender escrito AI. So ask the infrastructure agent to create that.' (a transcription of ask.send.sgit.ai) and 'it's my own open router key and bill'. His words name the site, not this agent; the keeper is by cl-1.maestro.",
+ "first_commit": "the exact content that cl-1.security.semgrep read and said yes to at 16:08Z: Site__Agent__Conductor b2c275ccb831d336d8ef4d4a205d2758ba472fb4 (site/factory/dinis-cruz/cl-1/send.llm/work/ask-site/ and patches/0005), signed by cl-1.send.llm (verified)",
+ "conditions": [
+  "This agent now puts something live, and was signed on the joiner's and accountant's reviews only: the first commit may go on Dinis's direct word and cl-1.security.semgrep's yes to that exact hash; each later release needs semgrep's reading of the exact hash and Dinis's yes in its session, until account C's behaviour-policy and security reviews are in.",
+  "No key of ours in the page; any model key is the visitor's own (for now Dinis's own key and bill, in his browser); nothing paid on our account.",
+  "Nothing under .github/ except the workflow files in that first commit, as semgrep read them; never main.",
+  "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev.",
+  "What the page sends to a model is said to the visitor before it is sent, as in the licence's existing condition."
+ ]
+}
