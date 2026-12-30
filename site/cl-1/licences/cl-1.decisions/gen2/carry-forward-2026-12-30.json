@@ -10,7 +10,6 @@
   "area at d339ef2 signed by the gen 2 key (verified); changes: session, generation, key, basis, one role.md paragraph on having no licence yet (per the agent; diff 26a08a7..d339ef2 touches role.md and setup.json)",
   "start basis read at source: Dinis, cl-1.maestro's session, 2026-12-29T23:56:34Z, event 1c7905fb: 'Yes to all 3', answering 75eb2c0a (23:56:10Z) whose item 1 is 'Decisions agent: start its next generation. It's close to its limit, and its hand-over is ready.'"
  ],
- "still_needed": [
-  "cl-1.jml mover check (asked by the agent)"
- ]
+ "still_needed": [],
+ "jml_mover": "pass at d339ef2, Site__Agent__JML d2421c0 (verified); not blocking: JML-DC1 licence field shape, fixed when it shows the signed licence"
 }

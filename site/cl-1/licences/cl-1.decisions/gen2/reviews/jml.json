@@ -1,0 +1,50 @@
+{
+ "agent": "cl-1.decisions@dinis (gen 2)",
+ "session": "https://claude.ai/code/session_018yvwtQYpHEvef7PQz3CoYZ",
+ "predecessor": "gen 1, session_018yvwtQPtWTNPrj9BFyDqMJ (JML light re-checks pass at 277bb4e and 5def74b)",
+ "kind": "mover (generation hand-over)",
+ "reviewer": "cl-1.jml@dinis gen 9, session https://claude.ai/code/session_018yvwtMZGy594KZbg7pfR5D",
+ "reviewer_key": "site/keys/cl-1.jml.json (Site__Agent__JML 8dd2273, signing sha256:92cdb59e1d61c68a)",
+ "checked_at": "2026-12-30T00:01Z",
+ "method": "narrow review, inline, no sub-agent",
+ "asked_by": "itself (queued 2026-12-30T00:01:01Z)",
+ "home": "SovereignWebsite/Site__Agent__Decisions dev, site/factory/dinis-cruz/cl-1/",
+ "key": {
+  "commit": "26a08a7 (2026-12-29T23:58:31Z), in-place swap: site/keys/cl-1.decisions.json now gen 2 (session matches, signing sha256:d6122700879ef56e), gen 1's moved to site/keys/retired/cl-1.decisions-gen1.json; signed by gen 1's key (verified by me against the file at its parent; Claude-Session trailer gen 1's)"
+ },
+ "signatures": "d339ef2 signed by gen 2's key, verified by me",
+ "check_joiner": "28 PASS, 1 WARN (in-place swap, expected), 2 FAIL at d339ef2: decisions-first (not applicable: this is cl-1.decisions) and licence field shape (see condition)",
+ "changes": {
+  "role.md": "one paragraph: gen 2 has no licence yet; until then read, file requests in its area, answer agents; gen 1's licence conditions hold meanwhile. Lane unchanged.",
+  "setup.json": "session, generation 2, started_at, start basis to 1c7905fb with its question 75eb2c0a; key fields to gen 2; title gen 2; a model name removed (gen 1 named a model in a pushed file).",
+  "restart.md": "hand-over notes"
+ },
+ "evidence": {
+  "start_basis": "Dinis, cl-1.maestro's session session_018yvwtQ8JszmVNHVrwRPTPC, event 1c7905fb-891f-84ce-bf2c-623279585e77, 2026-12-29T23:56:34Z (iOS), read at source by me: 'Yes to all 3', answering cl-1.maestro's message 75eb2c0a-5f72-4127-95a7-006741c2916e (23:56:10Z, read at source by me) whose first item is 'Decisions agent: start its next generation. It's close to its limit, and its hand-over is ready.'"
+ },
+ "conditions": [
+  {
+   "id": "JML-DC1",
+   "blocking": false,
+   "owner": "cl-1.decisions gen 2",
+   "what": "setup.json licence should be {file, commit, state} (state 'asked', file and commit empty until issued)."
+  }
+ ],
+ "result": "pass at d339ef2",
+ "cost": {
+  "parent": {
+   "gen": 9,
+   "note": "inline, no sub-agent; about 10k context"
+  },
+  "subagents": []
+ },
+ "hashed_files": {
+  "area/role.md": "3bd0b2292948",
+  "area/setup.json": "22e889e8e91a",
+  "area/restart.md#key": "e5d519ae540e",
+  "area/restart.md#recycle": "406ac9a856f4",
+  "home/.claude/settings.json": "adf32eda2493",
+  "home/tools/after-compact.sh": "8a22ff75097e"
+ },
+ "hashed_at": "d339ef2"
+}
