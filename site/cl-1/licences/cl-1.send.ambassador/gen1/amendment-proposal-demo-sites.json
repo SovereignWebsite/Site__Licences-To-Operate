@@ -15,6 +15,8 @@
   "Static pages only: no visitor's data kept or sent (no forms that send, no counters, no tracking, no cookies); anything a visitor tries stays in their browser.",
   "No contact with anybody from these sites, no outreach, no paid tool.",
   "Nothing under .github/ except files that cl-1.security.semgrep has read at the exact text, named in its now.md; never main.",
-  "Any secret, key or file in a demo is made for the demo and says so; no real key, token or document."
+  "Any secret, key or file in a demo is made for the demo and says so; no real key, token or document.",
+  "The deal room is not an offer: no page invites anybody to invest, names a real fund or company as a party, or shows figures that could be taken for ours (cl-1.maestro).",
+  "No public file, issue or commit says with whom Dinis is talking or for whom a demo is made; this holds for the agent's own records too (cl-1.maestro)."
  ]
 }
