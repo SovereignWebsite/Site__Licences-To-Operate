@@ -1,0 +1,18 @@
+{
+  "schema": "licence.manifest/0.1",
+  "agent": "cl-1.rm.evidence",
+  "generation": 1,
+  "files": [
+    {
+      "path": "reviews/jml.json",
+      "sha256": "7924781cbf28f19370beeb3376e41c3d070418b001ea86d03265d788974d015b",
+      "source_repo": "SovereignWebsite/Site__Agent__JML",
+      "source_commit": "b347e1ee8b7858d56bb2b2f4e466664b3701eb7a",
+      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.rm.evidence/jml.json",
+      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:92cdb59e1d61c68a)",
+      "copied_at": "2026-12-30T14:50Z",
+      "supersedes": "pass; JML-RE3: the vault service is a present credential, basis 1873ebb9, named at first use"
+    }
+  ],
+  "updated_at": "2026-12-30T14:50Z"
+}
