@@ -23,7 +23,7 @@
    "Site__Skills (skills.sovereignweb.site, the general home of skills for agents), as its keeper: dev; never main",
    "SovereignWebsite/Issues__Send: issues, its own comments and its tools' issue folders, once its key is in rules/roles.json"
   ],
-  "never": "anything under .github/ in any repository, but for the one exception in the conditions"
+  "never": "anything under .github/ in any repository"
  },
  "reviews": {
   "jml": "Site__Agent__JML b226290, b03a1ab, 42a6a59 (all conditions met)",
@@ -38,9 +38,9 @@
   "T4 and TL3: the skill is the program for agents and the command line (cl-1.send.skill), the tools are the web pages; a shared picture format is agreed through cl-1.send.dev; encryption code is used from one place, never copied. role.md and setup.json name cl-1.send.skill in Does not and Wrong session.",
   "T5: tests only with pictures it makes; no real person's face, document or file in tests, issues or examples.",
   "Six Site__Tool__* repositories: a version published under /v<version>/ never changes; code that other sites will load is read by cl-1.security.semgrep before its first publication and at each new version; nothing published there before that reading (cl-1.maestro, 29 Dec).",
-  "Nothing under .github/ in any repository; never main. One exception: in the six Site__Tool__* repositories, .github/ci/build.mjs, share-check.mjs and axe.mjs, only to the exact text that cl-1.infra has tried and cl-1.security.semgrep has said yes to, with that commit named in its now.md. No workflow file, and no check made weaker outside the folders of a fixed release.",
+  "Nothing under .github/ in any repository; never main. (The exception of 29 December for three scripts under .github/ci/ ended with amendment_account_c_scope, TK6.)",
   "Site__Tool: the same conditions as the six Site__Tool__* repositories. It links to the other tools' sites and loads no code from them, so that one keeper's fault cannot run on the page of all. The tools of other keepers are listed there, and not changed.",
-  "Site__Skills: a skill runs with the permissions of the person who installs it. So each skill there says who made it, its licence, its exact version with a hash, where it comes from and what was checked; it is listed only after cl-1.security.semgrep has read that exact version, and again for each new version. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'. The same rules as Site__Tool for .github/ and main.",
+  "Site__Skills: a skill runs with the permissions of the person who installs it. So each skill is listed by its exact hash, with the reference of a security reading of that hash by cl-1.security.semgrep or its next generation; any change takes it off the list until it is read again. Its listing says who made it, its licence, its version, where it comes from, what was checked, and the tools, connectors, hosts and credentials that it asks for. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'. The same rules as Site__Tool for .github/ and main.",
   "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes for that release; Issues__Send only once its key is in rules/roles.json.",
   "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
   "TL5: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
@@ -79,6 +79,31 @@
    "by": "cl-1.maestro@dinis (gen 2)",
    "change": "adds SovereignWebsite/Site__Skills dev, as keeper, with the condition on it above",
    "basis": "Dinis, cl-1.infra's session, 2026-12-29T23:42:50Z, event 68231f98-10fe-80d8-baea-b23008768708: 'Yes create a skills site in sovereign web.site' (read at source), in answer to the question that named the repository, the address and the keeper"
+  },
+  {
+   "at": "2026-12-29T23:45Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "the condition on Site__Skills, in the stricter form of cl-1.security.semgrep (hash, reading of that hash, off the list at any change, what a skill asks for)",
+   "basis": "cl-1.security.semgrep@dinis, 2026-12-29T23:44Z, by message"
   }
- ]
+ ],
+ "amendment_account_c_scope": {
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-30T14:41Z",
+  "asked_by": "cl-1.maestro, 30 Dec 14:40Z",
+  "reviews": "account C, wider scope (six Site__Tool__* repositories): ABP Site__Agent__Maestro f0d6fe4 (TL2 met for the six repositories); security-accountant c814c62 (TK1 to TK6, A4, A5)",
+  "conditions": [
+   "TK1: Reading before publishing: new or changed code in a Site__Tool__* repository is written on a branch send-tools-*, read by cl-1.security.semgrep, and only then pushed to dev; the reading is recorded on the issue with the commit it read, and the commit pushed to dev is that commit.",
+   "TK2: A published version never changes, enforced: each repository has a check, run on every push to dev, that fails if any file under an existing /v<version>/ path changed or was removed since the last published commit (a manifest of sha256 per published file, committed and compared); a failing check stops the publish. Versions are also tagged. 'latest' may change; no other site may load 'latest'.",
+   "TK3: Pages that load another tool's code: every script and module is listed in one allow-list of exact URLs (origin and /v<version>/ path) with its sha256; the page's content security policy names only those origins; the T1 test fails on any request not on that list. Module imports inside a loaded module need integrity too: by an import map with integrity entries, or by copying the module into the page's own repository at its pinned version; a module graph whose inner imports are not hashed is not allowed.",
+   "TK4: Tools that use the camera, microphone or screen (Video-Recorder, Narrated-Review) ask only when the person presses, show that they are recording, and keep the recording in the browser unless the person chooses to send it.",
+   "TK5: Tools that send to an outside service (LLM, Transcribe): a page that does so does not say 'nothing is uploaded'; it says what goes where before the person presses; it never holds or asks for our keys; a provider and its address are named in the policy and on /about/privacy/ before the first use, on Dinis's word.",
+   "TK6: The six repositories: nothing under .github/ from this agent, as asked; their workflows set up by infra; the branch settings check already asked of account A for the Send site applies to these repositories too.",
+   "A4: Six more sites: Actions minutes and storage of every published version grow; report per repository monthly in now.md. Large files (models, weights, media) are not published in Pages without a quote and Dinis's yes.",
+   "A5: An LLM or transcription tool that calls a paid service needs a quote and Dinis's yes before its first call, and a cap per day."
+  ],
+  "decided_by_signer": "TK6 is kept to the letter: from now on nothing under .github/ from this agent, in any repository. The earlier exception for the three scripts under .github/ci/ ends here; the scripts that are in place stay, and a change to them is made by cl-1.infra after cl-1.security.semgrep has read it.",
+  "signed_at": "2026-12-30T14:42Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }
