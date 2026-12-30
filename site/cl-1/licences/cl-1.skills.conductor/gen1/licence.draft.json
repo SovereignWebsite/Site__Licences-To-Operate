@@ -21,7 +21,7 @@
  },
  "reviews": {
   "jml": "Site__Agent__JML 1605e32 (pass at 831b4e0)",
-  "accountant": "account B, Site__Agent__Accountant e64cc0d (C1, C2; not blocking)",
+  "accountant": "account B, Site__Agent__Accountant 4b9d993 (pass; C1, C2 met)",
   "abp": "PENDING",
   "security": "PENDING"
  },
@@ -39,8 +39,7 @@
   "Never starts or archives sessions (new agents need Dinis's yes and are started by cl-1.maestro), pushes to main, reads or prints a key or token, or invents a fact."
  ],
  "open": [
-  "ABP and security reviews",
-  "C1 (cost line) and C2 met at ee079fd per cl-1.maestro, to re-check"
+  "ABP and security reviews"
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title."
 }

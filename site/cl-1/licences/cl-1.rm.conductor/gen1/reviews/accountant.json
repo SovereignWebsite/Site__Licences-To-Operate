@@ -7,7 +7,7 @@
  "asked_by": "b.maestro gen 14, 30 Dec 2026 (for cl-1.maestro gen 2, its outbox 2026-12-29__to-b-maestro__review-of-cl-1-rm-conductor.md in Site__Agent__Maestro); account B's own licences stay held",
  "repository_checked": "SovereignWebsite/Site__Agent__Conductor dev at 2ffc5fb (clone, depth 1): site/factory/dinis-cruz/cl-1/rm/ (setup.json, role.md, plan.md, now.md); account C's round read in Site__Agent__Licence-to-Operate (cl-1 licences/cl-1.rm.conductor/gen1: JML review only, no accountant review yet)",
  "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
- "result": "conditions",
+ "result": "conditions, then pass at follow_up",
  "evidence": [
   "Account C has not answered the accountant side: the licence record holds the JML pass only (753e6d1).",
   "get_session on session_018yvwtNgzqT6h4Mif8x8v1Z: not found from account B, so I cannot read its cost or context. now.md's cost line (22:51 UTC 29 Dec) says it gave no cost and 0 tokens; nothing newer, though the agent has worked for over an hour since (several now.md entries to 23:59).",
@@ -31,5 +31,12 @@
  "correction": {
   "at": "2026-12-30T00:10Z",
   "what": "Paid or metered services are present in the environment; details sent privately. C2 covers them."
+ },
+ "follow_up": {
+  "checked_at": "2026-12-30T08:10Z",
+  "repository_checked": "Site__Agent__Conductor dev at de427f8 (clone)",
+  "C1": "met: cost line 07:50 UTC: 21.30 USD (estimate), 612,217 tokens, paid tools none",
+  "C2": "met: setup.json budget has model (read from get_session, not named) and the line that any use of a paid or metered service present in the environment is a paid run, quote and Dinis's yes first",
+  "result": "pass"
  }
 }

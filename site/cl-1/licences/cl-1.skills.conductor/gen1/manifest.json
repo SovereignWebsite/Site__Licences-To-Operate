@@ -16,12 +16,12 @@
     },
     {
       "path": "reviews/accountant.json",
-      "sha256": "cb4b5f8b894c08645675596ee7cfdf10edd87dcab4b7101b7644fe1cde565a47",
+      "sha256": "be5710b90a26dab483763d98a6b8bfaa459a0919be51331420a2ee8d48fcd9b4",
       "source_repo": "SovereignWebsite/Site__Agent__Accountant",
-      "source_commit": "e64cc0d",
+      "source_commit": "4b9d993",
       "source_path": "site/factory/dinis-cruz/cl-2/accountant/licence/cl-1.skills.conductor/gen1/accountant.json",
       "source_signed_by": "cl-2.accountant@dinis (account B; verified with ssh-keygen against site/keys at the commit's parent)",
-      "copied_at": "2026-12-30T07:52Z"
+      "copied_at": "2026-12-30T10:14Z"
     }
   ],
   "updated_at": "2026-12-29T23:58Z"
