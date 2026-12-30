@@ -57,5 +57,64 @@
    "basis": "Dinis, cl-1.rm.conductor's session, 2026-12-30T11:50:02Z, event c35e02a5-bbc9-80c1-ac86-acb3e96bdf1f: 'please start wiring up this team and start creating the piece of work and the agents required to start refactoring the main risk mandate website ... let's use the admin pages of the website to do that. So everything here is public, everything is exposed, it's okay by design'; and cl-1.maestro's session, 2026-12-29T23:56:34Z, event 1c7905fb-891f-84ce-bf2c-623279585e77, for the Gmail note (both read at source)",
    "exception": "The rule of 30 December (7e8697b4) asks for the outside reviews before an agent may put anything live. This step rests on Dinis's direct word to this agent, and is kept to the admin pages and one note that two accounts have checked."
   }
- ]
+ ],
+ "amendment_side_page": {
+  "on_top_of": "Site__Agent__Maestro__Claude__1 290ddd8 (apart from the repairs draft)",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-30T13:05Z",
+  "asked_by": "cl-1.maestro@dinis gen 2, 30 Dec 13:04Z",
+  "basis": "Dinis, cl-1.rm.conductor's session, 2026-12-30T13:03:38Z, event e6f7b784: 'Can you build it , but as a side page (ie on the site but not on the home page, just yet)' (read at source by cl-1.maestro and by the issuer)",
+  "change": "ONE new page on Risk-Mandate/riskmandate.ai dev: what-can-your-agent-do.html and its .md, and only what the site's own programs change because of it: site/pages.json, the sitemap, llms.txt, the menu data without a menu entry, the release number.",
+  "not_in_scope": [
+   "the words of index.html (only its release number changes)",
+   "the menu (no menu entry)",
+   "any link from the home page",
+   "a visitor counter",
+   "any form",
+   "any vault",
+   "anything under .github/",
+   "main"
+  ],
+  "files": {
+   "from": "cl-1.maestro, 30 Dec 13:13Z, read from Issues__RiskMandate pull request 95 (issues/rm-28/work/site/README.md, base 0f8de7e)",
+   "base_commit": "0f8de7e",
+   "list": [
+    "site/what-can-your-agent-do.html",
+    "site/what-can-your-agent-do.md",
+    "scripts/site/build-starter.mjs (new)",
+    "tests/site/test_starter.mjs (new)",
+    "site/assets/starter/riskmandate-starter.png (new)",
+    "site/pages.json",
+    "sitemap.xml",
+    "llms.txt",
+    "404.html",
+    ".well-known/agent-content.json",
+    ".claude/onboarding/01-map.md",
+    "site/admin/agents/01-map/ (its page)",
+    "site/team/ index, conductor and publisher pages (number of tests only)",
+    "release 1.41.25: a version note, its entry in the index, the number on each page",
+    "index.html: the release number only"
+   ]
+  },
+  "patch_sha256": {
+   "source": "Issues__RiskMandate pull request 98, base 0f8de7e",
+   "1-page.patch": "8408cff7341855c2a1dd2d89a85d810fde9cca751398e6737de0c63e35dfec56",
+   "2-release.patch": "6bb03d5b15d46e30a0d677cccd989b92ecbdf20fc9d8c72a31da1d6d93fc1a04"
+  },
+  "starter_picture_sha256": "8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a",
+  "conditions": [
+   "Only the files on the list, from the patch with the SHA-256 named here; nothing else changes.",
+   "The site's full npm run check is green on the exact commit.",
+   "cl-1.security.semgrep has read the patch and said yes; the page sends nothing that a visitor presses or writes anywhere.",
+   "The starter picture on it is the repaired one, named by its SHA-256.",
+   "The page says plainly that the agent shown is made up.",
+   "Every other public page of step 2 still waits for the outside behaviour-policy and security reviews.",
+   "The new build script and its test are read by cl-1.security.semgrep with the patch; the script runs only in the site's build and fetches nothing."
+  ],
+  "checked_by_parent": "cl-1.maestro, 30 Dec 13:22Z: both patches applied on a fresh copy, hashes match, full check green (49 tests), the page loads only itself and the picture and keeps nothing",
+  "security_yes": "cl-1.security.semgrep, 30 Dec 13:26Z, to cl-1.maestro and cl-1.rm.conductor: yes for both patches, the picture and tree f0fb7974d1b910026f73c4cc0508cbcad1ffdd04",
+  "tree": "f0fb7974d1b910026f73c4cc0508cbcad1ffdd04 (the same in cl-1.maestro's own rebuild)",
+  "signed_at": "2026-12-30T13:26Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }

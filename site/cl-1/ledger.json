@@ -878,8 +878,8 @@
       "issued_at": "2026-12-30T11:33Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.conductor/license.json",
-      "record_commit": "290ddd8",
-      "record_sha256": "3b3665b4d743d4443e1178f07ab9997484ad24cd52455d2fb48eae645b6cea27",
+      "record_commit": "9ff4ceb",
+      "record_sha256": "0eecce4f8368d7962d6963cb0da86c146bf47d5eff1490e857f13fc5f2601a57",
       "copy": "licences/cl-1.rm.conductor/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -908,7 +908,7 @@
       "open": [
         "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
       ],
-      "shown": "Site__Agent__Conductor dev c353cdd (the 290ddd8 file, byte for byte, verified)",
+      "shown": null,
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4). cl-1.maestro changed the issuer's draft in four places: nothing live before the outside reviews; Site__Skills out of cl-1.skills.conductor until an amendment (cl-1.send.tools keeps it, its removal not signed); workflow exception for Issues__Skills; other accounts by pull request only.",
         "Agent reports pushes to Issues__RiskMandate dev under the licence, with only the two workflow files that cl-1.security.semgrep had read; nothing else live.",
@@ -927,6 +927,18 @@
             "exception": "The rule of 30 December (7e8697b4) asks for the outside reviews before an agent may put anything live. This step rests on Dinis's direct word to this agent, and is kept to the admin pages and one note that two accounts have checked."
           },
           "note": "basis c35e02a5 read at source by the issuer"
+        },
+        {
+          "record_commit_before": "290ddd8",
+          "record_sha256_before": "3b3665b4d743d4443e1178f07ab9997484ad24cd52455d2fb48eae645b6cea27",
+          "amended": {
+            "at": "2026-12-30T11:51Z",
+            "by": "cl-1.maestro@dinis (gen 2)",
+            "change": "adds riskmandate.ai dev, step 1: the admin pages, and the note on the Gmail page",
+            "basis": "Dinis, cl-1.rm.conductor's session, 2026-12-30T11:50:02Z, event c35e02a5-bbc9-80c1-ac86-acb3e96bdf1f: 'please start wiring up this team and start creating the piece of work and the agents required to start refactoring the main risk mandate website ... let's use the admin pages of the website to do that. So everything here is public, everything is exposed, it's okay by design'; and cl-1.maestro's session, 2026-12-29T23:56:34Z, event 1c7905fb-891f-84ce-bf2c-623279585e77, for the Gmail note (both read at source)",
+            "exception": "The rule of 30 December (7e8697b4) asks for the outside reviews before an agent may put anything live. This step rests on Dinis's direct word to this agent, and is kept to the admin pages and one note that two accounts have checked."
+          },
+          "note": "from the issuer's draft 07ab679; cl-1.security.semgrep's yes 13:26Z for the exact hashes (per cl-1.maestro)"
         }
       ],
       "needed": [
@@ -1141,7 +1153,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "07ab679",
+    "commit": "6f7f37b",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
