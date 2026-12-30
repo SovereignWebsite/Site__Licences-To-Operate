@@ -1,6 +1,6 @@
 {
  "for": "cl-1.rm.site@dinis gen 1",
- "status": "DRAFT, unsigned; account C asked whether its reviews for abp.sgit.ai hold for this scope",
+ "status": "DRAFT, unsigned; open: SI1, SI4, semgrep's hash of the first release",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-30T18:59Z",
  "asked_by": "cl-1.maestro, 30 Dec 18:59Z",
@@ -14,6 +14,17 @@
   "No word of what somebody wrote is kept by the page or shown to anybody else.",
   "cl-1.security.semgrep reads each release at its exact hash.",
   "The first release and each later one have Dinis's yes in its session, with its event id to the issuer.",
-  "Never main."
+  "Never main.",
+  "Security TR1: Nothing in a frame: the page does nothing (no key made, no picture opened, no button) unless window === top; there is no approved parent for this page. A test frames it from another origin and fails if anything shows.",
+  "Security TR2: Where things live: his private keys are non-extractable and kept only in this origin's IndexedDB; the token is kept only inside the set-up picture's sealed content or encrypted under his key, never in plain storage, a cookie, an address or a log. The page says that clearing the browser's data for this site deletes his keys, and that he then pairs again with a new set-up picture.",
+  "Security TR3: connect-src names the lane's server only; the code calls one address on it and a test fails on any other request; no outside script, font or picture; no counting; no language model.",
+  "Security TR5: EV6 as before: cl-1.security.semgrep reads the page at its hash before it goes live, and Dinis says yes to each release (RS1).",
+  "Security TR6: The address is its own host, as lane.md asks, so nothing else shares its storage."
+ ],
+ "reviews": "account C T-078: security-accountant Site__Agent__Maestro 300f0ec0 (RS1 to RS5 hold for this site; TR1 to TR6), ABP 05cdf738 (SI4), verified",
+ "before_signing": [
+  "ABP SI1: Dinis names cl-1.rm.site as keeper of both sites (abp.sgit.ai and this one), in its own session or cl-1.maestro's (asked).",
+  "ABP SI4: cl-1 gives Dinis's word of 30 Dec 18:58:42Z (event 52e18381) as allowing the repository; no words are quoted that name cl-1.rm.site as its keeper, so the keeping falls under SI1 (Dinis to name this agent for it, in its own session or cl-1.maestro's). The border between the keeper of the page and the reader of the lane is written on neither side: cl-1.rm.site's role (2919d6c) does not mention the page or the lane, and cl-1.rm.evidence's role (35b565b, EV6) speaks of 'the page of the lane' without saying who keeps it. Write it in both roles: cl-1.rm.site keeps the page and never reads the lane or holds its keys; cl-1.rm.evidence reads the lane and never changes the page. And in cl-1.rm.site's role, the page's own limits: his key made in the browser, the one lane only, no cookie, no counting, no outside script, no language model; cl-1.security.semgrep reads each release at its hash and Dinis says yes to each. (asked).",
+  "cl-1.security.semgrep's hash of the first release, named here."
  ]
 }

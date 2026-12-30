@@ -1157,11 +1157,12 @@
       "open": [
         "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
       ],
-      "shown": null,
+      "shown": "Site__Agent__Conductor dev bb7a07f, 18:57:07Z (the b049e21 file, byte for byte, verified)",
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4). cl-1.maestro changed the issuer's draft in four places: nothing live before the outside reviews; Site__Skills out of cl-1.skills.conductor until an amendment (cl-1.send.tools keeps it, its removal not signed); workflow exception for Issues__Skills; other accounts by pull request only.",
         "Issues__Skills first pushes 5373266 (11:35:07Z, key) and db5661e (11:36:20Z), after the licence was signed (issued_at 11:33Z); 5373266 lacks a Licence: trailer, later commits carry it (per the agent).",
-        "Outside reviews done 30 Dec (d0857427, 9e99b4c8); their conditions go in by amendment."
+        "Outside reviews done 30 Dec (d0857427, 9e99b4c8); their conditions go in by amendment.",
+        "First pushes to Site__Skills after the licence (b049e21 committed 18:55:50Z): ae9627a and 4e936b4, on Dinis's 57dad172 (per the agent; not checked by the issuer). No further push without a new yes from him."
       ],
       "needed": [],
       "amendments": [
@@ -1216,7 +1217,8 @@
       ],
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (7e8697b4); cl-1.maestro added: nothing live; a blocking finding suspends it.",
-        "Accountant second look: pass at 9e19b32 (cl-2.accountant, Site__Agent__Accountant 8562570, verified); relayed in account B's outbox note Site__Agent__Maestro 1247add0 (signed by maestro.b)."
+        "Accountant second look: pass at 9e19b32 (cl-2.accountant, Site__Agent__Accountant 8562570, verified); relayed in account B's outbox note Site__Agent__Maestro 1247add0 (signed by maestro.b).",
+        "ABP pass from cl-3.abp (Site__Agent__Maestro 05cdf738, verified, per cl-1.maestro)."
       ]
     },
     {
@@ -1391,7 +1393,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "6f4b958",
+    "commit": "33ee769",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

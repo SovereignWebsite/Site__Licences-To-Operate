@@ -1,0 +1,9 @@
+{
+ "for": "cl-1.rm.evidence@dinis gen 1",
+ "notes_for_next_amendment": [
+  "Security TR4 (account C 300f0ec0): A leaked token: the lane holds at most 1,000 waiting messages, so a flood can fill it; the agent watches the count of unsigned messages and asks Dinis for a new lane when it rises, as lane.md says.",
+  "EV1 wording: 'only the keys of the lane (list, add token, the lane vault's own key), sealed spares to cl-1.maestro; no key that opens or writes the public vault' (agent's point, 30 Dec 16:49Z)",
+  "ABP SI4: the border between the page's keeper (cl-1.rm.site) and the lane's reader written in its role too"
+ ],
+ "collected_at": "2026-12-30T19:06Z"
+}
