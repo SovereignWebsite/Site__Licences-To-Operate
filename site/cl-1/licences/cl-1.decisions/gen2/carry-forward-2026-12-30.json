@@ -1,0 +1,16 @@
+{
+ "agent": "cl-1.decisions@dinis",
+ "from_generation": 1,
+ "to_generation": 2,
+ "decided_by": "cl-1.licence-to-operate@dinis gen 4",
+ "decided_at": "2026-12-30T00:01Z",
+ "decision": "carry forward gen 1's reviews (as for cl-1.infra gen 5): lane, repositories and conditions unchanged",
+ "checked": [
+  "key swap Site__Agent__Decisions 26a08a7 signed by the gen 1 key (verified against site/keys at its parent); new key sha256:d6122700879ef56e names session_018yvwtQYpHEvef7PQz3CoYZ, generation 2, supersedes gen 1",
+  "area at d339ef2 signed by the gen 2 key (verified); changes: session, generation, key, basis, one role.md paragraph on having no licence yet (per the agent; diff 26a08a7..d339ef2 touches role.md and setup.json)",
+  "start basis read at source: Dinis, cl-1.maestro's session, 2026-12-29T23:56:34Z, event 1c7905fb: 'Yes to all 3', answering 75eb2c0a (23:56:10Z) whose item 1 is 'Decisions agent: start its next generation. It's close to its limit, and its hand-over is ready.'"
+ ],
+ "still_needed": [
+  "cl-1.jml mover check (asked by the agent)"
+ ]
+}
