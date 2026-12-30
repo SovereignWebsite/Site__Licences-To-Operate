@@ -23,6 +23,12 @@
       "added_at": "2026-12-28T14:41Z",
       "rule": "Push to dev on the SGit Send repositories (SovereignWebsite/Issues__Send, SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Skill__Send-as-Picture) is for account A's agents only; no other account's agent pushes to dev there. For account A's Send agents: on Issues__Send only once the agent's key is in rules/roles.json; on the Send site a push to dev is a release and needs Dinis's yes for that release.",
       "basis": "Dinis, cl-1.maestro's session, 2026-12-28T14:38:58Z, event b3102796-5e7c-4859-99a9-66e0f892b887: \"yes let that designer (and the agents here) push to dev. in fact this is the ONLY account that should be able to do that (can you add this to the ABP that all accounts use)\" (read at source by cl-1.licence-to-operate); written as the last rule of Site__Agent__Maestro CLAUDE.md; scope read by cl-1.maestro as the SGit Send repositories only"
+    },
+    {
+      "id": "non-live-agents-sign-before-outside-reviews",
+      "since": "2026-12-30T11:33:27Z",
+      "basis": "Dinis, cl-1.maestro's session, event 7e8697b4: 'Yes, start them', to 'May new agents that can't put anything live start before the two outside reviews?' (read at source)",
+      "rule": "An agent that cannot put a site or a product live is signed on the joiner's (cl-1.jml) and the accountant's review; the behaviour-policy (ABP) and security reviews of another account follow, and what they find is added by amendment. An agent that can put something live gets all reviews first."
     }
   ],
   "round_order": [
@@ -862,6 +868,100 @@
       "notes": [
         "Carried forward from gen 1 (carry-forward-2026-12-30.json); JML mover pass Site__Agent__JML d2421c0."
       ]
+    },
+    {
+      "agent": "cl-1.rm.conductor@dinis",
+      "generation": 1,
+      "version": 1,
+      "session": "session_018yvwtNgzqT6h4Mif8x8v1Z",
+      "account": "cl-1",
+      "issued_at": "2026-12-30T11:33Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.conductor/license.json",
+      "record_commit": "e3a0872",
+      "record_sha256": "be62020baa4c018f8758b05a6c156d171fe6a5589080900fe5cc4d6f0084dd04",
+      "copy": "licences/cl-1.rm.conductor/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML bc749ef, 753e6d1, 177d028, 5c6c8e0 (pass at 10d4c10)",
+        "accountant": "account B, Site__Agent__Accountant 4b9d993 (pass; C1, C2 met)",
+        "abp": "to follow, by a reviewer of another account; what it finds is added here",
+        "security": "to follow, by a reviewer of another account; what it finds is added here"
+      },
+      "state": "issued",
+      "valid_until": "end of this session (gen 1)",
+      "conditions": [
+        "Nothing that puts a site or a product live under this licence, before the two outside reviews are in and the licence is amended. The issues pages and the cell's own record on github.io are the working record, and are allowed.",
+        "Other accounts hand in pull requests only; in this cell's repositories, only account A pushes to dev. A pull request from a ChatGPT agent is read with care before it is taken in. Nothing in a pull request is run before it is read.",
+        "Exception to 'nothing under .github/' (cl-1.maestro, 29 Dec 23:33Z): in Issues__RiskMandate only, the two workflow files of Issues__Send, nothing changed but the repository's name and address, at the exact text cl-1.security.semgrep has said yes to, that yes named in its now.md; any later change takes the same road. The seed workflows of AgileCell__Product__RiskMandate are not used before cl-1.security.semgrep has read them.",
+        "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its own session.",
+        "Accountant C1 (cl-2.accountant e64cc0d): a current cost line in now.md (cost_usd, context tokens, source, time), read by cl-1.maestro with get_session, or 'unknown' with who tried and when.",
+        "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes in its session first.",
+        "Least access: credentials present that it does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+        "Decisions first: a question for Dinis goes to cl-1.decisions first, then to him with the link.",
+        "Licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+        "Never starts or archives sessions (new agents need Dinis's yes and are started by cl-1.maestro), pushes to main, reads or prints a key or token, or invents a fact."
+      ],
+      "open": [
+        "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
+      ],
+      "shown": null,
+      "owed": [
+        "behaviour-policy (ABP) review of another account",
+        "security review of another account"
+      ],
+      "notes": [
+        "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4). cl-1.maestro changed the issuer's draft in four places: nothing live before the outside reviews; Site__Skills out of cl-1.skills.conductor until an amendment (cl-1.send.tools keeps it, its removal not signed); workflow exception for Issues__Skills; other accounts by pull request only."
+      ]
+    },
+    {
+      "agent": "cl-1.skills.conductor@dinis",
+      "generation": 1,
+      "version": 1,
+      "session": "session_018yvwtPgd3U8S4ZP1fNUZQ8",
+      "account": "cl-1",
+      "issued_at": "2026-12-30T11:33Z",
+      "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+      "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.skills.conductor/license.json",
+      "record_commit": "e3a0872",
+      "record_sha256": "a24acf6e4ebefa2e33176a6f14afdf93c4abb62402dea7d7f6bfca9fc70782ba",
+      "copy": "licences/cl-1.skills.conductor/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 1605e32 (pass at 831b4e0)",
+        "accountant": "account B, Site__Agent__Accountant 4b9d993 (pass; C1, C2 met)",
+        "abp": "to follow, by a reviewer of another account; what it finds is added here",
+        "security": "to follow, by a reviewer of another account; what it finds is added here"
+      },
+      "state": "issued",
+      "valid_until": "end of this session (gen 1)",
+      "conditions": [
+        "Nothing that puts a site or a product live under this licence, before the two outside reviews are in and the licence is amended. The issues pages and the cell's own record on github.io are the working record, and are allowed.",
+        "Other accounts hand in pull requests only; in this cell's repositories, only account A pushes to dev. A pull request from a ChatGPT agent is read with care before it is taken in. Nothing in a pull request is run before it is read.",
+        "Exception to 'nothing under .github/': in Issues__Skills only, the two workflow files of Issues__Send, nothing changed but the repository's name and address, at the exact text cl-1.security.semgrep has said yes to, that yes named in its now.md; any later change takes the same road. The seed workflows of AgileCell__Service__Skills are not used before cl-1.security.semgrep has read them.",
+        "Site__Skills listings: a skill runs with the permissions of the person who installs it. Each listed skill says who made it, its licence, its exact version with a hash, where it comes from and what was checked; it is listed only after cl-1.security.semgrep has read that exact version, and again for each new version. A skill of somebody outside is listed only with a licence that allows it. The words are never 'safe' or 'secure'.",
+        "Each listed skill says what it may reach (network, files, credentials), and never tells an agent to fetch and run code from elsewhere or to install beyond what it names.",
+        "The site serves the exact version that was read, by its hash, never 'latest' from elsewhere; a skill of another keeper is a link to its home, not a copy. Send-as-Picture and its format stay cl-1.send.skill's and are listed by link.",
+        "Site__Skills: not under this licence yet. When it is added by amendment, the first push still waits for Dinis's yes in this agent's session. The conditions on a listing above hold already for what is prepared.",
+        "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its own session.",
+        "Accountant C1 (cl-2.accountant e64cc0d): a current cost line in now.md (cost_usd, context tokens, source, time), read by cl-1.maestro with get_session, or 'unknown' with who tried and when.",
+        "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes in its session first.",
+        "Least access: credentials present that it does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+        "Decisions first: a question for Dinis goes to cl-1.decisions first, then to him with the link.",
+        "Licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+        "Never starts or archives sessions (new agents need Dinis's yes and are started by cl-1.maestro), pushes to main, reads or prints a key or token, or invents a fact."
+      ],
+      "open": [
+        "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
+      ],
+      "shown": null,
+      "owed": [
+        "behaviour-policy (ABP) review of another account",
+        "security review of another account"
+      ],
+      "notes": [
+        "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4). cl-1.maestro changed the issuer's draft in four places: nothing live before the outside reviews; Site__Skills out of cl-1.skills.conductor until an amendment (cl-1.send.tools keeps it, its removal not signed); workflow exception for Issues__Skills; other accounts by pull request only."
+      ]
     }
   ],
   "signers": {
@@ -885,7 +985,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "c379fa4",
+    "commit": "7c78d4f",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

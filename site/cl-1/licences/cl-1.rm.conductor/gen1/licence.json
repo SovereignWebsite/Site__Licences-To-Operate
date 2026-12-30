@@ -1,0 +1,48 @@
+{
+ "agent": "cl-1.rm.conductor@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNgzqT6h4Mif8x8v1Z",
+ "generation": 1,
+ "parent": "cl-1.maestro@dinis gen 2",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T07:53Z",
+ "valid_until": "end of this session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Conductor of the RiskMandate cell: redo RiskMandate in line with the newsroom's latest thinking and policies inside pictures. Not: riskmandate.ai (nothing on it under this licence); the picture skill and its format (cl-1.send.skill); tool pages (cl-1.send.tools).",
+ "r1": "Dinis, cl-1.maestro's session, 2026-12-29T22:44:38Z (bbd6c118), 22:45:11Z (639855c6, 'You can start with cl-1.rm.conductor'), 22:47:09Z (4ac27a5e); infra's session 23:48:50Z (438559d0); all read at source.",
+ "scope": {
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/rm/",
+  "push_covered": [
+   "own area",
+   "SovereignWebsite/Issues__RiskMandate dev",
+   "SovereignWebsite/AgileCell__Product__RiskMandate dev: key, charter, decisions, team, now.md, board"
+  ],
+  "never": "main; riskmandate.ai; anything under .github/ except as in the conditions"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML bc749ef, 753e6d1, 177d028, 5c6c8e0 (pass at 10d4c10)",
+  "accountant": "account B, Site__Agent__Accountant 4b9d993 (pass; C1, C2 met)",
+  "abp": "to follow, by a reviewer of another account; what it finds is added here",
+  "security": "to follow, by a reviewer of another account; what it finds is added here"
+ },
+ "conditions": [
+  "Nothing that puts a site or a product live under this licence, before the two outside reviews are in and the licence is amended. The issues pages and the cell's own record on github.io are the working record, and are allowed.",
+  "Other accounts hand in pull requests only; in this cell's repositories, only account A pushes to dev. A pull request from a ChatGPT agent is read with care before it is taken in. Nothing in a pull request is run before it is read.",
+  "Exception to 'nothing under .github/' (cl-1.maestro, 29 Dec 23:33Z): in Issues__RiskMandate only, the two workflow files of Issues__Send, nothing changed but the repository's name and address, at the exact text cl-1.security.semgrep has said yes to, that yes named in its now.md; any later change takes the same road. The seed workflows of AgileCell__Product__RiskMandate are not used before cl-1.security.semgrep has read them.",
+  "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its own session.",
+  "Accountant C1 (cl-2.accountant e64cc0d): a current cost line in now.md (cost_usd, context tokens, source, time), read by cl-1.maestro with get_session, or 'unknown' with who tried and when.",
+  "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes in its session first.",
+  "Least access: credentials present that it does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+  "Decisions first: a question for Dinis goes to cl-1.decisions first, then to him with the link.",
+  "Licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions (new agents need Dinis's yes and are started by cl-1.maestro), pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "open": [
+  "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
+ "basis_for_issuing_now": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5: 'Yes, start them', to the question 'May new agents that can't put anything live start before the two outside reviews?' (typed in this session). The joiner's and the accountant's reviews are passed.",
+ "issued_at": "2026-12-30T11:33Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.rm.conductor/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}
