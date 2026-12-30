@@ -858,7 +858,7 @@
       "open": [
         "least access (Dinis)"
       ],
-      "shown": null,
+      "shown": "Site__Agent__Decisions dev a46fe94, site/factory/dinis-cruz/cl-1/licence/licence.json (signature verified; sha256 equal to the record); JML-DC1 fixed in the same commit",
       "notes": [
         "Carried forward from gen 1 (carry-forward-2026-12-30.json); JML mover pass Site__Agent__JML d2421c0."
       ]
@@ -885,7 +885,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "af25668",
+    "commit": "c95959f",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
