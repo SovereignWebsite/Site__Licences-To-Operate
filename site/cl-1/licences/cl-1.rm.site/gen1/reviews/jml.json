@@ -28,10 +28,11 @@
    "id": "JML-RS1",
    "blocking": true,
    "owner": "cl-1.rm.site",
-   "what": "setup.json title still holds the template placeholders '<health> <activity> 🌐 ...': write the real one."
+   "what": "setup.json title still holds the template placeholders '<health> <activity> 🌐 ...': write the real one.",
+   "status": "Met at e47ea0e: title '🟢 ⏳ 🌐 cl-1.rm.site@dinis (gen 1)'."
   }
  ],
- "result": "conditions (JML-RS1 blocking)",
+ "result": "pass at e47ea0e (2026-12-30T12:09Z); all JML conditions met. Earlier: conditions at f2b98cc.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -47,5 +48,19 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "b2fbc82f76bb"
  },
- "hashed_at": "f2b98cc (Site__Agent__Dev)"
+ "hashed_at": "f2b98cc (Site__Agent__Dev)",
+ "recheck": {
+  "at": "2026-12-30T12:09Z",
+  "commit": "e47ea0e (after 104bf90), both signed by its key, verified by me",
+  "changes": "title; Never lines tighter (pages reach riskmandate.ai only through cl-1.rm.conductor; counting only as anonymous totals after a security reading); basis notes site-plan.md names it; paid services: any use is a paid run; model not named.",
+  "check_joiner": "30 PASS",
+  "hashed_files": {
+   "area/role.md": "39142432d742",
+   "area/setup.json": "8bbb680bc17e",
+   "area/restart.md#key": "927d32d2f344",
+   "area/restart.md#recycle": "d103ef92d57e",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "b2fbc82f76bb"
+  }
+ }
 }

@@ -31,5 +31,11 @@
   "abp": "another account, follows",
   "security": "another account, follows"
  },
- "until_licensed": "reads, plans, works in its own container"
+ "until_licensed": "reads, plans, works in its own container",
+ "log": [
+  {
+   "at": "2026-12-30T12:09Z",
+   "note": "agent's fixes at Site__Agent__Dev e47ea0e (title for JML-RS1; role.md: pages reach riskmandate.ai only through cl-1.rm.conductor; counting anonymous totals, semgrep first; secrets_incidents empty; cost line 'not known'); plan naming it: Site__Agent__Conductor 505600d, rm/site-plan.md section 7. Per the agent; cl-1.jml re-check asked."
+  }
+ ]
 }

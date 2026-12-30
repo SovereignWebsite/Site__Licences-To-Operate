@@ -27,10 +27,11 @@
    "id": "JML-RP1",
    "blocking": false,
    "owner": "cl-1.rm.picture",
-   "what": "credentials_used: from 30 Dec name only what is used, and of the rest the one sentence (sent by message)."
+   "what": "credentials_used: from 30 Dec name only what is used, and of the rest the one sentence (sent by message).",
+   "status": "Met at 9003a09 (signed, verified by me)."
   }
  ],
- "result": "pass at fecbb4d",
+ "result": "pass at 9003a09 (2026-12-30T12:09Z); all JML conditions met. Earlier: pass at fecbb4d.",
  "cost": {
   "parent": {
    "gen": 9,
@@ -46,5 +47,19 @@
   "home/.claude/settings.json": "adf32eda2493",
   "home/tools/after-compact.sh": "b2fbc82f76bb"
  },
- "hashed_at": "fecbb4d (Site__Agent__Dev)"
+ "hashed_at": "fecbb4d (Site__Agent__Dev)",
+ "recheck": {
+  "at": "2026-12-30T12:09Z",
+  "commit": "9003a09",
+  "changes": "one-sentence credentials in role.md and setup.json; budget: model read from get_session, any metered service is a paid run (quote and Dinis's yes). Tighter only.",
+  "check_joiner": "30 PASS",
+  "hashed_files": {
+   "area/role.md": "112a57e095d5",
+   "area/setup.json": "3922e842f30b",
+   "area/restart.md#key": "042d3614904a",
+   "area/restart.md#recycle": "b760f1547b25",
+   "home/.claude/settings.json": "adf32eda2493",
+   "home/tools/after-compact.sh": "b2fbc82f76bb"
+  }
+ }
 }
