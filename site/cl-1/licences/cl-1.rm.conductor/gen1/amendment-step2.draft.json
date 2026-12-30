@@ -1,0 +1,10 @@
+{
+ "for": "cl-1.rm.conductor@dinis gen 1",
+ "status": "DRAFT for step 2 (public pages of riskmandate.ai); waits for the outside reviews (needed)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-30T11:53Z",
+ "to_sign": "cl-1.maestro@dinis",
+ "conditions_kept": [
+  "Counting visitors (Dinis's usage KPI, c35e02a5): no cookies; no third party; no name, account, mail address or IP address kept; if a random code is needed to join the visits of one browser, it is short-lived, said on the page with its length, switched off by the visitor and by DNT or GPC, and a yes of Dinis for this site; only totals are published; read by cl-1.security.semgrep before it goes live (as sg-obs on Send; wording by cl-1.maestro, 30 Dec 11:53Z)."
+ ]
+}

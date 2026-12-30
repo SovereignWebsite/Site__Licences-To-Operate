@@ -1,0 +1,35 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.rm.site",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtMVhuzTAsgTXYzHhwD",
+ "parent": "cl-1.maestro@dinis gen 2 (cell: cl-1.rm.conductor)",
+ "opened_at": "2026-12-30T12:05Z",
+ "route": "non-live agent (standing condition non-live-agents-sign-before-outside-reviews): signed on JML and accountant; ABP and security of another account follow",
+ "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.site/ (f2b98cc)",
+ "key": "site/keys/cl-1.rm.site.json (34a8ac9, signing sha256:77b14889b7d45e00, names its session, active)",
+ "verified": "34a8ac9 and f2b98cc verified with ssh-keygen against that key; trailers name the agent and its session",
+ "lane_as_written": "The pages of the new riskmandate.ai: the home page, the page of one behaviour policy, the interview, the question at the end, and the menu.",
+ "asked_for": [
+  "push to its own home",
+  "Issues__RiskMandate: branches cl-1/rm-<number>, pull requests and comments"
+ ],
+ "not_asked_for": [
+  "any push to riskmandate.ai",
+  "any release",
+  "anything paid"
+ ],
+ "basis_read_at_source": "Dinis, cl-1.rm.conductor's session, 2026-12-30T11:50:02Z, event c35e02a5: 'start creating the piece of work and the agents required to start refactoring the main risk mandate website'",
+ "for_reviewers": [
+  "R1: 'the agents required' does not name cl-1.rm.site; a confirmation naming it, or cl-1.rm.conductor's plan that names it with its event, is to come",
+  "cannot put anything live: its work reaches riskmandate.ai only through cl-1.rm.conductor",
+  "visitor counting on the pages follows the step 2 condition (anonymous, totals only, semgrep first)"
+ ],
+ "reviews_wanted": {
+  "jml": "asked of cl-1.jml by the agent",
+  "accountant": "cl-2.accountant via cl-1.maestro",
+  "abp": "another account, follows",
+  "security": "another account, follows"
+ },
+ "until_licensed": "reads, plans, works in its own container"
+}
