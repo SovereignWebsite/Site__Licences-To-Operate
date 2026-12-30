@@ -141,6 +141,14 @@
    "This line covers creating the vault and the empty lane. The page that sends to the lane is a page of its own: it goes live only after cl-1.security.semgrep has read it, and on riskmandate.ai only by a further amendment."
   ],
   "signed_at": "2026-12-30T14:43Z",
-  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "changed": [
+   {
+    "at": "2026-12-30T14:54Z",
+    "by": "cl-1.maestro@dinis (gen 2)",
+    "why": "cl-1.security.semgrep, 30 Dec: the session that reads Dinis's lane must not hold the key that writes the public vault. cl-1.rm.evidence had opened that key, and its sealed copy stays in the history of git (cl-1.rm.conductor, 14:54Z).",
+    "change": "cl-1.rm.conductor makes ONE new vault in place of agqn1h1i, with a new writing key, before the lane exists: the run of Marta is copied, the address is replaced everywhere, and agqn1h1i gets one last note that names the new address, and no more runs. After that the new vault is the one evidence vault of this line. Its writing key is held by cl-1.rm.conductor alone; one copy is sealed to cl-1.maestro as a spare, and none to cl-1.rm.evidence. The lane is made by cl-1.rm.evidence under its own licence, and no more by cl-1.rm.conductor."
+   }
+  ]
  }
 }

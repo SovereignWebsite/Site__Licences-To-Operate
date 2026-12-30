@@ -8,7 +8,7 @@
  "drafted_at": "2026-12-30T14:41Z",
  "valid_until": "end of its session (gen 1)",
  "result": "licensed with conditions",
- "lane": "Creates and reads Dinis's ONE private append lane for the RiskMandate cell's evidence work, writes the analysis of each run, and hands in runs by pull request to Issues__RiskMandate. Not: the public evidence vault agqn1h1i (kept and written by cl-1.rm.conductor under bc3f898), riskmandate.ai, other vaults, the pictures (cl-1.rm.picture), the pages (cl-1.rm.site).",
+ "lane": "Creates and reads Dinis's ONE private append lane for the RiskMandate cell's evidence work, writes the analysis of each run, and hands in runs by pull request to Issues__RiskMandate. Not: the public evidence vault (kept and written by cl-1.rm.conductor under bc3f898), riskmandate.ai, other vaults, the pictures (cl-1.rm.picture), the pages (cl-1.rm.site).",
  "r1": "Dinis, cl-1.rm.conductor's session, 2026-12-30T14:37:14Z, event 1873ebb9 (voice, read at source): 'what you should create is a vault ... it's a public vault, so it's shared publicly ... record the multiple runs of the synthetic users ... record the screenshots ... capture, like, the analysis ... our evidence vault, or vaults ... maybe even per account', and 'can you create an agent here that is going to then monitor and create a vault within a pen line [an append lane] that you're going to give me as a secret from my public key on that site'; the agent's name by cl-1.maestro, its start prompt by cl-1.rm.conductor.; Dinis, cl-1.rm.conductor's session, 2026-12-30T14:38:40Z, event 6b6d312f (voice, read at source): 'I go to a page, I'm given my public key from that page ... on an image, then I copy and paste that image into a chat session here ... that agent will give me a key which contains its public key and the public key of the append lane ... at the end of each agent ... give me a debrief ... Which I then give to on that website, on that append lane'",
  "scope": {
   "push_covered": [
@@ -20,7 +20,7 @@
    "Dinis's append lane",
    "riskmandate.ai and all other repositories"
   ],
-  "never": "the public vault agqn1h1i (no key, no write); riskmandate.ai; any other vault; main; anything under .github/",
+  "never": "the public evidence vault (no key, no write); riskmandate.ai; any other vault; main; anything under .github/",
   "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.evidence/"
  },
  "reviews": {
@@ -31,6 +31,7 @@
  },
  "conditions": [
   "The lane conditions of amendment_evidence_vault (Site__Agent__Maestro__Claude__1 bc3f898) apply in full.",
+  "The lane is made only when cl-1.rm.conductor's new public vault (in place of the old one, under 68fc66a) exists and cl-1.rm.conductor has said so.",
   "Nothing from the lane goes into a pull request, an issue, a file or a message to another agent before Dinis has said yes, in its session, to the exact words (event id to the issuer).",
   "What it hands in for the public vault goes by pull request to cl-1.rm.conductor, who writes the vault; before the first run goes in, cl-1.security.semgrep looks at that first folder once; the outside reviews follow.",
   "The lane's keys are handed over only encrypted to the recipient's published key.",
