@@ -26,7 +26,7 @@
   "Reads account C's outbox to it at each turn.",
   "Compacts and does not recycle (licence agents rule); a next generation, only if needed for another reason, runs on the lighter model Dinis named.",
   "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
-  "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use."
+  "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
  ],
  "open": [
   "least access (Dinis)"
@@ -35,5 +35,12 @@
  "issued_at": "2026-12-26T13:00Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.licence-to-operate/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "wording_changes": [
+  {
+   "at": "2026-12-31",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "the least-access condition says the rule in general words; nothing else changed"
+  }
+ ]
 }

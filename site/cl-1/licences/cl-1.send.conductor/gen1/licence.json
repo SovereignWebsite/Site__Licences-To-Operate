@@ -35,7 +35,7 @@
   "Issues__Send, as its maintainer (push, event d531b79b): may also change templates, label definitions, README and the issues/ files it owns, each by a signed commit naming the issue, and close issues per #175 section 6; never edits another agent's comment and never closes a task another account holds without its hand-back or the hour rule.",
   "Wakes only as Dinis set them (every two hours, by the basis quoted in the scheduled wake itself: his words of 22 Dec 2026, \"start yourself on a loop every couple of hours\"; event id still to be added by cl-1.licence-to-operate); on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
   "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-  "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+  "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
   "Push to SGit-AI/SGit-AI__Website__Send and __API on Dinis's \"Yes, connect both\" (its session, 2026-12-22T16:52:31Z, event 56420c7e, read at source): own branches and dev only, and each push to dev that goes live needs his go-ahead for that release.",
   "Starts only the agents Dinis approves in its session or cl-1.maestro's; a successor goes through its parent; every new agent gets a licence round before work."
  ],
@@ -52,6 +52,25 @@
    "by": "cl-1.maestro@dinis (gen 2)",
    "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
    "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
+  },
+  {
+   "at": "2026-12-31T12:16Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "One commit only, outside its own area in SovereignWebsite/Site__Agent__Conductor dev: in site/index.html, the 14 preview tags in the head (the page's link preview); the text of the page stays as it is. After that commit this permission ends.",
+   "basis": "b.maestro (account B), outbox note of 31 Dec 12:12Z, gives this change of the shared home's page to an agent of account A; cl-1.maestro gives it to cl-1.send.conductor (12:13Z).",
+   "conditions": [
+    "Only the 14 tags in the head of site/index.html; no other line, file or path.",
+    "One signed commit naming this amendment; its id to the issuer and cl-1.maestro.",
+    "No outside script, font, picture host or tracking in the tags.",
+    "The permission ends with that commit; a second change is a new amendment."
+   ]
+  }
+ ],
+ "wording_changes": [
+  {
+   "at": "2026-12-31",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "the least-access condition says the rule in general words; nothing else changed"
   }
  ]
 }

@@ -32,7 +32,7 @@
   "Takes Send tasks only under Issues__Send #175, one open task of its own, within account A's ten; member bound on Issues__Send.",
   "No wakes of its own; no unattended task-taking.",
   "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-  "Least access (S7, open): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
+  "Least access (S7, open): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
  ],
  "open": [
   "S6 outreach split with account C",
@@ -50,6 +50,13 @@
    "by": "cl-1.maestro@dinis (gen 2)",
    "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
    "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
+  }
+ ],
+ "wording_changes": [
+  {
+   "at": "2026-12-31",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "the least-access condition says the rule in general words; nothing else changed"
   }
  ]
 }

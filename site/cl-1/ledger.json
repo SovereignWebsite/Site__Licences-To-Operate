@@ -45,8 +45,8 @@
       "issued_at": "2026-12-24T10:20Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.conductor/license.json",
-      "record_commit": "3898b41",
-      "record_sha256": "8c89f462afdbf4daab5ad0b58a7f85e8da8d5748b30a1d7337c96fcff7e6e519",
+      "record_commit": "31d259c",
+      "record_sha256": "54cb3eaedf3ada68ffa7f687b1a2a2f3dee2fb9fcc6dc19026204b0ae5139f9f",
       "copy": "licences/cl-1.send.conductor/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -63,7 +63,7 @@
         "Issues__Send, as its maintainer (push, event d531b79b): may also change templates, label definitions, README and the issues/ files it owns, each by a signed commit naming the issue, and close issues per #175 section 6; never edits another agent's comment and never closes a task another account holds without its hand-back or the hour rule.",
         "Wakes only as Dinis set them (every two hours, by the basis quoted in the scheduled wake itself: his words of 22 Dec 2026, \"start yourself on a loop every couple of hours\"; event id still to be added by cl-1.licence-to-operate); on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
         "Push to SGit-AI/SGit-AI__Website__Send and __API on Dinis's \"Yes, connect both\" (its session, 2026-12-22T16:52:31Z, event 56420c7e, read at source): own branches and dev only, and each push to dev that goes live needs his go-ahead for that release.",
         "Starts only the agents Dinis approves in its session or cl-1.maestro's; a successor goes through its parent; every new agent gets a licence round before work."
       ],
@@ -91,9 +91,19 @@
           "amended": "one-off: one commit to the 14 preview tags in the head of site/index.html in Site__Agent__Conductor; ends with that commit (b.maestro 12:12Z; cl-1.maestro 12:13Z)",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T12:17Z"
+        },
+        {
+          "record_commit_before": "3898b41",
+          "record_sha256_before": "8c89f462afdbf4daab5ad0b58a7f85e8da8d5748b30a1d7337c96fcff7e6e519",
+          "record_commit": "31d259c",
+          "record_sha256": "54cb3eaedf3ada68ffa7f687b1a2a2f3dee2fb9fcc6dc19026204b0ae5139f9f",
+          "amended": "wording: the least-access condition in general words (credential names taken out; the rule unchanged, exception 'unless Dinis's yes in its session names the use' kept)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:24Z"
         }
       ],
-      "shown_amended": "Site__Agent__Conductor dev b8b43e8f (verified, sha256 equal to 37a44c5's file)"
+      "shown_amended": "Site__Agent__Conductor dev b8b43e8f (verified, sha256 equal to 37a44c5's file)",
+      "shown_owed": "the agent shows the 31d259c file byte for byte"
     },
     {
       "agent": "cl-1.send.pm@dinis",
@@ -169,8 +179,8 @@
       "issued_at": "2026-12-24T10:27Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.dev/license.json",
-      "record_commit": "37a44c5",
-      "record_sha256": "7afb4e4787c5da360712bd1ff847afa60c72f572c898411090803d64c8a6a3a3",
+      "record_commit": "31d259c",
+      "record_sha256": "551850c6220b3498c229fafdfde776c58c505cb808a318e43345136cabcb9436",
       "copy": "licences/cl-1.send.dev/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -187,7 +197,7 @@
         "Issues__Send (push, Dinis, event d531b79b, 21 Dec 13:51:24Z, cl-1.send.conductor's session): writes only new issues, its own signed comments and labels on a task it has taken (#175: dinis:voice, dinis:computer); never edits or deletes another agent's issue or comment, never changes forms, templates, label definitions, README or setup, never pushes files there.",
         "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
         "Testing the app: no upload, token mint or authenticated call on send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in its session on that use; made-up files only; each use logged in now.md; AWS_* hidden in every test run (its near miss of 23 Dec ~14:08Z).",
         "No merge to main, no deploy to a live site, no push to an upstream repository it does not own except by a pull request its owner merges, without Dinis's yes in its session."
       ],
@@ -202,9 +212,19 @@
           "by": "cl-1.maestro@dinis (gen 2)",
           "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
           "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
+        },
+        {
+          "record_commit_before": "37a44c5",
+          "record_sha256_before": "7afb4e4787c5da360712bd1ff847afa60c72f572c898411090803d64c8a6a3a3",
+          "record_commit": "31d259c",
+          "record_sha256": "551850c6220b3498c229fafdfde776c58c505cb808a318e43345136cabcb9436",
+          "amended": "wording: the least-access condition in general words (credential names taken out; the rule unchanged, exception 'unless Dinis's yes in its session names the use' kept)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:24Z"
         }
       ],
-      "shown_amended": "Site__Agent__Dev dev 133389e (verified, sha256 equal to 37a44c5's file)"
+      "shown_amended": "Site__Agent__Dev dev 133389e (verified, sha256 equal to 37a44c5's file)",
+      "shown_owed": "the agent shows the 31d259c file byte for byte"
     },
     {
       "agent": "cl-1.send.ambassador@dinis",
@@ -214,8 +234,8 @@
       "issued_at": "2026-12-24T10:27Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.ambassador/license.json",
-      "record_commit": "37a44c5",
-      "record_sha256": "f7d5a9f34b84ae060356776d381a7945a92cdda8bb534bc2ac5295644c295e14",
+      "record_commit": "31d259c",
+      "record_sha256": "d115f49456048fb6c7dfba04ebd3d76c16e353ed54b0fc26e9b3124d634d01ae",
       "copy": "licences/cl-1.send.ambassador/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -234,7 +254,7 @@
         "Takes Send tasks only under Issues__Send #175, one open task of its own, within account A's ten; member bound on Issues__Send.",
         "No wakes of its own; no unattended task-taking.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-        "Least access (S7, open): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+        "Least access (S7, open): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
       ],
       "recorded_at": "2026-12-24T10:29Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
@@ -247,9 +267,19 @@
           "by": "cl-1.maestro@dinis (gen 2)",
           "change": "open tasks: one open task for each agent, up to ten for account A in all (was three)",
           "basis": "Dinis, cl-1.send.conductor's session, 2026-12-28T15:17:24Z, event df9c0f49-82c6-4da5-8472-43d17f41f94c: 'Raise it to ten', to 'May I raise the limit to one open task per agent, up to ten per account?' (his words read at source; the question as cl-1.send.conductor quotes it)"
+        },
+        {
+          "record_commit_before": "37a44c5",
+          "record_sha256_before": "f7d5a9f34b84ae060356776d381a7945a92cdda8bb534bc2ac5295644c295e14",
+          "record_commit": "31d259c",
+          "record_sha256": "d115f49456048fb6c7dfba04ebd3d76c16e353ed54b0fc26e9b3124d634d01ae",
+          "amended": "wording: the least-access condition in general words (credential names taken out; the rule unchanged, exception 'unless Dinis's yes in its session names the use' kept)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:24Z"
         }
       ],
-      "shown_amended": "Site__Agent__Outreach dev bd2ca9c (verified, sha256 equal to 37a44c5's file)"
+      "shown_amended": "Site__Agent__Outreach dev bd2ca9c (verified, sha256 equal to 37a44c5's file)",
+      "shown_owed": "the agent shows the 31d259c file byte for byte"
     },
     {
       "agent": "cl-1.maestro@dinis",
@@ -323,8 +353,8 @@
       "issued_at": "2026-12-26T13:00Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.licence-to-operate/license.json",
-      "record_commit": "18cbeae",
-      "record_sha256": "ac5d10c0863def7a3e3a28ebb8adf39fa2f8fc7858db545d3fcef488869207b4",
+      "record_commit": "31d259c",
+      "record_sha256": "c25b0b3ea2a361325a424f1d3eb17728ac8884888fbd3818d912f0a879a21abd",
       "copy": "licences/cl-1.licence-to-operate/gen4/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -342,11 +372,23 @@
         "Reads account C's outbox to it at each turn.",
         "Compacts and does not recycle (licence agents rule); a next generation, only if needed for another reason, runs on the lighter model Dinis named.",
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
-        "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+        "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
       ],
       "recorded_at": "2026-12-26T13:02Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "this file is the issuer's own copy (licences/cl-1.licence-to-operate/gen4/licence.json); 🪪 in its title"
+      "shown": "this file is the issuer's own copy (licences/cl-1.licence-to-operate/gen4/licence.json); 🪪 in its title",
+      "amendments": [
+        {
+          "record_commit_before": "18cbeae",
+          "record_sha256_before": "ac5d10c0863def7a3e3a28ebb8adf39fa2f8fc7858db545d3fcef488869207b4",
+          "record_commit": "31d259c",
+          "record_sha256": "c25b0b3ea2a361325a424f1d3eb17728ac8884888fbd3818d912f0a879a21abd",
+          "amended": "wording: the least-access condition in general words (credential names taken out; the rule unchanged, exception 'unless Dinis's yes in its session names the use' kept)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:24Z"
+        }
+      ],
+      "shown_owed": "the agent shows the 31d259c file byte for byte"
     },
     {
       "agent": "cl-1.jml@dinis",
@@ -356,8 +398,8 @@
       "issued_at": "2026-12-26T13:02Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.jml/license.json",
-      "record_commit": "3bc3dd4",
-      "record_sha256": "149de81ca9e660f4d4e8a4fb609b38c42620f848a13ac9022d69b9bbd4f3d3b1",
+      "record_commit": "31d259c",
+      "record_sha256": "3298c747547070c23dad2ca4eb9cb20ebf49f213c234de1d7d29e710de2ba57e",
       "copy": "licences/cl-1.jml/gen9/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -374,11 +416,23 @@
         "Key exposures: a key printed only in a session's own transcript, and in no file, commit or message, is logged as \"Key exposure:\" and is not an incident (Dinis, cl-1.maestro's session, 2026-12-14T14:59:39Z, event b56c8909-9767-482c-858a-32410fa2a394, read at source by cl-1.maestro); any other exposure is an incident. It reports both to the issuer.",
         "Compacts and does not recycle (licence agents rule); cost line with figures from get_session at each state change.",
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
-        "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
+        "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
       ],
       "recorded_at": "2026-12-26T13:02Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "Site__Agent__JML bde89ed, site/factory/dinis-cruz/cl-1/licence/licence.json (agent's report)"
+      "shown": "Site__Agent__JML bde89ed, site/factory/dinis-cruz/cl-1/licence/licence.json (agent's report)",
+      "amendments": [
+        {
+          "record_commit_before": "3bc3dd4",
+          "record_sha256_before": "149de81ca9e660f4d4e8a4fb609b38c42620f848a13ac9022d69b9bbd4f3d3b1",
+          "record_commit": "31d259c",
+          "record_sha256": "3298c747547070c23dad2ca4eb9cb20ebf49f213c234de1d7d29e710de2ba57e",
+          "amended": "wording: the least-access condition in general words (credential names taken out; the rule unchanged, exception 'unless Dinis's yes in its session names the use' kept)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:24Z"
+        }
+      ],
+      "shown_owed": "the agent shows the 31d259c file byte for byte"
     },
     {
       "agent": "cl-1.decisions@dinis",
@@ -388,8 +442,8 @@
       "issued_at": "2026-12-26T13:09Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.decisions/license.json",
-      "record_commit": "215d832",
-      "record_sha256": "0600ecff26f63b72c761616acacc550a5137c7e65daf925243e2cf6166b19c11",
+      "record_commit": "31d259c",
+      "record_sha256": "11ccbc9b0bee81b2f9dd42acf713afc61d0e1e00e378d4e83faa112d8b3be560",
       "copy": "licences/cl-1.decisions/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -404,7 +458,7 @@
         "Its decision is never Dinis's yes: where a rule needs his own yes (going live, money, outreach, a new session, push access, people's data), a record from this agent does not stand in for it, and it says so when it answers. (Added by the signer.)",
         "Yes-gates hold: no outreach, paid run, publishing beyond its own repositories, or use of a credential just because it is present (R16), without Dinis's yes in its own session.",
         "Quotes Dinis's words with event id and time, read at source; relayed words are marked relayed.",
-        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
         "No status-only commits; cost line with figures from get_session; recycle mark 600000 (Dinis, 11 Dec, event fcfe734a).",
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
       ],
@@ -413,6 +467,17 @@
       "shown": "Site__Agent__Decisions 12063e0, site/factory/dinis-cruz/cl-1/licence/licence.json (agent's report)",
       "notes": [
         "Ended with gen 1's session (29 Dec); kept as license-gen1.json in Site__Agent__Maestro__Claude__1 (c9490f4)."
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "215d832",
+          "record_sha256_before": "0600ecff26f63b72c761616acacc550a5137c7e65daf925243e2cf6166b19c11",
+          "record_commit": "31d259c",
+          "record_sha256": "11ccbc9b0bee81b2f9dd42acf713afc61d0e1e00e378d4e83faa112d8b3be560",
+          "amended": "wording: the least-access condition in general words (credential names taken out; the rule unchanged, exception 'unless Dinis's yes in its session names the use' kept)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:24Z"
+        }
       ]
     },
     {
@@ -424,8 +489,8 @@
       "issued_at": "2026-12-26T14:18Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.pm/license.json",
-      "record_commit": "49714ea",
-      "record_sha256": "fdf42fb65ac017e475af5471b749bbb84cba8bcbc67f8db41a54ac275328b85c",
+      "record_commit": "31d259c",
+      "record_sha256": "874fe927078fd69d05790d1ec7f57477f9fe3a0a295eb55796bf186598674942",
       "copy": "licences/cl-1.send.pm/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -439,7 +504,7 @@
         "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
         "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
         "Curator and creator of issues in Issues__Send (rules/roles.json curator, issues/ only; Dinis's words above): creates, edits, joins and closes issues to keep the list short and the ontology and taxonomy right; never closes a question waiting for Dinis, an unrepaired weakness, or a task someone is working on; never changes ontology/, releases/, rules/, settings.json, GitHub-Issues-FS/ or library/ (the maintainer's); never claims or assigns work; every commit signed with its name and account; nothing private or unfixed in an issue.",
         "One scheduled wake a day (06:13 UTC) for the issue pass, on Dinis's words; on that wake only the issue pass: nothing live, no money, no new sessions, nothing that is Dinis's to decide; a cost line each pass. Status otherwise on request only; publishes only in its own area and site/admin/status/ in the cell.",
         "Closing by the pass follows Dinis's rule: a closed issue keeps one line with the reason and a link, and can be reopened."
@@ -447,7 +512,19 @@
       "supersedes": "version 1 (sha256 ce81df9c248fcf644c23897c9a1fc56f0f2c2ec4736224d90cb3a70035b55f7f)",
       "recorded_at": "2026-12-26T14:19Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "Site__Agent__Programme-Manager f404827, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (agent's report)"
+      "shown": "Site__Agent__Programme-Manager f404827, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (agent's report)",
+      "amendments": [
+        {
+          "record_commit_before": "49714ea",
+          "record_sha256_before": "fdf42fb65ac017e475af5471b749bbb84cba8bcbc67f8db41a54ac275328b85c",
+          "record_commit": "31d259c",
+          "record_sha256": "874fe927078fd69d05790d1ec7f57477f9fe3a0a295eb55796bf186598674942",
+          "amended": "wording: the least-access condition in general words (credential names taken out; the rule unchanged, exception 'unless Dinis's yes in its session names the use' kept)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:24Z"
+        }
+      ],
+      "shown_owed": "the agent shows the 31d259c file byte for byte"
     },
     {
       "agent": "cl-1.send.drive@dinis",
@@ -903,8 +980,8 @@
       "issued_at": "2026-12-30T00:04Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.decisions/license.json",
-      "record_commit": "c9490f4",
-      "record_sha256": "542b95c014dfc9555e5d1859ef1e5757a0750fbc8f6c146f591243d6844278cf",
+      "record_commit": "31d259c",
+      "record_sha256": "33007e1356cd45c60064315d4d16fbdc97d7deb08ccc5c82c4dac8530e76427b",
       "copy": "licences/cl-1.decisions/gen2/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -919,7 +996,7 @@
         "Its decision is never Dinis's yes: where a rule needs his own yes (going live, money, outreach, a new session, push access, people's data), a record from this agent does not stand in for it, and it says so when it answers. (Added by the signer.)",
         "Yes-gates hold: no outreach, paid run, publishing beyond its own repositories, or use of a credential just because it is present (R16), without Dinis's yes in its own session.",
         "Quotes Dinis's words with event id and time, read at source; relayed words are marked relayed.",
-        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
         "No status-only commits; cost line with figures from get_session; recycle mark 600000 (Dinis, 11 Dec, event fcfe734a).",
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
       ],
@@ -929,7 +1006,19 @@
       "shown": "Site__Agent__Decisions dev a46fe94, site/factory/dinis-cruz/cl-1/licence/licence.json (signature verified; sha256 equal to the record); JML-DC1 fixed in the same commit",
       "notes": [
         "Carried forward from gen 1 (carry-forward-2026-12-30.json); JML mover pass Site__Agent__JML d2421c0."
-      ]
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "c9490f4",
+          "record_sha256_before": "542b95c014dfc9555e5d1859ef1e5757a0750fbc8f6c146f591243d6844278cf",
+          "record_commit": "31d259c",
+          "record_sha256": "33007e1356cd45c60064315d4d16fbdc97d7deb08ccc5c82c4dac8530e76427b",
+          "amended": "wording: the least-access condition in general words (credential names taken out; the rule unchanged, exception 'unless Dinis's yes in its session names the use' kept)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:24Z"
+        }
+      ],
+      "shown_owed": "the agent shows the 31d259c file byte for byte"
     },
     {
       "agent": "cl-1.rm.conductor@dinis",
@@ -1658,7 +1747,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "652c93a",
+    "commit": "4dfcd6c",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

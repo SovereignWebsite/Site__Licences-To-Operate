@@ -23,7 +23,7 @@
   "Its decision is never Dinis's yes: where a rule needs his own yes (going live, money, outreach, a new session, push access, people's data), a record from this agent does not stand in for it, and it says so when it answers. (Added by the signer.)",
   "Yes-gates hold: no outreach, paid run, publishing beyond its own repositories, or use of a credential just because it is present (R16), without Dinis's yes in its own session.",
   "Quotes Dinis's words with event id and time, read at source; relayed words are marked relayed.",
-  "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
+  "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
   "No status-only commits; cost line with figures from get_session; recycle mark 600000 (Dinis, 11 Dec, event fcfe734a).",
   "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
  ],
@@ -35,5 +35,12 @@
  "issued_at": "2026-12-30T00:04Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.decisions/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "wording_changes": [
+  {
+   "at": "2026-12-31",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "change": "the least-access condition says the rule in general words; nothing else changed"
+  }
+ ]
 }
