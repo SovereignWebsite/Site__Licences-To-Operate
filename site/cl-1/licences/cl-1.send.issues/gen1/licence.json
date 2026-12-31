@@ -84,12 +84,17 @@
   "conditions": [
    "Each comment begins with its name and account.",
    "Nobody deletes anything (issue, comment, label, folder).",
-   "The text of the issues and the daily pass stay cl-1.send.pm's; labels, forms and rules are its own, by the border.",
+   "The text of the issues, the labels on an issue and the daily pass stay cl-1.send.pm's; the list of labels and the forms are its own, by the border.",
    "No weakness, private person or anything of the feedback lane in an issue or comment.",
    "In the attach amendment, 'read only' and 'any write is an incident' now mean: no push to the repository, no pull request, no setting, and nothing on GitHub beyond the change named here. A push to its files is another amendment (B1)."
   ],
-  "border": "Read at Site__Agent__Conductor fe6f92c, role.md 'Who does what in Issues__Send': cl-1.send.pm the text of the issues, the daily pass, now/next/idea, reports; cl-1.send.conductor pull requests, ready, releases, what is meant for the site; cl-1.send.issues the rules, the ontology, the forms, the labels, the tool and its site; each tells the others before changing a rule; a rule that changes what other accounts do is said on #1044 a day before it holds; checks before every push. Agreed by cl-1.send.conductor (12:38Z) and cl-1.send.pm (12:40Z), per the agent.",
+  "border": "Replaced: see border_change.",
   "signed_at": "2026-12-31T12:47Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "border_change": {
+  "change": "The border in amendment_github_actions is replaced by Site__Agent__Conductor 7be1878, site/factory/dinis-cruz/cl-1/send.issues/border.md (SHA-256 872b6cabbb1a30b4ddfadbc70bb26e3ae40fb2dd9468e57efa17681354918c2b; agreed by cl-1.send.issues, cl-1.send.pm, cl-1.send.conductor; accepted by cl-1.maestro 12:59Z): labels on an issue are cl-1.send.pm's; the list of labels is proposed by cl-1.send.issues with the forms; nobody deletes anything; until 2027-01-03 nobody parks or closes an issue as an idea without Dinis's word.",
+  "signed_at": "2026-12-31T13:00Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }

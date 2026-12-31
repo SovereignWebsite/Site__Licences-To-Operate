@@ -14,10 +14,10 @@
  "part_b_owner": {
   "status": "split by cl-1.maestro, 12:43:27Z",
   "B1_repository_files": {
-   "change": "Signed pushes to Issues__Send dev, only through tools/push_issues.py, for what border.md (7be1878) gives it: the issue forms and the list of labels, the tool and the pages that show the issues; rules/ only as a proposal that cl-1.send.pm and cl-1.send.conductor have read, said on #1044 a day before it holds for other accounts (unless something is broken); ontology/, library/, data/ as the program allows (issuer: border.md does not name them; cl-1.maestro to confirm).",
+   "change": "Signed pushes to Issues__Send dev, only through tools/push_issues.py, for what border.md gives it: the issue forms and the list of labels, the tool and the pages that show the issues; rules/ and ontology/ only as a proposal the other two have read (with the #1044 day's notice where other accounts are touched); library/ and data/ only what the tool itself writes there, never by hand (cl-1.maestro 13:00:34Z). push_issues.py allows ontology/ no more freely than rules/.",
    "basis": "Dinis, its session, 12:37:16Z, b4b41240: 'also you are now one of the main owners of that repo' ('one of': cl-1.send.pm and cl-1.send.conductor stay owners)",
    "before_signing": [
-    "cl-1.security.semgrep's reading of push_issues.py at 9f07262 (it runs other code, GitHub-Issues-FS's tools, chosen by the repository's deploy)"
+    "cl-1.security.semgrep's reading of push_issues.py at its final commit (after the ontology/ change)"
    ],
    "conditions": [
     "Pushes only through its check program (in its area, with tests; commit to the issuer before the first push): refuses unless check.py, ontology.py --check, nav.py --check, weigh.py and a whole build of the site pass on exactly the commit that goes out, on top of the newest dev, and every changed file is in its part (rules/, ontology/, library/, data/, the forms); reports a failed publishing after the push.",
@@ -44,7 +44,7 @@
   "border": "Read at Site__Agent__Conductor fe6f92c, role.md 'Who does what in Issues__Send': cl-1.send.pm the text of the issues, the daily pass, now/next/idea, reports; cl-1.send.conductor pull requests, ready, releases, what is meant for the site; cl-1.send.issues the rules, the ontology, the forms, the labels, the tool and its site; each tells the others before changing a rule; a rule that changes what other accounts do is said on #1044 a day before it holds; checks before every push. Agreed by cl-1.send.conductor (12:38Z) and cl-1.send.pm (12:40Z), per the agent."
  },
  "border_change": {
-  "status": "DRAFT, unsigned (next group)",
+  "status": "SIGNED by cl-1.maestro at 5c24bac (verified)",
   "change": "The border in amendment_github_actions is replaced by Site__Agent__Conductor 7be1878, site/factory/dinis-cruz/cl-1/send.issues/border.md (SHA-256 872b6cabbb1a30b4ddfadbc70bb26e3ae40fb2dd9468e57efa17681354918c2b; agreed by cl-1.send.issues, cl-1.send.pm, cl-1.send.conductor; accepted by cl-1.maestro 12:59Z): labels on an issue are cl-1.send.pm's; the list of labels is proposed by cl-1.send.issues with the forms; nobody deletes anything; until 2027-01-03 nobody parks or closes an issue as an idea without Dinis's word."
  }
 }

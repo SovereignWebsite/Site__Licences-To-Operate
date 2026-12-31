@@ -16,7 +16,7 @@
   "Lane confirmation naming cl-1.send.persona, in its own session or cl-1.maestro's, with event id"
  ],
  "reviews_wanted": {
-  "jml": "cl-1.jml (asked by the agent)",
+  "jml": "pass at d90ef74 (Site__Agent__JML 9176d5f, verified)",
   "accountant": "cl-2.accountant via cl-1.maestro"
  }
 }

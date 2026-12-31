@@ -56,5 +56,15 @@
  "issued_at": "2026-12-31T12:16Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "amendment_overlap_end": {
+  "for": "cl-1.send.feedback@dinis gen 1 (recorded also for cl-1.send.design)",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-31T12:55Z",
+  "asked_by": "cl-1.maestro, 12:54:58Z",
+  "change": "In the key condition, 'for at most 48 hours from the hand-over' becomes: 'until v0.2.75 is live and the lane is switched to cl-1.send.feedback's key, and at the latest 2027-01-03T18:00Z'. Everything else as before: both read, only one deletes from the lane; after the end without the proof the key goes back to one holder, cl-1.send.design, and the issuer tells cl-1.maestro.",
+  "reason": "Messages seals for cl-1.send.design's key until v0.2.75 is live (cl-1.maestro).",
+  "signed_at": "2026-12-31T13:00Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }

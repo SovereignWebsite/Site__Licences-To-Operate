@@ -1635,8 +1635,8 @@
       "version": 1,
       "session": "session_018yvwtPekBiVLhFwziemrVx",
       "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json",
-      "record_commit": "3898b41",
-      "record_sha256": "f2de107526b0fe7cad2dddf2c8d7e7df9f843d90a8c6f7dab72cd12157f0d4a3",
+      "record_commit": "5c24bac",
+      "record_sha256": "13f6136e4f1729b002cdddc1e53ef9b56b591343e6c81fdf905de184054e03d3",
       "copy": "licences/cl-1.send.feedback/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1672,8 +1672,19 @@
         "Order kept: cl-1.security.semgrep confirms (to the issuer, 12:51Z) its yes before the hand-over: ~11:46Z plan v2 (Site__Agent__Conductor a9161d5), ~11:47Z plan v3 (eef9b28, 'no reading key before Dinis's yes names you'; Dinis named it at 65469283 and 73f9a626), ~11:59Z e430cf44 and lane-v3 patch 8a942276 as a direction. The final lane code and the program that looks for new messages come to semgrep before they are joined or run.",
         "Overlap of the lane key extended on cl-1.maestro's word (12:54:58Z), pending signature: until v0.2.75 is live and the lane switched to cl-1.send.feedback's key, at the latest 2027-01-03T18:00Z (draft amendment-overlap-end)."
       ],
-      "amendments": [],
-      "shown": "Site__Agent__Conductor dev dca8362, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
+      "amendments": [
+        {
+          "record_commit_before": "3898b41",
+          "record_sha256_before": "f2de107526b0fe7cad2dddf2c8d7e7df9f843d90a8c6f7dab72cd12157f0d4a3",
+          "record_commit": "5c24bac",
+          "record_sha256": "13f6136e4f1729b002cdddc1e53ef9b56b591343e6c81fdf905de184054e03d3",
+          "amended": "overlap of the lane key: until v0.2.75 is live and the lane switched to its key, at the latest 2027-01-03T18:00Z (both read, one deletes)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T13:02Z"
+        }
+      ],
+      "shown": "Site__Agent__Conductor dev dca8362, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the 3898b41 file, byte for byte; signature verified)",
+      "shown_owed": "the agent shows the 5c24bac file byte for byte"
     },
     {
       "agent": "cl-1.send.openrouter@dinis",
@@ -1723,8 +1734,8 @@
       "version": 1,
       "session": "session_018yvwtPYf51HteSpfYgvV8d",
       "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.issues/license.json",
-      "record_commit": "abbd0ee",
-      "record_sha256": "9cf9f5a7ab1ee08b780f640189a0fd6830811359aae95c3cb4340aec4f89f45e",
+      "record_commit": "5c24bac",
+      "record_sha256": "bd83b52fa14c7285ca2578401b60127a2c662f99b5dfa43506b6b85774743519",
       "copy": "licences/cl-1.send.issues/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1781,9 +1792,19 @@
           "amended": "amendment_github_actions (B2): comment, label, open and close issues on GitHub, each comment starting with its name; nobody deletes anything; issue text and daily pass stay cl-1.send.pm's; a condition joins it with the attach amendment (which called every write an incident) (Dinis 1ec5dfdb)",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T12:48Z"
+        },
+        {
+          "record_commit_before": "abbd0ee",
+          "record_sha256_before": "9cf9f5a7ab1ee08b780f640189a0fd6830811359aae95c3cb4340aec4f89f45e",
+          "record_commit": "5c24bac",
+          "record_sha256": "bd83b52fa14c7285ca2578401b60127a2c662f99b5dfa43506b6b85774743519",
+          "amended": "border: border.md (Site__Agent__Conductor 7be1878) replaces the quoted border; labels on an issue are cl-1.send.pm's, the list of labels is proposed by cl-1.send.issues",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T13:02Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev 69f6a8a, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the abbd0ee file, byte for byte; signature verified)"
+      "shown": "Site__Agent__Conductor dev 69f6a8a, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the abbd0ee file, byte for byte; signature verified)",
+      "shown_owed": "the agent shows the 5c24bac file byte for byte"
     }
   ],
   "signers": {
@@ -1810,13 +1831,13 @@
       "id": "decisions-page-answers-count",
       "status": "DRAFT, not in force; holds once v0.2.75 is live and cl-1.maestro signs",
       "text": "For all Send agents: an answer of Dinis on the Decisions page whose signature checks counts as Dinis's word, except for releases, money, people outside, keys, new agents and licences, and, by careful reading, people's data and legal questions; those still need his words in a session.",
-      "basis": "Dinis, 2026-12-31T12:56:45Z, event f6d22a5f-46e4-436c-a632-6a1b66c3caa8 (per cl-1.maestro, read at source by it; the issuer could not find it in cl-1.maestro's session: asked which session)",
+      "basis": "Dinis, cl-1.send.conductor's session, 2026-12-31T12:56:45Z, event f6d22a5f-46e4-436c-a632-6a1b66c3caa8 (read at source): 'yes, agents act on what you answer on the Decisions page.' The exceptions (releases, money, people outside, keys, new agents, licences; by careful reading people's data and legal questions) are cl-1.maestro's reading.",
       "drafted_at": "2026-12-31T12:59Z"
     }
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "3bd0fd9",
+    "commit": "96c52f0",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

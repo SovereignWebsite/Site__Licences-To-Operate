@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__JML dev 9176d5f, site/factory/dinis-cruz/cl-1/licence/cl-1.send.persona/jml.json",
+ "sha256_at_source": "5461ca48e23b879cc2059160752bc981adf7e48b8f86059b1aec7ed42625acdc",
+ "result": "pass, no conditions, at d90ef74 (c464880b read at source; cl-1.jml reads it as naming the agent)",
+ "reviewer": "cl-1.jml@dinis gen 9",
+ "verified": "9176d5f signed by cl-1.jml@dinis",
+ "note": "A pointer, not a copy."
+}
