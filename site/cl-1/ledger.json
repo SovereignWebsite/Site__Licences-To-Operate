@@ -969,7 +969,8 @@
         "Counting design rm-34 uses no visitor identifier and nothing is switched on; nothing pushed to riskmandate.ai yet (per the agent, 30 Dec 12:00Z).",
         "Side page live as riskmandate.ai e20e442, about 13:29Z, per the agent (not checked by the issuer).",
         "Outside reviews done 30 Dec (d0857427, 9e99b4c8); their conditions go in by amendment.",
-        "First release under step 2: the repairs (1.41.26), ready, waiting for Dinis's yes and cl-1.security.semgrep (per the agent, 15:08Z)."
+        "First release under step 2: the repairs (1.41.26), ready, waiting for Dinis's yes and cl-1.security.semgrep (per the agent, 15:08Z).",
+        "31 Dec 2026: an incident of small effect (requests from its test browser to a live service, 10:36:30Z to 10:37:10Z, reported by the agent), judged by cl-1.maestro; the licence stands; cl-1.jml keeps the record."
       ],
       "amendments": [
         {
@@ -1477,7 +1478,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "0ee6c54",
+    "commit": "48e948f",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

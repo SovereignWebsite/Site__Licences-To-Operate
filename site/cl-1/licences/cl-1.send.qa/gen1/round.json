@@ -21,6 +21,6 @@
  ],
  "reviews_wanted": {
   "jml": "conditions, none blocking, at Site__Agent__JML 4e2bb25 (record a93ed63; verified). Issuer's point 2 (environment id) stays in this round.",
-  "accountant": "cl-2.accountant via cl-1.maestro"
+  "accountant": "cl-2.accountant, asked through b.maestro's outbox by cl-1.maestro (31 Dec)"
  }
 }
