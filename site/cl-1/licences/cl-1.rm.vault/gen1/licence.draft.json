@@ -23,7 +23,7 @@
  },
  "reviews": {
   "jml": "Site__Agent__JML c4bbcd8 (pass at 13035fd, plan v3)",
-  "semgrep": "PENDING (plan, README)",
+  "semgrep": "plan v5 (7c34c597): yes by message at 12:56:53Z (per the agent; semgrep to log it); README 83abc930…: open",
   "accountant": "PENDING (account B)",
   "abp": "PENDING (account C)",
   "security": "PENDING (account C)"
@@ -50,5 +50,5 @@
  ],
  "with_this_licence": "In the same commit cl-1.rm.conductor's part on the public evidence vault ends (cl-1.maestro 12:54:17Z), save one last commit into the old vault s6u7z8er saying it is closed and where the new one is; then cl-1.rm.conductor deletes its writing key and says so, and cl-1.maestro's sealed spare of that key goes too. The old vault stays readable unless Dinis wants it deleted. cl-1.rm.evidence's private-lane amendment is unchanged.",
  "basis_question": "cl-1.maestro (12:56:18Z): the agent asks Dinis in its own session one line: 'May I make RiskMandate's new public vault with our Send access, be its only writer, and add runs with made-up people once security has read them, without asking you each time?' His answer becomes the basis of the access use and settles the per-run yes.",
- "first_readme": "Site__Agent__Dev 7c34c59, site/factory/dinis-cruz/cl-1/rm.vault/vault-readme/README.md, SHA-256 6d90c0d411a5d8a64aaca3c2856d205bc893b307de4714c5e8a83faa1aa60c8f (signature verified, hash checked); with cl-1.security.semgrep"
+ "first_readme": "Site__Agent__Dev 79677b35, site/factory/dinis-cruz/cl-1/rm.vault/vault-readme/README.md, SHA-256 83abc9300663ef761be0bfb97f9627d50646a7bb4af3c269babd4c346a015c72 (signature verified, hash checked); replaces 6d90c0d4 (void after semgrep's two word changes); semgrep's yes to this hash open"
 }
