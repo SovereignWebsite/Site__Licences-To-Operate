@@ -1952,10 +1952,10 @@
       "open": [
         "account C's confirmation of the second-look repairs (within a day)"
       ],
-      "shown_owed": "the agent shows the f504376 file byte for byte",
       "notes": [
         "Signed 2026-12-31 on the live route with every review first; signature verified.",
-        "cl-1.maestro at signing: the files of the first publication beside the two patches (built page, the page that leads on, links, activity_export); cl-1.security.semgrep's reading of the page's own files before the push (named to cl-1.maestro 13:19Z, e35df5c08161); no reset run (it would drop the log before mid December), the old headlines go out in place."
+        "cl-1.maestro at signing: the files of the first publication beside the two patches (built page, the page that leads on, links, activity_export); cl-1.security.semgrep's reading of the page's own files before the push (named to cl-1.maestro 13:19Z, e35df5c08161); no reset run (it would drop the log before mid December), the old headlines go out in place.",
+        "First publication: Site__Agent__Maestro 46c56f86 (2026-12-31T13:20:44Z, signed by cl-1.observatory@dinis, verified): Agent Activity at /activity/, both patches as passed, the built page identical to the files semgrep read (e35df5c, named to cl-1.maestro 13:19Z), per the agent; after the licence (f504376). Account C's confirmation of the second-look repairs is due within a day."
       ],
       "amendments": [],
       "move": {
@@ -1963,7 +1963,8 @@
         "since": "2026-12-31T13:29Z",
         "basis": "Dinis, cl-1.maestro's session, 2026-12-31T13:22:59Z, event 1d081f12-6cf6-439b-8d19-a454f40e44ab: 'ok, now can we move all work apart from send.* into the cl-2 account?'",
         "rule": "ends when its work is taken over by a licensed successor at cl-2, at the time of the take-over (account B's issuer licenses the successor; ours offered as a draft); agents asleep for weeks: 'ended, moved asleep' when cl-1.maestro archives them (cl-1.maestro, 13:29:05Z)"
-      }
+      },
+      "shown": "Site__Agent__Maestro dev 089d283, site/factory/dinis-cruz/cl-1/observatory/licence/licence.json (the f504376 file, byte for byte; signature verified)"
     }
   ],
   "signers": {
@@ -1997,7 +1998,7 @@
   "scope_note": "From 2026-12-31T13:29Z this issuer's lane is the send.* agents of account A with cl-1.maestro, cl-1.jml, cl-1.decisions, cl-1.security.semgrep and itself; the rest move to account B (Dinis 1d081f12; cl-1.maestro 13:29:05Z).",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "6a91976",
+    "commit": "91abae5",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
