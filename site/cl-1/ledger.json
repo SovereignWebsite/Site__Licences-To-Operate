@@ -1803,6 +1803,81 @@
         }
       ],
       "shown": "Site__Agent__Conductor dev 3c3cc16, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 5c24bac file, byte for byte; signature verified)"
+    },
+    {
+      "agent": "cl-1.send.billing@dinis",
+      "generation": 1,
+      "version": 1,
+      "session": "session_018yvwtMNPdbC4oWmXmdeFjW",
+      "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.billing/license.json",
+      "record_commit": "0181a95",
+      "record_sha256": "2b4c99042090985b796fbdcfef9a02e63a6877b79e7f19bfebc2328beafdd2fb",
+      "copy": "licences/cl-1.send.billing/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML a61693a (pass, no conditions, at 484559d)",
+        "accountant": "Site__Agent__Accountant 7758d05 (pass)",
+        "abp": "owed (another account)",
+        "security": "owed (another account)"
+      },
+      "state": "issued",
+      "conditions": [
+        "Prices and money words are Dinis's: it proposes; Dinis decides, in its session (event id to the issuer).",
+        "Code for the number, the prices as data and the page of what was used is handed in as a patch in its own area; cl-1.security.semgrep reads it, and it reaches the site only by a release of cl-1.send.conductor with Dinis's yes.",
+        "No Stripe contact, key or password; Stripe test mode only when Dinis names it, then an amendment.",
+        "No card number, payment id or person's payment in any file, log, message or count; made-up figures only.",
+        "No paid tool and no real money.",
+        "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
+        "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
+        "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+        "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+      ],
+      "open": [
+        "outside reviews (owed)"
+      ],
+      "shown_owed": "the agent shows the 0181a95 file byte for byte",
+      "notes": [
+        "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified.",
+        "cl-1.maestro at signing: may hand in patches with tests, read by cl-1.security.semgrep."
+      ],
+      "amendments": []
+    },
+    {
+      "agent": "cl-1.send.persona@dinis",
+      "generation": 1,
+      "version": 1,
+      "session": "session_018yvwtLbV9auNHccD4LaPfT",
+      "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.persona/license.json",
+      "record_commit": "0181a95",
+      "record_sha256": "0cbb3790a8932486104cac0243a7dbf314623c39c9552f6e70f3e36ea453aae3",
+      "copy": "licences/cl-1.send.persona/gen1/licence.json",
+      "result": "licensed with conditions",
+      "reviews": {
+        "jml": "Site__Agent__JML 9176d5f (pass, no conditions, at d90ef74)",
+        "accountant": "Site__Agent__Accountant 7758d05 (conditions, C2 only)",
+        "abp": "owed (another account)",
+        "security": "owed (another account)"
+      },
+      "state": "issued",
+      "conditions": [
+        "Accountant C2 (repair within 24 hours of signing): setup.json budget adds 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run.",
+        "Made-up people and made-up keys only in tests; no key, picture of a key or QR code that Send can open in Git or an issue.",
+        "Code reaches the site only through cl-1.send.dev's and cl-1.send.conductor's lanes and a release with Dinis's yes; cl-1.security.semgrep reads anything that touches keys.",
+        "Its browsers answer the counting requests of a live page locally; no load on the live server.",
+        "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
+        "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
+        "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+        "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+      ],
+      "open": [
+        "outside reviews (owed)"
+      ],
+      "shown_owed": "the agent shows the 0181a95 file byte for byte",
+      "notes": [
+        "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified.",
+        "cl-1.maestro at signing: its own pull requests on Issues__Send begin with Dinis's yes to the attach."
+      ],
+      "amendments": []
     }
   ],
   "signers": {
@@ -1835,7 +1910,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "af56f69",
+    "commit": "9e30593",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

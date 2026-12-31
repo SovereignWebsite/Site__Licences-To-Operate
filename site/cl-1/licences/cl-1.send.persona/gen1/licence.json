@@ -1,0 +1,50 @@
+{
+ "agent": "cl-1.send.persona@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T13:13Z",
+ "valid_until": "end of its session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "The life of a persona on SGit Send, from the first visit to the last: made, seen, named, its key shared and compared, kept, used on a second device, switched, deleted; its workflows, code, tests and UX, as patches.",
+ "r1": "Dinis, cl-1.send.design's session, 2026-12-31T12:48:52Z, event c464880b-fec5-42b9-bd94-68137a51ec93 (read at source): 'can you ask the conductor to create a 'persona' agent here , so that we can have an agent that is focused 100% on the persona's workflows, code and ux'; taken by cl-1.maestro (13:02Z) as naming the agent and its work, for patches in its own area.",
+ "scope": {
+  "push_covered": [
+   "own area: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.persona/ (patches with tests)",
+   "pull requests on Issues__Send that only add files under issues/send-<n>/work/cl-1.send.persona/, once Dinis has said yes, in its session, to attaching that repository (event id to the issuer); until then its patches stand in its own area and cl-1.send.conductor hands them in"
+  ],
+  "read_only": [
+   "public clones of SGit-AI/SGit-AI__Website__Send, SGit-AI__Website__Send__API and SovereignWebsite/Issues__Send"
+  ],
+  "never": "a push to the site's repository (Dinis's yes naming it, then an amendment); main; anything under .github/",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.persona/"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 9176d5f (pass, no conditions, at d90ef74)",
+  "accountant": "Site__Agent__Accountant 7758d05 (conditions, C2 only)",
+  "abp": "owed (another account)",
+  "security": "owed (another account)"
+ },
+ "conditions": [
+  "Accountant C2 (repair within 24 hours of signing): setup.json budget adds 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run.",
+  "Made-up people and made-up keys only in tests; no key, picture of a key or QR code that Send can open in Git or an issue.",
+  "Code reaches the site only through cl-1.send.dev's and cl-1.send.conductor's lanes and a release with Dinis's yes; cl-1.security.semgrep reads anything that touches keys.",
+  "Its browsers answer the counting requests of a live page locally; no load on the live server.",
+  "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area. 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; title; Licence: trailer.",
+ "key": "site/keys/cl-1.send.persona.json in Site__Agent__Conductor (7041eb2, signing sha256:c874cb554444c072)",
+ "area_commit": "d90ef74 (verified); accountant read ff6cb9b",
+ "open": [
+  "outside reviews (owed)"
+ ],
+ "basis_for_issuing_now": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5: 'Yes, start them', to the question 'May new agents that can't put anything live start before the two outside reviews?' (typed in that session)",
+ "issued_at": "2026-12-31T13:15Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.persona/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}
