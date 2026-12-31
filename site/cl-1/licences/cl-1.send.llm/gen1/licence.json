@@ -106,13 +106,14 @@
    "Dinis, same session, 2026-12-31T13:38:03Z, event 16a833d8 (read at source): '... setup to deploy from GH commits , can you merge the PR to dev' and 'I'm wiring in the domain try.ask.send.sgit.ai'."
   ],
   "conditions": [
-   "TS1: Push to SGit-AI/SGit-AI__Website__Send__Ask__Try dev only; never main. A push to dev deploys the try site, so it is a release there.",
+   "TS1: Push to SGit-AI/SGit-AI__Website__Send__Ask__Try dev only; never main. A push there publishes the try site; by Dinis's words (883012db, 72df234c) it needs no yes of Dinis for each push. The yes-gate for a release stays for ask.send.sgit.ai (TS6).",
    "TS2: Every change to a page that sends anything to a model gets cl-1.security.semgrep's reading of the exact hash before it is pushed. The first version is the one semgrep read and passed (dfcbd96, tree a3c888cb).",
    "TS3: Semgrep reads the try site's content policy, and any change to it, before it is pushed; no Send content policy names the try site's address.",
    "TS4: Each page of the try site says plainly that it is a trial.",
    "TS5: Everything in LL2 to LL7 and in the licence's own conditions holds on the try site as on ask.send.sgit.ai: no key of ours in a page; what is sent to a model is said before it is sent; nothing paid on our account.",
    "TS6: What moves from the try site to ask.send.sgit.ai goes as a release there, under the ask-site amendment (semgrep's reading and Dinis's yes in this agent's session).",
-   "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev."
+   "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev.",
+   "TS7: cl-1.security.semgrep reads the diff of each push to the try site at its exact hash before it is pushed, not only changes to pages that send to a model (TS2 stays)."
   ],
   "not_covered": [
    "The repository's settings, visibility and name, and the domain: these are Dinis's, and the infrastructure agent's on Dinis's word.",
@@ -121,6 +122,14 @@
   "reviews": "cl-1.security.semgrep yes on dfcbd96 (tree a3c888cb), as reported to cl-1.licence-to-operate; account C's behaviour-policy and security reviews of this agent are still to follow, as for the ask-site amendment.",
   "draft": "Site__Agent__Licence-to-Operate 07fc6ac, licences/cl-1.send.llm/gen1/amendment-try-site.draft.json",
   "signed_at": "2026-12-31T13:47Z",
-  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "clarified": {
+   "what": "TS1 replaced, TS7 added",
+   "basis": "Dinis, this agent's session, 13:21:21Z, event 883012db (read at source): 'that's where you can even start to push new versions and new ideas and new experiments. And then once they are okay, we bring it to the main one.' and 13:27:12Z, 72df234c: 'Yes, set up the try site'.",
+   "draft": "Site__Agent__Licence-to-Operate 1121390",
+   "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+   "signed_at": "2026-12-31T13:52Z",
+   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+  }
  }
 }

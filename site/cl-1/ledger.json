@@ -610,8 +610,8 @@
       "issued_at": "2026-12-28T15:02Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.drive/license.json",
-      "record_commit": "cc30af6",
-      "record_sha256": "22dacc91733da4573e37bd6abc500ce2410f4290a6601e5e844610476b41f32f",
+      "record_commit": "73f38fc",
+      "record_sha256": "264a207891034645670787504f1830349a4a484e8b31e649efbc969ca3415b93",
       "copy": "licences/cl-1.send.drive/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -661,8 +661,18 @@
           "amended": "Repositories condition (same words in 26 licences): never creates, deletes, renames or changes the visibility of a repository by any route; a yes of Dinis is a request passed to infra; every repository public (8.1); yes-gates no longer name repositories",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T13:38Z"
+        },
+        {
+          "record_commit_before": "cc30af6",
+          "record_sha256_before": "22dacc91733da4573e37bd6abc500ce2410f4290a6601e5e844610476b41f32f",
+          "record_commit": "73f38fc",
+          "record_sha256": "264a207891034645670787504f1830349a4a484e8b31e649efbc969ca3415b93",
+          "amended": "amendment_appdata: drive.appdata to see and manage what is in appdata (AD1 to AD5), from draft 6a1eccc",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T13:53Z"
         }
-      ]
+      ],
+      "shown_owed": "the agent shows the 73f38fc file byte for byte"
     },
     {
       "agent": "cl-1.send.design@dinis",
@@ -1524,8 +1534,8 @@
       "issued_at": "2026-12-30T12:14Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.llm/license.json",
-      "record_commit": "580376b",
-      "record_sha256": "17912565fca53c06897643850ddd128d2e49456f6e629f870210712e2a0c182d",
+      "record_commit": "73f38fc",
+      "record_sha256": "f8a479498e58ac939bd96a73001bf81da343cd9caed95188dac4d3c30f1a289b",
       "copy": "licences/cl-1.send.llm/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1553,7 +1563,7 @@
         "the accountant's second look at 9e19b32",
         "a branch on the Send site: Dinis's word, then an amendment"
       ],
-      "shown": "Site__Agent__Conductor dev 686af67, site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json (the cc30af6 file, byte for byte; signature verified)",
+      "shown": "Site__Agent__Conductor dev 68a63da0, site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json (the 580376b file, byte for byte; signature verified)",
       "owed": [
         "behaviour-policy (ABP) review of another account",
         "security review of another account"
@@ -1599,9 +1609,18 @@
           "amended": "amendment_try_site: push to SGit-AI/SGit-AI__Website__Send__Ask__Try dev only (TS1 to TS6), from draft 07fc6ac",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T13:50Z"
+        },
+        {
+          "record_commit_before": "580376b",
+          "record_sha256_before": "17912565fca53c06897643850ddd128d2e49456f6e629f870210712e2a0c182d",
+          "record_commit": "73f38fc",
+          "record_sha256": "f8a479498e58ac939bd96a73001bf81da343cd9caed95188dac4d3c30f1a289b",
+          "amended": "clarification of amendment_try_site: TS1 replaced (no yes of Dinis per push to the try site; yes stays for ask.send.sgit.ai), TS7 added (semgrep reads each push's diff), from draft 1121390",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T13:53Z"
         }
       ],
-      "shown_owed": "the agent shows the 580376b file byte for byte"
+      "shown_owed": "the agent shows the 73f38fc file byte for byte"
     },
     {
       "agent": "cl-1.rm.site@dinis",
@@ -2288,7 +2307,7 @@
   "scope_note": "From 2026-12-31T13:29Z this issuer's lane is the send.* agents of account A with cl-1.maestro, cl-1.jml, cl-1.decisions, cl-1.security.semgrep and itself; the rest move to account B (Dinis 1d081f12; cl-1.maestro 13:29:05Z).",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "1121390",
+    "commit": "c48fb36",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
