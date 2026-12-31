@@ -1,8 +1,8 @@
 {
- "see": "SovereignWebsite/Site__Agent__JML dev 58fe544 (record b585403), site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/jml.json",
- "sha256_at_source": "196c21993b4b35f4e3d635c5746d48705d98ffdbd31fac0e1ace494a56765ee4",
- "result": "pass at eef9b28 (JML-FB1 met on 65469283)",
+ "see": "SovereignWebsite/Site__Agent__JML dev e80c71e (record b585403, updated 58fe544, e80c71e), site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/jml.json",
+ "sha256_at_source": "525faa5e0ee04f73ad0cb9fed86ee04b7388ecae1993e9b56b9b95058c8320ce",
+ "result": "pass at b61f0b9",
  "reviewer": "cl-1.jml@dinis gen 9",
- "verified": "b585403 and 58fe544 signed by cl-1.jml@dinis",
+ "verified": "b585403, 58fe544 and e80c71e signed by cl-1.jml@dinis",
  "note": "A pointer, not a copy, under the issuer's rule for public files."
 }
