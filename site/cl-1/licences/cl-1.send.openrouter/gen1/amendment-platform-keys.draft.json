@@ -1,6 +1,6 @@
 {
  "for": "cl-1.send.openrouter@dinis gen 1",
- "status": "DRAFT, unsigned; before signing: cl-1.security.semgrep's reading of work/keys/README.md; account C's look at the live scope (rule of 30 Dec: an agent that can put something live gets the outside reviews first, for that scope); cl-1.jml's word on the role.md that says it",
+ "status": "DRAFT, unsigned; before signing: cl-1.security.semgrep's reading of work/keys/README.md (it has it); account C's look at the live scope (asked via cl-1.maestro); cl-1.jml's re-check of 3ce1dcf",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:33Z",
  "asked_by": "the agent, 12:32:41Z",
@@ -17,5 +17,6 @@
   "12:30:36Z, event 0ff6eadd-d11c-426e-9d5e-2b43ecda0067: 'can you default to sonnet'",
   "earlier: 9466aecf (11:58:58Z)"
  ],
- "plan": "Site__Agent__Conductor 87b2132, site/factory/dinis-cruz/cl-1/send.openrouter/work/studio/README.md (per the agent)"
+ "plan": "Site__Agent__Conductor 87b2132, site/factory/dinis-cruz/cl-1/send.openrouter/work/studio/README.md (per the agent)",
+ "agent_commit": "3ce1dcf (signature verified): role.md and setup.json name the keeper role and Site__Platform__Openrouter; semgrep has said yes to one address for the API and the chat page with a gate in CI (work/studio/README.md, per the agent)"
 }
