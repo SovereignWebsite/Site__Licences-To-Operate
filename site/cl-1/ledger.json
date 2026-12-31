@@ -315,8 +315,8 @@
       "issued_at": "2026-12-24T10:40Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.security.semgrep/license.json",
-      "record_commit": "b90c03b",
-      "record_sha256": "743f942e7f3fbaec1dc42543b37926d797f3fd84af4b92d6c2f0603c7c85163f",
+      "record_commit": "e7cc2df",
+      "record_sha256": "86f6b1957ce74ab07f6d39c3189d57f2501d66762d446b1b2690f39c380689af",
       "copy": "licences/cl-1.security.semgrep/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -340,7 +340,19 @@
       "notes": [
         "role.md and setup.json wording changed at 718a437, JML pass 6d58fa5; recycle mark is 600000 (cl-1.maestro, 24 Dec 10:41Z). Both go into gen 2's licence; gen 2 takes the name sdlc.semgrep (Dinis, 22 Dec, per its restart.md), so its carry-forward covers a change of name and key."
       ],
-      "shown": "Site__Agent__Security 2f0f152, site/factory/dinis-cruz/cl-1/semgrep/licence/licence.json (agent's report); recycle.mark 600000 set"
+      "shown": "Site__Agent__Security 2f0f152, site/factory/dinis-cruz/cl-1/semgrep/licence/licence.json (agent's report); recycle.mark 600000 set",
+      "amendments": [
+        {
+          "record_commit_before": "b90c03b",
+          "record_sha256_before": "743f942e7f3fbaec1dc42543b37926d797f3fd84af4b92d6c2f0603c7c85163f",
+          "record_commit": "e7cc2df",
+          "record_sha256": "86f6b1957ce74ab07f6d39c3189d57f2501d66762d446b1b2690f39c380689af",
+          "amended": "amendment_skills_for_cl_2: goes on reading Site__Skills releases for account B's keeper, its yes at the exact hash, because the gate accepts only its key; ends when account B has its own reader key there",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T13:31Z"
+        }
+      ],
+      "shown_owed": "the agent shows the e7cc2df file byte for byte"
     },
     {
       "agent": "cl-1.licence-to-operate@dinis",
@@ -1998,7 +2010,7 @@
   "scope_note": "From 2026-12-31T13:29Z this issuer's lane is the send.* agents of account A with cl-1.maestro, cl-1.jml, cl-1.decisions, cl-1.security.semgrep and itself; the rest move to account B (Dinis 1d081f12; cl-1.maestro 13:29:05Z).",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "91abae5",
+    "commit": "502007c",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
