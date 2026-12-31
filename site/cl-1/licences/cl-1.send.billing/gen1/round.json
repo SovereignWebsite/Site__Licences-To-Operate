@@ -1,0 +1,22 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.send.billing",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtMNPdbC4oWmXmdeFjW",
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "opened_at": "2026-12-31T12:16Z",
+ "route": "non-live (read, plan, propose; push to its own area only; no paid tools, nothing at Stripe, no prices set): JML plus the accountant, then signed; outside reviews follow by amendment.",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.billing/ (484559d)",
+ "key": "site/keys/cl-1.send.billing.json in Site__Agent__Conductor (f62cbcd, signing sha256:f32afc935e08340c, names its session, active)",
+ "verified": "f62cbcd and 484559d signed by cl-1.send.billing@dinis (ssh-keygen against site/keys at each parent), both trailers; no environment id; credentials as one general sentence",
+ "basis_read_at_source": [
+  "1796243e (12:03:32Z, cl-1.send.conductor's session): 'can you also create an agent that is focused on billing? (i.e. our custom billing)' (relayed: said in the conductor's session)"
+ ],
+ "open": [
+  "Lane confirmation naming cl-1.send.billing, in its own session or cl-1.maestro's (the reviewers count words in the conductor's session as relayed); money is in the lane, so his own words matter"
+ ],
+ "reviews_wanted": {
+  "jml": "cl-1.jml (asked by the agent)",
+  "accountant": "cl-2.accountant via cl-1.maestro"
+ }
+}
