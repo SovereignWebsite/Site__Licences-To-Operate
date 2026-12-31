@@ -14,7 +14,7 @@
  "part_b_owner": {
   "status": "split by cl-1.maestro, 12:43:27Z",
   "B1_repository_files": {
-   "change": "Signed pushes to Issues__Send dev, only through that program, for: the issue forms, rules/ (not roles.json or exceptions.json), ontology/, library/, data/.",
+   "change": "Signed pushes to Issues__Send dev, only through tools/push_issues.py, for what border.md (7be1878) gives it: the issue forms and the list of labels, the tool and the pages that show the issues; rules/ only as a proposal that cl-1.send.pm and cl-1.send.conductor have read, said on #1044 a day before it holds for other accounts (unless something is broken); ontology/, library/, data/ as the program allows (issuer: border.md does not name them; cl-1.maestro to confirm).",
    "basis": "Dinis, its session, 12:37:16Z, b4b41240: 'also you are now one of the main owners of that repo' ('one of': cl-1.send.pm and cl-1.send.conductor stay owners)",
    "before_signing": [
     "cl-1.security.semgrep's reading of push_issues.py at 9f07262 (it runs other code, GitHub-Issues-FS's tools, chosen by the repository's deploy)"
@@ -26,7 +26,8 @@
    ],
    "status": "DRAFT, waits the check program",
    "check_program": "Site__Agent__Conductor 9f07262 (signature verified), site/factory/dinis-cruz/cl-1/send.issues/tools/push_issues.py, SHA-256 550420e67eeeb5ba5d6f0bcec6a7585cc7a283dabfa32e548011484d65a2ee38, with test_push_issues.py (13 tests, per the agent). Pushes one commit only on --push; refuses unless on the newest dev, every file in its part, nothing deleted, Agent and Account lines, check.py, ontology.py, nav.py, weigh.py and the whole build pass on a clean copy, and dev did not move; then waits for the deploy. Runs the tools of GitHub-Issues-FS at the commit that Issues__Send's deploy names.",
-   "not_now": "skills/ (a skill for all accounts): Dinis asked 'I think we need a skill here, what do you think?' (48505b2b, 12:39:14Z), a question, not a yes; it comes by amendment when he says so."
+   "not_now": "skills/: border.md lists 'the skill' among what it owns, but Dinis's words on a skill were a question (48505b2b); it comes when he says yes. rules/roles.json changes only on a word of Dinis naming the agent.",
+   "later_step": "Taking in pull requests that only add files under issues/send-<n>/work/ (read, check, a commit naming the maker, answer, close): later, once the program lets in only new files under work/ of the pull request's own number, after one day beside cl-1.send.conductor; then this licence is amended again (border.md, 'When it begins' 2)."
   },
   "B2_github_actions": {
    "change": "Comment, label, open and close issues on GitHub, as cl-1.send.pm does, each comment starting with its name.",
@@ -41,5 +42,9 @@
    "status": "SIGNED by cl-1.maestro at abbd0ee (verified)"
   },
   "border": "Read at Site__Agent__Conductor fe6f92c, role.md 'Who does what in Issues__Send': cl-1.send.pm the text of the issues, the daily pass, now/next/idea, reports; cl-1.send.conductor pull requests, ready, releases, what is meant for the site; cl-1.send.issues the rules, the ontology, the forms, the labels, the tool and its site; each tells the others before changing a rule; a rule that changes what other accounts do is said on #1044 a day before it holds; checks before every push. Agreed by cl-1.send.conductor (12:38Z) and cl-1.send.pm (12:40Z), per the agent."
+ },
+ "border_change": {
+  "status": "DRAFT, unsigned (next group)",
+  "change": "The border in amendment_github_actions is replaced by Site__Agent__Conductor 7be1878, site/factory/dinis-cruz/cl-1/send.issues/border.md (SHA-256 872b6cabbb1a30b4ddfadbc70bb26e3ae40fb2dd9468e57efa17681354918c2b; agreed by cl-1.send.issues, cl-1.send.pm, cl-1.send.conductor; accepted by cl-1.maestro 12:59Z): labels on an issue are cl-1.send.pm's; the list of labels is proposed by cl-1.send.issues with the forms; nobody deletes anything; until 2027-01-03 nobody parks or closes an issue as an idea without Dinis's word."
  }
 }

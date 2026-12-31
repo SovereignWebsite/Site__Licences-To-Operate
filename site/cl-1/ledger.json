@@ -1805,9 +1805,18 @@
     "default": "ABP and security-accountant from another account; account A's from account C (cl-3.abp, cl-3.security-accountant)",
     "account_b": "account B's reviewers (cl-2.abp, cl-2.security, cl-2.accountant) may review account A licences when account C cannot: Dinis, cl-1.maestro's session, 2026-12-28T14:23:34Z, event 2fd9bc33-ca44-4525-b7c2-a56e6391010f, \"so each account to should be free to pick up most tasks\", answering cl-1.maestro's question whether account B's reviewers may do the four Send licences (crm, dev-ops, drive, design) instead of account C (read at source by cl-1.licence-to-operate). The rule that reviews come from another account than the candidate's is unchanged."
   },
+  "standing_conditions_draft": [
+    {
+      "id": "decisions-page-answers-count",
+      "status": "DRAFT, not in force; holds once v0.2.75 is live and cl-1.maestro signs",
+      "text": "For all Send agents: an answer of Dinis on the Decisions page whose signature checks counts as Dinis's word, except for releases, money, people outside, keys, new agents and licences, and, by careful reading, people's data and legal questions; those still need his words in a session.",
+      "basis": "Dinis, 2026-12-31T12:56:45Z, event f6d22a5f-46e4-436c-a632-6a1b66c3caa8 (per cl-1.maestro, read at source by it; the issuer could not find it in cl-1.maestro's session: asked which session)",
+      "drafted_at": "2026-12-31T12:59Z"
+    }
+  ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "73ae916",
+    "commit": "bbd8838",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
