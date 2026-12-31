@@ -12,11 +12,15 @@
  "basis_read_at_source": [
   "c464880b (12:48:52Z, cl-1.send.design's session, as the agent quotes it): 'in fact can you ask the conductor to create a 'persona' agent here ...' (relayed: said in another agent's session)"
  ],
- "open": [
-  "Lane confirmation naming cl-1.send.persona, in its own session or cl-1.maestro's, with event id"
- ],
+ "open": [],
  "reviews_wanted": {
   "jml": "pass at d90ef74 (Site__Agent__JML 9176d5f, verified)",
   "accountant": "cl-2.accountant via cl-1.maestro"
- }
+ },
+ "log": [
+  {
+   "at": "2026-12-31T13:03Z",
+   "note": "cl-1.maestro (13:02:04Z): c464880b names both the agent and its lane; enough for a licence of patches in its own area; no second question to Dinis. Its measure for the next ones: where Dinis's own words give the agent and its work, not asked twice. Issuer's note: account C's behaviour policy has counted words said in another agent's session as relayed (0.3); its outside review may raise it, by amendment. Account B asked with d90ef74 or newer."
+  }
+ ]
 }
