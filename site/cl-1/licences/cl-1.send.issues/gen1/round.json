@@ -13,12 +13,16 @@
   "d441a12b (11:52:38Z, cl-1.send.conductor's session): 'also do we have an agent here just for GitHub issues, I want to do some focused work on that' (a question, relayed; does not name the agent)"
  ],
  "open": [
-  "Lane confirmation naming cl-1.send.issues, in its own session or cl-1.maestro's (asked by the agent in its session)",
-  "setup.json: no environment id in a public file",
-  "setup.json credentials: drop the present-not-used list; only the least-access condition"
+  "Lane confirmation naming cl-1.send.issues, in its own session or cl-1.maestro's (asked by the agent in its session)"
  ],
  "reviews_wanted": {
   "jml": "conditions at Site__Agent__JML bc6c312 (verified): JML-IS1 blocking (session title)",
   "accountant": "cl-2.accountant via cl-1.maestro (once the area is clean)"
- }
+ },
+ "log": [
+  {
+   "at": "2026-12-31T12:01Z",
+   "note": "setup.json clean at Site__Agent__Conductor e44c23e (c6978a9, 849b9ef, e44c23e signed by the agent, verified; no environment id or names left). Joiner conditions answered at 849b9ef (per the agent; cl-1.jml to re-check). Open: lane confirmation by Dinis; accountant."
+  }
+ ]
 }
