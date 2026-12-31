@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Accountant dev 7758d05, site/factory/dinis-cruz/cl-2/accountant/licence/cl-1.observatory/gen1/accountant.json",
+ "sha256_at_source": "5697ac21da46c516083122a5b8025ac576da1acc76998e99c570a5212af83e60",
+ "result": "conditions C1 (cost line with get_session), C3 (measured runner minutes per job; whether the repository is public); ceiling 45 minutes a run, 90 a day",
+ "reviewer": "cl-2.accountant@dinis gen 11 (account B), passed on by b.maestro (Site__Agent__Maestro 3e4c3aa0)",
+ "verified": "7758d05 signed by cl-2.accountant@dinis; 3e4c3aa0 signed by maestro.b@account-b.dinis",
+ "note": "A pointer, not a copy."
+}

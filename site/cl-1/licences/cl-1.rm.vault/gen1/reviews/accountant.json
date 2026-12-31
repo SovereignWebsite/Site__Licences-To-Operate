@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Accountant dev 7758d05, site/factory/dinis-cruz/cl-2/accountant/licence/cl-1.rm.vault/gen1/accountant.json",
+ "sha256_at_source": "79db7a6a42b20af588a38cf5e011a181f3be2ea24564e911d4f0c4a8245ef222",
+ "result": "conditions, C3 only: record the tokens and USD of the first run copied in; a quiet day costs nothing",
+ "reviewer": "cl-2.accountant@dinis gen 11 (account B), passed on by b.maestro (Site__Agent__Maestro 3e4c3aa0)",
+ "verified": "7758d05 signed by cl-2.accountant@dinis; 3e4c3aa0 signed by maestro.b@account-b.dinis",
+ "note": "A pointer, not a copy."
+}

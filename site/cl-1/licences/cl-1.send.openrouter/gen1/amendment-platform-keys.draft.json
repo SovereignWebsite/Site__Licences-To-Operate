@@ -54,5 +54,6 @@
  "jml": "Site__Agent__JML dbecc45: pass at 3ce1dcf, all conditions met (OR6: 2fc46c9c and 0ff6eadd read at source); the management API belongs in part c",
  "never": "Security OR4: no management key in any page, browser, AppData, vault or agent environment; keys are made through the sign-in only; a pasted management key is refused. OpenRouter's management API is therefore out of this amendment.",
  "also": "Security OR6: the key-in-the-tab rule of Ask Send (cl-1.send.llm) changes only under OR1 and OR2; its other conditions stay.",
- "reviews_account_c": "T-084: ABP f62ad4ff, security ad7c38f5 (both verified); cost side: account B"
+ "reviews_account_c": "T-084: ABP f62ad4ff, security ad7c38f5 (both verified); cost side: account B",
+ "account_b": "pass on cost (Site__Agent__Accountant 7758d05)"
 }

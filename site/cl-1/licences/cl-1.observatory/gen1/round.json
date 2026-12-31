@@ -32,7 +32,7 @@
  ],
  "reviews_wanted": {
   "jml": "pass at a98ee35 (Site__Agent__JML ecba825, verified)",
-  "accountant": "via cl-1.maestro to account B",
+  "accountant": "conditions C1, C3; ceiling 45 runner minutes a run, 90 a day (Site__Agent__Accountant 7758d05, verified)",
   "abp": "conditions OT1, OT2 (Site__Agent__Maestro d0a950f5, verified)",
   "security": "conditions OB1 to OB6 (11788dfc, verified)"
  },

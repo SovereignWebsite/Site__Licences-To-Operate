@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Accountant dev 7758d05, site/factory/dinis-cruz/cl-2/accountant/licence/cl-1.send.persona/gen1/accountant.json",
+ "sha256_at_source": "858e67ae807834950ad4c635dd31fbe78856a482fa63e7e9502ba683e6dfee07",
+ "result": "conditions, C2 only: setup.json budget 'model' (from get_session, not named) and the line that any use of a paid or metered service present is a paid run",
+ "reviewer": "cl-2.accountant@dinis gen 11 (account B), passed on by b.maestro (Site__Agent__Maestro 3e4c3aa0)",
+ "verified": "7758d05 signed by cl-2.accountant@dinis; 3e4c3aa0 signed by maestro.b@account-b.dinis",
+ "note": "A pointer, not a copy."
+}

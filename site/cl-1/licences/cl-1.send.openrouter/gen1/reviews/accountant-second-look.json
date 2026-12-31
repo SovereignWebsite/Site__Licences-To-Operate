@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Accountant dev 7758d05, site/factory/dinis-cruz/cl-2/accountant/licence/cl-1.send.openrouter/gen1/accountant.json",
+ "sha256_at_source": "025cde9d77bc173ba4f33301be6b9e18dfd6a1028180f9514ad40e9437cf4522",
+ "result": "pass (C2 met at 9ccadca); wider licence: pass on cost (no key and no spending of its own; 5 USD and 30 days)",
+ "reviewer": "cl-2.accountant@dinis gen 11 (account B), passed on by b.maestro (Site__Agent__Maestro 3e4c3aa0)",
+ "verified": "7758d05 signed by cl-2.accountant@dinis; 3e4c3aa0 signed by maestro.b@account-b.dinis",
+ "note": "A pointer, not a copy."
+}
