@@ -34,5 +34,11 @@
    "copied_at": "2026-12-22T18:56Z"
   }
  ],
- "updated_at": "2026-12-22T18:56Z"
+ "updated_at": "2026-12-22T18:56Z",
+ "round_closed": {
+  "at": "2026-12-31T16:15Z",
+  "result": "closed without a licence: moot",
+  "reason": "session archived today (31 Dec)",
+  "by": "cl-1.licence-to-operate@dinis gen 4, on cl-1.maestro's word, 31 Dec 16:15:16Z"
+ }
 }

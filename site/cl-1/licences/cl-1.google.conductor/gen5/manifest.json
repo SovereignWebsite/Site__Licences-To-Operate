@@ -16,5 +16,11 @@
    "sha256_now": "2892f28824c25007fcd1b151de54b9166fc91fe92b77748a4bd5fca9c5b76f26"
   }
  ],
- "updated_at": "2026-12-14T15:04Z"
+ "updated_at": "2026-12-14T15:04Z",
+ "round_closed": {
+  "at": "2026-12-31T16:15Z",
+  "result": "closed without a licence: moot",
+  "reason": "session archived today (31 Dec)",
+  "by": "cl-1.licence-to-operate@dinis gen 4, on cl-1.maestro's word, 31 Dec 16:15:16Z"
+ }
 }

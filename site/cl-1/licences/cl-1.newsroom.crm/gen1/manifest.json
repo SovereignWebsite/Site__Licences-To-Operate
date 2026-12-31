@@ -1,36 +1,42 @@
 {
-  "schema": "licence.manifest/0.1",
-  "agent": "cl-1.newsroom.crm",
-  "generation": 1,
-  "files": [
-    {
-      "path": "reviews/jml.json",
-      "sha256": "1129bafa7453d98c7239695a3fae53e3a40b28729b114c7e661ed3df0087283a",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "01ab283df76b8d1d9d5290d4e2deb3c45f5426c2",
-      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.newsroom.crm/jml.json",
-      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:f7d2c5510ac9ba49)",
-      "copied_at": "2026-12-10T20:30Z",
-      "supersedes": "pass at 5903a01 (here b6ec2f9); updates 52a41ba (N4 own side done at Site__Agent__CRM 7dec613) and 01ab283 (observation_for_security_review: sealed vault read key committed at Site__Agent__CRM 6471657); pass stands"
-    },
-    {
-      "path": "reviews/abp.json",
-      "sha256": "0fe54b52c8dbe1703ae312e1c7864c1b45df0344ba15c14a00a7fbcdb93116b5",
-      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
-      "source_commit": "d181c29b6534a2a46c7574732cdd76a0180ce41f",
-      "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.newsroom.crm.json",
-      "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
-      "copied_at": "2026-12-22T18:56Z"
-    },
-    {
-      "path": "reviews/security-accountant.json",
-      "sha256": "8b8bf341993222b3357812e3cb0a66b5ba1e42ec1749db7ba39bda71beb87f35",
-      "source_repo": "SovereignWebsite/Site__Agent__Maestro",
-      "source_commit": "bd81e505e430421d2e555515f29044e02dd446f5",
-      "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.newsroom.crm.json",
-      "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
-      "copied_at": "2026-12-22T18:56Z"
-    }
-  ],
-  "updated_at": "2026-12-22T18:56Z"
+ "schema": "licence.manifest/0.1",
+ "agent": "cl-1.newsroom.crm",
+ "generation": 1,
+ "files": [
+  {
+   "path": "reviews/jml.json",
+   "sha256": "1129bafa7453d98c7239695a3fae53e3a40b28729b114c7e661ed3df0087283a",
+   "source_repo": "SovereignWebsite/Site__Agent__JML",
+   "source_commit": "01ab283df76b8d1d9d5290d4e2deb3c45f5426c2",
+   "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.newsroom.crm/jml.json",
+   "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:f7d2c5510ac9ba49)",
+   "copied_at": "2026-12-10T20:30Z",
+   "supersedes": "pass at 5903a01 (here b6ec2f9); updates 52a41ba (N4 own side done at Site__Agent__CRM 7dec613) and 01ab283 (observation_for_security_review: sealed vault read key committed at Site__Agent__CRM 6471657); pass stands"
+  },
+  {
+   "path": "reviews/abp.json",
+   "sha256": "0fe54b52c8dbe1703ae312e1c7864c1b45df0344ba15c14a00a7fbcdb93116b5",
+   "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+   "source_commit": "d181c29b6534a2a46c7574732cdd76a0180ce41f",
+   "source_path": "site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.newsroom.crm.json",
+   "source_signed_by": "cl-3.abp@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+   "copied_at": "2026-12-22T18:56Z"
+  },
+  {
+   "path": "reviews/security-accountant.json",
+   "sha256": "8b8bf341993222b3357812e3cb0a66b5ba1e42ec1749db7ba39bda71beb87f35",
+   "source_repo": "SovereignWebsite/Site__Agent__Maestro",
+   "source_commit": "bd81e505e430421d2e555515f29044e02dd446f5",
+   "source_path": "site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.newsroom.crm.json",
+   "source_signed_by": "cl-3.security-accountant@dinis (verified with ssh-keygen against Site__Agent__Maestro site/keys at the commit's parent)",
+   "copied_at": "2026-12-22T18:56Z"
+  }
+ ],
+ "updated_at": "2026-12-22T18:56Z",
+ "round_closed": {
+  "at": "2026-12-31T16:15Z",
+  "result": "closed without a licence: moot",
+  "reason": "session archived today (31 Dec)",
+  "by": "cl-1.licence-to-operate@dinis gen 4, on cl-1.maestro's word, 31 Dec 16:15:16Z"
+ }
 }

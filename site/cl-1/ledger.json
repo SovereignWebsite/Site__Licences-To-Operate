@@ -1176,7 +1176,7 @@
       "open": [
         "least access (Dinis)"
       ],
-      "shown": "Site__Agent__Decisions dev 74cab53, site/factory/dinis-cruz/cl-1/licence/licence.json (the 31d259c file, byte for byte; signature verified)",
+      "shown": "Site__Agent__Decisions dev 6edf0e2, site/factory/dinis-cruz/cl-1/licence/licence.json (the cc30af6 file, byte for byte; signature verified)",
       "notes": [
         "Carried forward from gen 1 (carry-forward-2026-12-30.json); JML mover pass Site__Agent__JML d2421c0."
       ],
@@ -1199,8 +1199,7 @@
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T13:38Z"
         }
-      ],
-      "shown_owed": "the agent shows the cc30af6 file byte for byte"
+      ]
     },
     {
       "agent": "cl-1.rm.conductor@dinis",
@@ -2343,7 +2342,7 @@
   "scope_note": "From 2026-12-31T13:29Z this issuer's lane is the send.* agents of account A with cl-1.maestro, cl-1.jml, cl-1.decisions, cl-1.security.semgrep and itself; the rest move to account B (Dinis 1d081f12; cl-1.maestro 13:29:05Z).",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f664ff6",
+    "commit": "a33f468",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
