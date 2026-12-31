@@ -25,7 +25,7 @@
     "Security OR7: a push to dev of the platform site is live: each release through cl-1.security.semgrep at the hash (named to cl-1.maestro) and Dinis's yes; actions pinned by commit; the repository settings check applies.",
     "Security OR1: the origin serves only reviewed pages under a strict policy: no inline or outside script, Trusted Types on, connections to OpenRouter and itself only."
    ],
-   "also": "A picture page, as a patch in its own area with made-up answers (plan work/pictures/README.md at Site__Agent__Conductor db2fa0d), on Dinis's 'Yes, images too' in its session after 13:08Z (event id to come): models whose provider may keep the request only with a clear notice and the price shown first. A paid trial (quoted about 4 USD, at most 6) waits for Dinis's yes and a key, by amendment."
+   "also": "A picture page, as a patch in its own area with made-up answers (plan work/pictures/README.md at Site__Agent__Conductor db2fa0d): Dinis, its session, 13:09:44Z, event 565cef01-27ba-4644-8d5b-447bb2e03248: 'Yes, images too' (models whose provider may keep the request, with a clear notice and the price first, as the agent asked); 13:12:11Z, event 5329abae-6ecd-4f5e-81c5-49e47ff172cf: no trial by the agent, the users try; first a lovely page to make a picture with a popular model, and a guide with instructions, screenshots and examples for making the account and the key (both read at source). No paid trial by the agent."
   },
   "b_own_key": {
    "change": "Keeping one's own key in the browser and in one's own Google AppData.",

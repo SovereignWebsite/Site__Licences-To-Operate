@@ -1,0 +1,52 @@
+{
+ "agent": "cl-1.observatory@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
+ "generation": 1,
+ "parent": "cl-1.maestro@dinis gen 2",
+ "status": "DRAFT, ready to sign (JML, accountant, account C's two reviews with second look, semgrep's yes at the hashes)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T13:15Z",
+ "asked_by": "cl-1.maestro, 13:12:38Z and 13:15:05Z",
+ "valid_until": "end of its session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Keeper of Agent Activity, the daily view of agents, cells, repositories and events: the page at /activity/ (with /observatory/ leading there) in Site__Agent__Maestro site/observatory/, its public export activity.json (with a part for Send, the data of the Send admin page), its collector, and .github/workflows/observatory.yml. Public repositories only (SovereignWebsite, SovereignWeb-Site, and the public repositories of SGit-AI). Not: the Send admin page (cl-1.send.issues), any private repository.",
+ "r1": "Dinis, cl-1.maestro's session: 13 Dec start words 7bddc5b6 and e7e80a69; 14 Dec 00:30:20Z d90019c2 'yes, push the daily workflow'; 31 Dec 12:17:42Z 21cfb7e4 '... the info collected (a couple times a day) is available on the sgit admin pages'; 12:36:36Z d9df4246 'Yes to both' (the name Agent Activity and the public SGit-AI repositories). Read at source by cl-1.jml or the issuer.",
+ "scope": {
+  "push_covered": [
+   "own area: Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/observatory/",
+   "site/observatory/ (live: the page and the public export), by its workflow only",
+   "the workflow change: exactly the two patches at Site__Agent__Maestro 9cdbd78, workflow-draft/2026-12-31__two-jobs-pinned-two-slots.patch (SHA-256 c83e853c5040e31d9d5776e44b188891a250d3de2123d5d41f2bad2a41d311d4) and workflow-draft/2026-12-31__collector-and-config.patch (SHA-256 3580f699f88ccd1bb706b2bc3703381f8ede4c64fb39f353eebf58ac3b8b6778), pushed once, then the reset run they describe"
+  ],
+  "read_only": [
+   "public repositories of SovereignWebsite, SovereignWeb-Site and SGit-AI"
+  ],
+  "never": "any other change under .github/ or to what the workflow runs with a write token, without an exact patch cl-1.security.semgrep has passed and named to cl-1.maestro and Dinis's words for it; the Send admin site; private repositories; main"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML ecba825 (pass at a98ee35)",
+  "accountant": "Site__Agent__Accountant 7758d05 (C1, C3; answered at ea7194c per the agent)",
+  "abp": "Site__Agent__Maestro d0a950f5 and 7e49fd61 (OT1 met; OT2, OT3 repaired at 9cdbd78 per the agent)",
+  "security": "11788dfc and ae3e6c66 (OB2-OB6 met; OB1 repaired at 9cdbd78 per the agent)",
+  "semgrep": "yes to both patches at 9cdbd78, named to cl-1.maestro at 13:14Z before any merge; logged Site__Agent__Security 1643cae (verified)"
+ },
+ "conditions": [
+  "Before the first publication: the push is exactly the two patches named in scope at those hashes, once; nothing else goes with them.",
+  "Before the first publication: security OB1 as repaired: a headline only for a commit whose Agent label is one of our published agents with an active key, and only in organisations where only our agents commit (SovereignWebsite, SovereignWeb-Site); in SGit-AI every commit is a count until the export can check signatures.",
+  "Within a day of the first publication: account C confirms its second-look points (OB1, OT2, OT3) at 9cdbd78; a blocking finding stops publication until fixed.",
+  "ABP OT1: what the workflow runs with a write token is changed only like a workflow change (semgrep's exact-hash yes named to cl-1.maestro, Dinis's words).",
+  "ABP OT2: anyone named or affected, Dinis, or any of our agents may ask for an entry to be taken out; it is done within a day; a headline cl-1.security.semgrep flags stays out until it clears it.",
+  "ABP OT3: only public repositories are read, counted or named.",
+  "Security OB6: activity.json holds counts, labels and cleaned agent headlines only.",
+  "Accountant C1: a cost line in now.md from get_session. C3: runner minutes measured per job; ceiling 45 minutes a run (timeouts 30 + 15) and 90 a day; the repository is public.",
+  "The live workflow stays as it is until the two patches are pushed.",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area. 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; title; Licence: trailer.",
+ "key": "site/keys/cl-1.observatory.json in Site__Agent__Maestro (signing sha256:9febadb252cd54e0)",
+ "area_commit": "ea7194c (cost line) after 9cdbd78 (both verified)",
+ "open": [
+  "account C's confirmation of the second-look repairs (within a day)"
+ ]
+}
