@@ -376,7 +376,7 @@
       ],
       "recorded_at": "2026-12-26T13:02Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "this file is the issuer's own copy (licences/cl-1.licence-to-operate/gen4/licence.json); 🪪 in its title",
+      "shown": "licences/cl-1.licence-to-operate/gen4/licence.json in this repository, the 31d259c file byte for byte (4dfcd6c)",
       "amendments": [
         {
           "record_commit_before": "18cbeae",
@@ -387,8 +387,7 @@
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T12:24Z"
         }
-      ],
-      "shown_owed": "the agent shows the 31d259c file byte for byte"
+      ]
     },
     {
       "agent": "cl-1.jml@dinis",
@@ -1677,13 +1676,13 @@
         "outside reviews (owed)",
         "the keys work: Dinis on where a key is kept, semgrep's reading of the design, then an amendment"
       ],
-      "shown_owed": "the agent shows the 3898b41 file byte for byte",
       "notes": [
         "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent.",
         "cl-1.maestro changed the draft's key condition when signing: the page's own sign-in may hold the person's key in that page's memory only, sent only to OpenRouter, gone with Disconnect or on closing; keeping, making and sharing keys stay for the amendment.",
         "Accountant C2 repaired: 9ccadca (per cl-1.send.conductor); for cl-2.accountant's second look."
       ],
-      "amendments": []
+      "amendments": [],
+      "shown": "Site__Agent__Conductor dev a983846, site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
     },
     {
       "agent": "cl-1.send.issues@dinis",
@@ -1747,7 +1746,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "4dfcd6c",
+    "commit": "f585315",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
