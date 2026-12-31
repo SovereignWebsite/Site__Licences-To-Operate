@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.rm.vault.json (f106c6b7)",
+ "sha256_at_source": "1a7406b09a1011117d9bea7f80feacaff004f86338fd27d9ad17291ff5265edd",
+ "result": "conditions RV1 (the one access use, bounds and record in role.md and setup.json), RV2 (a run taken out stays in the history, in role.md; the pre-push check as the real gate); advice: keep Dinis's yes per group for the first groups",
+ "reviewer": "cl-3.abp@dinis gen 7",
+ "verified": "f106c6b7 signed by cl-3.abp@dinis",
+ "note": "A pointer, not a copy."
+}

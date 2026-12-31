@@ -4,5 +4,10 @@
  "result": "security: conditions OB1 to OB6 at 54a0a8cb (headlines only from Agent-trailer commits; page escapes values with a test; workflow split collect read / publish write; actions pinned, no code run from repos read; two-slots patch lands with OB3/OB4 read by semgrep; activity.json counts, labels, cleaned headlines). Cost side: account B",
  "reviewer": "cl-3.security-accountant@dinis gen 5",
  "verified": "11788dfc signed by cl-3.security-accountant@dinis",
- "note": "A pointer, not a copy."
+ "note": "A pointer, not a copy.",
+ "recheck": {
+  "see": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.observatory_recheck.json (ae3e6c66)",
+  "sha256_at_source": "31a8769225097a0e4160982f010c35c22c0197115468d9d4877bcc9e0bdb3101",
+  "result": "at 0aa7081e: OB2, OB3, OB4, OB6 met; OB1 in part (label must be a published agent; with outside hands in SGit-AI, a headline only if the commit is signed by that agent's key, else a count)"
+ }
 }

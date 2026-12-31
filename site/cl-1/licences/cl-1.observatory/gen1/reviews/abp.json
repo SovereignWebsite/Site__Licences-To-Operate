@@ -4,5 +4,10 @@
  "result": "conditions OT1 (what the workflow runs with a write token is read like a workflow change), OT2 (take an entry out of the export on request; drop a headline semgrep flags) at 4673f53a",
  "reviewer": "cl-3.abp@dinis gen 7",
  "verified": "d0a950f5 signed by cl-3.abp@dinis",
- "note": "A pointer, not a copy."
+ "note": "A pointer, not a copy.",
+ "second_look": {
+  "see": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.observatory.gen1.json (7e49fd61)",
+  "sha256_at_source": "560052fa000f6cd63552e164634c004811ca7c6002fd5f47fbf4eb8f56c58114",
+  "result": "at 0aa7081e: OT1 met; OT2 partly (write who may ask a removal, within a day, and that a semgrep-flagged headline is dropped until cleared); OT3 new: d9df4246 (Agent Activity, SGit-AI public repositories) into role.md and setup.json, only public repositories read, counted or named"
+ }
 }

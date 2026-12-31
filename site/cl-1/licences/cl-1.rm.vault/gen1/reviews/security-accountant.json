@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.rm.vault.json (4596fc37)",
+ "sha256_at_source": "307b13e36ddb3e1675d6f66c53cd15d797c729ab08143badcac5860e4602f55c",
+ "result": "yes with conditions V1 to V7 at a3cd644 (plan v4): V1 the one access use named, one command, output to a 0600 file deleted at once, noted in now.md; V2 spare sealed to cl-1.maestro and confirmed to open before the first run; V4 two hands on every run, index and runs.json (semgrep's yes at the hash and a recorded machine scan of the same bytes); V5 a failed scan, read or changed byte stops the group, a bad run pushed means a new vault; V3, V6 (README-only first push), V7 (lifting the per-group yes is Dinis's)",
+ "reviewer": "cl-3.security-accountant@dinis gen 5",
+ "verified": "4596fc37 signed by cl-3.security-accountant@dinis",
+ "note": "A pointer, not a copy."
+}

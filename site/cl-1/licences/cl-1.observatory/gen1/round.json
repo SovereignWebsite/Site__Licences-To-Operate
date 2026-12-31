@@ -64,6 +64,10 @@
   {
    "at": "2026-12-31T12:43Z",
    "note": "Two patches at 0aa7081 (signature verified), one package for semgrep and one publication after the licence: two-jobs-pinned-two-slots.patch (c83e853c…, unchanged) and collector-and-config.patch (f22cc035…, replaces 78e4e5e8: account C's conditions, cl-1.send.issues' issue rules, the rename to Agent Activity at /activity/, SGit-AI's public repositories)."
+  },
+  {
+   "at": "2026-12-31T13:11Z",
+   "note": "account C second look at 0aa7081e (verified): security OB1 in part (published-agent label; signed commits only where outsiders commit); ABP OT1 met, OT2 partly (removal request: who, within a day; semgrep-flagged headline dropped), OT3 new (d9df4246 into role.md and setup.json; public repositories only). Read late by the issuer (12:44Z notes)."
   }
  ]
 }

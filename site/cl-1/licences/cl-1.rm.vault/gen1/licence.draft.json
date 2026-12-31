@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPtQTni7qd4M8ztbCY",
  "generation": 1,
  "parent": "cl-1.rm.conductor@dinis",
- "status": "DRAFT: before signing: account B accountant; account C ABP and security; Dinis's answer to the agent's question (access use, per-run yes); signed together with cl-1.rm.conductor's vault-ends amendment",
+ "status": "DRAFT: account C in (T-085: ABP RV1-RV2, security V1-V7); before signing: the agent's repairs of RV1/V1 and RV2 in role.md and setup.json; account B accountant; Dinis's answer (access use, per-run yes); signed with cl-1.rm.conductor's vault-ends",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:54Z",
  "asked_by": "cl-1.maestro, 31 Dec 12:53:23Z",
@@ -25,10 +25,15 @@
   "jml": "Site__Agent__JML c4bbcd8 (pass at 13035fd, plan v3)",
   "semgrep": "yes to the plan v5 (Site__Agent__Dev 7c34c597) and to the first README (79677b35, 83abc930…), logged in Site__Agent__Security 067dac8 (signature verified); plan on dev now v7 (only run states and the top line changed, per the agent)",
   "accountant": "PENDING (account B)",
-  "abp": "PENDING (account C)",
-  "security": "PENDING (account C)"
+  "abp": "conditions RV1, RV2 (Site__Agent__Maestro f106c6b7, verified)",
+  "security": "yes with conditions V1-V7 (4596fc37, verified)"
  },
  "conditions": [
+  "Security V1 / ABP RV1: the one use of the environment's access (make this one vault, then write it) is named in role.md and setup.json with its bounds and record: one command, output to a 0600 file deleted at once, nothing printed, the use noted in now.md.",
+  "Security V2: the spare is sealed to cl-1.maestro and confirmed to open before the first run; nobody else holds a copy.",
+  "Security V4 / ABP RV2: two hands on every run, every index version and runs.json: cl-1.security.semgrep's yes at the exact hash and a recorded machine scan of the same bytes (names outside the made-up list, addresses, phones, mail, key and token shapes, session links, account names; pictures read by security).",
+  "Security V5: a failed scan, a failed read or one changed byte stops the whole group; the run goes back to cl-1.rm.evidence; a bad run already pushed is a leak and means a new vault.",
+  "Security V3: the old vault is marked superseded in the new index.",
   "Access: the Send access that the environment adds to requests to the vault server may be used to make and write this ONE public vault, named by its id once made; the agent never sees, prints or holds it; nothing else.",
   "Spare: one spare of the writing key, sealed to cl-1.maestro, opened only on Dinis's yes.",
   "A run goes in only at the exact hash of cl-1.security.semgrep's yes, read in its own words; the index and the README too. Runs hold made-up people only.",
