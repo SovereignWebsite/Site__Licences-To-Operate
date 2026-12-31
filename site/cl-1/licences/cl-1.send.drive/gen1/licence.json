@@ -68,7 +68,7 @@
   "basis": "Dinis, in this agent's session (session_018yvwtQYLkeAvLsuRAuGgNv), 2026-12-31T13:27:02Z, event a0f8d1bd (read at source), answering the agent's line 'Before any secret goes into appdata': 'lets build it and use our UX to see (and manage) what is already there, since it won't be worse that what is currently happening, which is the users (including me) have no visibility into what is stored in there'. Read as Dinis's yes naming appdata, for seeing and managing what is there.",
   "conditions": [
    "AD1: drive.appdata is asked for by itself, only after the person presses for it, on the page that shows the app data; its token lives in that page's memory only, as for drive.file.",
-   "AD2: The page lists and shows what is there. It writes nothing into appdata. It deletes an item only when the person presses to delete that item, and says first what will go.",
+   "AD2: The page lists and shows what is there, and at the person's press saves a copy of an item to their own device; that copy goes to nobody else. It writes nothing into appdata. It deletes an item only when the person presses to delete that item, and says first what will go.",
    "AD3: No secret, key or record of ours goes into appdata: that needs a new yes of Dinis naming it.",
    "AD4: What the page reads from appdata stays in the person's browser, as for drive.file; nothing of it goes to us.",
    "AD5: cl-1.security.semgrep reads the page at its exact hash before the release that carries it (v0.2.76 or later); the Google console is not changed by this agent; any change there is Dinis's.",
@@ -77,6 +77,13 @@
   "not_covered": "Writing to appdata; any other Google scope, API, quota or verification change.",
   "draft": "Site__Agent__Licence-to-Operate 6a1eccc",
   "signed_at": "2026-12-31T13:52Z",
-  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "clarified": {
+   "what": "AD2: a copy saved to the person's own device at their press",
+   "draft": "Site__Agent__Licence-to-Operate 2f37525",
+   "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+   "signed_at": "2026-12-31T13:55Z",
+   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+  }
  }
 }

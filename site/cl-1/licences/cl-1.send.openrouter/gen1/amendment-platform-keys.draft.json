@@ -1,6 +1,6 @@
 {
  "for": "cl-1.send.openrouter@dinis gen 1",
- "status": "DRAFT, unsigned, in three parts; account C has read it (T-084); a waits semgrep's plan reading; b waits semgrep's keys-design reading; c waits the terms decision for anything live",
+ "status": "DRAFT, unsigned, in three parts; account C has read it (T-084); a: semgrep's reading in (13:54:57Z), ready for cl-1.maestro; b waits semgrep's keys-design reading; c waits the terms decision for anything live",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:33Z",
  "asked_by": "the agent, 12:32:41Z",
@@ -27,7 +27,8 @@
    ],
    "also": "A picture page, as a patch in its own area with made-up answers (plan work/pictures/README.md at Site__Agent__Conductor db2fa0d): Dinis, its session, 13:09:44Z, event 565cef01-27ba-4644-8d5b-447bb2e03248: 'Yes, images too' (models whose provider may keep the request, with a clear notice and the price first, as the agent asked); 13:12:11Z, event 5329abae-6ecd-4f5e-81c5-49e47ff172cf: no trial by the agent, the users try; first a lovely page to make a picture with a popular model, and a guide with instructions, screenshots and examples for making the account and the key (both read at source). No paid trial by the agent.",
    "picture_code": "Patch 0002-pictures-and-guide.patch, SHA-256 6aaf18df28a22f376b8c3f4494522249edd29ffb2b4cb2c3e068de35653688cb, on top of e5903380, in its own area only (per the agent); nothing pushed, no key used, no model called.",
-   "not_covered": "counting pictures and people through a frame on another origin; handing a picture over to send.sgit.ai (later, by amendment)"
+   "not_covered": "counting pictures and people through a frame on another origin; handing a picture over to send.sgit.ai (later, by amendment)",
+   "semgrep_reading": "cl-1.security.semgrep yes to the three patches of part (a), 'a reading, not a release', 2026-12-31T13:54:57Z (per the agent; asked of semgrep directly): Site__Agent__Conductor site/factory/dinis-cruz/cl-1/send.openrouter/work/platform/0001-api-v0.1.0-and-chat.patch e5903380..., pictures/0002-pictures-and-guide.patch 6aaf18df..., pictures/0003-arrows.patch d366a401..."
   },
   "b_own_key": {
    "change": "Keeping one's own key in the browser and in one's own Google AppData.",

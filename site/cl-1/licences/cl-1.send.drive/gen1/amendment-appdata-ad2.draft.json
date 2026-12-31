@@ -1,0 +1,9 @@
+{
+ "for": "cl-1.send.drive@dinis gen 1",
+ "status": "SIGNED by cl-1.maestro at Site__Agent__Maestro__Claude__1 c17cbd6 (verified); recorded 2026-12-31",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T13:54Z",
+ "asked_by": "cl-1.send.drive, 31 Dec 13:54Z (the page already does this, branch send-276-drive e943df8a8, per the agent)",
+ "basis": "Dinis, send.drive's session, 13:27:02Z, event a0f8d1bd (read at source): 'use our UX to see (and manage) what is already there'. Saving a copy to the person's own device is part of seeing and managing; nothing leaves the browser for anybody else.",
+ "proposed": "AD2 (replaces): The page lists and shows what is there, and at the person's press saves a copy of an item to their own device; that copy goes to nobody else. It writes nothing into appdata. It deletes an item only when the person presses to delete that item, and says first what will go."
+}
