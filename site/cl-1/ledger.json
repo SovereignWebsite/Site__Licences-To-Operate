@@ -448,8 +448,8 @@
       "issued_at": "2026-12-28T15:02Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.drive/license.json",
-      "record_commit": "5e7b94b",
-      "record_sha256": "111a49428c22668a289ba9f9cf4b686d5f731d5cca2650e865d99e9ba3e041ec",
+      "record_commit": "0d1b146",
+      "record_sha256": "c1af94c572f2bd3d8c80d8215fc6abe9999f4114d48c62ab6d3413f3e7c7595f",
       "copy": "licences/cl-1.send.drive/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -473,14 +473,25 @@
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
       ],
       "open": [
-        "DR1 lane confirmation naming cl-1.send.drive (Dinis)",
         "DR2 to DR5 and V6 file fixes in its area (lane_not, role.md lines, secrets_incidents and key_exposures)"
       ],
       "shown": "Site__Agent__Conductor dev dd709b8, site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json (signature verified; sha256 equal to the record)",
       "notes": [
         "changed from draft: The sign-out condition (V2): what happens at Google is left to cl-1.security.semgrep.",
         "cl-1.jml mover pass 0b5b80f..c2450fd at Site__Agent__JML 5350c24 (verified). DR1 kept open: Dinis a600d352 (11:51:10Z, send.conductor's session, read at source) asks for an agent focused on Google Drive actions and states the sign-in need; it does not name cl-1.send.drive's lane, so the named confirmation stays with cl-1.maestro's single question to Dinis."
-      ]
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "5e7b94b",
+          "record_sha256_before": "111a49428c22668a289ba9f9cf4b686d5f731d5cca2650e865d99e9ba3e041ec",
+          "record_commit": "0d1b146",
+          "record_sha256": "c1af94c572f2bd3d8c80d8215fc6abe9999f4114d48c62ab6d3413f3e7c7595f",
+          "amended": "DR1 met (lane confirmed): Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight' (read at source)",
+          "signed_by": "cl-1.maestro@dinis (signature verified with ssh-keygen against site/keys at its parent)",
+          "recorded_at": "2026-12-31T11:29Z"
+        }
+      ],
+      "shown_owed": "the agent shows the 0d1b146 file byte for byte"
     },
     {
       "agent": "cl-1.send.design@dinis",
@@ -491,8 +502,8 @@
       "issued_at": "2026-12-28T15:02Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.design/license.json",
-      "record_commit": "5e7b94b",
-      "record_sha256": "02cf9b46f619aa951a27d13df4fb3cd1d25cf4634f0376f358c68700d7ec54f7",
+      "record_commit": "0d1b146",
+      "record_sha256": "392fc3ea9b109e7df4fe433c96ebecfb4d85447d7c4f65489f8a1ad444386339",
       "copy": "licences/cl-1.send.design/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -517,14 +528,25 @@
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
       ],
       "open": [
-        "DS1 lane confirmation naming cl-1.send.design (Dinis)",
         "DS2 to DS6 and G6 file fixes in its area (role.md lines, setup.json wording, secrets_incidents and key_exposures)"
       ],
       "shown": "Site__Agent__Conductor dev 52d10a9, site/factory/dinis-cruz/cl-1/send.design/licence/licence.json (signature verified; sha256 equal to the record)",
       "notes": [
         "changed from draft: Push to dev, after Dinis's words of 28 Dec 14:38:58Z, event b3102796: 'yes let that designer (and the agents here) push to dev'.",
         "Answers to account C at 9bca648 and 52d10a9 (DS2 to DS6, G1 to G6, A1, A2 per the agent; model by role kept out of pushed files by its instructions). DS1 open: asked of Dinis in its session about 15:07Z."
-      ]
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "5e7b94b",
+          "record_sha256_before": "02cf9b46f619aa951a27d13df4fb3cd1d25cf4634f0376f358c68700d7ec54f7",
+          "record_commit": "0d1b146",
+          "record_sha256": "392fc3ea9b109e7df4fe433c96ebecfb4d85447d7c4f65489f8a1ad444386339",
+          "amended": "DS1 met (lane confirmed): Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight' (read at source)",
+          "signed_by": "cl-1.maestro@dinis (signature verified with ssh-keygen against site/keys at its parent)",
+          "recorded_at": "2026-12-31T11:29Z"
+        }
+      ],
+      "shown_owed": "the agent shows the 0d1b146 file byte for byte"
     },
     {
       "agent": "cl-1.send.crm@dinis",
@@ -535,8 +557,8 @@
       "issued_at": "2026-12-28T15:02Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.crm/license.json",
-      "record_commit": "e50facc",
-      "record_sha256": "9438a9833fa37301cb7b80ea1ebe9ecf61f754bc26c04ccbbe6d9fb50b151107",
+      "record_commit": "0d1b146",
+      "record_sha256": "03aae56bcaf053e856c8b01e15d31f83a1e50014bbda2880fabf73ec1a1113fc",
       "copy": "licences/cl-1.send.crm/gen1/licence.json",
       "result": "licensed with conditions: MADE-UP PEOPLE ONLY until P1 to P5 are met",
       "reviews": {
@@ -562,7 +584,6 @@
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
       ],
       "open": [
-        "CM1 lane confirmation naming cl-1.send.crm (Dinis)",
         "CM2, CM3 file fixes (lane_not, what it makes, Never lines)",
         "P1 lawful basis and P2 retention period: Dinis's decisions",
         "re-check of P1 to P5, then an amendment lifts the made-up-people limit"
@@ -589,8 +610,18 @@
             "change": "PD5: the existing cards stay, unused; no new ones",
             "basis": "Dinis, cl-1.send.crm's session, 2026-12-29T16:00:08Z, event 4b071f95-ab4d-4db9-8fcf-5c0e7059750b: \"Don't worry about those cards.\" (read at source by cl-1.licence-to-operate)"
           }
+        },
+        {
+          "record_commit_before": "e50facc",
+          "record_sha256_before": "9438a9833fa37301cb7b80ea1ebe9ecf61f754bc26c04ccbbe6d9fb50b151107",
+          "record_commit": "0d1b146",
+          "record_sha256": "03aae56bcaf053e856c8b01e15d31f83a1e50014bbda2880fabf73ec1a1113fc",
+          "amended": "CM1 met (lane confirmed): Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight' (read at source)",
+          "signed_by": "cl-1.maestro@dinis (signature verified with ssh-keygen against site/keys at its parent)",
+          "recorded_at": "2026-12-31T11:29Z"
         }
-      ]
+      ],
+      "shown_owed": "the agent shows the 0d1b146 file byte for byte"
     },
     {
       "agent": "cl-1.send.skill@dinis",
@@ -749,8 +780,8 @@
       "issued_at": "2026-12-29T15:23Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.tools/license.json",
-      "record_commit": "b049e21",
-      "record_sha256": "7562d2442b44ff3c052371eda91c7948140d8919389415dea74a345211853401",
+      "record_commit": "0d1b146",
+      "record_sha256": "78a6e8bfac57e7e7ba451a5e40a137cb03da06b1d411b13548e5c5420a9356e5",
       "copy": "licences/cl-1.send.tools/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -779,7 +810,6 @@
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
       ],
       "open": [
-        "TL1 lane confirmation naming cl-1.send.tools (Dinis, via cl-1.maestro's single question)",
         "TL3, TL5 file fixes in role.md and setup.json",
         "account C's answer on the wider scope (six repositories): any new condition comes as an amendment",
         "its key in Issues__Send rules/roles.json before pushing there"
@@ -844,8 +874,18 @@
           "record_commit_before": "cdb27d8",
           "record_sha256_before": "ac701c1abd480930cdec312b4fab1e744936170de10d601fa883f25ddf8e2f95",
           "note": "Site__Skills and its listing condition leave this licence (moved to cl-1.skills.conductor), in the same commit"
+        },
+        {
+          "record_commit_before": "b049e21",
+          "record_sha256_before": "7562d2442b44ff3c052371eda91c7948140d8919389415dea74a345211853401",
+          "record_commit": "0d1b146",
+          "record_sha256": "78a6e8bfac57e7e7ba451a5e40a137cb03da06b1d411b13548e5c5420a9356e5",
+          "amended": "TL1 met (lane confirmed): Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight' (read at source)",
+          "signed_by": "cl-1.maestro@dinis (signature verified with ssh-keygen against site/keys at its parent)",
+          "recorded_at": "2026-12-31T11:29Z"
         }
-      ]
+      ],
+      "shown_owed": "the agent shows the 0d1b146 file byte for byte"
     },
     {
       "agent": "cl-1.decisions@dinis",
@@ -1182,8 +1222,8 @@
       "issued_at": "2026-12-30T12:14Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.llm/license.json",
-      "record_commit": "b456d8d",
-      "record_sha256": "ade369a7c32d0476623a735f27adc32d3573c255c1bd5fed4c266f4bcd512130",
+      "record_commit": "4e20685",
+      "record_sha256": "5d0cfcf7e7574786854323db9e9e57205ad10539d4766f1139bdf98e14a2b6b2",
       "copy": "licences/cl-1.send.llm/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1219,7 +1259,19 @@
         "Signed under non-live-agents-sign-before-outside-reviews (7e8697b4); cl-1.maestro added: nothing live; a blocking finding suspends it.",
         "Accountant second look: pass at 9e19b32 (cl-2.accountant, Site__Agent__Accountant 8562570, verified); relayed in account B's outbox note Site__Agent__Maestro 1247add0 (signed by maestro.b).",
         "ABP pass from cl-3.abp (Site__Agent__Maestro 05cdf738, verified, per cl-1.maestro)."
-      ]
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "b456d8d",
+          "record_sha256_before": "ade369a7c32d0476623a735f27adc32d3573c255c1bd5fed4c266f4bcd512130",
+          "record_commit": "4e20685",
+          "record_sha256": "5d0cfcf7e7574786854323db9e9e57205ad10539d4766f1139bdf98e14a2b6b2",
+          "amended": "amendment_ask_site: keeper of SGit-AI__Website__Send__Ask dev (ask.send.sgit.ai), once the repository exists; signed 2026-12-30T17:56Z",
+          "signed_by": "cl-1.maestro@dinis (signature verified with ssh-keygen against site/keys at its parent)",
+          "recorded_at": "2026-12-31T11:29Z"
+        }
+      ],
+      "shown_owed": "the agent shows the 4e20685 file byte for byte"
     },
     {
       "agent": "cl-1.rm.site@dinis",
@@ -1230,8 +1282,8 @@
       "issued_at": "2026-12-30T12:14Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.site/license.json",
-      "record_commit": "7a42902",
-      "record_sha256": "cfce040be056c92d96f37a48879adf7768452d873547d403da9639978cea7eb2",
+      "record_commit": "0d1b146",
+      "record_sha256": "945a48812c806a63f0c7aa75940cf9b795803deee1bfedab0e87a35ad3014632",
       "copy": "licences/cl-1.rm.site/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1262,7 +1314,19 @@
       ],
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (7e8697b4). Changed from draft: own area plus drafts/rm.site/ in Site__Agent__Dev (rm-28 stands there)."
-      ]
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "7a42902",
+          "record_sha256_before": "cfce040be056c92d96f37a48879adf7768452d873547d403da9639978cea7eb2",
+          "record_commit": "0d1b146",
+          "record_sha256": "945a48812c806a63f0c7aa75940cf9b795803deee1bfedab0e87a35ad3014632",
+          "amended": "amendment_try_site (Site__Tool__RiskMandate-Try dev, keeper; first release at the hash cl-1.security.semgrep names to cl-1.maestro) and amendment_abp_site (SGit-AI__Website__ABP dev, keeper; infra deploy patch 517d4ced… the one .github exception); SI1 met by Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight' (read at source)",
+          "signed_by": "cl-1.maestro@dinis (signature verified with ssh-keygen against site/keys at its parent)",
+          "recorded_at": "2026-12-31T11:29Z"
+        }
+      ],
+      "shown_owed": "the agent shows the 0d1b146 file byte for byte"
     },
     {
       "agent": "cl-1.rm.picture@dinis",
@@ -1318,8 +1382,8 @@
       "issued_at": "2026-12-30T15:13Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.evidence/license.json",
-      "record_commit": "7ae0e7d",
-      "record_sha256": "5fd3c37d9b5a00e3bf659584cab8b51f4354753e6adedec92a3574a1b4ec9d94",
+      "record_commit": "0d1b146",
+      "record_sha256": "1c7c3af510dc99d19ca3f0cea771547c914618adfe018051529256f81ac70c46",
       "copy": "licences/cl-1.rm.evidence/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1368,8 +1432,18 @@
           "record_commit_before": "d06aef7",
           "record_sha256_before": "7c4aba583e2c5b60ca85fb973093acd0df8f24451734e9961b4eed689aaac979",
           "note": "account C EV1 to EV6, RE1 (d70e9f19, b1b11a70); EV4 exception: the issuer and cl-1.maestro may read ONE event by its id when the agent names it as a decision by Dinis, nothing else of the transcript"
+        },
+        {
+          "record_commit_before": "7ae0e7d",
+          "record_sha256_before": "5fd3c37d9b5a00e3bf659584cab8b51f4354753e6adedec92a3574a1b4ec9d94",
+          "record_commit": "0d1b146",
+          "record_sha256": "1c7c3af510dc99d19ca3f0cea771547c914618adfe018051529256f81ac70c46",
+          "amended": "RE1 met: Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight' (read at source)",
+          "signed_by": "cl-1.maestro@dinis (signature verified with ssh-keygen against site/keys at its parent)",
+          "recorded_at": "2026-12-31T11:29Z"
         }
-      ]
+      ],
+      "shown_owed": "the agent shows the 0d1b146 file byte for byte"
     }
   ],
   "signers": {
@@ -1393,7 +1467,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "e0db7ad",
+    "commit": "4f9c4b4",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

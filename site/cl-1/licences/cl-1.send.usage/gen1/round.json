@@ -44,6 +44,10 @@
   {
    "at": "2026-12-30T14:59Z",
    "note": "account C: C1 met at 3a9822fd; US1 and S1 still open (per cl-1.maestro)."
+  },
+  {
+   "at": "2026-12-31T11:28Z",
+   "note": "US1 met: Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, 'I confirm all eight' (read at source), to a question naming cl-1.send.usage with the limits of 10 keys, 20 uses, 30 days. S1 stays open (cl-1.maestro)."
   }
  ]
 }
