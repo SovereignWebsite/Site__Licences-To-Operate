@@ -1746,7 +1746,7 @@
           "record_sha256": "077dd4c0a17e28f66ccd8cb3afd03984f8125b630962bfbcccefc85e6cfa80e8",
           "amended": "attach Issues__Send with push, to read only (GET); any write is an incident (Dinis 96e5ec48)",
           "signed_by": "cl-1.maestro@dinis (verified)",
-          "recorded_at": "2026-12-31T12:42Z"
+          "recorded_at": "2026-12-31T12:41Z"
         }
       ],
       "shown": "Site__Agent__Conductor dev 5c8a63f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 7895147 file, byte for byte; signature verified)",
@@ -1774,7 +1774,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "b3a1648",
+    "commit": "98a488e",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
