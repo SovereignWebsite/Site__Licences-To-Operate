@@ -1339,7 +1339,7 @@
         "dinis_yes": "Dinis, cl-1.rm.site's session, 2026-12-31T11:56:35Z, event 826502a9-b4af-4723-b9e8-37f110c7b8e8 (read at source): 'Yes, publish the page', to 'May I get push access to riskmandate-try, publish the page, and add tools/ and tests/ to its policy?' (the question as the agent quotes it). Covers the policy.patch words too.",
         "commit": "ecd4b851091ca7fb3b2c610e79830db9491fc923 on branch cl-1/first-release (per the agent); to dev by pull request after cl-1.security.semgrep's yes to that commit, named to cl-1.maestro",
         "released": "live as v0.1.1: Site__Tool__RiskMandate-Try dev d0c80bf343a7a73ab951809517589a226eeca757 (merge of pull request 1), tree 8c5c6c639e931f3632ba2ae6c7df78e998261287, equal to the tree of ecd4b85 (checked by the issuer)",
-        "semgrep": "yes to exactly ecd4b85 at 11:59:27Z, before the merge, per cl-1.rm.site; it went to cl-1.rm.site, and cl-1.maestro heard after the merge, not before the push as the rule says. Deviation of order, no change of content; recorded; cl-1.security.semgrep asked to confirm its yes to the issuer and cl-1.maestro directly; next time semgrep names the hash to cl-1.maestro before the merge."
+        "semgrep": "yes to exactly ecd4b85 at about 11:59Z (11:59:27Z per cl-1.rm.site), before the merge; confirmed by cl-1.security.semgrep to the issuer at 12:03Z (it read b0807ee's tree, 42c5e578 without the key file; ecd4b85 adds two lines to the policy). Order kept; only the message to cl-1.maestro was late (cl-1.maestro's ruling, 12:03Z). Next time semgrep names the hash to cl-1.maestro itself, before the merge."
       }
     },
     {
@@ -1481,7 +1481,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "8afd878",
+    "commit": "8008d22",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
