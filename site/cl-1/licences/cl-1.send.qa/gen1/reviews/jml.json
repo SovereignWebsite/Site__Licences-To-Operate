@@ -1,0 +1,9 @@
+{
+ "see": "SovereignWebsite/Site__Agent__JML dev a93ed63, site/factory/dinis-cruz/cl-1/licence/cl-1.send.qa/jml.json",
+ "sha256_at_source": "d575449692469e0aadf8d9d6e071030f9285cdd74780565a8aa0ae9c4d6f9cf9",
+ "result": "conditions (JML-QA1 blocking: basis; JML-QA2 and others not blocking)",
+ "reviewer": "cl-1.jml@dinis gen 9",
+ "verified": "a93ed63 signed by cl-1.jml@dinis (ssh-keygen against site/keys at its parent)",
+ "note": "A pointer, not a copy, under the issuer's rule for public files.",
+ "issuer": "JML-QA1 is answered by Dinis's lane confirmation of 2026-12-31T11:26:32Z (event f8ad78ee, cl-1.maestro's session), naming cl-1.send.qa with its job; to be re-checked once the agent's setup.json quotes it."
+}
