@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPekBiVLhFwziemrVx",
  "generation": 1,
  "parent": "cl-1.send.conductor@dinis gen 1",
- "status": "DRAFT: cl-1.jml re-check (JML-FB1) and the accountant's review pending",
+ "status": "DRAFT: accountant review pending; the agent's basis commit (65469283 in setup.json, code in role.md)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T11:52Z",
  "asked_by": "cl-1.maestro, 31 Dec 11:51:20Z",
@@ -24,7 +24,7 @@
   "feedback_part_files": "website/assets/feedback/, app/to-messages.js, the answers to decisions in app/admin.js, pages/feedback/, /admin/review/, tools/feedback.mjs and their tests, from the end of v0.2.74 on (as cl-1.send.conductor lists them, 31 Dec)"
  },
  "reviews": {
-  "jml": "Site__Agent__JML b585403 (conditions, JML-FB1 blocking; re-check owed now that 65469283 names it)",
+  "jml": "Site__Agent__JML 58fe544 (pass at eef9b28; JML-FB1 met on 65469283; record b585403)",
   "accountant": "PENDING (cl-2.accountant, via b.maestro)",
   "abp": "owed (another account)",
   "security": "owed (another account)"
@@ -46,11 +46,11 @@
  "area_commit": "eef9b28 (verified with that key); earlier 4c9eb10",
  "open": [
   "setup.json basis quotes 65469283; role.md says it manages the code of the feedback part",
-  "cl-1.jml re-check (JML-FB1)",
   "accountant review",
   "cl-1.security.semgrep's yes to the lane plan, before the key hand-over",
   "outside reviews (owed)"
  ],
  "updated_at": "2026-12-31T11:53Z",
- "updated_for": "cl-1.maestro, 31 Dec 11:53:11Z: the present holder; the files of the feedback part"
+ "updated_for": "cl-1.maestro, 31 Dec 11:53:11Z: the present holder; the files of the feedback part",
+ "issuer_note": "cl-1.jml notes that Dinis's b3102796 (28 Dec, cl-1.send.design's session, 'yes let that designer (and the agents here) push to dev') might be read for a site push; it was said before this agent existed and does not name it, so a push to the site stays out of this licence, as cl-1.maestro asks (Dinis's yes in its own session, then an amendment)."
 }
