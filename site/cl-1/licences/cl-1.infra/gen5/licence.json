@@ -31,7 +31,8 @@
   "Coordinates with cl-2.infra and cl-8.factory on anything for the shared IaC repository, one owner per change.",
   "Least access: credentials present in its environment that this scope does not need are not used; any use is an incident for the issuer.",
   "Recycle mark 600000 (hand-over asked from about 570k, cl-1.maestro's practice); cost line with figures; model by role; no ids of scheduled tasks or environments in public files.",
-  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+  "Repositories: it is the only agent of account A that creates a repository, and only through its route (the IaC workflow); only one that Dinis has named in answer to one complete question (name, public, address, keeper), read at source; every repository it makes is public, never private (standing condition 8.1); it never deletes, renames or changes the visibility of a repository without Dinis's words naming that change. Each new repository is named in this licence by amendment before it is made, as now."
  ],
  "open": [
   "the wider scope (IaC push and repository authority) by amendment only"
@@ -80,6 +81,54 @@
    "basis": "Dinis, cl-1.infra's session, 2026-12-29T23:42:50Z, event 68231f98-10fe-80d8-baea-b23008768708: 'Yes create a skills site in sovereign web.site' (read at source), in answer to the question that named the repository, the address and the keeper. The patch was read by cl-1.maestro and its SHA-256 checked.",
    "condition": "Valid only once cl-1.security.semgrep has said yes to this exact text. If dev has moved, the same two changes go on top and nothing else.",
    "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
+  },
+  {
+   "at": "2026-12-29T23:53Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for one push only: Site__Agent__Infra 0b73112 drafts/skills-team-and-cells.patch (SHA-256 364e5dff77d836213c8fd7c8d2723bcadb96daa70d58b90f5dce8e52846d2d59), one entry in org/repos.json and two request files, which make Issues__Skills, AgileCell__Product__RiskMandate and AgileCell__Service__Skills; then reading the runs.",
+   "basis": "Dinis: cl-1.infra's session, 2026-12-29T23:48:50Z, event 438559d0-322c-82ba-b0c5-e98255288673, 'Yes create those repos for skiils and missing agile cells'; cl-1.maestro's session, 2026-12-29T23:48:04Z, event 304bef7b-b4c9-815b-a22a-77bb50e3bce2, 'Yes start those conductor agents ...' (both read at source). The patch was read by cl-1.maestro and its SHA-256 checked.",
+   "condition": "If dev has moved, the same changes go on top and nothing else. If Dinis asks for another topic than Service before the push, a new text and a new reading.",
+   "limits": "No other push there. The next one needs Dinis's yes and an amendment first."
+  },
+  {
+   "at": "2026-12-30T17:55Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/Site__Skills: attach with push, and ONE push to dev: Site__Agent__Infra drafts/skills-gate.patch at SHA-256 80f95e86335dda5f5810eb480d387dc333b9c313bdbce682b0950b0b7560b077, on d172249; then reading the runs.",
+   "basis": "Dinis, cl-1.infra's session, 2026-12-30T17:54:35Z, event 5bca0551-d9bf-418d-bd1f-3f18d651c396: 'Push the skills check' (read at source), in answer to 'May I get push access to Site__Skills and push the approved skills check there?'. The patch was read by cl-1.maestro, its SHA-256 checked, and it applies on d172249.",
+   "condition": "cl-1.security.semgrep's yes to this exact text is of 30 Dec 17:07Z. If dev has moved, stop and tell cl-1.maestro.",
+   "limits": "No other push there and no other file. If a run goes red, nothing is changed without coming back; a repair is a new patch, with its own reading. The review rule for .github/ and tools/ there, the seed change and abp.sgit.ai are not in this yes."
+  },
+  {
+   "at": "2026-12-30T19:01Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for ONE push only: Site__Agent__Infra 123de7c drafts/riskmandate-try.patch (SHA-256 778f4b389cf1e9e3dc8452d8724f292c75b525ad78b6d4500b9b7136456546ed), one new request file, on 199f61a, which makes SovereignWebsite/Site__Tool__RiskMandate-Try and riskmandate-try.tool.sovereignweb.site; then reading the runs, and one certificate nudge for this one host, after a plan-only run, if it has not come after about ten minutes.",
+   "basis": "Dinis, cl-1.maestro's session, 2026-12-30T18:58:42Z, event 52e18381-3f9c-875d-8da5-f6df10756d13: 'Yes infra can create it', in answer to the question that named the repository and the address. The patch was read by cl-1.maestro, its SHA-256 checked, and it applies on 199f61a.",
+   "condition": "If dev has moved, the same one file goes on top and nothing else.",
+   "limits": "No other push there. The seed change (9b4c7626) is not in this yes. If the plan of the certificate run shows any action besides the nudge, stop and tell cl-1.maestro."
+  },
+  {
+   "at": "2026-12-31T13:21Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for one push only: the change of the templates whose diff has the SHA-256 9b4c76267e87057b415a980319aca807401ce9d6736e4b6cc36a2d040bbf6fff, on 3da6bc7; then reading the runs, the first full sweep after it among them.",
+   "basis": "Dinis, cl-1.infra's session, 2026-12-31T13:20:31Z, event 24dbc8e9-94de-4c0a-b3c4-0cac7f49adf9: 'Push template change', to 'May I push the approved safety change to the templates in SovereignWebsite__IaC?' (the words read at source by cl-1.maestro; the question as cl-1.infra quotes it)",
+   "condition": "cl-1.security.semgrep said yes to exactly this diff (30 Dec 2026, 12:14Z). cl-1.maestro has not read the text; it compares the published commit with this hash after the push. If dev has moved in a file that the change touches, or one byte differs, both read again first.",
+   "limits": "No dispatch, no other file, nothing in existing repositories by hand. If a run goes red it stops and says so. The next push there needs Dinis's yes and an amendment first."
+  },
+  {
+   "at": "2026-12-31T16:06Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "adds": "SovereignWebsite/SovereignWebsite__IaC dev, for ONE push of three commits in this order, on 6189ab8, whose diffs have the SHA-256 (1) 50a695f497979fa91976b68855224957ed43e407219c465f199f19b92d4f753e, the release check in the cells; (2) c010646a72a1a2446706e2aa2e3594ba69f156cd36e69d27e46771029073c889, the leak check for new repositories; (3) a1e945797b7998cae8df02ee26feebf884e013d1aac06762971520eb643bdf1f, exact versions of the actions of IaC. Then the organisation run by hand: plan only, then for AgileCell__Studio__Workshop, AgileCell__Product__RiskMandate and AgileCell__Lambda__Base; when their sites have deployed, plan only, then for the other 50 cells of the list, by name. Reading the runs.",
+   "basis": "Dinis, cl-1.infra's session, 2026-12-31T16:05:02Z, event 94240038-06f4-8553-8733-51b5259b9d69: 'Yes', to 'May I push all three changes, updating three Agile Cells first and then the other 50?', with the three changes named above the question (question and answer read at source by cl-1.maestro).",
+   "condition": "cl-1.security.semgrep said yes to each of the three texts (31 Dec 2026, 13:37Z for 1 and 2, 14:03Z for 3). cl-1.maestro has not read the texts; it compares the published commits with these hashes after the push. If dev has moved in a file that they touch, or one byte differs, all is read again first. It stops if a plan shows any action besides the refresh of release-fetch.mjs and release.yml in the named cells.",
+   "if_red": "One push that takes commit 1 back, and nothing else, before the next scheduled sweep; then it tells Dinis and cl-1.maestro.",
+   "limits": "No other push, no other file, no repository made, renamed or changed in its settings. The next push there needs Dinis's yes and an amendment first."
   }
- ]
+ ],
+ "amendment_repositories": {
+  "what": "the repositories condition, seen from the one agent that creates",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate aa2dd12, licences/cl-1.infra/gen5/amendment-repositories.draft.json",
+  "signed_at": "2026-12-31T13:42Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }

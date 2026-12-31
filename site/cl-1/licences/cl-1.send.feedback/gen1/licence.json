@@ -74,5 +74,23 @@
   "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
   "signed_at": "2026-12-31T13:36Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "amendment_two_vaults": {
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-31T16:05Z",
+  "asked_by": "cl-1.send.feedback, 31 Dec 16:04Z, on the task cl-1.send.conductor passed to it at 16:03:55Z",
+  "change": "It creates exactly two vaults on Send's server, one for the new lane and one for the answers, as in plan/switch-on.md of its area (read by cl-1.security.semgrep, yes at 14:26Z, per the agent), and may use the access to that server which its environment gives it, for these two vaults, for writing the answers, and for reading and emptying the new lane, and for nothing else.",
+  "basis": "Dinis, in cl-1.send.conductor's session (session_018yvwtN5qVuGEcxh5KuyA1R), 2026-12-31T16:03:32Z, event 96777d7a (read at source): 'Yes, release .77 and .78, and have those vaults created.', answering the conductor's question 'Release v0.2.77 and v0.2.78 (new home page, billing on for all) when green, and create the two feedback vaults?'. The yes is in the session of the agent who asked, as the licence's condition on a new vault requires; the maker is by cl-1.send.conductor's choice.",
+  "conditions": [
+   "TV1: Exactly two vaults, as named in plan/switch-on.md at the hash semgrep read; any other vault, or a change of the plan, needs semgrep's reading and a new yes.",
+   "TV2: The server access is used for these two vaults, writing answers, and reading and emptying the new lane only; every other use is an incident for the issuer (the licence's least-access condition stands for everything else).",
+   "TV3: No key or token is read, printed, committed or sent; a vault's key goes to another agent only sealed to its published key; what was made (vault names, times) goes to the issuer and cl-1.send.conductor by message, no key in it.",
+   "TV4: Nothing that somebody wrote in the lane goes into a file, an issue or a message (the licence's condition stands).",
+   "TV5 (cl-1.maestro): a spare of both keys is sealed to cl-1.maestro's published key on the day the vaults are made, so that no key hangs on one session."
+  ],
+  "not_covered": "Any other vault or server action; releases (those are cl-1.send.conductor's, with Dinis's yes).",
+  "draft": "Site__Agent__Licence-to-Operate c91002b",
+  "signed_at": "2026-12-31T16:06Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }

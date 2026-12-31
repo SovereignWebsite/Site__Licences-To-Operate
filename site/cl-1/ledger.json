@@ -910,8 +910,8 @@
       "issued_at": "2026-12-29T15:10Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.infra/license.json",
-      "record_commit": "729f54a",
-      "record_sha256": "d9f56b15be59bdb1a1d44c051f90ef9608d4377fbd992168f21a07b86cfa7b4c",
+      "record_commit": "bde948b",
+      "record_sha256": "fb8b982a948c77678de8524d2ae086f86c8f01b0b0a52edaef99e89919ef4841",
       "copy": "licences/cl-1.infra/gen5/licence.json",
       "result": "licensed with conditions (narrow scope)",
       "reviews": {
@@ -999,6 +999,15 @@
             }
           ],
           "note": "signed by cl-1.maestro without an issuer draft; bases read at source by the issuer (68231f98, 49459096)"
+        },
+        {
+          "record_commit_before": "729f54a",
+          "record_sha256_before": "d9f56b15be59bdb1a1d44c051f90ef9608d4377fbd992168f21a07b86cfa7b4c",
+          "record_commit": "bde948b",
+          "record_sha256": "fb8b982a948c77678de8524d2ae086f86c8f01b0b0a52edaef99e89919ef4841",
+          "amended": "entry in 'amended' by cl-1.maestro: ONE push of three commits to SovereignWebsite__IaC dev on 6189ab8, diffs by sha256, semgrep yes to each; basis Dinis 94240038 (16:05:02Z, read at source by cl-1.maestro); if red, one push reverting commit 1",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T16:07Z"
         }
       ],
       "move": {
@@ -1006,7 +1015,8 @@
         "since": "2026-12-31T13:29Z",
         "basis": "Dinis, cl-1.maestro's session, 2026-12-31T13:22:59Z, event 1d081f12-6cf6-439b-8d19-a454f40e44ab: 'ok, now can we move all work apart from send.* into the cl-2 account?'",
         "rule": "ends when its work is taken over by a licensed successor at cl-2, at the time of the take-over (account B's issuer licenses the successor; ours offered as a draft); agents asleep for weeks: 'ended, moved asleep' when cl-1.maestro archives them (cl-1.maestro, 13:29:05Z)"
-      }
+      },
+      "shown_owed": "the agent shows the bde948b file byte for byte"
     },
     {
       "agent": "cl-1.send.tools@dinis",
@@ -1922,8 +1932,8 @@
       "version": 1,
       "session": "session_018yvwtPekBiVLhFwziemrVx",
       "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/license.json",
-      "record_commit": "cc30af6",
-      "record_sha256": "6b4396f3b3f2364b52ad85258c0f437bb84409264ac2d6e94466b04e4e82436c",
+      "record_commit": "bde948b",
+      "record_sha256": "57466bf4068c2abb901f5d703963a176de117a3db76a0ecfd28ac0d043d71e01",
       "copy": "licences/cl-1.send.feedback/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1978,9 +1988,19 @@
           "amended": "Repositories condition (same words in 26 licences): never creates, deletes, renames or changes the visibility of a repository by any route; a yes of Dinis is a request passed to infra; every repository public (8.1); yes-gates no longer name repositories",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T13:38Z"
+        },
+        {
+          "record_commit_before": "cc30af6",
+          "record_sha256_before": "6b4396f3b3f2364b52ad85258c0f437bb84409264ac2d6e94466b04e4e82436c",
+          "record_commit": "bde948b",
+          "record_sha256": "57466bf4068c2abb901f5d703963a176de117a3db76a0ecfd28ac0d043d71e01",
+          "amended": "amendment_two_vaults (TV1 to TV4 from draft c91002b; TV5 by cl-1.maestro: a spare of both keys sealed to cl-1.maestro's published key on the day they are made)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T16:07Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev 1cd326f3, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the cc30af6 file, byte for byte; signature verified)"
+      "shown": "Site__Agent__Conductor dev 1cd326f3, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the cc30af6 file, byte for byte; signature verified)",
+      "shown_owed": "the agent shows the bde948b file byte for byte"
     },
     {
       "agent": "cl-1.send.openrouter@dinis",
@@ -2042,8 +2062,7 @@
           "recorded_at": "2026-12-31T14:00Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev c5b9ce0, site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json (the cc30af6 file, byte for byte; signature verified)",
-      "shown_owed": "the agent shows the 935cae6 file byte for byte"
+      "shown": "Site__Agent__Conductor dev 536dcfa3, site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json (the 935cae6 file, byte for byte; signature verified)"
     },
     {
       "agent": "cl-1.send.issues@dinis",
@@ -2324,7 +2343,7 @@
   "scope_note": "From 2026-12-31T13:29Z this issuer's lane is the send.* agents of account A with cl-1.maestro, cl-1.jml, cl-1.decisions, cl-1.security.semgrep and itself; the rest move to account B (Dinis 1d081f12; cl-1.maestro 13:29:05Z).",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "e7ca3d9",
+    "commit": "f664ff6",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

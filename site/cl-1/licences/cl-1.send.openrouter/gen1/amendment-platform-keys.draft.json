@@ -1,6 +1,6 @@
 {
  "for": "cl-1.send.openrouter@dinis gen 1",
- "status": "Part (a) SIGNED by cl-1.maestro at Site__Agent__Maestro__Claude__1 935cae6 (verified), recorded 2026-12-31; b waits semgrep's keys-design reading; c waits the terms decision",
+ "status": "Part (a) SIGNED (935cae6); b and c: Dinis's words now in (05a97a8d); both wait semgrep's keys-design reading at a hash, and c also the answer on OpenRouter's terms on transferring access; key management page out (OR4)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:33Z",
  "asked_by": "the agent, 12:32:41Z",
@@ -60,5 +60,10 @@
  "never": "Security OR4: no management key in any page, browser, AppData, vault or agent environment; keys are made through the sign-in only; a pasted management key is refused. OpenRouter's management API is therefore out of this amendment.",
  "also": "Security OR6: the key-in-the-tab rule of Ask Send (cl-1.send.llm) changes only under OR1 and OR2; its other conditions stay.",
  "reviews_account_c": "T-084: ABP f62ad4ff, security ad7c38f5 (both verified); cost side: account B",
- "account_b": "pass on cost (Site__Agent__Accountant 7758d05)"
+ "account_b": "pass on cost (Site__Agent__Accountant 7758d05)",
+ "basis_added": [
+  "Dinis, the agent's session, 2026-12-31T15:39:00Z, event 05a97a8d (read at source): 'the other one is to be able to give somebody an image that contains an open key, or do the workflow where the person gives me their public key and I send them an open key. So I'm going to have also my own disposable keys, so I should be able to share that with somebody else ...' (for parts b and c); 'we should have that page to allow me to manage my open router keys from our website' (not in any part: OR4 says never; needs account C security again and its own amendment)."
+ ],
+ "keys_design": "Site__Agent__Conductor e39a873d (signature verified), site/factory/dinis-cruz/cl-1/send.openrouter/work/keys/hand-on.md, sha256 b3d25caf...; with cl-1.security.semgrep to read. Dinis's answer on OpenRouter's terms (transferring access) still open.",
+ "management_page": "out for now: cl-1.security.semgrep 15:52:51Z (OpenRouter does not say what a management key may do), per the agent; OR4 stands."
 }

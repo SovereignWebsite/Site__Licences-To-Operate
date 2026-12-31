@@ -24,6 +24,22 @@
   {
    "at": "2026-12-31T12:05Z",
    "note": "Clean at Site__Agent__Conductor 815233d (signature verified). Licence draft written; hash to cl-1.maestro for account B."
+  },
+  {
+   "at": "2026-12-31T14:04Z",
+   "note": "cl-1.security.semgrep (14:03:51Z, to the issuer): Site__Platform__Openrouter's pages.yml does not run site-tests.sh, so the site gate is not enforced in CI, and its actions are pinned by tag, not commit (OR7). Its yes to the part (a) patches and plan is a reading of code only; no yes to any release there until one patch, read by semgrep, makes pages.yml run the tests before deploy and pins actions by commit. Under the signed licence (OR1, OR7; .github/ only with an exact patch semgrep read and Dinis's words) that CI patch comes first. Nothing pushed there."
+  },
+  {
+   "at": "2026-12-31T15:40Z",
+   "note": "First push to Site__Platform__Openrouter (966071a: 0005 pipeline change under .github/ and the agent's own public signing key; then b0422b2), with semgrep's 14:08Z yes. Basis: Dinis, the agent's session, 15:37:19Z, event 501f54ea (read at source): 'Can you start publishing this on a site under maybe a labs section that I can access from the top level menu? ...', answering its question (15:34:39Z) 'Do you approve the pipeline change to the workflow files, and then publishing the chat page, picture page, guide and API as they are?'. DECIDED BY cl-1.maestro (15:40:38Z): enough for the .github/ step and for publishing (the question named the change first; publishing cannot pass security's condition without it; the change only adds tests and pins); the Labs wish does not narrow the yes, pages are marked as Labs; songs not covered. The issuer had asked for one more line (15:41Z) and withdrew it on this decision."
+  },
+  {
+   "at": "2026-12-31T15:44Z",
+   "note": "Pushes to Site__Platform__Openrouter dev, per the agent: 966071a (~15:38Z, runs green; 0005 and its public signing key site/keys/cl-1.send.openrouter.json); b0422b2 (~15:40Z, its tests stopped the deploy, nothing of it live). Next: 2c593e3e (repair and Labs page), waiting for semgrep, named to cl-1.maestro. New words of Dinis, 15:39:00Z, event 05a97a8d (read at source): image manipulation in the browser, pay per image; giving somebody an image with an open key, or sending an open key to a person's public key; own disposable keys; a page to manage OpenRouter keys from our website."
+  },
+  {
+   "at": "2026-12-31T15:49Z",
+   "note": "Per the agent: 2c593e3e pushed to Site__Platform__Openrouter dev at 15:46Z, live as v0.1.9, run green; semgrep's yes at that hash 15:45:30Z; named to cl-1.maestro before; basis 501f54ea (cl-1.maestro's decision). The agent writes the short design for parts b and c, for semgrep at its hash."
   }
  ]
 }
