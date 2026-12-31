@@ -52,6 +52,10 @@
   {
    "at": "2026-12-31T11:30Z",
    "note": "agent recorded US1 in setup.json basis.lane_confirmed at Site__Agent__Conductor 01f82337 (signature verified). Its point for the reviewers: Dinis's limits say ending a key needs his word, while C1 ends a batch by default; so his yes for a batch says that it ends after its days (role.md). S1 open: it asked cl-1.send.conductor for a plan of a narrower key; no control key saved (per the agent)."
+  },
+  {
+   "at": "2026-12-31T12:38Z",
+   "note": "cl-3.abp (T-081, 11:32Z): US1 met; no ABP condition open (pass). S1 (security) stays."
   }
  ]
 }

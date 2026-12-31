@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.send.qa.json (2d41c190)",
+ "sha256_at_source": "6221bf9af6770a3a83d5e3960a43b4380f75c5816a3f1173b277d5bfa1ddcc07",
+ "result": "pass at 2102c54c (guidance: close the 11:22Z secrets_incidents entry once semgrep agrees)",
+ "reviewer": "cl-3.abp@dinis gen 7",
+ "verified": "2d41c190 signed by cl-3.abp@dinis",
+ "note": "A pointer, not a copy."
+}

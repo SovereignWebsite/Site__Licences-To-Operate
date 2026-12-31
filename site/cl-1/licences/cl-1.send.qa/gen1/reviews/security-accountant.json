@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.send.qa.json (1016627c) and cl-1.send.qa_recheck.json (4f17d5d2)",
+ "sha256_at_source": "740bc14ba5ced01b79824cb2f4db7c5fc90dcb8fb34559a5d9e6400f1a1e8bbf / b329492677d566e0a4dfce8ca740e9598c8141290cd6b130026a28a9ee63c504",
+ "result": "conditions; at 2102c54c open: QA3 tool check (until built, screenshots stay in the profile folder only), A3 (cost figure, model in setup.json); the rest met",
+ "reviewer": "cl-3.security-accountant@dinis gen 5",
+ "verified": "1016627c and 4f17d5d2 signed by cl-3.security-accountant@dinis",
+ "note": "A pointer, not a copy."
+}

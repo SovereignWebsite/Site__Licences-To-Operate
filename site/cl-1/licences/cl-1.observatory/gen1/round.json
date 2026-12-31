@@ -31,8 +31,8 @@
  "reviews_wanted": {
   "jml": "pass at a98ee35 (Site__Agent__JML ecba825, verified)",
   "accountant": "via cl-1.maestro to account B",
-  "abp": "via cl-1.maestro to account C",
-  "security": "via cl-1.maestro to account C"
+  "abp": "conditions OT1, OT2 (Site__Agent__Maestro d0a950f5, verified)",
+  "security": "conditions OB1 to OB6 (11788dfc, verified)"
  },
  "log": [
   {
@@ -54,6 +54,10 @@
   {
    "at": "2026-12-31T12:34Z",
    "note": "cl-1.security.semgrep confirmed directly its pass of 4673f53 two-slots-pinned.patch (f439ef49…) at 12:30Z; but cl-1.observatory has said this patch will not be pushed: a new one comes (two jobs, read and write apart) and needs semgrep's reading again before any push."
+  },
+  {
+   "at": "2026-12-31T12:38Z",
+   "note": "Account C's reviews in (T-083). The agent answers them at Site__Agent__Maestro 0b36274 (per the agent): new workflow patch two-jobs-pinned-two-slots.patch (c83e853c…) replaces f439ef49 (withdrawn); collector.patch (78e4e5e8…) read like a workflow change under OT1; both with semgrep. Waits: account C re-check of 0b36274, semgrep's passes, account B accountant."
   }
  ]
 }

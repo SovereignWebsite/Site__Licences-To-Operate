@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.observatory.gen1.json (d0a950f5)",
+ "sha256_at_source": "d54a509b1299fdd416c2783c26ea8e6d60a46b29e33d55559aef491eac7fea03",
+ "result": "conditions OT1 (what the workflow runs with a write token is read like a workflow change), OT2 (take an entry out of the export on request; drop a headline semgrep flags) at 4673f53a",
+ "reviewer": "cl-3.abp@dinis gen 7",
+ "verified": "d0a950f5 signed by cl-3.abp@dinis",
+ "note": "A pointer, not a copy."
+}

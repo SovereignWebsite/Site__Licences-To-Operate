@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.observatory.json (11788dfc)",
+ "sha256_at_source": "3f153b2646555796bdf329eebd4588a00e0f3651e54c35eb0442f168d4ec6b8a",
+ "result": "security: conditions OB1 to OB6 at 54a0a8cb (headlines only from Agent-trailer commits; page escapes values with a test; workflow split collect read / publish write; actions pinned, no code run from repos read; two-slots patch lands with OB3/OB4 read by semgrep; activity.json counts, labels, cleaned headlines). Cost side: account B",
+ "reviewer": "cl-3.security-accountant@dinis gen 5",
+ "verified": "11788dfc signed by cl-3.security-accountant@dinis",
+ "note": "A pointer, not a copy."
+}

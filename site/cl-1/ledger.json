@@ -1602,7 +1602,8 @@
       ],
       "notes": [
         "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent.",
-        "Accountant C2 repaired: setup.json at 46f1db6 (per the agent); for cl-2.accountant's second look."
+        "Accountant C2 repaired: setup.json at 46f1db6 (per the agent); for cl-2.accountant's second look.",
+        "Outside reviews (T-081): ABP pass at 2102c54c (2d41c190); security and accountant conditions, open at 2102c54c: QA3 tool check (screenshots stay in the profile folder until built) and A3 (cost figure, model; repaired as accountant C1/C2 at 46f1db6, for re-check). An amendment records them when the open points close."
       ],
       "amendments": [],
       "shown": "Site__Agent__Conductor dev 46f1db6, site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
@@ -1763,7 +1764,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "7e8f36b",
+    "commit": "57f3c6f",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
