@@ -1,0 +1,33 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.rm.vault",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPtQTni7qd4M8ztbCY",
+ "parent": "cl-1.rm.conductor@dinis (amendment_starts_members, 8f1b598)",
+ "opened_at": "2026-12-31T12:52Z",
+ "route": "LIVE (sole writer of a public vault): every review before signing: JML, the accountant (account B), account C's behaviour policy and security, and cl-1.security.semgrep's reading of the plan.",
+ "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.vault/ (414f69d)",
+ "key": "site/keys/cl-1.rm.vault.json in Site__Agent__Dev (17f339e, signing sha256:141d733b12376e14, names its session, active)",
+ "verified": "17f339e and 414f69d signed by cl-1.rm.vault@dinis, both trailers; no environment or task ids; credentials in one general sentence",
+ "basis_read_at_source": [
+  "04fc7814-6f43-452b-8697-3551a8b0c397 (12:41:17Z, cl-1.maestro's session): 'yes start cl-1.rm.vault'"
+ ],
+ "asked": [
+  "make ONE new public vault and be its only writer",
+  "for that vault only, the Send access the environment adds to requests to the vault server; never seen by the agent",
+  "copy in runs with made-up people, each at exactly the hash cl-1.security.semgrep said yes to, and an index security has read",
+  "one sealed spare of the writing key, for cl-1.maestro only",
+  "push to its area on dev of Site__Agent__Dev"
+ ],
+ "issuer_points": [
+  "cl-1.rm.conductor's licence holds the public evidence vault (amendment_evidence_vault bc3f898, new vault 68fc66a): the vault part there must end, or the new vault be named apart, in the same signing, so that one vault has one writer.",
+  "Dinis's words name the agent; the vault's lane (what goes in, who reads) is as cl-1.maestro and cl-1.rm.conductor give it."
+ ],
+ "reviews_wanted": {
+  "jml": "cl-1.jml (asked by the agent)",
+  "semgrep": "plan (asked by the agent)",
+  "accountant": "via cl-1.maestro to account B",
+  "abp": "via cl-1.maestro to account C",
+  "security": "via cl-1.maestro to account C"
+ }
+}
