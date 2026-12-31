@@ -48,6 +48,10 @@
   {
    "at": "2026-12-31T11:28Z",
    "note": "US1 met: Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, 'I confirm all eight' (read at source), to a question naming cl-1.send.usage with the limits of 10 keys, 20 uses, 30 days. S1 stays open (cl-1.maestro)."
+  },
+  {
+   "at": "2026-12-31T11:30Z",
+   "note": "agent recorded US1 in setup.json basis.lane_confirmed at Site__Agent__Conductor 01f82337 (signature verified). Its point for the reviewers: Dinis's limits say ending a key needs his word, while C1 ends a batch by default; so his yes for a batch says that it ends after its days (role.md). S1 open: it asked cl-1.send.conductor for a plan of a narrower key; no control key saved (per the agent)."
   }
  ]
 }

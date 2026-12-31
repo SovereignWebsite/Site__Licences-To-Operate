@@ -1222,8 +1222,8 @@
       "issued_at": "2026-12-30T12:14Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.llm/license.json",
-      "record_commit": "4e20685",
-      "record_sha256": "5d0cfcf7e7574786854323db9e9e57205ad10539d4766f1139bdf98e14a2b6b2",
+      "record_commit": "fe18c23",
+      "record_sha256": "a1fae3dee90d4095576d259a4ac5f7ee60ff7459604bf7a5aadbfc0f7e361a35",
       "copy": "licences/cl-1.send.llm/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1250,7 +1250,7 @@
         "the accountant's second look at 9e19b32",
         "a branch on the Send site: Dinis's word, then an amendment"
       ],
-      "shown": "Site__Agent__Conductor dev 6fbaed4 (signature verified; sha256 equal to the record)",
+      "shown": "Site__Agent__Conductor dev a9d0549b, site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json (the fe18c23 file, byte for byte; signature verified); 4e20685 file shown earlier at 4d346e8b",
       "owed": [
         "behaviour-policy (ABP) review of another account",
         "security review of another account"
@@ -1269,9 +1269,17 @@
           "amended": "amendment_ask_site: keeper of SGit-AI__Website__Send__Ask dev (ask.send.sgit.ai), once the repository exists; signed 2026-12-30T17:56Z",
           "signed_by": "cl-1.maestro@dinis (signature verified with ssh-keygen against site/keys at its parent)",
           "recorded_at": "2026-12-31T11:29Z"
+        },
+        {
+          "record_commit_before": "4e20685",
+          "record_sha256_before": "5d0cfcf7e7574786854323db9e9e57205ad10539d4766f1139bdf98e14a2b6b2",
+          "record_commit": "fe18c23",
+          "record_sha256": "a1fae3dee90d4095576d259a4ac5f7ee60ff7459604bf7a5aadbfc0f7e361a35",
+          "amended": "clarified (2026-12-30T17:57Z): its commit goes on top of Dinis's first commit 331a2f8; tree after it exactly cf19964ee515d70dad16f79bff77b5f0e3516025; nothing else pushed",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T11:30Z"
         }
-      ],
-      "shown_owed": "the agent shows the 4e20685 file byte for byte"
+      ]
     },
     {
       "agent": "cl-1.rm.site@dinis",
@@ -1467,7 +1475,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "4f9c4b4",
+    "commit": "1f0ec8c",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
