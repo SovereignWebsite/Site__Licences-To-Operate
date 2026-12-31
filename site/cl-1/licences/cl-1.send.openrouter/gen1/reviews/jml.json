@@ -1,8 +1,8 @@
 {
- "see": "SovereignWebsite/Site__Agent__JML dev 03b3766 (record c8904c5), site/factory/dinis-cruz/cl-1/licence/cl-1.send.openrouter/jml.json",
- "sha256_at_source": "86d96de35a8239aa69d0cfcf5bc9156f9cbf6df5a3bbc2dab9bdf252d3bcf255",
- "result": "pass at 815233d for its set-up; JML-OR4 open (the widened focus not yet in lane or role.md)",
+ "see": "SovereignWebsite/Site__Agent__JML dev 3271edf (record c8904c5, updated 03b3766, 3271edf), site/factory/dinis-cruz/cl-1/licence/cl-1.send.openrouter/jml.json",
+ "sha256_at_source": "fb1f430d3637ba24dfba5da73f3f53819a16e995d412ec7ed0b7b196ff583438",
+ "result": "pass at 7b8e7df, all JML conditions met (JML-OR4 met: lane and role.md 'Keys of people')",
  "reviewer": "cl-1.jml@dinis gen 9",
- "verified": "c8904c5 and 03b3766 signed by cl-1.jml@dinis",
+ "verified": "c8904c5, 03b3766 and 3271edf signed by cl-1.jml@dinis",
  "note": "A pointer, not a copy, under the issuer's rule for public files."
 }
