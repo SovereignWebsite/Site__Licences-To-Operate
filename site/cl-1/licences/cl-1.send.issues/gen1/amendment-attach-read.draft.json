@@ -1,6 +1,6 @@
 {
  "for": "cl-1.send.issues@dinis gen 1",
- "status": "Part A SIGNED 9040cb3. Part B2 (GitHub comments, labels, closing) ready to sign. Part B1 (repository files) waits the check program's commit.",
+ "status": "A signed 9040cb3; B2 signed abbd0ee; B1 waits the check program (and semgrep if it runs code from the repository)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:38Z",
  "asked_by": "the agent, 12:37:21Z",
@@ -36,7 +36,7 @@
     "The text of the issues and the daily pass stay cl-1.send.pm's; labels, forms and rules are its own, by the border.",
     "No weakness, private person or anything of the feedback lane in an issue or comment."
    ],
-   "status": "DRAFT, ready to sign"
+   "status": "SIGNED by cl-1.maestro at abbd0ee (verified)"
   },
   "border": "Read at Site__Agent__Conductor fe6f92c, role.md 'Who does what in Issues__Send': cl-1.send.pm the text of the issues, the daily pass, now/next/idea, reports; cl-1.send.conductor pull requests, ready, releases, what is meant for the site; cl-1.send.issues the rules, the ontology, the forms, the labels, the tool and its site; each tells the others before changing a rule; a rule that changes what other accounts do is said on #1044 a day before it holds; checks before every push. Agreed by cl-1.send.conductor (12:38Z) and cl-1.send.pm (12:40Z), per the agent."
  }

@@ -186,7 +186,7 @@
   "change": "The conductor starts the agents of its own cell, in place of cl-1.maestro.",
   "basis": [
    "Dinis, cl-1.maestro's session, 2026-12-31T12:41:17Z, event 04fc7814-6f43-452b-8697-3551a8b0c397: 'yes start cl-1.rm.vault'",
-   "Dinis, cl-1.maestro's session, 2026-12-31T12:41:57Z, event fe56535d-0789-4048-b99c-e0f0e948d1b8: 'although shouldn't that agent be created using cl-1.rm.conductor ?'"
+   "Dinis, cl-1.maestro's session, 2026-12-31T12:41:54Z, event fe56535d-0789-4048-b99c-e0f0e948d1b8: 'although shouldn't that agent be created using cl-1.rm.conductor ?'"
   ],
   "note": "cl-1.rm.site, cl-1.rm.picture and cl-1.rm.evidence were started by cl-1.maestro and stay its children in the platform; their work is led by the conductor, as before.",
   "signed_at": "2026-12-31T12:42Z",

@@ -1033,8 +1033,8 @@
       "issued_at": "2026-12-30T11:33Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.conductor/license.json",
-      "record_commit": "8f1b598",
-      "record_sha256": "fc22a27754b8c93cd789445f9bc753e96178cbd53ff70819a638a9cf890c4f93",
+      "record_commit": "abbd0ee",
+      "record_sha256": "575e12c1805a58ea923b2cbe6b0e9904e7f4fb8847aa736e8f5cb7c05d711afc",
       "copy": "licences/cl-1.rm.conductor/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1263,9 +1263,19 @@
           "amended": "amendment_starts_members: the conductor starts (and checks and archives) the agents of its own cell that Dinis has approved by name, in place of cl-1.maestro (Dinis 04fc7814 12:41:17Z 'yes start cl-1.rm.vault'; fe56535d 'although shouldn't that agent be created using cl-1.rm.conductor ?', which is at 12:41:54Z at source, the signed file says 12:41:57Z). 05bed46 (one minute, the Never line on main, keys and facts lost) is not recorded as a version, by cl-1.maestro's word.",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T12:44Z"
+        },
+        {
+          "record_commit_before": "8f1b598",
+          "record_sha256_before": "fc22a27754b8c93cd789445f9bc753e96178cbd53ff70819a638a9cf890c4f93",
+          "record_commit": "abbd0ee",
+          "record_sha256": "575e12c1805a58ea923b2cbe6b0e9904e7f4fb8847aa736e8f5cb7c05d711afc",
+          "amended": "wording: the time of fe56535d corrected to 12:41:54Z",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:48Z"
         }
       ],
-      "needed": []
+      "needed": [],
+      "shown_owed": "the agent shows the abbd0ee file byte for byte"
     },
     {
       "agent": "cl-1.skills.conductor@dinis",
@@ -1709,8 +1719,8 @@
       "version": 1,
       "session": "session_018yvwtPYf51HteSpfYgvV8d",
       "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.issues/license.json",
-      "record_commit": "9040cb3",
-      "record_sha256": "077dd4c0a17e28f66ccd8cb3afd03984f8125b630962bfbcccefc85e6cfa80e8",
+      "record_commit": "abbd0ee",
+      "record_sha256": "9cf9f5a7ab1ee08b780f640189a0fd6830811359aae95c3cb4340aec4f89f45e",
       "copy": "licences/cl-1.send.issues/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1758,9 +1768,19 @@
           "amended": "attach Issues__Send with push, to read only (GET); any write is an incident (Dinis 96e5ec48)",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T12:41Z"
+        },
+        {
+          "record_commit_before": "9040cb3",
+          "record_sha256_before": "077dd4c0a17e28f66ccd8cb3afd03984f8125b630962bfbcccefc85e6cfa80e8",
+          "record_commit": "abbd0ee",
+          "record_sha256": "9cf9f5a7ab1ee08b780f640189a0fd6830811359aae95c3cb4340aec4f89f45e",
+          "amended": "amendment_github_actions (B2): comment, label, open and close issues on GitHub, each comment starting with its name; nobody deletes anything; issue text and daily pass stay cl-1.send.pm's; a condition joins it with the attach amendment (which called every write an incident) (Dinis 1ec5dfdb)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:48Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev fe6f92c, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 9040cb3 file, byte for byte; signature verified)"
+      "shown": "Site__Agent__Conductor dev fe6f92c, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 9040cb3 file, byte for byte; signature verified)",
+      "shown_owed": "the agent shows the abbd0ee file byte for byte"
     }
   ],
   "signers": {
@@ -1784,7 +1804,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "d178d1e",
+    "commit": "aa4ac53",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

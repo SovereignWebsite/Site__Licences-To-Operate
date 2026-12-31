@@ -77,5 +77,19 @@
   ],
   "signed_at": "2026-12-31T12:39Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "amendment_github_actions": {
+  "change": "Comment, label, open and close issues on GitHub, as cl-1.send.pm does, each comment starting with its name.",
+  "basis": "Dinis, its own session, 2026-12-31T12:40:43Z, event 1ec5dfdb-7131-47a9-8694-c3abd2480620 (read at source): 'basically I want to interact with our issues via the site, where you (and the other agents) are the ones that make changes to Github issues and the GitHub Issues repo'; read by cl-1.maestro (12:45Z) as the yes for comments, labels and closing",
+  "conditions": [
+   "Each comment begins with its name and account.",
+   "Nobody deletes anything (issue, comment, label, folder).",
+   "The text of the issues and the daily pass stay cl-1.send.pm's; labels, forms and rules are its own, by the border.",
+   "No weakness, private person or anything of the feedback lane in an issue or comment.",
+   "In the attach amendment, 'read only' and 'any write is an incident' now mean: no push to the repository, no pull request, no setting, and nothing on GitHub beyond the change named here. A push to its files is another amendment (B1)."
+  ],
+  "border": "Read at Site__Agent__Conductor fe6f92c, role.md 'Who does what in Issues__Send': cl-1.send.pm the text of the issues, the daily pass, now/next/idea, reports; cl-1.send.conductor pull requests, ready, releases, what is meant for the site; cl-1.send.issues the rules, the ontology, the forms, the labels, the tool and its site; each tells the others before changing a rule; a rule that changes what other accounts do is said on #1044 a day before it holds; checks before every push. Agreed by cl-1.send.conductor (12:38Z) and cl-1.send.pm (12:40Z), per the agent.",
+  "signed_at": "2026-12-31T12:47Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }
