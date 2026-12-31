@@ -11,12 +11,13 @@
  "r1": "Dinis, cl-1.maestro's session, 2026-12-31T11:55:24Z, event 7edcc9c0-4e75-45b4-aa67-75beedc8e660: 'Build OpenRouter page', and 11:55:47Z, event ef072106-cd2d-413c-bb13-8be8828d3ef2: 'yes use that agent'; in its own session, 11:58:58Z, event 9466aecf-824c-4433-b919-b8d6a5818333: 'I would like you to focus on the code that will go into sgit.ai and the core/api open router code that will go as one of our apis to the open-router platform site ... make it super easy to create and share open router created keys' (all read at source). Start: d441a12b (11:52:38Z, cl-1.send.conductor's session).",
  "scope": {
   "push_covered": [
-   "own area only: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.openrouter/ (patches with tests)"
+   "own area only: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.openrouter/ (patches with tests)",
+   "SovereignWebsite/Site__Platform__Openrouter dev, as keeper of openrouter.platform.sovereignweb.site, each push with cl-1.security.semgrep's yes to the exact hash and Dinis's yes in its session, under amendment_platform"
   ],
   "read_only": [
    "public clones of Issues__Send, Site__Tool__LLM, SGit-AI__Website__Send__Ask and Site__Platform__Openrouter"
   ],
-  "never": "a push to Site__Platform__Openrouter or any other repository (needs Dinis's yes in its own session, then an amendment); any OpenRouter or other provider key, created, held or used; money; releases; main; anything under .github/",
+  "never": "a push to any repository not in push_covered (needs Dinis's yes in its own session, then an amendment); any OpenRouter or other provider key, created, held or used; money; releases; main; anything under .github/",
   "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.openrouter/"
  },
  "reviews": {
@@ -59,5 +60,41 @@
   "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
   "signed_at": "2026-12-31T13:36Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "amendment_platform": {
+  "part": "a only: platform keeper, chat and picture pages; parts b (own key) and c (handing keys on) stay unsigned drafts",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-31T12:33Z",
+  "basis": [
+   "Dinis, its session, 2026-12-31T12:30:02Z, event 2fc46c9c-1fd6-4ab5-8761-320598030d8b (read at source): 'openrouter.platform.sovereignweb.site (which btw is an api site / repo that you should also manage here ...'",
+   "12:24:56Z, event e0a67458-b744-455e-a2a1-d4feac59b8a8: 'do the browser and Google AppData together'",
+   "12:25:29Z, event e26a52a9-3a6a-45a1-823f-1ff3adba21e1: 'on the models focus on the ones that we want to use (i.e. we will do the curation for the user)'",
+   "12:30:36Z, event 0ff6eadd-d11c-426e-9d5e-2b43ecda0067: 'can you default to sonnet'",
+   "earlier: 9466aecf (11:58:58Z)"
+  ],
+  "draft": "Site__Agent__Licence-to-Operate 6383c15, licences/cl-1.send.openrouter/gen1/amendment-platform-keys.draft.json, parts.a_platform",
+  "reviews": {
+   "account_c": "T-084: ABP f62ad4ff, security ad7c38f5 (both verified); cost side: account B",
+   "account_b": "pass on cost (Site__Agent__Accountant 7758d05)",
+   "jml": "Site__Agent__JML dbecc45: pass at 3ce1dcf, all conditions met (OR6: 2fc46c9c and 0ff6eadd read at source); the management API belongs in part c"
+  },
+  "never": "Security OR4: no management key in any page, browser, AppData, vault or agent environment; keys are made through the sign-in only; a pasted management key is refused. OpenRouter's management API is therefore out of this amendment.",
+  "change": "Keeper of SovereignWebsite/Site__Platform__Openrouter dev (openrouter.platform.sovereignweb.site), with the chat page and the picture page (/pictures/, /guide/, API v0.2.0 beside v0.1.0); one sign-in for both pages, the person's key only in the page's memory, sent only to OpenRouter, gone with Disconnect or on closing. A push to dev is a release: cl-1.security.semgrep's reading of the exact hash, named to cl-1.maestro before the push, and Dinis's yes in its session; published versions never edited; key pages pinned and hash-checked; strict content policy, own scripts, CI enforces it. Never main; nothing under .github/ without an exact patch semgrep has read and Dinis's words for it. The curated model list (default Sonnet).",
+  "before_signing": [
+   "cl-1.security.semgrep's reading of the platform plan (work/studio/README.md) at its hash"
+  ],
+  "conditions": [
+   "Security OR7: a push to dev of the platform site is live: each release through cl-1.security.semgrep at the hash (named to cl-1.maestro) and Dinis's yes; actions pinned by commit; the repository settings check applies.",
+   "Security OR1: the origin serves only reviewed pages under a strict policy: no inline or outside script, Trusted Types on, connections to OpenRouter and itself only."
+  ],
+  "also": "A picture page, as a patch in its own area with made-up answers (plan work/pictures/README.md at Site__Agent__Conductor db2fa0d): Dinis, its session, 13:09:44Z, event 565cef01-27ba-4644-8d5b-447bb2e03248: 'Yes, images too' (models whose provider may keep the request, with a clear notice and the price first, as the agent asked); 13:12:11Z, event 5329abae-6ecd-4f5e-81c5-49e47ff172cf: no trial by the agent, the users try; first a lovely page to make a picture with a popular model, and a guide with instructions, screenshots and examples for making the account and the key (both read at source). No paid trial by the agent.",
+  "picture_code": "Patch 0002-pictures-and-guide.patch, SHA-256 6aaf18df28a22f376b8c3f4494522249edd29ffb2b4cb2c3e068de35653688cb, on top of e5903380, in its own area only (per the agent); nothing pushed, no key used, no model called.",
+  "not_covered": "counting pictures and people through a frame on another origin; handing a picture over to send.sgit.ai (later, by amendment)",
+  "semgrep_reading": "cl-1.security.semgrep yes by reading (a reading, not a release), about 13:55Z, logged Site__Agent__Security 0896c15, confirmed to the issuer at source 13:56:46Z: Site__Agent__Conductor dev site/factory/dinis-cruz/cl-1/send.openrouter/work/platform/0001-api-v0.1.0-and-chat.patch e5903380..., pictures/0002-pictures-and-guide.patch 6aaf18df..., pictures/0003-arrows.patch d366a401.... It does not cover the plan work/studio/README.md (now sha256 5c76dd41..., Site__Agent__Conductor 9b00d61, signature verified; brought up to date by the agent, unchanged until signing): asked of semgrep as its own reading.",
+  "plan_reading": "cl-1.security.semgrep yes, 13:57:44Z (to the issuer directly), to the plan work/studio/README.md at Site__Agent__Conductor 9b00d61, sha256 5c76dd41..., exactly the sections 'Two places' (API and chat and picture pages at openrouter.platform.sovereignweb.site; no Send page talks to a picture model; Send gets a finished picture only through /take/, a later reading; any API use from Send is one pinned version checked by hash, never latest) and 'Can the chat page stand on the platform site?' (the site gate, enforced in tests/gate.test.mjs). Not covered: kept keys, handing keys on, /take/, the management API and Admin; each needs its own reading.",
+  "before_signing_met": true,
+  "signed_at": "2026-12-31T14:00Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "releases": "The release that each push to that dev makes is covered as above; anything else under 'releases' in scope.never stays forbidden."
  }
 }
