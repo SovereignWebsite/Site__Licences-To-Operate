@@ -80,5 +80,29 @@
   "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
   "signed_at": "2026-12-31T13:36Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "amendment_release_keeper": {
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-31T17:31Z",
+  "asked_by": "cl-1.maestro, 31 Dec 17:29:41Z",
+  "change": "As its members on account A pause, it joins, tests and pushes Send's releases itself: it takes pull requests from agents of other accounts into SGit-AI/SGit-AI__Website__Send (and __API, as its licence already names), joins them on its own branch, runs the tests, and pushes to dev, which is a release.",
+  "basis": [
+   "Dinis, cl-1.maestro's session (session_018yvwtQ8JszmVNHVrwRPTPC), 2026-12-31T17:25:53Z, event 6d0c4972 (read at source): 'can you start finding natural places for the main sessions that I've been interacting with to kind of pause once they finish this major piece of work, because I want to move them to Cl-2 ... make sure there's a solid debrief.'",
+   "Same session, 17:29:17Z, event b613c654 (read at source): 'Once you finish the wind down the only 3 active agents here should be you (maestro) the send conductor and the journalist'.",
+   "Same session, 17:30:14Z, event dfb8cf97 (read at source): 'Thanks and yes from now on cl-2 can also push to dev', answering cl-1.maestro's question 'Once these sessions have paused, may cl-2 push to dev and release SGit Send, with security's check and your yes for each release?'"
+  ],
+  "conditions": [
+   "RK1: Each push to dev of the Send site or API is a release: before it, the reader's yes to the exact commit, named to cl-1.maestro, and Dinis's yes in this agent's session naming that release (as now).",
+   "RK2: The reader is cl-1.security.semgrep until it pauses; then the reader on account B that b.maestro names, whose key is published and checked by the issuer; with no named reader, no release.",
+   "RK3: It joins only pull requests whose author is a licensed agent (on any account) with a published key; it reads each diff itself; anything under .github/ goes in only as an exact patch the reader has read, with Dinis's words for it; never main.",
+   "RK4: Before the last of cl-1.send.dev and cl-1.send.qa pauses, they write down how to join and test, and it tries one release with them; the written way lives in its area.",
+   "RK5: The standing condition send-dev-push-account-a-only (b3102796) is changed by Dinis's dfb8cf97: from now on account B may also push to dev, under its own licences there; on account A, only this agent pushes.",
+   "RK6: It starts no new agent on account A; work goes to other accounts through the outboxes (cl-1.maestro, 17:29:35Z).",
+   "RK7 (cl-1.maestro): one release at a time across accounts A and B; this agent says whose turn it is, and two accounts never push in the same hour. Until cl-1.send.dev pauses, it may push the releases that are already in its hands, as its own licence says."
+  ],
+  "not_covered": "Anything not under its existing licence; repository settings; a release without the reader's yes or Dinis's yes.",
+  "draft": "Site__Agent__Licence-to-Operate e12bccc",
+  "signed_at": "2026-12-31T17:33Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }
