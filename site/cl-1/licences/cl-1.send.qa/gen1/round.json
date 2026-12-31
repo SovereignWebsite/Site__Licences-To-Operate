@@ -20,7 +20,7 @@
   "setup.json live_server: one request to the live service before the licence (a counting of one live page, with the synthetic-checks marker), per the agent; the reviewers to judge it against the role's rule."
  ],
  "reviews_wanted": {
-  "jml": "pass at ddb6243 (Site__Agent__JML 12fccaa, verified); the agent's later 9210157 (wording: 'a live service') asked to be confirmed",
+  "jml": "pass covering 9210157 (Site__Agent__JML 94f231e, verified)",
   "accountant": "cl-2.accountant, asked through b.maestro's outbox by cl-1.maestro (31 Dec)"
  },
  "log": [

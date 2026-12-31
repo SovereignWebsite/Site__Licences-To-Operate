@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPhzQaLzDAx8G4aRGe",
  "generation": 1,
  "parent": "cl-1.send.conductor@dinis gen 1",
- "status": "DRAFT: accountant review pending (asked of account B); cl-1.jml to confirm its pass covers 9210157",
+ "status": "DRAFT: accountant review pending (asked of account B)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T11:48Z",
  "valid_until": "end of its session (gen 1)",
@@ -11,13 +11,18 @@
  "lane": "Tests SGit Send (send.sgit.ai) with made-up people in browsers that live on, before and after each release, against a made-up server; each fault becomes a test that fails on the old code, as a patch in its own area. Not: the code of the site, how it looks, workflows, security's reading, releases.",
  "r1": "Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight', to a question that named cl-1.send.qa with its job (read at source). Start: Dinis, cl-1.send.conductor's session, 11:19:32Z, event 8ca3a5d9 (read at source; does not name the agent).",
  "scope": {
-  "push_covered": ["own area only: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.qa/, its key file, its line in site/factory/index.json, decision requests in site/decisions/requests/"],
-  "read_only": ["public clones of SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API and SovereignWebsite/Issues__Send", "live pages of send.sgit.ai, read as a person would, under QA1"],
+  "push_covered": [
+   "own area only: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.qa/, its key file, its line in site/factory/index.json, decision requests in site/decisions/requests/"
+  ],
+  "read_only": [
+   "public clones of SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API and SovereignWebsite/Issues__Send",
+   "live pages of send.sgit.ai, read as a person would, under QA1"
+  ],
   "never": "a push to the site's repository or anywhere outside its home without Dinis's yes naming it (then an amendment); main; anything under .github/; any live server load, upload, access key, token or form",
   "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.qa/"
  },
  "reviews": {
-  "jml": "Site__Agent__JML 12fccaa (pass at ddb6243; record a93ed63, updated 4e2bb25)",
+  "jml": "Site__Agent__JML 94f231e (pass at ddb6243, covering 9210157; record a93ed63)",
   "accountant": "PENDING (cl-2.accountant, via b.maestro)",
   "abp": "owed (account C, at 9210157)",
   "security": "owed (account C, at 9210157)"
@@ -42,7 +47,6 @@
  "area_commit": "9210157 (verified with that key); earlier ddb6243, 60b1421, 690ffb8",
  "open": [
   "accountant review",
-  "cl-1.jml: pass covers 9210157",
   "outside reviews (owed, account C)"
  ]
 }
