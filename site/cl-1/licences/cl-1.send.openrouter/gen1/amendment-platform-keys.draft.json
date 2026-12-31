@@ -1,14 +1,9 @@
 {
  "for": "cl-1.send.openrouter@dinis gen 1",
- "status": "DRAFT, unsigned; before signing: cl-1.security.semgrep's reading of work/keys/README.md (it has it); account C's look at the live scope (asked via cl-1.maestro); cl-1.jml's re-check of 3ce1dcf",
+ "status": "DRAFT, unsigned, in three parts (a, b, c); see parts.*.before_signing",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:33Z",
  "asked_by": "the agent, 12:32:41Z",
- "change": [
-  "Keeper of SovereignWebsite/Site__Platform__Openrouter dev (openrouter.platform.sovereignweb.site, an API site): a push to dev is a release; each release has cl-1.security.semgrep's reading of the exact hash, named to cl-1.maestro before the push, and Dinis's yes in its session, event id to the issuer. Never main; nothing under .github/ without an exact patch semgrep has read and Dinis's words for it.",
-  "Code that keeps, makes and shares OpenRouter keys in the browser and in the person's Google AppData, once cl-1.security.semgrep has read the design (work/keys/README.md) and with the Never lines of role.md 'Keys of people'.",
-  "A short list of models that we choose (default Sonnet), shown to the person."
- ],
  "not": "any real key held or used by the agent; money; OpenRouter's management API (each needs Dinis's yes in its session, then an amendment)",
  "basis": [
   "Dinis, its session, 2026-12-31T12:30:02Z, event 2fc46c9c-1fd6-4ab5-8761-320598030d8b (read at source): 'openrouter.platform.sovereignweb.site (which btw is an api site / repo that you should also manage here ...'",
@@ -18,5 +13,33 @@
   "earlier: 9466aecf (11:58:58Z)"
  ],
  "plan": "Site__Agent__Conductor 87b2132, site/factory/dinis-cruz/cl-1/send.openrouter/work/studio/README.md (per the agent)",
- "agent_commit": "3ce1dcf (signature verified): role.md and setup.json name the keeper role and Site__Platform__Openrouter; semgrep has said yes to one address for the API and the chat page with a gate in CI (work/studio/README.md, per the agent)"
+ "agent_commit": "3ce1dcf (signature verified): role.md and setup.json name the keeper role and Site__Platform__Openrouter; semgrep has said yes to one address for the API and the chat page with a gate in CI (work/studio/README.md, per the agent)",
+ "split_by": "cl-1.maestro, 31 Dec 12:34:53Z: three parts, each signed when its reviews are in",
+ "parts": {
+  "a_platform": {
+   "change": "Keeper of SovereignWebsite/Site__Platform__Openrouter dev (openrouter.platform.sovereignweb.site), with the chat page; the person's key only in that page's memory, sent only to OpenRouter, gone with Disconnect or on closing. A push to dev is a release: cl-1.security.semgrep's reading of the exact hash, named to cl-1.maestro before the push, and Dinis's yes in its session; published versions never edited; key pages pinned and hash-checked; strict content policy, own scripts, CI enforces it. Never main; nothing under .github/ without an exact patch semgrep has read and Dinis's words for it. The curated model list (default Sonnet).",
+   "before_signing": [
+    "account C's look at this live scope (asked by cl-1.maestro)",
+    "cl-1.jml: pass at 3ce1dcf (18c395f); JML-OR6 reads 2fc46c9c"
+   ]
+  },
+  "b_own_key": {
+   "change": "Keeping one's own key in the browser and in one's own Google AppData.",
+   "before_signing": [
+    "cl-1.security.semgrep's reading of work/keys/README.md",
+    "account C's security reading",
+    "then this part"
+   ]
+  },
+  "c_hand_on": {
+   "change": "Handing a key on to another person.",
+   "conditions": [
+    "Not live for people outside until Dinis has decided on OpenRouter's terms, which the design quotes (sections 4.4 and 7); building and trying with made-up answers may go on."
+   ],
+   "before_signing": [
+    "both security readings as for b"
+   ]
+  }
+ },
+ "jml": "Site__Agent__JML 18c395f: pass at 3ce1dcf for the keeper part"
 }

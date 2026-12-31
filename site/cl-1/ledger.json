@@ -202,7 +202,7 @@
       ],
       "recorded_at": "2026-12-24T10:29Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "Site__Agent__Dev 38d004b, site/factory/dinis-cruz/cl-1/send.dev/licence/licence.json (agent's report)",
+      "shown": "Site__Agent__Dev dev 82f75f7, site/factory/dinis-cruz/cl-1/send.dev/licence/licence.json (the 31d259c file, byte for byte; signature verified)",
       "amendments": [
         {
           "record_commit_before": "a942edb",
@@ -222,8 +222,7 @@
           "recorded_at": "2026-12-31T12:24Z"
         }
       ],
-      "shown_amended": "Site__Agent__Dev dev 133389e (verified, sha256 equal to 37a44c5's file)",
-      "shown_owed": "the agent shows the 31d259c file byte for byte"
+      "shown_amended": "Site__Agent__Dev dev 133389e (verified, sha256 equal to 37a44c5's file)"
     },
     {
       "agent": "cl-1.send.ambassador@dinis",
@@ -1764,7 +1763,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "ab1c08d",
+    "commit": "863d0c3",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
