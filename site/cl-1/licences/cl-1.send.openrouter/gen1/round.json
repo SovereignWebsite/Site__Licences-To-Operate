@@ -12,15 +12,18 @@
  "basis_read_at_source": [
   "d441a12b (11:52:38Z, cl-1.send.conductor's session): 'can you also create one agent for Open Router?' (relayed)",
   "7edcc9c0 (11:55:24Z, cl-1.maestro's session): 'Build OpenRouter page'",
-  "ef072106-cd2d-413c-bb13-8be8828d3ef2 (11:55:47Z, cl-1.maestro's session): 'yes use that agent' (names the agent by context, in cl-1.maestro's session)"
+  "ef072106-cd2d-413c-bb13-8be8828d3ef2 (11:55:47Z, cl-1.maestro's session): 'yes use that agent' (names the agent by context, in cl-1.maestro's session)",
+  "9466aecf-824c-4433-b919-b8d6a5818333 (11:58:58Z, its own session): focus on the code for sgit.ai and the core/api OpenRouter code for the platform site; make it easy to create and share OpenRouter-created keys"
  ],
- "open": [
-  "setup.json basis: add 7edcc9c0 and ef072106",
-  "setup.json: no environment id in a public file",
-  "setup.json credentials: drop the present-not-used list; only the least-access condition"
- ],
+ "open": [],
  "reviews_wanted": {
   "jml": "pass at d41bbfa (Site__Agent__JML c8904c5, verified); the issuer's setup.json fixes still owed before signing",
   "accountant": "cl-2.accountant via cl-1.maestro (once the area is clean)"
- }
+ },
+ "log": [
+  {
+   "at": "2026-12-31T12:05Z",
+   "note": "Clean at Site__Agent__Conductor 815233d (signature verified). Licence draft written; hash to cl-1.maestro for account B."
+  }
+ ]
 }

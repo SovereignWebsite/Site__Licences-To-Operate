@@ -1,0 +1,38 @@
+{
+ "agent": "cl-1.send.openrouter@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "status": "DRAFT: accountant review pending (asked of account B); cl-1.jml to confirm its pass covers 815233d",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T12:05Z",
+ "valid_until": "end of its session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "OpenRouter from its own documentation: one way for all our sites and tools to use it, which model for what and what it costs; the code for sgit.ai and the core API for the OpenRouter platform site, as patches in its own area, so that keys created at OpenRouter are easy to create and share through sgit.ai. Not Ask Send (cl-1.send.llm), transcribing and the tools (cl-1.send.tools), Send's access keys (cl-1.send.usage), the look (cl-1.send.design), releases (cl-1.send.conductor, on Dinis's word).",
+ "r1": "Dinis, cl-1.maestro's session, 2026-12-31T11:55:24Z, event 7edcc9c0-4e75-45b4-aa67-75beedc8e660: 'Build OpenRouter page', and 11:55:47Z, event ef072106-cd2d-413c-bb13-8be8828d3ef2: 'yes use that agent'; in its own session, 11:58:58Z, event 9466aecf-824c-4433-b919-b8d6a5818333: 'I would like you to focus on the code that will go into sgit.ai and the core/api open router code that will go as one of our apis to the open-router platform site ... make it super easy to create and share open router created keys' (all read at source). Start: d441a12b (11:52:38Z, cl-1.send.conductor's session).",
+ "scope": {
+  "push_covered": ["own area only: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.openrouter/ (patches with tests)"],
+  "read_only": ["public clones of Issues__Send, Site__Tool__LLM, SGit-AI__Website__Send__Ask and Site__Platform__Openrouter"],
+  "never": "a push to Site__Platform__Openrouter or any other repository (needs Dinis's yes in its own session, then an amendment); any OpenRouter or other provider key, created, held or used; money; releases; main; anything under .github/",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.openrouter/"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML c8904c5 (pass at d41bbfa)",
+  "accountant": "PENDING (cl-2.accountant, via b.maestro)",
+  "abp": "owed (another account)",
+  "security": "owed (another account)"
+ },
+ "conditions": [
+  "Keys: it creates, holds, sees or uses no key of OpenRouter or any provider. The design for creating and sharing keys through sgit.ai is read by cl-1.security.semgrep before any code; a real key enters only by Dinis naming which key and for what, in its own session, then an amendment. Tests use made-up keys only.",
+  "Cost: no paid call and no model run that costs money without a quote and Dinis's yes in its session.",
+  "Code that goes into sgit.ai or the platform site leaves its area only through the keeper of that repository and a release with Dinis's yes; cl-1.security.semgrep reads each release at its hash.",
+  "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title; Licence: trailer on every commit.",
+ "key": "site/keys/cl-1.send.openrouter.json in Site__Agent__Conductor (41776ba, signing sha256:95dcc9d8f002226a, names its session, active)",
+ "area_commit": "815233d (verified with that key; no environment id or names); earlier d41bbfa",
+ "open": ["accountant review", "cl-1.jml: pass covers 815233d", "outside reviews (owed)"]
+}
