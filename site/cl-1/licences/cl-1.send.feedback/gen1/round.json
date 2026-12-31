@@ -1,0 +1,24 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.send.feedback",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPekBiVLhFwziemrVx",
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "opened_at": "2026-12-31T11:44Z",
+ "route": "non-live as asked now (push to its own area only; read public clones of the Send site and Issues__Send): JML plus the accountant, then signed; outside reviews follow by amendment. The lane's reading key, a push to the Send site and comments on Issues__Send each come later by amendment, with their own yes.",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.feedback/ (4c9eb10)",
+ "key": "site/keys/cl-1.send.feedback.json in Site__Agent__Conductor (087ec3f, signing sha256:81fae91503aa5153, names its session, active)",
+ "verified": "087ec3f and 4c9eb10 signed by cl-1.send.feedback@dinis (ssh-keygen against site/keys at each parent), both trailers",
+ "basis_read_at_source": [
+  "0dc38883 (11:34:44Z, cl-1.send.conductor's session): Dinis asks whether there is an agent focused on the feedback lane; relayed, and does not name this agent"
+ ],
+ "open": [
+  "Lane confirmation naming cl-1.send.feedback, in its own session or cl-1.maestro's, with event id",
+  "setup.json: no environment id in a public file",
+  "setup.json credentials: drop the present-not-used list; only the least-access condition"
+ ],
+ "reviews_wanted": {
+  "jml": "cl-1.jml (asked by the agent)",
+  "accountant": "cl-2.accountant via cl-1.maestro"
+ }
+}
