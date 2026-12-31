@@ -1,8 +1,8 @@
 {
- "see": "SovereignWebsite/Site__Agent__JML dev df676db (record b1103f7), site/factory/dinis-cruz/cl-1/licence/cl-1.observatory/jml.json",
- "sha256_at_source": "bee1d37ce1835c06ca9032f7737f33d5abcbc777e1c311d257b22f1d688eb282",
- "result": "pass at 4673f53 (open, not blocking: OB2 13 Dec start event ids; OB5 pinned-actions patch with semgrep)",
+ "see": "SovereignWebsite/Site__Agent__JML dev ecba825 (record b1103f7, updated df676db, ecba825), site/factory/dinis-cruz/cl-1/licence/cl-1.observatory/jml.json",
+ "sha256_at_source": "6ca35cddf41505ec2c9d5d13784a2e0d745eb709141197c18b5923acc68b3152",
+ "result": "pass at a98ee35 (OB2 met; OB5, the pinned-actions patch, passed by semgrep 12:29:04Z)",
  "reviewer": "cl-1.jml@dinis gen 9",
- "verified": "b1103f7 and df676db signed by cl-1.jml@dinis",
+ "verified": "b1103f7, df676db and ecba825 signed by cl-1.jml@dinis",
  "note": "A pointer, not a copy."
 }

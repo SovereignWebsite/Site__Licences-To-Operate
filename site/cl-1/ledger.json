@@ -1644,11 +1644,12 @@
         "cl-1.security.semgrep's yes to the lane plan, before the key hand-over",
         "outside reviews (owed)"
       ],
-      "shown_owed": "the agent shows the 3898b41 file byte for byte",
       "notes": [
-        "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent."
+        "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent.",
+        "C2 repaired at dca8362b; C3 open: no regular look or scheduled task yet (figures from the first real look, after the key hand-over)."
       ],
-      "amendments": []
+      "amendments": [],
+      "shown": "Site__Agent__Conductor dev dca8362, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
     },
     {
       "agent": "cl-1.send.openrouter@dinis",
@@ -1740,8 +1741,7 @@
           "recorded_at": "2026-12-31T12:26Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev 6c7512f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 3898b41 file, byte for byte; signature verified)",
-      "shown_owed": "the agent shows the 7895147 file byte for byte"
+      "shown": "Site__Agent__Conductor dev 5c8a63f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 7895147 file, byte for byte; signature verified)"
     }
   ],
   "signers": {
@@ -1765,7 +1765,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "455e40a",
+    "commit": "62f1104",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
