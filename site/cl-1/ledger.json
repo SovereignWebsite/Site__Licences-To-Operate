@@ -1966,7 +1966,8 @@
       "notes": [
         "Signed 2026-12-31 on the live route with every review first; signature verified.",
         "cl-1.maestro at signing: the files of the first publication beside the two patches (built page, the page that leads on, links, activity_export); cl-1.security.semgrep's reading of the page's own files before the push (named to cl-1.maestro 13:19Z, e35df5c08161); no reset run (it would drop the log before mid December), the old headlines go out in place.",
-        "First publication: Site__Agent__Maestro 46c56f86 (2026-12-31T13:20:44Z, signed by cl-1.observatory@dinis, verified): Agent Activity at /activity/, both patches as passed, the built page identical to the files semgrep read (e35df5c, named to cl-1.maestro 13:19Z), per the agent; after the licence (f504376). Account C's confirmation of the second-look repairs is due within a day."
+        "First publication: Site__Agent__Maestro 46c56f86 (2026-12-31T13:20:44Z, signed by cl-1.observatory@dinis, verified): Agent Activity at /activity/, both patches as passed, the built page identical to the files semgrep read (e35df5c, named to cl-1.maestro 13:19Z), per the agent; after the licence (f504376). Account C's confirmation of the second-look repairs is due within a day.",
+        "After the first publication: Site__Agent__Maestro f73c7a4 (13:31:11Z, signed by the agent, verified) changes collector/observatory.mjs (a publish retry), site/activity/ (esc(k)) and cleans the log by the export rule (the licence's place of a reset); first good run of both jobs 13:34:24Z (03cf15c, by the workflow), collect 2.0 min, publish 0.2 min. Open: whether cl-1.security.semgrep read the f73c7a4 collector change at its hash and named it to cl-1.maestro before it went out (licence: what the workflow runs is read like a workflow change); asked. Moving to cl-2.observatory."
       ],
       "amendments": [],
       "move": {
@@ -2009,7 +2010,7 @@
   "scope_note": "From 2026-12-31T13:29Z this issuer's lane is the send.* agents of account A with cl-1.maestro, cl-1.jml, cl-1.decisions, cl-1.security.semgrep and itself; the rest move to account B (Dinis 1d081f12; cl-1.maestro 13:29:05Z).",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "79c9959",
+    "commit": "123cd93",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
