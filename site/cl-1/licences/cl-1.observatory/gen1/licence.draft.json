@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
  "generation": 1,
  "parent": "cl-1.maestro@dinis gen 2",
- "status": "DRAFT, ready to sign (JML, accountant, account C's two reviews with second look, semgrep's yes at the hashes)",
+ "status": "SIGNED by cl-1.maestro at f504376 with three changes (verified); see licence.json",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T13:15Z",
  "asked_by": "cl-1.maestro, 13:12:38Z and 13:15:05Z",

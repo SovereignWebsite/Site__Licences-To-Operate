@@ -29,7 +29,7 @@
   "security": "yes with conditions V1-V7 (4596fc37, verified)"
  },
  "conditions": [
-  "Security V1 / ABP RV1: the one use of the environment's access (make this one vault, then write it) is named in role.md and setup.json with its bounds and record: one command, output to a 0600 file deleted at once, nothing printed, the use noted in now.md.",
+  "Security V1 / ABP RV1: the one use of the environment's access (make this one vault, then write it) is named in role.md and setup.json with its bounds and record: one command; its output shown nowhere and kept nowhere (to /dev/null); the key on disk only in the vault's folder, mode 0600; the use noted in now.md.",
   "Security V2: the spare is sealed to cl-1.maestro and confirmed to open before the first run; nobody else holds a copy.",
   "Security V4 / ABP RV2: two hands on every run, every index version and runs.json: cl-1.security.semgrep's yes at the exact hash and a recorded machine scan of the same bytes (names outside the made-up list, addresses, phones, mail, key and token shapes, session links, account names; pictures read by security).",
   "Security V5: a failed scan, a failed read or one changed byte stops the whole group; the run goes back to cl-1.rm.evidence; a bad run already pushed is a leak and means a new vault.",
@@ -47,14 +47,14 @@
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; title; Licence: trailer.",
  "key": "site/keys/cl-1.rm.vault.json in Site__Agent__Dev (17f339e, signing sha256:141d733b12376e14)",
- "area_commit": "13035fd (plan v3; verified); earlier e3c1fe8, 414f69d",
+ "area_commit": "92d55fe (semgrep's points on the tools in; all seven runs have semgrep's yes, per the agent; verified) after 2b806e01, 13035fd",
  "open": [
   "account B accountant",
   "account C ABP and security",
   "Dinis's answer to the agent's one question (access use and per-run yes)"
  ],
  "with_this_licence": "In the same commit cl-1.rm.conductor's part on the public evidence vault ends (cl-1.maestro 12:54:17Z), save one last commit into the old vault s6u7z8er saying it is closed and where the new one is; then cl-1.rm.conductor deletes its writing key and says so, and cl-1.maestro's sealed spare of that key goes too. The old vault stays readable unless Dinis wants it deleted. cl-1.rm.evidence's private-lane amendment is unchanged.",
- "basis_question": "cl-1.maestro (12:56:18Z): the agent asks Dinis in its own session one line: 'May I make RiskMandate's new public vault with our Send access, be its only writer, and add runs with made-up people once security has read them, without asking you each time?' His answer becomes the basis of the access use and settles the per-run yes.",
+ "basis_question": "Asked of Dinis in the agent's session in cl-1.maestro's narrower form: Dinis's yes for the first two groups of runs (and the access use).",
  "first_readme": "Site__Agent__Dev 79677b35, site/factory/dinis-cruz/cl-1/rm.vault/vault-readme/README.md, SHA-256 83abc9300663ef761be0bfb97f9627d50646a7bb4af3c269babd4c346a015c72 (signature verified, hash checked); replaces 6d90c0d4 (void after semgrep's two word changes); semgrep's yes to this hash logged at Site__Agent__Security 067dac8",
- "agent_repairs": "Site__Agent__Dev 2b806e01 (signature verified), per the agent: RV1/V1 in role.md and setup.json credentials_used.one_use_once_licensed with tools/make-vault.sh (output to a 0600 file deleted at once, nothing printed, a second vault refused); RV2 the gate before each push in role.md; V2 no run before cl-1.maestro says the spare opens (sealed once the vault exists); V4 tools/runs.py scans each run, index and runs.json into scans.json with the hash (the scan sees patterns, it proves no absence); V5 one finding or wrong hash stops the group, a pushed bad run is a leak and an incident; V3 the index marks s6u7z8er superseded. Rehearsal on its own disk 31 of 31, nothing to the server."
+ "agent_repairs": "Site__Agent__Dev 2b806e01 (signature verified), per the agent: RV1/V1 in role.md and setup.json credentials_used.one_use_once_licensed with tools/make-vault.sh (output to a 0600 file deleted at once, nothing printed, a second vault refused); RV2 the gate before each push in role.md; V2 no run before cl-1.maestro says the spare opens (sealed once the vault exists); V4 tools/runs.py scans each run, index and runs.json into scans.json with the hash (the scan sees patterns, it proves no absence); V5 one finding or wrong hash stops the group, a pushed bad run is a leak and an incident; V3 the index marks s6u7z8er superseded. Rehearsal on its own disk 31 of 31, nothing to the server. Updated at 92d55fe: sgit's output to /dev/null (not a deleted 0600 file), on semgrep's reading of the tools."
 }
