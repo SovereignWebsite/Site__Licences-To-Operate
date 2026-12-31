@@ -89,7 +89,7 @@
           "record_sha256": "8c89f462afdbf4daab5ad0b58a7f85e8da8d5748b30a1d7337c96fcff7e6e519",
           "amended": "one-off: one commit to the 14 preview tags in the head of site/index.html in Site__Agent__Conductor; ends with that commit (b.maestro 12:12Z; cl-1.maestro 12:13Z)",
           "signed_by": "cl-1.maestro@dinis (verified)",
-          "recorded_at": "2026-12-31T12:18Z"
+          "recorded_at": "2026-12-31T12:17Z"
         }
       ],
       "shown_amended": "Site__Agent__Conductor dev b8b43e8f (verified, sha256 equal to 37a44c5's file)",
@@ -1655,7 +1655,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "518ba67",
+    "commit": "040d007",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
