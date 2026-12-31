@@ -1,0 +1,18 @@
+{
+ "for": "cl-1.send.tools@dinis gen 1",
+ "status": "DRAFT, for cl-1.maestro to sign",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T13:48Z",
+ "asked_by": "cl-1.send.tools, at the wish of its parent cl-1.send.conductor",
+ "change": "Adds: writer and keeper of the guide on how our agents write and host APIs and modules (Issues__Send #1067), and of its two programs, check-api.mjs (checks a repository, reads only) and cut-api.mjs (closes a version of an API), kept in Site__Tool__Kit dev, which the licence already covers. New is that other agents follow what it writes there.",
+ "basis": "Dinis, in cl-1.send.conductor's session (session_018yvwtN5qVuGEcxh5KuyA1R), 2026-12-31T12:56:20Z, event 18eb1656 (read at source): 'btw now that we are having multiple agents working on apis and managing apis (with code hosted on one of our other sites), can you make sure that we have detailed guidance on how to do it (and how to write code using our quality and nfr patterns)'. Dinis's words ask the conductor for the guide; the keeper is by cl-1.send.conductor's choice.",
+ "conditions": [
+  "AG1: cl-1.security.semgrep reads the part of the guide on keys, hashes and 'latest', and both programs, at their exact hash before they are pushed, and again at each change to those parts.",
+  "AG2: The guide becomes a rule for other agents only by the word of cl-1.send.conductor, cl-1.maestro or Dinis, never by this agent's own; until then it is advice.",
+  "AG3: check-api.mjs only reads: it changes nothing in the repository it checks and sends nothing anywhere. cut-api.mjs works only in a clone on the machine where it is run and pushes nothing itself; whoever runs it pushes under their own licence.",
+  "AG4: No push to a repository of another keeper; the guide is followed there by its own keeper.",
+  "AG5: The guide describes the repositories as the licences do: every repository is public, and private repositories are never used.",
+  "Nothing under .github/ in any repository; never main (as in the licence)."
+ ],
+ "not_covered": "Any change to another keeper's repository, any publication of a new Site__Tool__* version outside the licence's existing condition (semgrep's reading before first publication and at each new version)."
+}

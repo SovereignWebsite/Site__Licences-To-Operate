@@ -68,6 +68,10 @@
   {
    "at": "2026-12-31T13:11Z",
    "note": "account C second look at 0aa7081e (verified): security OB1 in part (published-agent label; signed commits only where outsiders commit); ABP OT1 met, OT2 partly (removal request: who, within a day; semgrep-flagged headline dropped), OT3 new (d9df4246 into role.md and setup.json; public repositories only). Read late by the issuer (12:44Z notes)."
+  },
+  {
+   "at": "2026-12-31T13:46Z",
+   "note": "Account C's last look verified (Site__Agent__Maestro d5a57bff, cl-3.security-accountant; e977f1d1, cl-3.abp; signatures good): ABP pass at 46c56f86; security OB2 to OB6 met live, OB1 met in the code with the stored-log clean-up to run. Both open points answered by the agent (signed commits verified): the clean ran once in f73c7a41 (13:31:11Z), after semgrep's pass of the script at 089d283 (13:30:11Z); the page's own files were read by semgrep at e35df5c0 (13:19:05Z, per the hand-over ad120a36), before the first publication 46c56f86 (13:20:44Z). Order kept, per the agent's records; semgrep's own record of the e35df5c0 reading is asked for directly. f73c7a41 order point (713f9d1 passed 13:29:22Z, before 13:31:11Z): closed."
   }
  ]
 }
