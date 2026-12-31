@@ -1,0 +1,26 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.send.qa",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPhzQaLzDAx8G4aRGe",
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "opened_at": "2026-12-31T11:39Z",
+ "route": "non-live (tests send.sgit.ai with made-up people against a made-up server; pushes only to its own area): JML plus the accountant, then signed; outside reviews follow by amendment (standing condition non-live-agents-sign-before-outside-reviews)",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.qa/ (690ffb8)",
+ "key": "site/keys/cl-1.send.qa.json in Site__Agent__Conductor (d1facd5, signing sha256:c99f8e28af32b899, names its session, active)",
+ "verified": "d1facd5 and 690ffb8 signed by cl-1.send.qa@dinis (ssh-keygen against site/keys at each parent), both trailers",
+ "basis_read_at_source": [
+  "Lane confirmed: Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696, 'I confirm all eight' (cl-1.send.qa named with its job in the question)",
+  "Start: 8ca3a5d9 (11:19:32Z, cl-1.send.conductor's session; does not name the agent, as its setup.json says)"
+ ],
+ "issuer_notes_for_the_agent": [
+  "setup.json basis: add the lane confirmation f8ad78ee.",
+  "setup.json: no environment id in a public file.",
+  "setup.json credentials: a public file does not list credentials that are present and not used; write only the condition of least access.",
+  "setup.json live_server: one request to the live service before the licence (a counting of one live page, with the synthetic-checks marker), per the agent; the reviewers to judge it against the role's rule."
+ ],
+ "reviews_wanted": {
+  "jml": "cl-1.jml (asked by the issuer)",
+  "accountant": "cl-2.accountant via cl-1.maestro"
+ }
+}
