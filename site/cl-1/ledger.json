@@ -69,7 +69,7 @@
       ],
       "recorded_at": "2026-12-24T10:25Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "Site__Agent__Conductor dev 322b026, site/factory/dinis-cruz/cl-1/send/licence/licence.json (the 3898b41 file, byte for byte; signature verified)",
+      "shown": "Site__Agent__Conductor dev 3d2d338, site/factory/dinis-cruz/cl-1/send/licence/licence.json (the 31d259c file, byte for byte; signature verified)",
       "notes": [
         "Before the licence it used a Send access credential of its environment to push the vault comparing Send and other tools (issue 338, work Dinis asked for in its session); value never printed or committed. A use with a general basis and no named yes, not an incident (cl-1.maestro, 24 Dec): Dinis, event bbfc1e5e, 2026-12-22T19:01:27Z, its session, on every account having the access key to create vaults, and Issues__Send #185. From the licence on: a named yes for each kind of use.",
         "Preview-tags one-off used and ended: Site__Agent__Conductor 4c0948e8, site/index.html only, 15 tags (og:image:type among them, one more than the 14 named; images on its own host); cl-1.maestro looked at the commit and accepts it."
@@ -102,8 +102,7 @@
           "recorded_at": "2026-12-31T12:24Z"
         }
       ],
-      "shown_amended": "Site__Agent__Conductor dev b8b43e8f (verified, sha256 equal to 37a44c5's file)",
-      "shown_owed": "the agent shows the 31d259c file byte for byte"
+      "shown_amended": "Site__Agent__Conductor dev b8b43e8f (verified, sha256 equal to 37a44c5's file)"
     },
     {
       "agent": "cl-1.send.pm@dinis",
@@ -258,7 +257,7 @@
       ],
       "recorded_at": "2026-12-24T10:29Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "Site__Agent__Outreach 9903ea9, site/factory/dinis-cruz/cl-1/send-ambassador/licence/licence.json (agent's report)",
+      "shown": "Site__Agent__Outreach dev 5f3e828, site/factory/dinis-cruz/cl-1/send-ambassador/licence/licence.json (the 31d259c file, byte for byte; signature verified)",
       "amendments": [
         {
           "record_commit_before": "a942edb",
@@ -278,8 +277,7 @@
           "recorded_at": "2026-12-31T12:24Z"
         }
       ],
-      "shown_amended": "Site__Agent__Outreach dev bd2ca9c (verified, sha256 equal to 37a44c5's file)",
-      "shown_owed": "the agent shows the 31d259c file byte for byte"
+      "shown_amended": "Site__Agent__Outreach dev bd2ca9c (verified, sha256 equal to 37a44c5's file)"
     },
     {
       "agent": "cl-1.maestro@dinis",
@@ -419,7 +417,7 @@
       ],
       "recorded_at": "2026-12-26T13:02Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "Site__Agent__JML bde89ed, site/factory/dinis-cruz/cl-1/licence/licence.json (agent's report)",
+      "shown": "Site__Agent__JML dev 91b0a5a, site/factory/dinis-cruz/cl-1/licence/licence.json (the 31d259c file, byte for byte; signature verified)",
       "amendments": [
         {
           "record_commit_before": "3bc3dd4",
@@ -430,8 +428,7 @@
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T12:24Z"
         }
-      ],
-      "shown_owed": "the agent shows the 31d259c file byte for byte"
+      ]
     },
     {
       "agent": "cl-1.decisions@dinis",
@@ -511,7 +508,7 @@
       "supersedes": "version 1 (sha256 ce81df9c248fcf644c23897c9a1fc56f0f2c2ec4736224d90cb3a70035b55f7f)",
       "recorded_at": "2026-12-26T14:19Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "Site__Agent__Programme-Manager f404827, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (agent's report)",
+      "shown": "Site__Agent__Programme-Manager dev 69f2b61, site/factory/dinis-cruz/cl-1/send-pm/licence/licence.json (the 31d259c file, byte for byte; signature verified)",
       "amendments": [
         {
           "record_commit_before": "49714ea",
@@ -522,8 +519,7 @@
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T12:24Z"
         }
-      ],
-      "shown_owed": "the agent shows the 31d259c file byte for byte"
+      ]
     },
     {
       "agent": "cl-1.send.drive@dinis",
@@ -1014,7 +1010,7 @@
       "open": [
         "least access (Dinis)"
       ],
-      "shown": "Site__Agent__Decisions dev a46fe94, site/factory/dinis-cruz/cl-1/licence/licence.json (signature verified; sha256 equal to the record); JML-DC1 fixed in the same commit",
+      "shown": "Site__Agent__Decisions dev 74cab53, site/factory/dinis-cruz/cl-1/licence/licence.json (the 31d259c file, byte for byte; signature verified)",
       "notes": [
         "Carried forward from gen 1 (carry-forward-2026-12-30.json); JML mover pass Site__Agent__JML d2421c0."
       ],
@@ -1028,8 +1024,7 @@
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T12:24Z"
         }
-      ],
-      "shown_owed": "the agent shows the 31d259c file byte for byte"
+      ]
     },
     {
       "agent": "cl-1.rm.conductor@dinis",
@@ -1770,7 +1765,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "c9fdfb8",
+    "commit": "44ba6f7",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

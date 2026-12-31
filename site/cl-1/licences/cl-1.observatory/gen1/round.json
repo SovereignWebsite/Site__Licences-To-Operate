@@ -28,7 +28,7 @@
   "The admin site is not its to push (cl-1.send.issues makes the page; it gives the data file)."
  ],
  "reviews_wanted": {
-  "jml": "cl-1.jml (asked by the issuer)",
+  "jml": "conditions at Site__Agent__JML b1103f7 (verified): JML-OB1 blocking (title, credentials_used), JML-OB5 actions pinned by commit (semgrep)",
   "accountant": "via cl-1.maestro to account B",
   "abp": "via cl-1.maestro to account C",
   "security": "via cl-1.maestro to account C"

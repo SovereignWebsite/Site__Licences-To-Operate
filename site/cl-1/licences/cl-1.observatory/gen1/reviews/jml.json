@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__JML dev b1103f7, site/factory/dinis-cruz/cl-1/licence/cl-1.observatory/jml.json",
+ "sha256_at_source": "ef4500fd7999c65c34ef4de5bb3e08dbbe527b26d69d5148a6c94f5fca451abe",
+ "result": "conditions (JML-OB1 blocking: no session title, no credentials_used; JML-OB5: observatory.yml uses actions by tag, not commit, with contents: write, for cl-1.security.semgrep)",
+ "reviewer": "cl-1.jml@dinis gen 9",
+ "verified": "b1103f7 signed by cl-1.jml@dinis",
+ "note": "A pointer, not a copy."
+}
