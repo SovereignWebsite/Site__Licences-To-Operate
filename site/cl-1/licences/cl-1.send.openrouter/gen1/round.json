@@ -20,7 +20,7 @@
   "setup.json credentials: drop the present-not-used list; only the least-access condition"
  ],
  "reviews_wanted": {
-  "jml": "cl-1.jml (asked by the agent)",
+  "jml": "pass at d41bbfa (Site__Agent__JML c8904c5, verified); the issuer's setup.json fixes still owed before signing",
   "accountant": "cl-2.accountant via cl-1.maestro (once the area is clean)"
  }
 }

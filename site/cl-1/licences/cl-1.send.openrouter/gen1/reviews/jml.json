@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__JML dev c8904c5, site/factory/dinis-cruz/cl-1/licence/cl-1.send.openrouter/jml.json",
+ "sha256_at_source": "cd07aee137f5d04b0f1575277ddef06093592daccafee9f6664c8d9b7489a5cb",
+ "result": "pass at d41bbfa (ids and credentials wording noted, not blocking)",
+ "reviewer": "cl-1.jml@dinis gen 9",
+ "verified": "c8904c5 signed by cl-1.jml@dinis (ssh-keygen against site/keys at its parent)",
+ "note": "A pointer, not a copy, under the issuer's rule for public files."
+}

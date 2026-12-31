@@ -1335,7 +1335,9 @@
       "try_site_first_release": {
         "rule": "the hash cl-1.security.semgrep names to cl-1.maestro before the push, then Dinis's yes in this agent's session",
         "candidate_now": "Site__Agent__Dev 1ec381c drafts/rm.site/rm-102-try/page.patch SHA-256 a7dc7cc5a3eff6648b7525d8aab17b55244decf0b6c64ce11038982e1039d6f9 (checked), tree 42c5e578e80ff3bd233d75cd27c8a10c0482bf3c (per the agent); three pictures replaced; waits for semgrep and Dinis",
-        "noted_at": "2026-12-31T11:32Z"
+        "noted_at": "2026-12-31T11:59Z",
+        "dinis_yes": "Dinis, cl-1.rm.site's session, 2026-12-31T11:56:35Z, event 826502a9-b4af-4723-b9e8-37f110c7b8e8 (read at source): 'Yes, publish the page', to 'May I get push access to riskmandate-try, publish the page, and add tools/ and tests/ to its policy?' (the question as the agent quotes it). Covers the policy.patch words too.",
+        "commit": "ecd4b851091ca7fb3b2c610e79830db9491fc923 on branch cl-1/first-release (per the agent); to dev by pull request after cl-1.security.semgrep's yes to that commit, named to cl-1.maestro"
       }
     },
     {
@@ -1477,7 +1479,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "c7fe3be",
+    "commit": "9220e43",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
