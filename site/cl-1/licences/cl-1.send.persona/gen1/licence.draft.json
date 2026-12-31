@@ -5,7 +5,7 @@
  "parent": "cl-1.send.conductor@dinis gen 1",
  "status": "DRAFT, ready to sign (JML and accountant in; outside reviews follow by amendment)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
- "drafted_at": "2026-12-31T13:14Z",
+ "drafted_at": "2026-12-31T13:13Z",
  "valid_until": "end of its session (gen 1)",
  "result": "licensed with conditions",
  "lane": "The life of a persona on SGit Send, from the first visit to the last: made, seen, named, its key shared and compared, kept, used on a second device, switched, deleted; its workflows, code, tests and UX, as patches.",
