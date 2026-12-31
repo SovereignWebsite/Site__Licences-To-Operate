@@ -984,6 +984,7 @@
       "folder": "/cl-1/licences/cl-1.skills.conductor/gen1/",
       "files": [
         "amendment-site-skills.draft.json",
+        "amendment-starts-members.draft.json",
         "licence.draft.json",
         "licence.json",
         "manifest.json",
@@ -1012,7 +1013,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f7d8e54",
+    "commit": "200235c",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

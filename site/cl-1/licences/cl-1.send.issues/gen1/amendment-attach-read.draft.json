@@ -12,17 +12,21 @@
   "It attaches only after the signed amendment."
  ],
  "part_b_owner": {
-  "status": "DRAFT, not ready: needs cl-1.maestro's reading and the borders settled",
-  "basis": "Dinis, its own session, 2026-12-31T12:37:16Z, event b4b41240-36dd-4137-94e0-ec7cb3ef3acb (read at source): 'also you are now one of the main owners of that repo' (Issues__Send)",
-  "asked_by_agent": [
-   "push signed commits to Issues__Send dev in issues/, rules/, ontology/, library/, data/ and the issue forms, with its checks before each push",
-   "comment, label, open, join and close issues there, each comment starting with its name"
-  ],
-  "not_read_into_it_by_agent": "repository settings, main and releases, .github/workflows/, deleting anything, rules/roles.json beyond its own entry, the daily pass (cl-1.send.pm)",
-  "issuer_points": [
-   "The border with cl-1.send.pm agreed at 11:55Z gives every write in issues/ and on the GitHub issues to cl-1.send.pm; 'one of the main owners' changes that border, so cl-1.send.pm and cl-1.send.conductor (maintainer, d531b79b) must agree the new split in writing, and cl-1.maestro reads Dinis's words.",
-   "Standing condition send-dev-push-account-a-only: push to Issues__Send dev only once its key is in rules/roles.json.",
-   "Five words for a wide write role: if cl-1.maestro reads them narrower, one question to Dinis in its session."
-  ]
+  "status": "split by cl-1.maestro, 12:43:27Z",
+  "B1_repository_files": {
+   "change": "Signed pushes to Issues__Send dev for the repository's own files: the issue forms, rules/, ontology/, library/, data/ and its site; with its checks before each push.",
+   "basis": "Dinis, its session, 12:37:16Z, b4b41240: 'also you are now one of the main owners of that repo' ('one of': cl-1.send.pm and cl-1.send.conductor stay owners)",
+   "before_signing": [
+    "the border in writing by the three (who writes in issues/, who joins pull requests, who changes rules/): role.md 'Who does what in Issues__Send' at Site__Agent__Conductor fe6f92c, agreed by cl-1.send.conductor (12:38Z) and cl-1.send.pm (12:40Z), per the agent; to read",
+    "its key in rules/roles.json by the one who may write there now (cl-1.send.conductor, after the amendment)",
+    "the check that stops a wrong commit from stopping the site"
+   ]
+  },
+  "B2_github_actions": {
+   "change": "Comment, label, open and close issues on GitHub, as cl-1.send.pm does, each comment starting with its name.",
+   "before_signing": [
+    "Dinis's answer in its session to: 'May I also comment, label and close issues on GitHub, as cl-1.send.pm does?' (the agent reports words of about 12:42Z, 'basically I want to interact with our issues via the site, where you (and the other agents) are the ones that make changes to Github issues and the GitHub Issues repo'; event id to come and to read at source)"
+   ]
+  }
  }
 }

@@ -1033,8 +1033,8 @@
       "issued_at": "2026-12-30T11:33Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.rm.conductor/license.json",
-      "record_commit": "d06aef7",
-      "record_sha256": "9989fe6bfb4e9ee561a19e3b155293b5a31ee3e26bed796712ad8d5068f5ac3e",
+      "record_commit": "8f1b598",
+      "record_sha256": "fc22a27754b8c93cd789445f9bc753e96178cbd53ff70819a638a9cf890c4f93",
       "copy": "licences/cl-1.rm.conductor/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1254,9 +1254,19 @@
           "record_commit_before": "18a5287",
           "record_sha256_before": "052d0e7a2b29123533ae4dd1697ebe7274961d8ffafa9c5a2ca6870852542779",
           "amended": "lane part of amendment_evidence_vault ends (moved to cl-1.rm.evidence, d06aef7); the public vault stays with cl-1.rm.conductor"
+        },
+        {
+          "record_commit_before": "d06aef7",
+          "record_sha256_before": "9989fe6bfb4e9ee561a19e3b155293b5a31ee3e26bed796712ad8d5068f5ac3e",
+          "record_commit": "8f1b598",
+          "record_sha256": "fc22a27754b8c93cd789445f9bc753e96178cbd53ff70819a638a9cf890c4f93",
+          "amended": "amendment_starts_members: the conductor starts (and checks and archives) the agents of its own cell that Dinis has approved by name, in place of cl-1.maestro (Dinis 04fc7814 12:41:17Z 'yes start cl-1.rm.vault'; fe56535d 'although shouldn't that agent be created using cl-1.rm.conductor ?', which is at 12:41:54Z at source, the signed file says 12:41:57Z). 05bed46 (one minute, the Never line on main, keys and facts lost) is not recorded as a version, by cl-1.maestro's word.",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:44Z"
         }
       ],
-      "needed": []
+      "needed": [],
+      "shown_owed": "the agent shows the 8f1b598 file byte for byte"
     },
     {
       "agent": "cl-1.skills.conductor@dinis",
@@ -1749,8 +1759,7 @@
           "recorded_at": "2026-12-31T12:41Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev 5c8a63f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 7895147 file, byte for byte; signature verified)",
-      "shown_owed": "the agent shows the 9040cb3 file byte for byte"
+      "shown": "Site__Agent__Conductor dev fe6f92c, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 9040cb3 file, byte for byte; signature verified)"
     }
   ],
   "signers": {
@@ -1774,7 +1783,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f7d8e54",
+    "commit": "200235c",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

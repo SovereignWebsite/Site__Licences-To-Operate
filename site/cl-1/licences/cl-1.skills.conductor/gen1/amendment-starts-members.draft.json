@@ -1,0 +1,10 @@
+{
+ "for": "cl-1.skills.conductor@dinis gen 1",
+ "status": "DRAFT, unsigned; waits Dinis's words for this cell (as for cl-1.rm.conductor, 04fc7814 and fe56535d)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T12:44Z",
+ "asked_by": "cl-1.maestro, 31 Dec 12:43:08Z",
+ "change": "The conductor starts, checks and archives the agents of its own cell that Dinis has approved by name, in place of cl-1.maestro; each with Dinis's yes naming the agent, its JML round before work, and generation numbers in titles and sessions.json.",
+ "replaces": "in its Never line: '(new agents need Dinis's yes and are started by cl-1.maestro)' becomes '(new agents of its cell need Dinis's yes naming them, and it starts them)'",
+ "basis": "to come: Dinis's words for the skills cell, in cl-1.maestro's session or the conductor's"
+}
