@@ -518,6 +518,7 @@
         "amendment-repairs.draft.json",
         "amendment-side-page.draft.json",
         "amendment-step2.draft.json",
+        "amendment-vault-ends.draft.json",
         "licence.draft.json",
         "licence.json",
         "manifest.json",
@@ -1013,7 +1014,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "68a694d",
+    "commit": "a556951",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

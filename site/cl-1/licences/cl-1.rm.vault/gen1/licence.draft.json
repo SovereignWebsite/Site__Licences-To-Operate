@@ -22,7 +22,7 @@
   "never": "any other vault; deleting the vault on the server (Dinis's word); main; anything under .github/"
  },
  "reviews": {
-  "jml": "Site__Agent__JML dc6d604 (pass at 414f69d)",
+  "jml": "Site__Agent__JML c4bbcd8 (pass at 13035fd, plan v3)",
   "semgrep": "PENDING (plan, README)",
   "accountant": "PENDING (account B)",
   "abp": "PENDING (account C)",
@@ -41,11 +41,13 @@
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; title; Licence: trailer.",
  "key": "site/keys/cl-1.rm.vault.json in Site__Agent__Dev (17f339e, signing sha256:141d733b12376e14)",
- "area_commit": "414f69d; plan v2 e3c1fe8 (both verified)",
+ "area_commit": "13035fd (plan v3; verified); earlier e3c1fe8, 414f69d",
  "open": [
   "semgrep: plan and README",
   "account B accountant",
   "account C ABP and security",
-  "one vault, one writer: cl-1.rm.conductor's public evidence vault (bc3f898, 68fc66a) ends or is set apart in the same signing"
- ]
+  "basis of the access use: cl-1.maestro to say whether 04fc7814 and 1873ebb9 suffice"
+ ],
+ "with_this_licence": "In the same commit cl-1.rm.conductor's part on the public evidence vault ends (cl-1.maestro 12:54:17Z), save one last commit into the old vault s6u7z8er saying it is closed and where the new one is; then cl-1.rm.conductor deletes its writing key and says so, and cl-1.maestro's sealed spare of that key goes too. The old vault stays readable unless Dinis wants it deleted. cl-1.rm.evidence's private-lane amendment is unchanged.",
+ "basis_question": "The access use rests on 04fc7814 ('yes start cl-1.rm.vault') and 1873ebb9 (30 Dec, 'what you should create is a vault ... it's a public vault', to cl-1.rm.conductor); neither says in so many words that a NEW vault is made with that access (the agent and cl-1.jml note it). For cl-1.maestro: enough, or one line to Dinis?"
 }

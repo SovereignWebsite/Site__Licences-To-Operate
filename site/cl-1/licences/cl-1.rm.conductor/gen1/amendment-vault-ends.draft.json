@@ -1,0 +1,9 @@
+{
+ "for": "cl-1.rm.conductor@dinis gen 1",
+ "status": "DRAFT, unsigned; signed in the same commit as cl-1.rm.vault's licence",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T12:55Z",
+ "asked_by": "cl-1.maestro, 12:54:17Z",
+ "change": "Its part on the public evidence vault (amendment_evidence_vault bc3f898; new vault 68fc66a, s6u7z8er) ends, save one last commit into s6u7z8er: a line that it is closed and where the new vault (cl-1.rm.vault's) is. Then it deletes its writing key of s6u7z8er and says so (time, how), and cl-1.maestro's sealed spare of that key is deleted too. The old vault stays readable unless Dinis wants it deleted. cl-1.rm.evidence's amendment on Dinis's private lane is unchanged.",
+ "reason": "one vault, one writer: cl-1.rm.vault becomes the sole writer of the cell's public vault"
+}

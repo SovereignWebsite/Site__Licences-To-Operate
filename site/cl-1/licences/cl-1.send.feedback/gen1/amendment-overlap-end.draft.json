@@ -1,0 +1,9 @@
+{
+ "for": "cl-1.send.feedback@dinis gen 1 (recorded also for cl-1.send.design)",
+ "status": "DRAFT, unsigned; holds from now on cl-1.maestro's word (12:54:58Z)",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T12:55Z",
+ "asked_by": "cl-1.maestro, 12:54:58Z",
+ "change": "In the key condition, 'for at most 48 hours from the hand-over' becomes: 'until v0.2.75 is live and the lane is switched to cl-1.send.feedback's key, and at the latest 2027-01-03T18:00Z'. Everything else as before: both read, only one deletes from the lane; after the end without the proof the key goes back to one holder, cl-1.send.design, and the issuer tells cl-1.maestro.",
+ "reason": "Messages seals for cl-1.send.design's key until v0.2.75 is live (cl-1.maestro)."
+}
