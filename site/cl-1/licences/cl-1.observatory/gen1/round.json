@@ -1,0 +1,37 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.observatory",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtPUhCvPshWMF2rHopF",
+ "parent": "cl-1.maestro@dinis gen 2",
+ "opened_at": "2026-12-31T12:22Z",
+ "route": "LIVE (a push to site/observatory/ in Site__Agent__Maestro is live; it keeps .github/workflows/observatory.yml): every review before signing: JML, the accountant, and account C's behaviour policy and security (rule of 30 December).",
+ "home": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/observatory/ (1a81186e)",
+ "key": "site/keys/cl-1.observatory.json in Site__Agent__Maestro (signing sha256:9febadb252cd54e0, names its session, active)",
+ "verified": "1a81186e signed by cl-1.observatory@dinis (ssh-keygen against site/keys at its parent), both trailers",
+ "basis_read_at_source": [
+  "21cfb7e4-ee4f-4223-9623-9443bbd0809c (12:17:42Z, cl-1.maestro's session): 'on the observatory is but that name needs a tweak since this is about GitHub and agents activities right? we also need to make sure that the info collected (a couple times a day) is available on the sgit admin pages'",
+  "d90019c2 (14 Dec 00:30:20Z): 'yes, push the daily workflow' (per cl-1.maestro; to read at source)"
+ ],
+ "asked_now": [
+  "a second daily slot in .github/workflows/observatory.yml (exact patch read by cl-1.security.semgrep, on Dinis's words for that change)",
+  "a small public activity.json for the Send admin pages",
+  "a possible rename of the page"
+ ],
+ "open": [
+  "setup.json and role.md in the new form (lane, basis with event ids, repositories, credentials as one least-access sentence, no environment or task ids, budget with quote_rule and model)",
+  "cl-1.jml joiner review",
+  "accountant review (account B)",
+  "account C behaviour policy and security reviews"
+ ],
+ "draft_notes": [
+  "A workflow change only as an exact patch cl-1.security.semgrep has read, on Dinis's words for that change.",
+  "The admin site is not its to push (cl-1.send.issues makes the page; it gives the data file)."
+ ],
+ "reviews_wanted": {
+  "jml": "cl-1.jml (asked by the issuer)",
+  "accountant": "via cl-1.maestro to account B",
+  "abp": "via cl-1.maestro to account C",
+  "security": "via cl-1.maestro to account C"
+ }
+}

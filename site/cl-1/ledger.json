@@ -69,9 +69,10 @@
       ],
       "recorded_at": "2026-12-24T10:25Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
-      "shown": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/licence/licence.json (agent's report, 24 Dec)",
+      "shown": "Site__Agent__Conductor dev 322b026, site/factory/dinis-cruz/cl-1/send/licence/licence.json (the 3898b41 file, byte for byte; signature verified)",
       "notes": [
-        "Before the licence it used a Send access credential of its environment to push the vault comparing Send and other tools (issue 338, work Dinis asked for in its session); value never printed or committed. A use with a general basis and no named yes, not an incident (cl-1.maestro, 24 Dec): Dinis, event bbfc1e5e, 2026-12-22T19:01:27Z, its session, on every account having the access key to create vaults, and Issues__Send #185. From the licence on: a named yes for each kind of use."
+        "Before the licence it used a Send access credential of its environment to push the vault comparing Send and other tools (issue 338, work Dinis asked for in its session); value never printed or committed. A use with a general basis and no named yes, not an incident (cl-1.maestro, 24 Dec): Dinis, event bbfc1e5e, 2026-12-22T19:01:27Z, its session, on every account having the access key to create vaults, and Issues__Send #185. From the licence on: a named yes for each kind of use.",
+        "Preview-tags one-off used and ended: Site__Agent__Conductor 4c0948e8, site/index.html only, 15 tags (og:image:type among them, one more than the 14 named; images on its own host); cl-1.maestro looked at the commit and accepts it."
       ],
       "amendments": [
         {
@@ -92,8 +93,7 @@
           "recorded_at": "2026-12-31T12:17Z"
         }
       ],
-      "shown_amended": "Site__Agent__Conductor dev b8b43e8f (verified, sha256 equal to 37a44c5's file)",
-      "shown_owed": "the agent shows the 3898b41 file byte for byte; the preview-tags commit id to the issuer"
+      "shown_amended": "Site__Agent__Conductor dev b8b43e8f (verified, sha256 equal to 37a44c5's file)"
     },
     {
       "agent": "cl-1.send.pm@dinis",
@@ -1507,11 +1507,12 @@
       "open": [
         "outside reviews (owed, account C)"
       ],
-      "shown_owed": "the agent shows the 3898b41 file byte for byte",
       "notes": [
-        "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent."
+        "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent.",
+        "Accountant C2 repaired: setup.json at 46f1db6 (per the agent); for cl-2.accountant's second look."
       ],
-      "amendments": []
+      "amendments": [],
+      "shown": "Site__Agent__Conductor dev 46f1db6, site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
     },
     {
       "agent": "cl-1.send.feedback@dinis",
@@ -1590,7 +1591,8 @@
       "shown_owed": "the agent shows the 3898b41 file byte for byte",
       "notes": [
         "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent.",
-        "cl-1.maestro changed the draft's key condition when signing: the page's own sign-in may hold the person's key in that page's memory only, sent only to OpenRouter, gone with Disconnect or on closing; keeping, making and sharing keys stay for the amendment."
+        "cl-1.maestro changed the draft's key condition when signing: the page's own sign-in may hold the person's key in that page's memory only, sent only to OpenRouter, gone with Disconnect or on closing; keeping, making and sharing keys stay for the amendment.",
+        "Accountant C2 repaired: 9ccadca (per cl-1.send.conductor); for cl-2.accountant's second look."
       ],
       "amendments": []
     },
@@ -1627,11 +1629,12 @@
       "open": [
         "outside reviews (owed)"
       ],
-      "shown_owed": "the agent shows the 3898b41 file byte for byte",
       "notes": [
-        "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent."
+        "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent.",
+        "Accountant C2 repaired: 4e119ba (per the agent); for cl-2.accountant's second look."
       ],
-      "amendments": []
+      "amendments": [],
+      "shown": "Site__Agent__Conductor dev 6c7512f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
     }
   ],
   "signers": {
@@ -1655,7 +1658,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "040d007",
+    "commit": "652c93a",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

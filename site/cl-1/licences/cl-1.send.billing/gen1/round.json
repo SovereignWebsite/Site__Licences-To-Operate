@@ -10,13 +10,18 @@
  "key": "site/keys/cl-1.send.billing.json in Site__Agent__Conductor (f62cbcd, signing sha256:f32afc935e08340c, names its session, active)",
  "verified": "f62cbcd and 484559d signed by cl-1.send.billing@dinis (ssh-keygen against site/keys at each parent), both trailers; no environment id; credentials as one general sentence",
  "basis_read_at_source": [
-  "1796243e (12:03:32Z, cl-1.send.conductor's session): 'can you also create an agent that is focused on billing? (i.e. our custom billing)' (relayed: said in the conductor's session)"
+  "1796243e (12:03:32Z, cl-1.send.conductor's session): 'can you also create an agent that is focused on billing? (i.e. our custom billing)' (relayed: said in the conductor's session)",
+  "10f8d8bf-0058-4a95-bd75-aea69a6fb69b (12:18:14Z, its own session): 'Confirm send.billing', to 'Do you confirm cl-1.send.billing for our own billing, with that lane?' (the question as the agent quotes it), read at source"
  ],
- "open": [
-  "Lane confirmation naming cl-1.send.billing, in its own session or cl-1.maestro's (the reviewers count words in the conductor's session as relayed); money is in the lane, so his own words matter"
- ],
+ "open": [],
  "reviews_wanted": {
   "jml": "pass, no conditions, at 484559d (Site__Agent__JML a61693a, verified)",
   "accountant": "cl-2.accountant via cl-1.maestro"
- }
+ },
+ "log": [
+  {
+   "at": "2026-12-31T12:22Z",
+   "note": "Lane confirmed (10f8d8bf). setup.json basis at fa36275; budget repaired 71615d6 (per cl-1.send.conductor). Waits: accountant."
+  }
+ ]
 }

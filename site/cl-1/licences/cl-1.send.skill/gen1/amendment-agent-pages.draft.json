@@ -1,0 +1,10 @@
+{
+ "for": "cl-1.send.skill@dinis gen 1",
+ "status": "DRAFT, unsigned",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T12:22Z",
+ "asked_by": "cl-1.maestro, 31 Dec 12:19:39Z",
+ "change": "At the ask of cl-1.send.conductor, patches in its own area for the pages of SGit Send that agents read (/agents/, /skills/, /use/agents/, /use/rest-api/) and their tests; handed in and never pushed; each read by cl-1.security.semgrep. Not: the access card or any other page, and nothing that touches keys or the format.",
+ "basis": "Dinis, cl-1.maestro's session, 22 Dec 2026, event de6ded86, on approvals for Send's code (per cl-1.maestro, who widens the licence under it).",
+ "recorded": "Two patches of 31 December went beyond its licence (words on pages, one test): disclosed by the agent itself, pushed by nobody, joined only through the conductor; a deviation, no consequence (cl-1.maestro)."
+}
