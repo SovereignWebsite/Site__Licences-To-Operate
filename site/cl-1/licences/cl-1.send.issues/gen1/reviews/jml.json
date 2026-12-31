@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__JML dev bc6c312, site/factory/dinis-cruz/cl-1/licence/cl-1.send.issues/jml.json",
+ "sha256_at_source": "8f9a096a6a7cce8d35ded40dc0a853ce0d0f3b5dfb73012d7810dee258d0f72d",
+ "result": "conditions (JML-IS1 blocking: no session title)",
+ "reviewer": "cl-1.jml@dinis gen 9",
+ "verified": "bc6c312 signed by cl-1.jml@dinis (ssh-keygen against site/keys at its parent)",
+ "note": "A pointer, not a copy, under the issuer's rule for public files."
+}

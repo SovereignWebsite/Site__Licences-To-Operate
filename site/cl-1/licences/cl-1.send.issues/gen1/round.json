@@ -18,7 +18,7 @@
   "setup.json credentials: drop the present-not-used list; only the least-access condition"
  ],
  "reviews_wanted": {
-  "jml": "cl-1.jml (asked by the agent)",
+  "jml": "conditions at Site__Agent__JML bc6c312 (verified): JML-IS1 blocking (session title)",
   "accountant": "cl-2.accountant via cl-1.maestro (once the area is clean)"
  }
 }
