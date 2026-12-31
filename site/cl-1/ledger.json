@@ -532,7 +532,8 @@
       "shown": "Site__Agent__Conductor dev a4a33df, site/factory/dinis-cruz/cl-1/send.design/licence/licence.json (the 0d1b146 file, byte for byte; signature verified)",
       "notes": [
         "changed from draft: Push to dev, after Dinis's words of 28 Dec 14:38:58Z, event b3102796: 'yes let that designer (and the agents here) push to dev'.",
-        "Answers to account C at 9bca648 and 52d10a9 (DS2 to DS6, G1 to G6, A1, A2 per the agent; model by role kept out of pushed files by its instructions). DS1 open: asked of Dinis in its session about 15:07Z."
+        "Answers to account C at 9bca648 and 52d10a9 (DS2 to DS6, G1 to G6, A1, A2 per the agent; model by role kept out of pushed files by its instructions). DS1 open: asked of Dinis in its session about 15:07Z.",
+        "31 Dec 2026: when cl-1.send.feedback begins to drain the feedback lane, this agent stops, deletes its copy of the lane's reading key (recorded by both), and its licence loses the lane by amendment (cl-1.maestro, 11:53Z)."
       ],
       "amendments": [
         {
@@ -1476,7 +1477,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "c468b57",
+    "commit": "e6b6f7a",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
