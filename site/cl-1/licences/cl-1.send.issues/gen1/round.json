@@ -10,11 +10,10 @@
  "key": "site/keys/cl-1.send.issues.json in Site__Agent__Conductor (de87432, signing sha256:51ba2d673ad7bcee, names its session, active)",
  "verified": "de87432 and 88c6ca7 signed by cl-1.send.issues@dinis (ssh-keygen against site/keys at each parent), both trailers",
  "basis_read_at_source": [
-  "d441a12b (11:52:38Z, cl-1.send.conductor's session): 'also do we have an agent here just for GitHub issues, I want to do some focused work on that' (a question, relayed; does not name the agent)"
+  "d441a12b (11:52:38Z, cl-1.send.conductor's session): 'also do we have an agent here just for GitHub issues, I want to do some focused work on that' (a question, relayed; does not name the agent)",
+  "591f1cad-301c-4356-a854-ef89730398e9 (12:05:37Z, its own session): 'hi, so you own the issues UX and workflows ...'"
  ],
- "open": [
-  "Lane confirmation naming cl-1.send.issues, in its own session or cl-1.maestro's (asked by the agent in its session)"
- ],
+ "open": [],
  "reviews_wanted": {
   "jml": "pass at e44c23e (Site__Agent__JML 08c287b, verified)",
   "accountant": "cl-2.accountant via cl-1.maestro (once the area is clean)"
@@ -27,6 +26,10 @@
   {
    "at": "2026-12-31T12:02Z",
    "note": "cl-1.maestro: no draft until Dinis answers in the agent's session (he may want the lane wider); cl-1.maestro naming it to Dinis is no confirmation."
+  },
+  {
+   "at": "2026-12-31T12:10Z",
+   "note": "Lane named by Dinis (591f1cad). 6614c19 verified. Licence draft written."
   }
  ]
 }
