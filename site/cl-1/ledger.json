@@ -1064,7 +1064,7 @@
       "open": [
         "Behaviour policy and security reviews of another account: they follow. Until then this licence covers nothing that puts a site or a product live."
       ],
-      "shown": "Site__Agent__Conductor dev 11aaa33, site/factory/dinis-cruz/cl-1/rm/licence/licence.json (the 8f1b598 file, byte for byte; signature verified)",
+      "shown": "Site__Agent__Conductor dev 79dff7b, site/factory/dinis-cruz/cl-1/rm/licence/licence.json (the abbd0ee file, byte for byte; signature verified)",
       "notes": [
         "Signed under non-live-agents-sign-before-outside-reviews (Dinis 7e8697b4). cl-1.maestro changed the issuer's draft in four places: nothing live before the outside reviews; Site__Skills out of cl-1.skills.conductor until an amendment (cl-1.send.tools keeps it, its removal not signed); workflow exception for Issues__Skills; other accounts by pull request only.",
         "Agent reports pushes to Issues__RiskMandate dev under the licence, with only the two workflow files that cl-1.security.semgrep had read; nothing else live.",
@@ -1275,8 +1275,7 @@
           "recorded_at": "2026-12-31T12:48Z"
         }
       ],
-      "needed": [],
-      "shown_owed": "the agent shows the abbd0ee file byte for byte"
+      "needed": []
     },
     {
       "agent": "cl-1.skills.conductor@dinis",
@@ -1781,8 +1780,7 @@
           "recorded_at": "2026-12-31T12:48Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev fe6f92c, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 9040cb3 file, byte for byte; signature verified)",
-      "shown_owed": "the agent shows the abbd0ee file byte for byte"
+      "shown": "Site__Agent__Conductor dev 69f6a8a, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the abbd0ee file, byte for byte; signature verified)"
     }
   ],
   "signers": {
@@ -1806,7 +1804,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f1823c2",
+    "commit": "7b780e8",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
