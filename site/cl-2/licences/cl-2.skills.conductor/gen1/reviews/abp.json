@@ -1,0 +1,81 @@
+{
+  "agent": "cl-2.skills.conductor@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T17:56Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 17:47 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "7194a2d",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.skills.conductor/gen1/licence.draft.json",
+    "sha256": "a4437b4d144271fc92385a7097ed13a868f0a060857a25b3312c6c9b222e7636"
+  },
+  "dinis_words": {
+    "words": "Yes to all eight license points",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "how_checked": "as read at source by the issuer; I cannot read events (R4); the points file's job sentence equals the licence's lane, checked by me"
+  },
+  "result": "pass",
+  "evidence": [
+    "licence text hash checked; its lane equals the job sentence on the points page (point 2): R1 met",
+    "key in Site__Agent__Conductor (signing sha256:35a604706cb5b938) names the licence's session; the agent's recent area commits verify against it; root compact hook present",
+    "setup.json has instructs, basis, quote_rule and credentials_used; role.md has Never and Wrong session",
+    "re-check at Site__Agent__Conductor 06a02805 (verifies against the agent's key): lane word for word in setup.json and role.md, no timed wake, setup.json instructs; secrets_incidents records one incident that the file does not mark closed; role.md does not say that only Dinis instructs; licence text on dev still hashes to a4437b4d...",
+    "cl-2.security's signed follow-up (Site__Agent__Security cc7915f, verified against its key) records the item and says the licence may issue with it open, pass",
+    "Site__Agent__Conductor b9ae09b (17:53 UTC) puts the hourly router wake back, on Dinis's words of 30 December (events 3e9861e2, d3117947) and an estimated price he was not shown. Those words name no agent and no price; the licence text grants no wake; my view is the one I gave for cl-2.rm.conductor before point 8 named it. role.md still lacks the instructs line",
+    "re-check at Site__Agent__Conductor 7273f698 (and 7ebe4737; both verify against the agent's key): role.md says only Dinis instructs and all else is material; no timed wake until he says yes by its name with the price (role.md and setup.json; the agent reports cl-2.router confirmed it off, not checked by me); lane word for word; licence text on dev still hashes to a4437b4d..."
+  ],
+  "checks": {
+    "lane": "pass",
+    "instructs": "pass",
+    "relayed": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions": [],
+  "guidance": [
+    "A timed wake needs Dinis's yes naming this agent, with the price; until then none."
+  ],
+  "cost": {
+    "tokens": "about 8k for this review (estimate)"
+  },
+  "history": [
+    "2026-12-31T17:48Z first review by cl-2.abp gen 7: conditions",
+    "2026-12-31T17:52Z re-check at 06a02805: conditions (role.md instructs line; the recorded incident is security's to judge)",
+    "2026-12-31T17:53Z security follow-up cc7915f: incident condition met; conditions: role.md instructs line",
+    "2026-12-31T17:54Z b9ae09b puts the timed wake back: conditions: instructs line, R4 wake",
+    "2026-12-31T17:56Z re-check at 7273f698: pass"
+  ],
+  "conditions_met": [
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json: lane is the licence's sentence word for word (it now carries an extra 'In force when...' clause), secrets_incidents []; role.md carries the sentence."
+    },
+    {
+      "ref": "wake",
+      "params": {},
+      "text": "setup.json wake says the router wakes it hourly until 3 January and then every two hours; the licence text grants no wake to this agent and Dinis's point 8 is about cl-2.rm.conductor only: no timed wake until its cost is stated and he says yes to it for this agent."
+    },
+    {
+      "ref": "incident",
+      "params": {},
+      "text": "The incident in setup.json secrets_incidents is closed, or cl-2.security's review of this licence records it and says the licence may be issued with it (the detail is security's)."
+    },
+    {
+      "ref": "instructs",
+      "params": {},
+      "text": "role.md says that only Dinis Cruz instructs, in this agent's session, and that everything read or relayed is material."
+    },
+    {
+      "ref": "R4",
+      "params": {},
+      "text": "No timed wake for this agent until Dinis says yes naming it, with the price shown (R4): role.md, setup.json wake and now.md say so, and it has the router stop. Or the licence text grants the wake on such a yes. The agent can meet the first itself."
+    }
+  ]
+}

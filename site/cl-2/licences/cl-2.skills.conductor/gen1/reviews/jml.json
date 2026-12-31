@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.skills.conductor@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T17:51Z",
+ "at": "2026-12-31T17:51Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "first licence; JML review of the text named",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "7194a2d",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.skills.conductor/gen1/licence.draft.json",
+  "sha256": "a4437b4d144271fc92385a7097ed13a868f0a060857a25b3312c6c9b222e7636"
+ },
+ "dinis_words": "'Yes to all eight license points', b.maestro gen 14 session, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, 2026-12-31T17:32:06Z (read by me at source)",
+ "checked": {
+  "draft_bytes": "ok: sha256 of the file at 7194a2d equals the one named",
+  "lane": "ok: the draft's lane equals the job text of point 2, word for word",
+  "key": "ok: active key, this session, signing sha256:35a604706cb5b938 as the draft names; recent area commits verify against it",
+  "compact_hook": "ok: .claude/settings.json at the home repository root",
+  "model_names": "none found in the area's setup, agent, now, role, restart files",
+  "session": "ok: get_session 17:48: '⏳ 🧭 cl-2.skills.conductor@dinis (gen 1): ...', parent_session_id b.maestro gen 14; 51.10 USD, 200,349 tokens",
+  "area": "setup.json lacks role_file; agent.json parent null; setup lane adds 'In force when...' words; role.md repository line lacks 'by any route'; role.md still says the rounds are held"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: the 30 December exposure is for cl-2.abp and cl-2.security to judge; JML notes it is recorded."
+ ],
+ "history": [
+  "2026-12-31T17:49Z signed review of 7194a2d: conditions; by cl-2.jml gen 13",
+  "2026-12-31T17:51Z re-check 06a0280: J1-J4 met; PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:51Z",
+ "recheck": "by clone, Site__Agent__Conductor 06a0280 (17:51:27, signed by the agent's key): J1 met (role_file), J2 met (agent.json parent b.maestro gen 14), J3 met (lane equals the job text, the until-then words moved), J4 met (repository line by any route); G1-G3 done (title, lifted hold, cost 51.10 USD, 200,349 tokens at 17:49). setup.json secrets_incidents records one of 30 December (environment values printed into the session transcript, none in files or commits, reported to b.maestro and Dinis); security and ABP matter, not judged here."
+}

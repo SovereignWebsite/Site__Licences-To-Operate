@@ -1,0 +1,48 @@
+{
+  "agent": "cl-2.rm.conductor@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+  "decision": "issue",
+  "decided_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
+  "decided_at": "2026-12-31T17:36Z",
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "d640fe339a66c788b06103e30965406668e602e808ec02ea6ceb31808441236b",
+      "source_commit": "b7d990d4cb51de13dd61383a2d4132d947bb2e5b",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "ade6b1031ba742c4d4ef1147231ac1051c1457c1f13d9fc5c3f79ed1225961bd",
+      "source_commit": "1a7928172bb3764918ce311471be26aa3eef53c6",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "889bc932e506574fb743ba1456dbd505362671542e59ea7070acbca273e49921",
+      "source_commit": "2696fc73b4653b6877b473102d8e1ea3495ccbdd",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "452c5d2f4652a58d70eb50e490f28084cbad7a348cec76a9a423b5b99bb5e16b",
+      "source_commit": "5a3386a51ad33604d1dc21f8c512e8071ca7c3d7",
+      "result": "pass",
+      "shown": "pass"
+    }
+  },
+  "standing_notes": [
+    "Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's",
+    "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet (its round of 9 December was stopped by the hold). b.maestro, 31 Dec 2026 ~17:39 UTC: its signatures of today stand meanwhile; cl-3.security-accountant (account C) does the security review of its licence."
+  ],
+  "basis": "all four reviewers signed pass",
+  "r1": "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2026-12-31T17:32:06Z, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source: 'Yes to all eight license points' (Site__Agent__Maestro dev 12d01e6, account-b/decisions/2026-12-31__the-seven-licence-points.md: point 1 lifts the 9 December hold, point 2 confirms this job word for word, point 3 names the issuer).",
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json",
+    "sha256": "3ec388419035924b5f9a5226aa3d0343a5dbe2ee2f448c1ef1c68de0ca8d4bf3"
+  }
+}

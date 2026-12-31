@@ -1,0 +1,35 @@
+{
+ "agent": "cl-2.rm.conductor@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:35Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "b824d5b",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json",
+  "sha256": "3ec388419035924b5f9a5226aa3d0343a5dbe2ee2f448c1ef1c68de0ca8d4bf3"
+ },
+ "hold": "Lifted by Dinis Cruz, b.maestro's session, 2026-12-31T17:32:06Z, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, 'Yes to all eight license points' (read by me at source with get_event; points in Site__Agent__Maestro account-b/decisions/2026-12-31__the-seven-licence-points.md at 45b87da: 1 lifts the hold, 8 is the router wake)",
+ "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec 2026",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Conductor dev at c6bdfe0 (clone): site/factory/dinis-cruz/cl-2/rm.conductor/; the text diffed against bed1b39 (changes apply Dinis's yes; wakes now read as he said; no cost change)",
+ "result": "pass",
+ "evidence": [
+  "Hash of the text at b824d5b checked: 3ec38841...4bf3.",
+  "C1 met: now.md cost line 17:34Z, 118.18 USD (estimate), 174,424 tokens (get_session), pushes counted, paid tools none.",
+  "C2 met: the text and setup.json wake hourly until 3 Jan 09:00 UTC, then only for a message or a task (Dinis, point 8, event 057cbe42).",
+  "Budget block and paid-services line in order; empty hourly wake about 0.36 USD measured."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Note tokens before and after at each compaction; the last ones were not written down.",
+  "About 118 USD in 42 hours: the working wakes are the cost, so batch work into them."
+ ],
+ "first_review": {
+  "licence_text_commit": "bed1b39",
+  "sha256": "8322973ae7bc0f48acfe27a1acf1e3da6b29327cf318ea0cf7dbe5f8beaed191",
+  "result": "conditions C1 C2, met at Conductor c6bdfe0",
+  "checked_at": "2026-12-31T17:34Z"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.observability@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:36Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "d4a8fc2",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observability/gen1/licence.draft.json",
+  "sha256": "9536c2a5d41c4cd8613f97caa9ea1dd85f37e36dfa9c1bace8582f5a61c41ab7"
+ },
+ "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Dev dev at 363b1e7 (clone): site/factory/dinis-cruz/cl-2/observability/",
+ "result": "pass",
+ "evidence": [
+  "get_session at 17:36 UTC: 7.66 USD (estimate), 362,381 tokens of context, close to the 367,000 compaction point; created 13:45 UTC.",
+  "setup.json: owner, paid_tools none, daily_budget none, cost_line; no quote_rule, model or paid-services line. Wake: 'cl-2.router every four hours, once the first good round is agreed'.",
+  "now.md: cost line is from 14:13 UTC (2.93 USD, no tokens). It records an 'hourly wake' at 17:10 UTC, which neither setup.json nor the licence text allows.",
+  "The licence text: no schedule of its own; the four-hour wake does not run until priced and Dinis says yes; 400-day limit not applied until confirmed; vault writes on his yes (866b99fc)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "It is near its compaction point, so each wake now resends the most it can: compact before a scheduled wake is priced, and price a wake after that."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:39Z",
+  "repository_checked": "Site__Agent__Dev dev (clone), fix 33aa856",
+  "C1": "met: now.md cost line 7.66 USD, 362,381 tokens (get_session 17:36 UTC), 13 commits, paid tools none",
+  "C2": "met: setup.json budget has quote_rule, model, metered_services and what daily_budget 'none' means",
+  "C3": "met: the hourly wakes were cl-2.router messages; it asked the router to leave it out until Dinis says yes (router's confirmation still to come); setup.json wake says no timed wake until then",
+  "text_hash": "unchanged: 9536c2a5...1ab7",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 to C3 (17:36 UTC), met at follow_up"
+}

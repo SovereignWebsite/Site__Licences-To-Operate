@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.rm.picture@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T17:59Z",
+ "at": "2026-12-31T17:59Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "first licence; JML review of the text named",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "72de85d",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.picture/gen1/licence.draft.json",
+  "sha256": "2969669035fe0eb192e7cda5aa5a1b4c0510bb8f8743d0c4a87e74b9029fe415"
+ },
+ "dinis_words": "'Yes to all eight license points', b.maestro gen 14 session, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, 2026-12-31T17:32:06Z (read by me at source)",
+ "checked": {
+  "draft_bytes": "ok: sha256 of the file at 72de85d equals the one named",
+  "lane": "ok: the draft's lane equals the job text of point 2, word for word",
+  "key": "ok: active key, this session, signing sha256:3391d210f1df5d41 as the draft names; recent area commits verify against it",
+  "session": "ok: get_session 17:58: '🟢 🖼️ cl-2.rm.picture@dinis (gen 1)', parent_session_id cl-2.rm.conductor's session; 13.89 USD, 310,609 tokens; asks Dinis whether commit lines name the model",
+  "area": "setup.json lacks compact_hook and title; agent.json parent null; setup lane differs; cost line says not known (13:53)",
+  "compact_hook": "ok: .claude/settings.json at the Site__Agent__Dev root",
+  "model_names": "none found in the area's setup, agent, now, role, restart files"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: commit lines: the standing rule is no model names in pushed files or commit trailers; co-author plain 'Claude'."
+ ],
+ "history": [
+  "2026-12-31T17:58Z signed review of 72de85d: conditions; by cl-2.jml gen 13",
+  "2026-12-31T17:59Z re-check c1f1fb2: J1-J4 met; PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:59Z",
+ "recheck": "by clone, Site__Agent__Dev c1f1fb2 (17:59:26, signed by the agent's key): J1 met (compact_hook, title), J2 met (parent cl-2.rm.conductor), J3 met (lane equals the job text), J4 met (13.89 USD, 310,609 tokens at 17:58); G1 met for new commits (co-author plain 'Claude'); earlier commits name a model and stay (no history rewrite). No model names in the area's files."
+}

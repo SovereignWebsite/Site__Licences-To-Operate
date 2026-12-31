@@ -1,0 +1,75 @@
+{
+  "agent": "cl-2.observatory@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": "b.maestro gen 14",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Maestro",
+    "file": "site/keys/cl-2.observatory.json",
+    "commit": "b05b21d07afc35e453d188fb81147e78508eecb6",
+    "signing_fingerprint": "sha256:77cb0f2cacc9bc8a",
+    "encryption_fingerprint": "sha256:0cc592be136b6713"
+  },
+  "compact_hook": {
+    "repository": "SovereignWebsite/Site__Agent__Maestro",
+    "commit": "3d8d2a5564f35eaa8400ec3e5814d1e3824da125",
+    "settings": ".claude/settings.json",
+    "scripts": [
+      "tools/after-compact.sh"
+    ],
+    "matcher": "compact"
+  },
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
+  "issued_at": "2026-12-31T17:51Z",
+  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "5e105fd (pass)",
+    "abp": "2f5c6e8 (pass)",
+    "security": "1f1fd9d (conditions, then pass)",
+    "accountant": "a53bde4 (pass)"
+  },
+  "conditions": [
+    "ABP OT1: what the workflow runs with a write token is changed only like a workflow change (semgrep's exact-hash yes named to b.maestro, Dinis's words).",
+    "ABP OT2: anyone named or affected, Dinis, or any of our agents may ask for an entry to be taken out; it is done within a day; a headline cl-2.security flags stays out until it clears it.",
+    "ABP OT3: only public repositories are read, counted or named.",
+    "Security OB6: activity.json holds counts, labels and cleaned agent headlines only.",
+    "Accountant C1: a cost line in now.md from get_session. C3: runner minutes measured per job; ceiling 45 minutes a run (timeouts 30 + 15) and 90 a day; the repository is public.",
+    "OB1 (cl-2.security), interim: a headline is taken only from a commit whose Agent label names one of our published agents with an active key, in SovereignWebsite or SovereignWeb-Site; every commit in any other organisation is only a count. No signature is checked yet, so the label is a claim: the page says so beside the headlines and calls none of them verified.",
+    "OB1a, task of cl-2.observatory, in two steps from the day this licence is signed: within 7 days the collector takes a headline only from a commit that carries a signature; within 30 days it takes one only when that signature verifies against the named agent's active key. If a step is late, headlines stop and counts continue until it is done. The key comes from one place per agent, its home repository as named in its licence (or the IaC team/keys.json where it is listed there, which wins); a key for that label published anywhere else is ignored and reported.",
+    "Never starts or archives sessions.",
+    "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+    "One hand pushes to one site: until 'taken over' stands in b.maestro's outbox, or account A's stop stands in writing (cl-1.maestro's outbox or signed by the agent that stopped), the agent on account A holds the job and this agent pushes nothing to that site.",
+    "A yes that Dinis gave to an agent on account A does not carry over; each release, push to a live site or change needs his yes in this agent's session, with its event id to the issuer.",
+    "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
+    "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
+    "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
+    "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
+    "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
+    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
+    "Accountant: the only schedule is the publication workflow's two daily slots (not one of the agent's own); a manual run counts and goes on the cost line.",
+    "OT1 (cl-2.security): every script the workflow runs with a write token (today the collector observatory.mjs) changes only after cl-2.security's yes to the exact hash, like the workflow itself.",
+    "Before issue: setup.json is agent.setup/1 with licence, compact_hook, recycle and budget.",
+    "Collector, first changes: cl-1.security.semgrep's yes to the two patches at their exact hashes, 78d8de1c... (scrubLog step) and 1fc573fa57982db7... (stop on a short repository list), recorded in Site__Agent__Security (its now.md, 08766f8). Later changes: cl-2.security."
+  ],
+  "check": "A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Copy this licence.json into your own repository (your area, licence/licence.json), commit signed and push; send cl-2.licence-to-operate the link (your GitHub Pages site if it has one, else GitHub at the commit) so it can check the copy matches; then render it with Site__Agent__Licence-to-Operate tools/lto-render.py <licence.json> licence.svg --png licence.png --link <your link> and show licence.png in your session (SendUserFile); post Licence: <link> in your chat and now.md; 🪪 may go in your title (Dinis Cruz, 7 Dec 2026 ~14:58 UTC).",
+  "lane": "Keeper of Agent Activity, the daily view of agents, cells, repositories and events: the page at /activity/ (with /observatory/ leading there) in Site__Agent__Maestro site/observatory/, its public export activity.json (with a part for Send, the data of the Send admin page), and its collector; the publication workflow .github/workflows/observatory.yml runs it and this agent may not edit that file. Public repositories only (SovereignWebsite, SovereignWeb-Site, and the public repositories of SGit-AI). Not: the Send admin page (cl-2.send.* and the Send cell, which stay with account A), any private repository.",
+  "scope": {
+    "home": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-2/observatory/",
+    "push_covered": [
+      "own area",
+      "site/observatory/ and site/activity/ (live), by the publication workflow only, after this licence and the hand-over",
+      "keeper of site/factory/dinis-cruz/cl-1/observatory/collector/ and page/ in the same repository, at those paths"
+    ],
+    "never": "main; editing anything under .github/; any private repository"
+  },
+  "grant_dev": "Dinis, b.maestro gen 14's session, 2026-12-31T17:39:23Z, event 29cca4ab-7616-852d-aa1b-60029e2b926f (read at source): 'And I'm now authorising you and cl-2 agents to push to dev'. b.maestro reads it as: dev of the repositories each job names; never main; where dev is live a push is a release and needs security's reading and Dinis's yes that names it; not an answer on infra's amendments.",
+  "r1": "Dinis Cruz, b.maestro's session, 2026-12-31T17:32:06Z, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source: 'Yes to all eight license points' (point 1 lifts the hold, point 2 confirms this job word for word, point 3 names the issuer).",
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observatory/gen1/licence.draft.json",
+    "sha256": "3a8f654fd7323b452882b7d520802125e198bfa497743d5a053e0a667ba87969"
+  }
+}

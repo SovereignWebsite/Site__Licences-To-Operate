@@ -1,0 +1,34 @@
+{
+  "agent": "cl-2.rm.evidence@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T17:58Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (hold lifted: event 057cbe42)",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "72de85d",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.evidence/gen1/licence.draft.json",
+    "sha256": "adb2611dc456592cfc64af2b80a3fbff82e967dbace22c0fbec7326753b97450"
+  },
+  "result": "pass",
+  "checked": [
+    "The text's sha256 matches at 72de85d.",
+    "Key in Site__Agent__Dev active, signing sha256:f0c933852177349b, this session. 12 commits with its Agent trailer all verify G; no private key or token pattern.",
+    "Three of its commits wrote drafts/cl-2.rm.evidence/lane/, outside what a draft covered: it says so in now.md (15:21), moved the programs to its area, and b.maestro decided they stay and no more go there.",
+    "setup.json: credentials_used names GitHub, the session tools and its own key.",
+    "Session created 2026-12-31T13:48:58Z; read at 17:57 UTC: about 24.20 USD (an estimate), 306,557 tokens."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 Where this text asks for cl-2.security's yes to bytes, a run, a picture or a release, I cannot give one until Dinis confirms my wider lane in my session.",
+    "G2 setup.json: add secrets_incidents [].",
+    "G3 write nothing more under drafts/cl-2.rm.evidence/."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The programs' correctness, the pictures and runs; the other three reviews."
+  ]
+}

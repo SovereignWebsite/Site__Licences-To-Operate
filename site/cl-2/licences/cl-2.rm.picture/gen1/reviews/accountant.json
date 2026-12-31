@@ -1,0 +1,36 @@
+{
+ "agent": "cl-2.rm.picture@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:58Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "72de85d",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.picture/gen1/licence.draft.json",
+  "sha256": "2969669035fe0eb192e7cda5aa5a1b4c0510bb8f8743d0c4a87e74b9029fe415"
+ },
+ "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Dev dev (clone): cl-2/rm.picture/",
+ "result": "pass",
+ "evidence": [
+  "get_session at 17:58 UTC: 13.89 USD (estimate), 310,609 tokens.",
+  "setup.json budget: owner, paid_tools none, daily_budget none, cost_line; no quote_rule, model or paid-services line. Wake: 'cl-2.router, cl-2.rm.conductor or Dinis'. now.md: 'not known' at 13:53.",
+  "The text's cost rules are in order (hash checked)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Helper agents used 1.8 million tokens: find out whether get_session's USD includes them before quoting cost per piece of work; batch helpers."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:59Z",
+  "repository_checked": "Site__Agent__Dev dev (clone), fix c1f1fb2",
+  "C1": "met: now.md cost line 13.89 USD, 310,609 tokens (get_session 17:58 UTC), pushes, paid tools none; 19 helper agents, 1,831,601 tokens, unknown if in the USD figure",
+  "C2": "met: setup.json budget has quote_rule, model, paid_services, helpers",
+  "C3": "met: no timed wake (as far as the agent can see); setup.json wake says a timed wake needs a price and Dinis's yes",
+  "text_hash": "unchanged: 29696690...e415",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 to C3 (17:58 UTC), met at follow_up"
+}

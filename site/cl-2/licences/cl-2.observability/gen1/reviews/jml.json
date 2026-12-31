@@ -1,0 +1,44 @@
+{
+ "agent": "cl-2.observability@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T17:40Z",
+ "at": "2026-12-31T17:40Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "first licence (takes over from cl-1.observability); JML review of the text named",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "d4a8fc2",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observability/gen1/licence.draft.json",
+  "sha256": "9536c2a5d41c4cd8613f97caa9ea1dd85f37e36dfa9c1bace8582f5a61c41ab7"
+ },
+ "dinis_words": {
+  "licence": "'Yes to all eight license points', b.maestro gen 14 session, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, 2026-12-31T17:32:06Z (read by me at source)",
+  "drain": "'Yes yes please drain, do you have the vault keys? (Btw how did you received them)', this agent's session, event 866b99fc-a27c-80d3-a4bd-56f0c96d328c, 2026-12-31T17:32:46Z (read by me at source)"
+ },
+ "checked": {
+  "draft_bytes": "ok: sha256 of the file at d4a8fc2 equals the one named",
+  "lane": "ok: the draft's lane equals the job text of point 2, word for word; setup.json words it 'the three sites' (G1)",
+  "key": "ok: site/keys/cl-2.observability.json (Site__Agent__Dev) active, this session, signing sha256:2e42fd077b739b0c as the draft names; the last 6 commits of the area verify against it",
+  "session": "ok: get_session 17:36 UTC: '🟢 ⏳ 📈 cl-2.observability@dinis (gen 1)', parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+  "setup_json": "parent and lane given; no 'compact_hook' key of its own (only inside 'recycle') and no 'title' (J1; the draft's condition 20 asks for compact_hook before issue)",
+  "agent_json": "parent is null (J2)",
+  "role_md": "ok: Never list (with the repository line 'by any route') and 'Wrong session'",
+  "now_md": "last cost line USD 2.93 at 14:13; get_session reads 7.66 USD and 362,381 tokens at 17:36, near its compaction threshold of 367k (J3)",
+  "compact_hook": "ok: .claude/settings.json at the Site__Agent__Dev root; files not run by me",
+  "model_names": "none found in setup.json, agent.json, now.md, role.md, restart.md",
+  "not_checked": "the vaults and programs, the counting and privacy conditions (security, accountant, ABP), account A's side"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: setup.json's lane says 'every four hours' (from the start prompt); the job in the licence has no schedule, and condition 11 keeps the router wake off until its cost is stated and Dinis says yes: say so there or drop the words."
+ ],
+ "history": [
+  "2026-12-31T17:36Z signed review of d4a8fc2: conditions J1-J3; by cl-2.jml gen 13",
+  "2026-12-31T17:40Z re-check 33aa856: J1-J3 met; PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:40Z",
+ "recheck": "by clone, Site__Agent__Dev 33aa856 (17:39:29, signed by the agent's key; key files unchanged): J1 met (compact_hook its own key, title), J2 met (agent.json parent b.maestro gen 14), J3 met (cost line USD 7.66, 362,381 tokens at 17:36); G2 and G3 as the agent reports (compacted 17:36, reloaded from restart.md; answered the keys question), not read by me. Draft d4a8fc2 still the text on dev (same sha256)."
+}

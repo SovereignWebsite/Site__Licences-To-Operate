@@ -1,0 +1,49 @@
+{
+ "agent": "cl-2.infra@dinis, gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T17:44Z",
+ "at": "2026-12-31T17:44Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "first licence, with amendments A1, A2, A3, A5, A6; JML review of the text named",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "6c9057f",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen1/licence.draft.json",
+  "sha256": "0d6485c09b4d1eeb10952b3a326b5394c2a2fab60764b766cf5b6ec1f0116fc5"
+ },
+ "dinis_words": {
+  "amendments": "'Yes to' the page account-b/decisions/2026-12-31__what-cl-2.infra-may-do-next.md (Site__Agent__Maestro b445816), b.maestro gen 14 session, event 84973477-3d5b-8a7c-86e1-c945744235d2, 2026-12-31T17:39:52Z (read by me at source; the page read)"
+ },
+ "checked": {
+  "draft_bytes": "ok: sha256 of the file at ff7e02b equals the one named",
+  "key": "ok for gen 2: SovereignWebsite__IaC team/keys.json entry cl-2.infra@dinis active, this session, signing sha256:a519076ced252b5e as the draft names",
+  "session": "ok: get_session 17:42 UTC: cl-2.infra@dinis (gen 2), parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14), idle, asking 'May I make these two changes?'",
+  "old_key": "not met: entry factory.b@SovereignWebsite.dinis (signing 2b10c38549602a84) is still active",
+  "authority": "not met: nothing read gives Dinis's words for the cl-2.infra key entry or its policy entry; the page he said yes to does not speak of them",
+  "area": "not met: Site__Agent__Infra has no cl-2 area (no setup.json, agent.json, role.md, now.md, restart.md)",
+  "compact_hook": "files present at the root of Site__Agent__Infra and SovereignWebsite__IaC (.claude/settings.json); whether this session loads one that reloads its own state is not shown, with no restart.md to reload",
+  "not_checked": "the sealed security point, A1 to A6 as powers (security, ABP), accountant matters"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: these four are the draft's own 'before issue' items; nothing in the text itself is wrong for JML.",
+  "G2: until 'taken over', cl-1.infra does this work (conditions 12 and 22); push nothing to IaC before issue.",
+  "G3: the text now also allows a key file at Site__Agent__Infra site/keys/cl-2.infra.json while agent_key names the IaC entry: publish the same public key there (not a new one), or say which one the licence is valid for."
+ ],
+ "history": [
+  "2026-12-31T17:42Z signed review of ff7e02b: conditions J1-J4; by cl-2.jml gen 13",
+  "2026-12-31T17:43Z signed again on text 27bc213: conditions J1-J4 unchanged; by cl-2.jml gen 13",
+  "2026-12-31T17:44Z signed on text 45abc8c: PASS with C1-C3 after issue; by cl-2.jml gen 13",
+  "2026-12-31T17:44Z signed on text 6c9057f: PASS (C1-C3 after issue); by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:44Z",
+ "recheck": "text 45abc8c (checked): my J1 to J4 became conditions after issue (b.maestro's request, my call). Accepted: the area and a compaction reload are due within the hour after issue and nothing under A1 to A6 is done before; neither the policy entry nor the factory.b entry is relied on and nothing under policy/ is changed until Dinis answers. The cl-2.infra key entry itself is accepted as published under the standing rule that an agent publishes its own key (the chain verifies); Dinis has not spoken of it. Text 6c9057f (sha256 checked): two security conditions added, both narrowing (a listed range before any IaC push; one named change at a time until Dinis answers the sealed proposal); PASS stands on it.",
+ "conditions_after_issue": [
+  "C1: the area (key file first: the same public key as in IaC team/keys.json), setup.json, agent.json, role.md, now.md, restart.md and a compaction reload published within the hour after issue; the issuer checks then.",
+  "C2: Dinis's answer on the policy entry and on the factory.b entry (retired, or kept on his words), with event ids; two active keys for this role until then.",
+  "C3: for this generation the reload may be restart.md with b.maestro pointing to it after a compaction; the next generation starts in Site__Agent__Infra, where the hook runs."
+ ]
+}

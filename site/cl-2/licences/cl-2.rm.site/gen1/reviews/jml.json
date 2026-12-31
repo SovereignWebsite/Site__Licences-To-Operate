@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.rm.site@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T17:50Z",
+ "at": "2026-12-31T17:50Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "first licence; JML review of the text named",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "7194a2d",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.site/gen1/licence.draft.json",
+  "sha256": "1a084174e5150a07af32d524bbe57aeae9d1c83ea16cc81d9b69c81eb1de64dd"
+ },
+ "dinis_words": "'Yes to all eight license points', b.maestro gen 14 session, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, 2026-12-31T17:32:06Z (read by me at source)",
+ "checked": {
+  "draft_bytes": "ok: sha256 of the file at 7194a2d equals the one named",
+  "lane": "ok: the draft's lane equals the job text of point 2, word for word",
+  "key": "ok: active key, this session, signing sha256:33cec321f523bad1 as the draft names; recent area commits verify against it",
+  "compact_hook": "ok: .claude/settings.json at the home repository root",
+  "model_names": "none found in the area's setup, agent, now, role, restart files",
+  "session": "ok: get_session 17:48: '🟡 🌐 cl-2.rm.site@dinis (gen 1)', parent_session_id is cl-2.rm.conductor's session, as setup.json says; 25.89 USD, 298,532 tokens; asks Dinis to release the closed hand-back page once licensed",
+  "area": "setup.json lacks compact_hook as its own key and title; agent.json parent null; setup.json lane differs from the job text; last cost line 15:28 UTC"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: your open question to Dinis (release once licensed) is his; a yes before issue is not a licence."
+ ],
+ "history": [
+  "2026-12-31T17:49Z signed review of 7194a2d: conditions; by cl-2.jml gen 13",
+  "2026-12-31T17:50Z re-check 1263137: J1-J4 met; PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:50Z",
+ "recheck": "by clone, Site__Agent__Dev 1263137 (17:50:29, signed by the agent's key): J1 met (compact_hook, title), J2 met (agent.json parent cl-2.rm.conductor), J3 met (lane equals the job text), J4 met (25.89 USD, 298,532 tokens at 17:48). Draft 7194a2d unchanged in what I reviewed."
+}

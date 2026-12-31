@@ -1,0 +1,56 @@
+{
+  "agent": "cl-2.observatory@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T17:50Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 17:47 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "7194a2d",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observatory/gen1/licence.draft.json",
+    "sha256": "3a8f654fd7323b452882b7d520802125e198bfa497743d5a053e0a667ba87969"
+  },
+  "dinis_words": {
+    "words": "Yes to all eight license points",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "how_checked": "as read at source by the issuer; I cannot read events (R4); the points file's job sentence equals the licence's lane, checked by me"
+  },
+  "result": "pass",
+  "evidence": [
+    "licence text hash checked; its lane equals the job sentence on the points page (point 2): R1 met",
+    "key in Site__Agent__Maestro (signing sha256:77cb0f2cacc9bc8a) names the licence's session; the agent's recent area commits verify against it; root compact hook present",
+    "setup.json has basis (relayed, not read at source by the agent), quote_rule and wake by cl-2.router with no schedule of its own; role.md names Dinis as the only one who instructs",
+    "re-check at Site__Agent__Maestro 5f9fa83 (verifies against the agent's key; its area only): setup.json lane word for word, instructs, secrets_incidents [], credentials_used, wake by message only (it records four hourly router wakes on 31 Dec, 14:09 to 17:09 UTC, and that their stop was asked); role.md carries the lane and a Wrong session line; licence text on dev still hashes to 3a8f654f..."
+  ],
+  "checks": {
+    "lane": "pass",
+    "instructs": "pass",
+    "relayed": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions": [],
+  "guidance": [
+    "Its home is in Site__Agent__Maestro: cl-4.abp's draft R17 (not in abp/policies.json) concerns attaching a maestro's repository; check with b.maestro.",
+    "Four hourly router wakes ran before this licence: the router's owner confirms the stop."
+  ],
+  "cost": {
+    "tokens": "about 8k for this review (estimate)"
+  },
+  "history": [
+    "2026-12-31T17:48Z first review by cl-2.abp gen 7: conditions",
+    "2026-12-31T17:50Z re-check at 5f9fa83: pass"
+  ],
+  "conditions_met": [
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json: lane (it has none), instructs, secrets_incidents [], credentials_used; role.md carries the licence sentence and a Wrong session line naming owners."
+    }
+  ]
+}

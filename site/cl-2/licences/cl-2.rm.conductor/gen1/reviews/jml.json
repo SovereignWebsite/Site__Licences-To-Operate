@@ -1,0 +1,46 @@
+{
+ "agent": "cl-2.rm.conductor@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T17:35Z",
+ "at": "2026-12-31T17:35Z",
+ "signed": true,
+ "result": "pass",
+ "conditions": [],
+ "kind": "first licence (takes over from cl-1.rm.conductor); JML review of the frozen text",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "b824d5b",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json",
+  "sha256": "3ec388419035924b5f9a5226aa3d0343a5dbe2ee2f448c1ef1c68de0ca8d4bf3"
+ },
+ "dinis_words": {
+  "session": "session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+  "at": "2026-12-31T17:32:06Z",
+  "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+  "words": "Yes to all eight license points",
+  "read": "by me with get_event at source; the points: Site__Agent__Maestro dev 12d01e6, account-b/decisions/2026-12-31__the-seven-licence-points.md (point 1 lifts the hold of 9 December, 2 confirms the jobs, 3 names the issuer)"
+ },
+ "checked": {
+  "draft_bytes": "ok: sha256 of the file at b824d5b equals the one named; supersedes the review of bed1b39 (5e4a2d8)",
+  "lane": "ok: the draft's lane equals the job text of cl-2.rm.conductor in the points file, word for word",
+  "key": "ok: site/keys/cl-2.rm.conductor.json (Site__Agent__Conductor) active, this session, signing sha256:11fadc006af53b85 as the draft names; the area commits of this agent sampled (22f6a96, ba7d134, 25ce601, a04c863) verify against it",
+  "session": "ok: get_session 17:33 UTC: '🟢 ▶️ 🧭 cl-2.rm.conductor@dinis (gen 1): taking over RiskMandate', parent_session_id session_01Kw9UwFF68a65ZgYuy11P3x (b.maestro gen 14)",
+  "area": "ok: agent.json and setup.json parent b.maestro gen 14; compact_hook present; lane as the draft; no model names; earlier J1 to J3 met (004efb9), J4 met in the text",
+  "cost": "top line at 17:10 UTC: 117.06 USD, no token figure (G1)",
+  "not_checked": "the sites' own repositories; ABP, security and accountant matters; sessions.json row",
+  "changes_since_bed1b39": "read: RM1 (mail link allowed), the second set of release trees and their reader, the router wake as in point 8, R7 and point 7 named with the event, scope marks now name the event, r1 quotes the yes, status says the hold is lifted; lane unchanged and still the job text word for word; key, session and area as in this record (checked 17:33 UTC). Nothing in them changes the JML result; the release readers and trees are security's matter, not checked."
+ },
+ "guidance": [
+  "G1: put context tokens with the cost figure (get_session 17:33: 118.18 USD, 174,424 tokens)."
+ ],
+ "follow_up": "a new generation or key takes a new round (mover review)",
+ "history": [
+  "2026-12-31T15:16Z first review of the draft at 6d4894b: conditions J1-J4; by cl-2.jml gen 13",
+  "2026-12-31T15:16Z marked as an informal note, not a signed review, on the issuer's correction",
+  "2026-12-31T15:18Z informal re-check: J1-J3, G2 met (004efb9); ready to sign b81bd1e after Dinis's words",
+  "2026-12-31T17:33Z signed review of bed1b39: PASS; by cl-2.jml gen 13",
+  "2026-12-31T17:35Z signed review updated to b824d5b: PASS; G2 done; by cl-2.jml gen 13"
+ ]
+}

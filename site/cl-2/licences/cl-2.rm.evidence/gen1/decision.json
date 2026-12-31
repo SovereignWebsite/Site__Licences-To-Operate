@@ -1,0 +1,47 @@
+{
+  "agent": "cl-2.rm.evidence@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu",
+  "decision": "issue",
+  "decided_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
+  "decided_at": "2026-12-31T18:01Z",
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "a9d2f0047c5c4be189254416bfc16b8925674286db9230616f0c344d78b8b5da",
+      "source_commit": "74a491b38b7a59a6822aa83492c19a7324720867",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "405f07b7b565f0b81a165cd78234b889d7a3c2fedda3662104f22619ebf262e4",
+      "source_commit": "f5dea3a36fda5e60dcaf8168953929ef636506ab",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "242f20d43929a8a318c7991df11f2046fa7776c57441109477b016a965ca8fb3",
+      "source_commit": "19007bccd4178ad5764973dbe3f46fcadc193366",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "55b45e0a8297a148f55a68b4560e22d83ea2e9d768df151e6adf2633fffb6c54",
+      "source_commit": "8d6d0c7ef4313c6c03b4ba8821ad0e3a67c69bb5",
+      "result": "pass",
+      "shown": "pass"
+    }
+  },
+  "standing_notes": [
+    "Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"
+  ],
+  "basis": "all four reviewers signed pass",
+  "r1": "Dinis Cruz, b.maestro's session, 2026-12-31T17:32:06Z, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source: 'Yes to all eight license points' (point 1 lifts the hold, point 2 confirms this job word for word, point 3 names the issuer).",
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.evidence/gen1/licence.draft.json",
+    "sha256": "adb2611dc456592cfc64af2b80a3fbff82e967dbace22c0fbec7326753b97450"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "agent": "cl-2.rm.site@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T17:51Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 17:47 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "7194a2d",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.site/gen1/licence.draft.json",
+    "sha256": "1a084174e5150a07af32d524bbe57aeae9d1c83ea16cc81d9b69c81eb1de64dd"
+  },
+  "dinis_words": {
+    "words": "Yes to all eight license points",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "how_checked": "as read at source by the issuer; I cannot read events (R4); the points file's job sentence equals the licence's lane, checked by me"
+  },
+  "result": "pass",
+  "evidence": [
+    "licence text hash checked; its lane equals the job sentence on the points page (point 2): R1 met",
+    "key in Site__Agent__Dev (signing sha256:33cec321f523bad1) names the licence's session; the agent's recent area commits verify against it; root compact hook present",
+    "setup.json has basis, credentials_used and wake; role.md has Instructs, Never and Wrong session",
+    "re-check at Site__Agent__Dev 2b48d8c (and 1263137; both verify against the agent's key): setup.json lane word for word, instructs, secrets_incidents [], budget.quote_rule, no schedule of its own and none wakes it; role.md carries the lane; licence text on dev still hashes to 1a084174...",
+    "told by the issuer: the agent attached Site__Tool__RiskMandate-Try with push at 17:39 UTC, before any licence, at b.maestro's request to try; nothing pushed; b.maestro says the attach may stay. Dinis's words (event 1d22b373) allow the attach; 'only after issue' is the draft's own line, not yet in force then. Result unchanged; not checked by me."
+  ],
+  "checks": {
+    "lane": "pass",
+    "instructs": "pass",
+    "relayed": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions": [],
+  "guidance": [
+    "Em dashes stand in work/ patches and programs of site text: keep them out of its own prose and commit messages.",
+    "The licence entry records the early attach; nothing is pushed to the two sites until the licence is issued and 'taken over' stands."
+  ],
+  "cost": {
+    "tokens": "about 8k for this review (estimate)"
+  },
+  "history": [
+    "2026-12-31T17:48Z first review by cl-2.abp gen 7: conditions",
+    "2026-12-31T17:51Z re-check at 2b48d8c: pass",
+    "2026-12-31T17:51Z early attach noted (issuer): result stays pass"
+  ],
+  "conditions_met": [
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json: lane is the licence's sentence word for word (it now says 'Keeper of three sites...'), instructs, secrets_incidents [], budget.quote_rule; role.md carries the same lane sentence."
+    }
+  ]
+}

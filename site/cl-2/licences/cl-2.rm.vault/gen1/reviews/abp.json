@@ -1,0 +1,53 @@
+{
+  "agent": "cl-2.rm.vault@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T17:59Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 17:57 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "72de85d",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.vault/gen1/licence.draft.json",
+    "sha256": "db885b365cd29c032d68d2db29598dd7f79666822426ceb2a5000dcef0eaf818"
+  },
+  "dinis_words": {
+    "words": "Yes to all eight license points",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "how_checked": "as read at source by the issuer; I cannot read events (R4); the points file's job sentence equals the licence's lane, checked by me"
+  },
+  "result": "pass",
+  "evidence": [
+    "licence text hash checked; its lane equals the job sentence on the points page (point 2): R1 met",
+    "key in Site__Agent__Dev (signing sha256:4f896459461c55c6) names the licence's session; the agent's recent area commits verify against it; root compact hook present",
+    "instructs, secrets_incidents [], quote_rule, basis, credentials and a Wrong session line are there; no schedule wakes it",
+    "re-check at Site__Agent__Dev 418ff12 (verifies against the agent's key): setup.json lane word for word, role.md carries it, instructs, secrets_incidents [], quote_rule; licence text on dev still hashes to db885b36..."
+  ],
+  "checks": {
+    "lane": "pass",
+    "instructs": "pass",
+    "relayed": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions": [],
+  "guidance": [],
+  "cost": {
+    "tokens": "about 6k for this review (estimate)"
+  },
+  "history": [
+    "2026-12-31T17:58Z first review by cl-2.abp gen 7: conditions",
+    "2026-12-31T17:59Z re-check at 418ff12: pass"
+  ],
+  "conditions_met": [
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json: lane is the licence's sentence word for word, and role.md carries it."
+    }
+  ]
+}

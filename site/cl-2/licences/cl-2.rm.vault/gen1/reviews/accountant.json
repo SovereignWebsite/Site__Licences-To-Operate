@@ -1,0 +1,34 @@
+{
+ "agent": "cl-2.rm.vault@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:58Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "72de85d",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.vault/gen1/licence.draft.json",
+  "sha256": "db885b365cd29c032d68d2db29598dd7f79666822426ceb2a5000dcef0eaf818"
+ },
+ "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Dev dev (clone): cl-2/rm.vault/",
+ "result": "pass",
+ "evidence": [
+  "get_session at 17:58 UTC: 17.91 USD (estimate), 183,841 tokens.",
+  "setup.json budget complete (quote_rule, model, metered services with the vault access). Wake: none; no schedule, cl-2.router neither. No vault made yet, so C3 (tokens of the first run) is not measured; it is in the text.",
+  "The text's cost rules are in order (hash checked)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Per-run cap of 1 MB is in plan.md part 9. Who pays the vault server's storage is still not known; C3 is measured with the first run."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T18:00Z",
+  "repository_checked": "Site__Agent__Dev dev (clone), fix 418ff128",
+  "C1": "met: now.md cost line 17.91 USD, 183,841 tokens (get_session 17:58 UTC), pushes counted",
+  "text_hash": "unchanged: db885b36...f818",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 (17:58 UTC), met at follow_up"
+}

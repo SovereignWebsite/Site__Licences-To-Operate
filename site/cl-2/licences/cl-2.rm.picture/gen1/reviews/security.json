@@ -1,0 +1,34 @@
+{
+  "agent": "cl-2.rm.picture@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T17:58Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (hold lifted: event 057cbe42)",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "72de85d",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.picture/gen1/licence.draft.json",
+    "sha256": "2969669035fe0eb192e7cda5aa5a1b4c0510bb8f8743d0c4a87e74b9029fe415"
+  },
+  "result": "pass",
+  "checked": [
+    "The text's sha256 matches at 72de85d.",
+    "Key in Site__Agent__Dev active, signing sha256:3391d210f1df5d41, this session. 11 commits with its Agent trailer all verify G; only its area and its own key file; no private key or token pattern.",
+    "setup.json: credentials_used names GitHub, the session tools and its own key.",
+    "Session created 2026-12-31T13:48:51Z; read at 17:57 UTC: about 13.89 USD (an estimate), 310,609 tokens."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 Where this text asks for cl-2.security's yes to bytes, a run, a picture or a release, I cannot give one until Dinis confirms my wider lane in my session.",
+    "G2 pin the picture format's version and sha256 before its first use.",
+    "G3 setup.json: add secrets_incidents [].",
+    "G4 its open question on commit lines: no model names in trailers; a plain 'Claude' only."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The programs' correctness, the pictures and runs; the other three reviews."
+  ]
+}

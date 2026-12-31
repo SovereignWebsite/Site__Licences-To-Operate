@@ -1,0 +1,35 @@
+{
+ "agent": "cl-2.rm.evidence@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:58Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "72de85d",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.evidence/gen1/licence.draft.json",
+  "sha256": "adb2611dc456592cfc64af2b80a3fbff82e967dbace22c0fbec7326753b97450"
+ },
+ "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Dev dev (clone): cl-2/rm.evidence/",
+ "result": "pass",
+ "evidence": [
+  "get_session at 17:58 UTC: 24.20 USD (estimate), 306,557 tokens.",
+  "setup.json budget complete (quote_rule, model, metered services with the lane server). Wake: none, and no schedule wakes it (cl-2.router does not, per cl-2.rm.conductor). now.md: 'about 18 US dollars, own estimate, 14:27'.",
+  "The text's cost rules are in order (hash checked)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Never an own estimate on the cost line: 'unknown' when get_session gives nothing.",
+  "Record tokens per run analysed, as the text says."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T18:00Z",
+  "repository_checked": "Site__Agent__Dev dev (clone), fix db06ae7",
+  "C1": "met: now.md cost line 24.20 USD, 306,557 tokens (get_session 17:58 UTC), pushes counted",
+  "text_hash": "unchanged: adb2611d...7450",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 (17:58 UTC), met at follow_up"
+}

@@ -1,0 +1,77 @@
+{
+  "agent": "cl-2.rm.picture@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": "cl-2.rm.conductor gen 1 (started by it, get_session, per cl-2.jml)",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Dev",
+    "file": "site/keys/cl-2.rm.picture.json",
+    "commit": "22f0ba5703aa8045b776c72c9ca4c43fb5335ffe",
+    "signing_fingerprint": "sha256:3391d210f1df5d41",
+    "encryption_fingerprint": "sha256:622cb24493a1c41b"
+  },
+  "compact_hook": {
+    "repository": "SovereignWebsite/Site__Agent__Dev",
+    "commit": "2b0c2088c6ffb5d0f7946af6dbc7e6a4d324d939",
+    "settings": ".claude/settings.json",
+    "scripts": [
+      "tools/after-compact.sh"
+    ],
+    "matcher": "compact"
+  },
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
+  "issued_at": "2026-12-31T18:00Z",
+  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "519a8ed (pass)",
+    "abp": "19aaade (pass)",
+    "security": "19007bc (pass)",
+    "accountant": "648764f (pass)"
+  },
+  "conditions": [
+    "A picture in cl-1.send.skill's format uses that format from its one place, at a fixed version whose sha256 is checked, never copied. A picture of another kind (a PNG with a ZIP behind it, built by a program copied from cl-2.rm.evidence's source) is allowed and says where its program came from. Either way, no picture that carries files goes out before cl-2.security has read it.",
+    "A policy picture is never called 'safe' or 'verified'; it says plainly that a signature proves which key signed, not who holds it or that the policy is right.",
+    "Cannot put anything live: no push to riskmandate.ai, no release; its work reaches the site only through cl-2.rm.conductor.",
+    "Issues__RiskMandate: branches cl-2/rm-<number>, files only in issues/rm-<number>/work/, comments and pull requests; never main; nothing under .github/.",
+    "Yes-gates hold: nothing paid, no new session (for repositories, see Repositories), nothing published or sent outside, without Dinis's yes in its session. Any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes first.",
+    "Never starts or archives sessions.",
+    "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+    "One hand pushes to one site: until 'taken over' stands in b.maestro's outbox, or account A's stop stands in writing (cl-1.maestro's outbox or signed by the agent that stopped), the agent on account A holds the job and this agent pushes nothing to that site.",
+    "A yes that Dinis gave to an agent on account A does not carry over; each release, push to a live site or change needs his yes in this agent's session, with its event id to the issuer.",
+    "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
+    "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
+    "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
+    "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
+    "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
+    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
+    "This licence stops if cl-2.rm.conductor's key is swapped without a mover review.",
+    "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only.",
+    "No force-push, its own unmerged branches included.",
+    "Helper agents inside its own session are not sessions; their tokens count in its cost line.",
+    "Sent outside (R7), Issues__RiskMandate and Issues__Skills only: Dinis's join prompt (Site__Agent__Maestro, cl-1/start-prompts/join-riskmandate-and-skills.md lines 17 to 21, read at source): 'this message is my yes, and you do not need to ask me again, to: ... take any free task, comment on issues, and create issues, in [those two]; push branches of your own there, and open, update and close your own pull requests'. b.maestro: he gave it to account B on 29 Dec 23:58:26Z, event 7987f301 (not read by the issuer: only the short id is at hand). No merge, no push to dev or main from it. Anywhere else, sending outside stands only on words of his that name it.",
+    "On Dinis's event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z: point 4 the pull requests and comments."
+  ],
+  "check": "A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Copy this licence.json into your own repository (your area, licence/licence.json), commit signed and push; send cl-2.licence-to-operate the link (your GitHub Pages site if it has one, else GitHub at the commit) so it can check the copy matches; then render it with Site__Agent__Licence-to-Operate tools/lto-render.py <licence.json> licence.svg --png licence.png --link <your link> and show licence.png in your session (SendUserFile); post Licence: <link> in your chat and now.md; 🪪 may go in your title (Dinis Cruz, 7 Dec 2026 ~14:58 UTC).",
+  "lane": "Pictures of RiskMandate's behaviour policies and the licence a person leaves with: keeping the programs of the existing pictures working, new pictures such as 'Just a chat' and 'One job', and help to cl-2.rm.evidence with these two; handed in as pull requests. Not: the picture format of cl-1.send.skill (stays on account A), the pages (cl-2.rm.site), running any counting, pushes to riskmandate.ai or releases (cl-2.rm.conductor), a security reading of its own work (cl-2.security).",
+  "scope": {
+    "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/rm.picture/",
+    "push_covered": [
+      "own area, and drafts/rm.picture/ in the same repository",
+      "SovereignWebsite/Issues__RiskMandate: branches cl-2/rm-<number>, files in issues/rm-<number>/work/, comments, pull requests"
+    ],
+    "read_only": [
+      "riskmandate.ai, all other repositories, and in its home repository drafts/rm.evidence/ and the area of cl-2.rm.site"
+    ],
+    "never": "main; a push to riskmandate.ai; releases; anything under .github/"
+  },
+  "grant_dev": "Dinis, b.maestro gen 14's session, 2026-12-31T17:39:23Z, event 29cca4ab-7616-852d-aa1b-60029e2b926f (read at source): 'And I'm now authorising you and cl-2 agents to push to dev'. b.maestro reads it as: dev of the repositories each job names; never main; where dev is live a push is a release and needs security's reading and Dinis's yes that names it; not an answer on infra's amendments.",
+  "r1": "Dinis Cruz, b.maestro's session, 2026-12-31T17:32:06Z, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source: 'Yes to all eight license points' (point 1 lifts the hold, point 2 confirms this job word for word, point 3 names the issuer).",
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.picture/gen1/licence.draft.json",
+    "sha256": "2969669035fe0eb192e7cda5aa5a1b4c0510bb8f8743d0c4a87e74b9029fe415"
+  }
+}

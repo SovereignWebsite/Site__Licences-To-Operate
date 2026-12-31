@@ -1,0 +1,47 @@
+{
+  "agent": "cl-2.observatory@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
+  "decision": "issue",
+  "decided_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
+  "decided_at": "2026-12-31T17:51Z",
+  "reviews": {
+    "jml": {
+      "file": "reviews/jml.json",
+      "sha256": "1523fe14d63b57c1fbabb1420a708ba583d4663bdf73843d363312ed86ad96c8",
+      "source_commit": "5e105fd6edef4bc63342241a619447e0ab80267c",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "abp": {
+      "file": "reviews/abp.json",
+      "sha256": "41a3b5a43151ed5b9b2b9f1a27f993898900d36f532cb9c4459e947aebf7f5d3",
+      "source_commit": "2f5c6e877fe021ad0612a27aabe1e9aa0d489551",
+      "result": "pass",
+      "shown": "pass"
+    },
+    "security": {
+      "file": "reviews/security.json",
+      "sha256": "d93d54aaa34bb96b47e6ecbfe2303ed7a3ae0a42b7e8b844c834bbaad05b489d",
+      "source_commit": "1f1fd9d8f59d75716d3a0f367b7d4196c70970ec",
+      "result": "pass",
+      "shown": "conditions, then pass"
+    },
+    "accountant": {
+      "file": "reviews/accountant.json",
+      "sha256": "37540d0a98758fc452d9c638eb6ad01a9fc50dd081bf429cb3e15dcdc7ab520a",
+      "source_commit": "a53bde4808f4b627cff70e25965f08500ad9527c",
+      "result": "pass",
+      "shown": "pass"
+    }
+  },
+  "standing_notes": [
+    "Security: account B environment least access (evidence/security-environment.json), the maestro's and Dinis's, not the agent's"
+  ],
+  "basis": "all four reviewers signed pass",
+  "r1": "Dinis Cruz, b.maestro's session, 2026-12-31T17:32:06Z, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source: 'Yes to all eight license points' (point 1 lifts the hold, point 2 confirms this job word for word, point 3 names the issuer).",
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observatory/gen1/licence.draft.json",
+    "sha256": "3a8f654fd7323b452882b7d520802125e198bfa497743d5a053e0a667ba87969"
+  }
+}

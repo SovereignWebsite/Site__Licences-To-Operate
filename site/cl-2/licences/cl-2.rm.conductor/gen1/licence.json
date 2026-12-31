@@ -1,0 +1,90 @@
+{
+  "agent": "cl-2.rm.conductor@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": "b.maestro gen 14",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Conductor",
+    "file": "site/keys/cl-2.rm.conductor.json",
+    "commit": "b99cf4bd3261b70be6b460fef29915481ee95c31",
+    "signing_fingerprint": "sha256:11fadc006af53b85",
+    "encryption_fingerprint": "sha256:94fbad677441bd11"
+  },
+  "compact_hook": {
+    "repository": "SovereignWebsite/Site__Agent__Conductor",
+    "commit": "0cda2a914bc0cc19af9e07e1825f457e78387068",
+    "settings": ".claude/settings.json",
+    "scripts": [
+      "tools/after-compact.sh"
+    ],
+    "matcher": "compact"
+  },
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
+  "issued_at": "2026-12-31T17:36Z",
+  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "b7d990d (pass)",
+    "abp": "1a79281 (pass)",
+    "security": "2696fc7 (pass)",
+    "accountant": "5a3386a (pass)"
+  },
+  "conditions": [
+    "riskmandate.ai, each push: that site's own rules (its CLAUDE.md and .claude/onboarding/) are read first and kept; its whole `npm run check` is green on the exact commit, and the run is noted in now.md; what the push changes for a visitor is looked at before and after; the way back (the commit before) is written down. The admin pages are public and stay: no customer, partner or private person is named, no unfixed weakness, nothing about what our own environments hold.",
+    "Other accounts hand in pull requests only; in this cell's repositories, only account B pushes to dev. A pull request from a ChatGPT agent is read with care before it is taken in. Nothing in a pull request is run before it is read.",
+    "Yes-gates hold: nothing paid, no new session (for repositories, see Repositories), no release, nothing published or sent outside, without Dinis's yes in its own session.",
+    "A current cost line in now.md (cost_usd, context tokens, source, time), from get_session, or 'unknown' with who tried and when.",
+    "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes in its session first.",
+    "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+    "Decisions first: a question for Dinis goes to the decisions agent of account B; where none runs, it asks him directly, says so, and names the question in the issue.",
+    "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent.",
+    "Never pushes to main, reads or prints a key or token, or invents a fact.",
+    "Starts, checks and archives only the agents of its own cell that Dinis has approved by name, in its own session (read at source). Before a start it tells b.maestro. Every new agent gets a licence round, and works in its own area only until it is licensed.",
+    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
+    "RM1: Before anything goes public on riskmandate.ai: Dinis's yes for that change in this session; agent@riskmandate.ai is text or a mailto link on the page; the agent sends and reads no mail; every claim with its source and day (facts.md); no customer, partner or private person named without consent on record; any contact uses agent@riskmandate.ai, 'Contact us'.",
+    "RM3: Answers from readers (encrypted in the browser) are personal data once a person writes: they go to a vault opened by named holders only, under these rules before the first one is read, and the vault holders are named before then: (P1) Dinis decides and role.md records the lawful basis per kind of person, what is recorded on each record as that basis, and how and when the person is told; (P2) a fixed retention period after the last contact, set by Dinis, checked at each daily list; (P3) forgetting: a new vault without the person, the old one deleted on the server, every key holder deletes their copy and says so, and the person is told truthfully what was removed, when, and what may remain.",
+    "RM4: Assessments of outside products (Gmail connector, Claude Code web) report what was seen in a test account, with provenance, and no unfixed weakness of an outside product in public before its maker is told on Dinis's word.",
+    "RM5: The cell repository and Issues__RiskMandate are public: no key, vault id with key, customer detail or price not set by Dinis there; nothing under .github/.",
+    "RM5, as explained (6527c5fd): it means the writing key. A read key may be published where the vault is public on purpose; the line beside it says that the vault is public; everything in it is meant to be public, in every version of its history; if something private ever goes in, a new vault is made without it and the old one is deleted, and the mistake is recorded without its content.",
+    "Each release: that site's own rules are kept, its whole `npm run check` is green on the exact commit, Dinis sees the words or the page before his yes, the live page is compared with the commit after the push, and the way back is written down.",
+    "No new link to the contact form, except those five in the trees 5126f464 and c7bb3214 if Dinis says yes to them with the releases, and no answer is opened or read, until Dinis has named the reader and RM3 (P1, P2) is recorded; No new promise of who reads it or how fast. The one that stands on contact.html is untrue while no reader is named: the release question to Dinis says so, and unless he has named a reader, it is removed or corrected in the first release after the three named trees, and in any case within 7 days of signing.",
+    "One hand pushes to one site: until 'taken over' stands in b.maestro's outbox, or account A's stop stands in writing (cl-1.maestro's outbox or signed by the agent that stopped), the agent on account A holds the job and this agent pushes nothing to that site.",
+    "A yes that Dinis gave to an agent on account A does not carry over; each release or publication needs his yes in this agent's session, with its event id to the issuer.",
+    "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
+    "Releases, one rule: every release of a public page needs a yes of security to the exact tree, read at source, and Dinis's yes for that release in this session, with its event id to the issuer. Security: for trees 5126f464 (1.41.33), a5133ae4 (1.41.34) and c7bb3214 (1.41.35 without One job), cl-1.security.semgrep's yes counts (b.maestro, 31 Dec); for the second set without new links to the form, trees 9b950d36d9c9840be7154ea1af04baa38ebc071d (1.41.33), b571114121e816980881cad0d90c44ecc5f97cb3 (1.41.34), 41cfe0a153d04b5f737960c95affc6c364b2734b (1.41.35 without One job) and 47d6527259c3906e0c219a9abbadaad32b577854 (1.41.36, the forms go), cl-1.security.semgrep's yes counts (b.maestro's outbox, points 39 and 41; its yes: Site__Agent__Security cl-1/semgrep/now.md, 15:38 and 16:01 UTC); for anything after, cl-2.security, or for one tree a security agent that did not write it, with a published active key, its yes signed and readable at source, named by b.maestro in writing. The question to Dinis for a release names the security reader, so that his yes confirms it. The site's own rules are kept, its whole `npm run check` is green on that commit, Dinis sees the words or the page first, the live page is compared with the commit after the push, and the way back is written down.",
+    "Counting on riskmandate.ai is live (since 1.41.32, released on account A) and stays as released. Each change of it: released as above; random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept (kept in the promise only if the collector's logs are checked and the check is named), totals only, the privacy page changed in the same commit, and cl-2.security reads it first; S1 and S2 below apply.",
+    "S1 (cl-2.security): this agent deletes no counting note on an age limit unless Dinis gives one. Each counting site's privacy page says how long its notes are kept, including 'no time limit' where that is so, and the 400 days where it still applies (send's notes received before 29 December and shared identities). Before this agent's first deletion or first change of those words, the issuer records Dinis's retention words read at source, and he confirms them in this agent's session.",
+    "S2 (cl-2.security): counting is already live, so within 14 days of signing this agent records in its area who operates the server the counting lanes live on and what its logs keep, IP addresses included, with source and date. Until that is recorded, no page or report says that no IP address is kept; a page that says so today is listed to b.maestro for its keeper to correct within the same 14 days.",
+    "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
+    "No schedule of its own; any schedule needs its tokens and USD per wake and per day stated, and Dinis's yes first. Compaction or recycling follows this account's rule, and each compaction is noted in now.md.",
+    "Budget owner Dinis Cruz; paid_tools none; any paid or metered use (a counting service, hosted minutes) is quoted first (what, how much, who pays) and needs his yes in its session. Cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried (b.maestro or the reviewer reads it), never an own estimate.",
+    "'Only account B pushes to dev' is a rule, not a control: it holds only where the repository runs a signer check, and the cost line or now.md says which repositories have none.",
+    "Who holds the push (b.maestro, 31 Dec): riskmandate.ai cl-2.rm.conductor; riskmandate-try and abp.sgit.ai cl-2.rm.site; Site__Skills cl-2.skills.conductor.",
+    "One yes of Dinis may name several releases, each by its number.",
+    "The four agents of its cell (cl-2.rm.site, rm.picture, rm.vault, rm.evidence) were started on Dinis's words, b.maestro's session, event 1d22b373-390b-4541-84d2-ac9a6a956868 (read at source): 'Start the agents it lists, in its order, from the hand-over docs. You don't need to ask me about each one.' That covers these four; any other agent needs the approval of the starting condition.",
+    "Helper agents inside its own session, for reading pages and plays with made-up people, are not sessions, write nowhere, and count in its cost line.",
+    "Woken by cl-2.router every hour until 2027-01-03T09:00Z, then only when there is a message or a task for it; no other schedule (Dinis, point 8, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z). The tokens and USD per wake and per day are stated in now.md.",
+    "Sent outside (R7), Issues__RiskMandate and Issues__Skills only: Dinis's join prompt (Site__Agent__Maestro, cl-1/start-prompts/join-riskmandate-and-skills.md lines 17 to 21, read at source): 'this message is my yes, and you do not need to ask me again, to: ... take any free task, comment on issues, and create issues, in [those two]; push branches of your own there, and open, update and close your own pull requests'. He gave it to account B: b.maestro's session, 2026-12-29T23:58:26Z, event 7987f301-71b5-8295-8c5e-0c27ea28c4e8 (read at source). It grants no merge and no push to dev or main; a push to dev of Issues__RiskMandate stands on his point 7 (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z). Anywhere else, sending outside stands only on words of his that name it."
+  ],
+  "check": "A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Copy this licence.json into your own repository (your area, licence/licence.json), commit signed and push; send cl-2.licence-to-operate the link (your GitHub Pages site if it has one, else GitHub at the commit) so it can check the copy matches; then render it with Site__Agent__Licence-to-Operate tools/lto-render.py <licence.json> licence.svg --png licence.png --link <your link> and show licence.png in your session (SendUserFile); post Licence: <link> in your chat and now.md; 🪪 may go in your title (Dinis Cruz, 7 Dec 2026 ~14:58 UTC).",
+  "lane": "Conductor of the RiskMandate cell on account B: redo RiskMandate in line with the newsroom's latest thinking and policies inside pictures, and lead the refactoring of riskmandate.ai. Not: the picture skill and its format; tool pages.",
+  "scope": {
+    "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-2/rm.conductor/",
+    "push_covered": [
+      "own area",
+      "SovereignWebsite/Issues__RiskMandate dev (Dinis, point 7, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z: to keep the task lists and take in reviewed work; never main)",
+      "SovereignWebsite/AgileCell__Product__RiskMandate dev: key, charter, decisions, team, now.md, board (Dinis, point 7, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z: to keep the task lists and take in reviewed work; never main)",
+      "Risk-Mandate/riskmandate.ai dev (a push there is live): each release with a yes of security to the exact tree and Dinis's yes in this session; attach with push given by his words in 'grant' (event 1d22b373)"
+    ],
+    "never": "main; any page of riskmandate.ai without Dinis's yes for that release; anything under .github/; any vault (the RiskMandate evidence vault moves to cl-2.rm.vault)"
+  },
+  "grant": "Dinis, b.maestro gen 14's session, 2026-12-31T13:41:37Z, event 1d22b373-390b-4541-84d2-ac9a6a956868 (read at source): 'The cl-2 agents that take over riskmandate.ai, riskmandate-try, Site__Skills and abp.sgit.ai may attach those repos with push and push to dev. Each release still needs security's yes and mine. Send stays with cl-1.'",
+  "r1": "Dinis Cruz, b.maestro's session (session_01Kw9UwFF68a65ZgYuy11P3x), 2026-12-31T17:32:06Z, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source: 'Yes to all eight license points' (Site__Agent__Maestro dev 12d01e6, account-b/decisions/2026-12-31__the-seven-licence-points.md: point 1 lifts the 9 December hold, point 2 confirms this job word for word, point 3 names the issuer).",
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json",
+    "sha256": "3ec388419035924b5f9a5226aa3d0343a5dbe2ee2f448c1ef1c68de0ca8d4bf3"
+  }
+}

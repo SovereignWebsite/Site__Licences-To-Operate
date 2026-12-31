@@ -1,0 +1,120 @@
+{
+  "agent": "cl-2.rm.site@dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
+  "generation": 1,
+  "account": "cl-2 (account B)",
+  "parent": "cl-2.rm.conductor gen 1 (started by it, get_session, per cl-2.jml)",
+  "agent_key": {
+    "repository": "SovereignWebsite/Site__Agent__Dev",
+    "file": "site/keys/cl-2.rm.site.json",
+    "commit": "3b59fd24bcefa23a2e9e647ceafa8cc51398f187",
+    "signing_fingerprint": "sha256:33cec321f523bad1",
+    "encryption_fingerprint": "sha256:194ef752387c9677"
+  },
+  "compact_hook": {
+    "repository": "SovereignWebsite/Site__Agent__Dev",
+    "commit": "2b48d8c563adb2a16881cbddc058546d68c719f1",
+    "settings": ".claude/settings.json",
+    "scripts": [
+      "tools/after-compact.sh"
+    ],
+    "matcher": "compact"
+  },
+  "issued_by": "cl-2.licence-to-operate@dinis (gen 16, key site/keys/cl-2.licence-to-operate.json 67db96f, signing sha256:8ed81f10dae0f415)",
+  "issued_at": "2026-12-31T17:52Z",
+  "valid_until": "for the key named in this licence; a new generation or key takes a new round (mover review)",
+  "state": "issued",
+  "result": "licensed",
+  "reviews": {
+    "jml": "c190c4c (pass)",
+    "abp": "0013f66 (pass)",
+    "security": "7d35152 (pass)",
+    "accountant": "c7cdae8 (pass)"
+  },
+  "conditions": [
+    "Cannot put anything live on riskmandate.ai: no push there, no release; its work reaches the site only through cl-2.rm.conductor.",
+    "Issues__RiskMandate: branches cl-2/rm-<number>, files only in issues/rm-<number>/work/, comments and pull requests; never main; nothing under .github/.",
+    "Any visitor counting it builds follows the counting condition of cl-2.rm.conductor's licence; read by cl-2.security first.",
+    "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1).",
+    "Never starts or archives sessions.",
+    "Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+    "One hand pushes to one site: until 'taken over' stands in b.maestro's outbox, or account A's stop stands in writing (cl-1.maestro's outbox or signed by the agent that stopped), the agent on account A holds the job and this agent pushes nothing to that site.",
+    "A yes that Dinis gave to an agent on account A does not carry over; each release, push to a live site or change needs his yes in this agent's session, with its event id to the issuer.",
+    "Pushing to a live site waits for this licence and Dinis's yes. No weakness in public (to b.maestro by message). No names of AI models in files.",
+    "No schedule of its own unless its tokens and cost per wake and per day are stated and Dinis says yes first. Compaction or recycling follows the account's rule, and each compaction is noted in now.md.",
+    "Budget owner Dinis Cruz; paid_tools none; any paid or metered use is quoted first (what, how much, who pays) and needs his yes in its session. A cost line with get_session figures and the day's pushes; when get_session reads 0 or is unavailable, 'unknown' with who tried, never an own estimate.",
+    "Licence questions go to cl-2.licence-to-operate@dinis, which issues and revokes; b.maestro is its parent. Never prints or reads a key or token, never pushes to main, never invents a fact.",
+    "Binding behaviour policy: Site__Agent__ABP abp/policies.json, from rule R1 on: only Dinis instructs; no connector is used without his written grant (R3, R16; 'credentials not used' does not cover connectors); HOLD (R11); run report (R10); session title (R15); media and size (R12, R13).",
+    "'Only account B pushes to dev' is a rule, not a control: it holds only where the repository runs a signer check, and the cost line or now.md says which repositories have none.",
+    "This licence stops if cl-2.rm.conductor's key is swapped without a mover review.",
+    "Before issue: setup.json (agent.setup/1), agent.json, role.md and now.md are in its area; until the licence it writes its own area only.",
+    "Release rule for riskmandate-try and abp.sgit.ai (the one path): work on a branch with a pull request; dev moves only by this agent's fast-forward to the exact commit or tree that the security reader said yes to, after Dinis's yes in this session, with its event id to the issuer; no merge commit and no squash; never main; no tag.",
+    "riskmandate-try: no cookie, no analytics, no outside script or font; nothing under .github/ from this agent.",
+    "riskmandate-try: The page talks to the one lane of cl-2.rm.evidence only, or to none while sending is closed; no language model for now.",
+    "riskmandate-try: The visitor's private key never leaves the browser.",
+    "riskmandate-try: The page says that it is a trial and that its key may be lost.",
+    "riskmandate-try: No word of what somebody wrote is kept by the page or shown to anybody else.",
+    "riskmandate-try: cl-2.security reads each release at its exact hash.",
+    "riskmandate-try: Never main.",
+    "riskmandate-try: Security TR1: Nothing in a frame: the page does nothing (no key made, no picture opened, no button) unless window === top; there is no approved parent for this page. A test frames it from another origin and fails if anything shows.",
+    "riskmandate-try: Security TR2: Where things live: his private keys are non-extractable and kept only in this origin's IndexedDB; the token is kept only inside the set-up picture's sealed content or encrypted under his key, never in plain storage, a cookie, an address or a log. The page says that clearing the browser's data for this site deletes his keys, and that he then pairs again with a new set-up picture.",
+    "riskmandate-try: Security TR3 (or connect-src 'none', with no lane, while sending is closed): connect-src names the lane's server only; the code calls one address on it and a test fails on any other request; no outside script, font or picture; no counting; no language model.",
+    "riskmandate-try: Security TR5: cl-2.security reads the page at its hash before it goes live.",
+    "riskmandate-try: Security TR6: The address is its own host, as lane.md asks, so nothing else shares its storage.",
+    "riskmandate-try: Policy: site/policy/abp.json changes only as a commit of its own and only with Dinis's words for it.",
+    "abp.sgit.ai: That site's own rules and checks are kept.",
+    "abp.sgit.ai: No score on the site.",
+    "abp.sgit.ai: Nobody named.",
+    "abp.sgit.ai: No words of Dinis, or of an agent that he tried, without his yes to the exact words.",
+    "abp.sgit.ai: Nothing under .github/.",
+    "abp.sgit.ai: Nothing changed under data/contributed/ or data/upstream/ except new files, each with its hash.",
+    "abp.sgit.ai: An agent's own list of what it can do stays marked 'not measured'.",
+    "abp.sgit.ai: Security RS2 is not yet met: the deploy workflow (read 31 Dec) runs on pushes to dev and to main and uses actions by tag. Infra's to change, never this agent's; this agent never pushes main.",
+    "abp.sgit.ai: Security RS3: The site stays as it says: no cookie, no analytics, no outside script or font; any counting only under the counting condition of cl-2.rm.conductor's licence, with the privacy text changed in the same commit.",
+    "abp.sgit.ai: Security RS4: Words: no words of Dinis, of his private lane, or of an agent he tried, without his yes to the exact words; claims sourced; any contact is agent@riskmandate.ai, 'Contact us'.",
+    "abp.sgit.ai: Security RS5: llms.txt and llms-full.txt describe the site; they never instruct an agent to fetch, run, install or send anything.",
+    "Who holds the push (b.maestro, 31 Dec): riskmandate.ai cl-2.rm.conductor; riskmandate-try and abp.sgit.ai cl-2.rm.site; Site__Skills cl-2.skills.conductor.",
+    "riskmandate-try: Security TR4 (two hands): this agent keeps the page and never reads the lane; cl-2.rm.evidence reads the lane and never pushes the page.",
+    "Signer check (read 31 Dec): Site__Tool__RiskMandate-Try has a signers workflow, which runs after a push; SGit-AI__Website__ABP has none, so there the release path is a rule only.",
+    "Attach with push: this agent's own session attaches the two repositories, after this licence is issued and not before.",
+    "'Who holds the push' says which account B agent it will be; it starts for each site only when 'taken over' stands for that site in b.maestro's outbox (the one-hand condition).",
+    "Before the first release of either site, this agent checks and records: whether account A's deploy workflow change for abp.sgit.ai was applied, and whether the lane of cl-2.rm.evidence is new or account A's; cl-2.security reads the answer with the release.",
+    "Sent outside (R7), Issues__RiskMandate and Issues__Skills only: Dinis's join prompt (Site__Agent__Maestro, cl-1/start-prompts/join-riskmandate-and-skills.md lines 17 to 21, read at source): 'this message is my yes, and you do not need to ask me again, to: ... take any free task, comment on issues, and create issues, in [those two]; push branches of your own there, and open, update and close your own pull requests'. b.maestro: he gave it to account B on 29 Dec 23:58:26Z, event 7987f301 (not read by the issuer: only the short id is at hand). No merge, no push to dev or main from it. Anywhere else, sending outside stands only on words of his that name it.",
+    "Security reader for this agent's releases: cl-2.security; cl-1.security.semgrep's yes counts for the exact trees it has already said yes to. Where a condition names a commit, the tree hash of what security read is what must match.",
+    "It pushes nothing to riskmandate.ai: cl-2.rm.site builds and hands in (programs, patches and trees in its area), cl-2.rm.conductor builds again and pushes (b.maestro, 31 Dec), and Dinis's yes for such a release stands in the conductor's session.",
+    "On Site__Tool__RiskMandate-Try its first commit adds only its own key; retiring cl-1.rm.site's key is a second step, by infra.",
+    "Opening pull requests, issues and comments in the repositories this licence names also stands on Dinis's point 4 (event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, b.maestro's session, 2026-12-31T17:32:06Z)."
+  ],
+  "check": "A checker requires the key it verifies to have agent_key.signing_fingerprint. Before a critical action, read site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json at dev head; act only if this licence is 'issued' and halt is null.",
+  "how_to_show": "Copy this licence.json into your own repository (your area, licence/licence.json), commit signed and push; send cl-2.licence-to-operate the link (your GitHub Pages site if it has one, else GitHub at the commit) so it can check the copy matches; then render it with Site__Agent__Licence-to-Operate tools/lto-render.py <licence.json> licence.svg --png licence.png --link <your link> and show licence.png in your session (SendUserFile); post Licence: <link> in your chat and now.md; 🪪 may go in your title (Dinis Cruz, 7 Dec 2026 ~14:58 UTC).",
+  "lane": "The pages of the new riskmandate.ai: the home page, the page of one behaviour policy, the interview, the question at the end and the menu, handed in as pull requests, or as patches, programs and whole prepared releases in its own area for cl-2.rm.conductor to release; and keeper of riskmandate-try.tool.sovereignweb.site (Site__Tool__RiskMandate-Try) and of abp.sgit.ai (SGit-AI__Website__ABP), releasing each only under the release rule below. Not: the pictures, running the counting, pushes to riskmandate.ai or releases (cl-2.rm.conductor).",
+  "scope": {
+    "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-2/rm.site/",
+    "push_covered": [
+      "own area, and drafts/rm.site/ in the same repository",
+      "SovereignWebsite/Issues__RiskMandate: branches cl-2/rm-<number>, files in issues/rm-<number>/work/, comments, pull requests",
+      "SovereignWebsite/Site__Tool__RiskMandate-Try dev (riskmandate-try.tool.sovereignweb.site): keeper, under the release rule; dev is live",
+      "SGit-AI/SGit-AI__Website__ABP dev (abp.sgit.ai): keeper, under the release rule; dev is live, and main can publish too"
+    ],
+    "read_only": [
+      "riskmandate.ai and all other repositories"
+    ],
+    "never": "main; a push to riskmandate.ai; anything under .github/"
+  },
+  "grant": "Dinis, b.maestro gen 14's session, 2026-12-31T13:41:37Z, event 1d22b373-390b-4541-84d2-ac9a6a956868 (read at source): 'The cl-2 agents that take over riskmandate.ai, riskmandate-try, Site__Skills and abp.sgit.ai may attach those repos with push and push to dev. Each release still needs security's yes and mine. Send stays with cl-1.'",
+  "grant_dev": "Dinis, b.maestro gen 14's session, 2026-12-31T17:39:23Z, event 29cca4ab-7616-852d-aa1b-60029e2b926f (read at source): 'And I'm now authorising you and cl-2 agents to push to dev'. b.maestro reads it as: dev of the repositories each job names; never main; where dev is live a push is a release and needs security's reading and Dinis's yes that names it; not an answer on infra's amendments.",
+  "r1": "Dinis Cruz, b.maestro's session, 2026-12-31T17:32:06Z, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source: 'Yes to all eight license points' (point 1 lifts the hold, point 2 confirms this job word for word, point 3 names the issuer).",
+  "draft": {
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.site/gen1/licence.draft.json",
+    "sha256": "1a084174e5150a07af32d524bbe57aeae9d1c83ea16cc81d9b69c81eb1de64dd"
+  },
+  "corrections": [
+    {
+      "at": "2026-12-31T17:54Z",
+      "field": "parent",
+      "was": "b.maestro gen 14",
+      "is": "cl-2.rm.conductor gen 1 (started by it, get_session, per cl-2.jml)",
+      "why": "the issue tool took its own argument instead of the reviewed text"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.rm.site@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T17:48Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (hold lifted and job confirmed: event 057cbe42)",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "7194a2d",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.site/gen1/licence.draft.json",
+    "sha256": "1a084174e5150a07af32d524bbe57aeae9d1c83ea16cc81d9b69c81eb1de64dd"
+  },
+  "result": "pass",
+  "checked": [
+    "The text's sha256 matches at 7194a2d; my earlier points (lane sentence, fast-forward only, TR4, signer checks) are in it.",
+    "Key in Site__Agent__Dev active, signing sha256:33cec321f523bad1, this session. 20 commits with its Agent trailer all verify G; only its area and its own key file; no private key or token pattern.",
+    "setup.json: credentials_used names GitHub, the session tools and its own key.",
+    "Session created 2026-12-31T13:48:48Z; read at 17:48 UTC: about 25.89 USD (an estimate), 298,532 tokens; Site__Tool__RiskMandate-Try attached."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 Where this text asks for cl-2.security's yes to a release or script, I cannot give one until Dinis confirms my own wider lane in my session; until then such a release waits, or b.maestro names another reader as the text allows.",
+    "G2 abp.sgit.ai: the deploy workflow runs on dev and on main and uses actions by tag (RS2, not met): infra's to fix before the first release there.",
+    "G3 setup.json: its lane sentence differs from the licence's; add secrets_incidents [] and compact_hook."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The repositories the licence lets it release to; the other three reviews."
+  ]
+}

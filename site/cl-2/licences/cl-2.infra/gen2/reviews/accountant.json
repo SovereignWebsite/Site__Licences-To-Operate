@@ -1,0 +1,33 @@
+{
+ "agent": "cl-2.infra@dinis gen 2",
+ "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:43Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "6c9057f",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen1/licence.draft.json",
+  "sha256": "0d6485c09b4d1eeb10952b3a326b5394c2a2fab60764b766cf5b6ec1f0116fc5"
+ },
+ "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today); the text cites a further yes, event 84973477, for A1 to A6, which I did not read",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Infra dev at 6d25097 (clone): no cl-2 area (site/factory/dinis-cruz/cl-2/ absent)",
+ "result": "pass",
+ "evidence": [
+  "Hash of the text at 6c9057f checked: 0d6485c0...6fc5; the change adds two narrowing security conditions and no cost change.",
+  "The text's cost rules are in order (budget owner Dinis Cruz, paid_tools none, quote first, cost line, no schedule without a priced yes, compaction noted, monthly cost and payer on every infrastructure request).",
+  "It now makes my former condition C1 part of the licence: the area (setup.json, agent.json, role.md, now.md, restart.md) is published within the hour after issue, and nothing under A1 to A6 is done until then.",
+  "NOT SEEN: the area is unpublished, so I have not read its budget block or cost line; cl-2.infra says they are written in its draft. get_session at 17:42: 231.25 USD (estimate), 417,106 tokens."
+ ],
+ "conditions": [],
+ "guidance": [
+  "At 417k on the larger model each turn is costly: compact before further work and keep infra requests in short turns."
+ ],
+ "previous_text": {
+  "commit": "45abc8c",
+  "sha256": "1522d9b9b83d9a532dec074f2a319bdccf74cc8d85a4d78dca5db4cfd505203d",
+  "result": "pass"
+ },
+ "after_issue": "I check the published area for the budget block and a current cost line; if it is missing or wrong an hour after issue, I tell the issuer."
+}

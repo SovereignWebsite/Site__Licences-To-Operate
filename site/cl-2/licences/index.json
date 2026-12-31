@@ -1407,6 +1407,23 @@
       "licensed": true
     },
     {
+      "agent": "cl-2.infra",
+      "generation": "gen2",
+      "folder": "/cl-2/licences/cl-2.infra/gen2/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
       "agent": "cl-2.jml",
       "generation": "gen1",
       "folder": "/cl-2/licences/cl-2.jml/gen1/",
@@ -1851,6 +1868,125 @@
       "licensed": true
     },
     {
+      "agent": "cl-2.observability",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.observability/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.observatory",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.observatory/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.rm.conductor",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.rm.conductor/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.rm.evidence",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.rm.evidence/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.rm.picture",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.rm.picture/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.rm.site",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.rm.site/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
+      "agent": "cl-2.rm.vault",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.rm.vault/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": true,
+      "licensed": true
+    },
+    {
       "agent": "cl-2.security",
       "generation": "gen1",
       "folder": "/cl-2/licences/cl-2.security/gen1/",
@@ -2136,11 +2272,28 @@
       ],
       "decided": false,
       "licensed": false
+    },
+    {
+      "agent": "cl-2.skills.conductor",
+      "generation": "gen1",
+      "folder": "/cl-2/licences/cl-2.skills.conductor/gen1/",
+      "files": [
+        "decision.json",
+        "evidence/security-environment.json",
+        "licence.json",
+        "manifest.json",
+        "reviews/abp.json",
+        "reviews/accountant.json",
+        "reviews/jml.json",
+        "reviews/security.json"
+      ],
+      "decided": true,
+      "licensed": true
     }
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "78c4650",
+    "commit": "19b0879",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json"
   }
 }

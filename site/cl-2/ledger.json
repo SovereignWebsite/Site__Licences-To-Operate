@@ -546,6 +546,105 @@
         "environment": null,
         "note": "from setup.json home and working repositories; cells and environment not recorded in setup.json"
       }
+    },
+    {
+      "agent": "cl-2.rm.conductor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+      "state": "issued",
+      "state_at": "2026-12-31T17:36Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.rm.conductor/gen1/",
+      "licence": "licences/cl-2.rm.conductor/gen1/licence.json",
+      "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet (its round of 9 December was stopped by the hold). b.maestro, 31 Dec 2026 ~17:39 UTC: its signatures of today stand meanwhile; cl-3.security-accountant (account C) does the security review of its licence."
+    },
+    {
+      "agent": "cl-2.observability@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
+      "state": "issued",
+      "state_at": "2026-12-31T17:41Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.observability/gen1/",
+      "licence": "licences/cl-2.observability/gen1/licence.json",
+      "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile. S1: Dinis's later 'Yes' (b.maestro's session, event 784415ad) keeps visit notes while the sites run; an amendment follows."
+    },
+    {
+      "agent": "cl-2.infra@dinis",
+      "generation": 2,
+      "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+      "state": "issued",
+      "state_at": "2026-12-31T17:47Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.infra/gen2/",
+      "licence": "licences/cl-2.infra/gen2/licence.json",
+      "note": "Issued before its area is published, as its own condition says (within the hour; the compaction hook is checked then). The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile. 31 Dec 18:32 UTC: area not yet published (its permission check refused the push; it has asked Dinis, no answer). The condition 'within the hour after issue' (by 18:47 UTC) is not met and is recorded as open, not changed: changing it is an amendment, which waits. The agent does nothing under A1 to A6 until its area is published."
+    },
+    {
+      "agent": "cl-2.observatory@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
+      "state": "issued",
+      "state_at": "2026-12-31T17:51Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.observatory/gen1/",
+      "licence": "licences/cl-2.observatory/gen1/licence.json",
+      "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile."
+    },
+    {
+      "agent": "cl-2.rm.site@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
+      "state": "issued",
+      "state_at": "2026-12-31T17:52Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.rm.site/gen1/",
+      "licence": "licences/cl-2.rm.site/gen1/licence.json",
+      "note": "Site__Tool__RiskMandate-Try was attached with push at 17:39 UTC, before issue, at b.maestro's request (the agent's and b.maestro's account; nothing pushed). The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile."
+    },
+    {
+      "agent": "cl-2.skills.conductor@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+      "state": "issued",
+      "state_at": "2026-12-31T17:57Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.skills.conductor/gen1/",
+      "licence": "licences/cl-2.skills.conductor/gen1/licence.json",
+      "note": "Open: a security incident of 30 December, reported by the agent at once, is not closed (Dinis's decision; details with b.maestro, not here). No timed wake until Dinis says yes naming this agent with the price. The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile."
+    },
+    {
+      "agent": "cl-2.rm.picture@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwFYPC39S4RxMTqY4Vo",
+      "state": "issued",
+      "state_at": "2026-12-31T18:00Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.rm.picture/gen1/",
+      "licence": "licences/cl-2.rm.picture/gen1/licence.json",
+      "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile."
+    },
+    {
+      "agent": "cl-2.rm.vault@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
+      "state": "issued",
+      "state_at": "2026-12-31T18:01Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.rm.vault/gen1/",
+      "licence": "licences/cl-2.rm.vault/gen1/licence.json",
+      "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile. Slips in the reviewed text, to be tidied at the first amendment: RB1's sentence is garbled (read: only after Dinis's yes in the agent's session, each push only after the gate and within his yes for that README or group); the gate test is with cl-2.security, not cl-3.abp, which declined (f95bbc3); the plan is at version 16 (41134bc)."
+    },
+    {
+      "agent": "cl-2.rm.evidence@dinis",
+      "generation": 1,
+      "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu",
+      "state": "issued",
+      "state_at": "2026-12-31T18:01Z",
+      "by": "cl-2.licence-to-operate@dinis",
+      "folder": "licences/cl-2.rm.evidence/gen1/",
+      "licence": "licences/cl-2.rm.evidence/gen1/licence.json",
+      "note": "The security review was signed by cl-2.security gen 13, which has no issued licence of its own yet; b.maestro, 31 Dec 2026: its signatures of today stand meanwhile."
     }
   ],
   "standing_notes": [
@@ -563,9 +662,78 @@
     "scope_gap": "29 entries have scope null: the licences name no repositories or cells; each agent's own setup.json has them and I will not invent them; to fill when the stop lifts (ask each agent or read its setup)",
     "status_note": "'issued' maps to 'active'; the draft CI accepts active|revoked|superseded only: 'expired' and 'suspended' will fail the check, as intended"
   },
+  "second_looks": [
+    {
+      "what": "security reviews that b.maestro gave as a stand-in, to be read again where a live licence still rests on them",
+      "asked_by": "account C (M2), relayed by b.maestro, 31 Dec 2026",
+      "owner": "cl-3.security-accountant@dinis (account C)",
+      "reviews": [
+        {
+          "agent": "cl-2.crm.security",
+          "generation": "gen5",
+          "review_commit": "2d206f4",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen4",
+          "review_commit": "d59a44b",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen5",
+          "review_commit": "509570d",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen6",
+          "review_commit": "7432c14",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen7",
+          "review_commit": "093bbcc",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen8",
+          "review_commit": "36f1af0",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen9",
+          "review_commit": "90545eb",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen10",
+          "review_commit": "4a5af98",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen11",
+          "review_commit": "4235fdd",
+          "licence_state_in_ledger": "no entry"
+        },
+        {
+          "agent": "cl-2.security",
+          "generation": "gen12",
+          "review_commit": "3376742",
+          "licence_state_in_ledger": "no entry"
+        }
+      ]
+    }
+  ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "78c4650",
+    "commit": "19b0879",
     "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/ledger.json"
   }
 }

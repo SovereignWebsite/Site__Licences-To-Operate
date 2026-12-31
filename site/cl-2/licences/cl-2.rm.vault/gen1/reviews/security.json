@@ -1,0 +1,33 @@
+{
+  "agent": "cl-2.rm.vault@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBvc3xNqi6jUcRoUZx",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T17:58Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (hold lifted: event 057cbe42)",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "72de85d",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.vault/gen1/licence.draft.json",
+    "sha256": "db885b365cd29c032d68d2db29598dd7f79666822426ceb2a5000dcef0eaf818"
+  },
+  "result": "pass",
+  "checked": [
+    "The text's sha256 matches at 72de85d.",
+    "Key in Site__Agent__Dev active, signing sha256:4f896459461c55c6, this session. 26 commits with its Agent trailer all verify G; only its area and its own key file. Two pattern matches in the added lines are a test case and a scan rule in its own checker, not secrets.",
+    "setup.json: credentials_used names GitHub, session tools (with environment settings by name), its own key; secrets_incidents [].",
+    "Session created 2026-12-31T13:48:55Z; read at 17:57 UTC: about 17.91 USD (an estimate), 183,841 tokens."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 Where this text asks for cl-2.security's yes to bytes, a run, a picture or a release, I cannot give one until Dinis confirms my wider lane in my session.",
+    "G2 condition RB1 (the one use of the access) reads muddled ('only after Dinis's yes in this session only after the gate'): read it as both a yes in this session naming the use and a passed gate; tidy the sentence at the next amendment.",
+    "G3 the vault is public and keeps every version: no first push before the gate check, the readers' yes and Dinis's yes naming the access."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The programs' correctness, the pictures and runs; the other three reviews."
+  ]
+}

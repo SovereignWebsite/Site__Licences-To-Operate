@@ -1,0 +1,37 @@
+{
+ "agent": "cl-2.observatory@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:48Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "7194a2d",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observatory/gen1/licence.draft.json",
+  "sha256": "3a8f654fd7323b452882b7d520802125e198bfa497743d5a053e0a667ba87969"
+ },
+ "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Maestro dev (clone): cl-2/observatory/",
+ "result": "pass",
+ "evidence": [
+  "get_session at 17:48 UTC: 6.90 USD (estimate), 317,194 tokens.",
+  "setup.json budget: owner, paid_tools none, quote_rule, cost_line, actions minutes (public repository, ceiling 45 a run, 90 a day); no model field or present-services line. Wake: cl-2.router, no schedule of its own. now.md's last cost line: 'unknown' (15:11).",
+  "The text's cost rules are in order (hash checked)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Record the measured minutes per job after the first runs."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:50Z",
+  "repository_checked": "Site__Agent__Maestro dev (clone), fix 5f9fa83",
+  "C1": "met: now.md cost line 6.90 USD, 317,194 tokens (get_session 17:49 UTC), 12 pushes, nothing paid",
+  "C2": "met: setup.json budget has quote_rule, model, paid_run",
+  "C3": "met as far as the agent can: it asked b.maestro at 17:50 to stop cl-2.router's hourly timer (not confirmed) and setup.json wake says no timed wake until priced and Dinis says yes",
+  "measured": "first two-job run: collect 2.0, publish 0.2 minutes",
+  "text_hash": "unchanged: 3a8f654f...7969",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 to C3 (17:48 UTC), met at follow_up"
+}

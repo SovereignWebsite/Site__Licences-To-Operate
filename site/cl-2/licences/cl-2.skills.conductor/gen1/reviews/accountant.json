@@ -1,0 +1,44 @@
+{
+ "agent": "cl-2.skills.conductor@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCJtVupABHmknupU9g",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:48Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "7194a2d",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.skills.conductor/gen1/licence.draft.json",
+  "sha256": "a4437b4d144271fc92385a7097ed13a868f0a060857a25b3312c6c9b222e7636"
+ },
+ "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Conductor dev (clone): cl-2/skills.conductor/",
+ "result": "pass",
+ "evidence": [
+  "get_session at 17:48 UTC: 51.10 USD (estimate), 200,349 tokens.",
+  "setup.json budget complete (quote_rule, model, present_services). now.md's last cost line: 46.00 USD at 15:13.",
+  "Wake: cl-2.router hourly until 3 January 09:00 UTC, then every two hours; not priced in its files and not covered by Dinis's point 8, which names only cl-2.rm.conductor. The text allows no schedule without a price and his yes.",
+  "The text's cost rules are in order (hash checked)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "About 51 USD in 42 hours: the working wakes are the cost; batch work into them."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:52Z",
+  "repository_checked": "Site__Agent__Conductor dev at 06a0280 (clone), fix a420ad8e",
+  "C1": "met: now.md cost line 51.10 USD, 200,349 tokens (get_session 17:49 UTC), 12 pushes, paid tools none",
+  "C3": "met: cl-2.router stopped its timed wakes (its word, 17:50, as the agent reports); setup.json wake says no timed wake without a price and Dinis's yes",
+  "text_hash": "unchanged: a4437b4d...7636",
+  "result": "pass"
+ },
+ "first_result": "conditions C1, C3 (17:48 UTC), met at follow_up",
+ "wake_note": {
+  "at": "2026-12-31T17:54Z",
+  "repository_checked": "Site__Agent__Conductor dev (clone), 7ebe4737",
+  "what": "The timed wakes are back: hourly by cl-2.router until 2027-01-03T09:00Z, then none without a new yes. This replaces the 'stopped' in follow_up C3.",
+  "price": "estimate, not measured: 0.40 to 0.60 USD and about 200,000 tokens per empty wake, 10 to 14 USD for 24",
+  "dinis": "yes to hourly wakes on 30 December (events 3e9861e2, d3117947, b.maestro's session; read at source), given before any price; the priced sentence is still to be put to him",
+  "result": "The pass stands for the licence text (a4437b4d...). It does not cover the running wake: the text's 'stated and Dinis says yes first' is met for the yes and now for a stated estimate, but he has not seen the price. Open until he has."
+ }
+}

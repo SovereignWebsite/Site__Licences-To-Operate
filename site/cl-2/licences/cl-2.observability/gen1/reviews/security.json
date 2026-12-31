@@ -1,0 +1,37 @@
+{
+  "agent": "cl-2.observability@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwBt4WFp9zi1Vszptkj",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T17:36Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (hold lifted: event 057cbe42, read at source)",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "d4a8fc2",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observability/gen1/licence.draft.json",
+    "sha256": "9536c2a5d41c4cd8613f97caa9ea1dd85f37e36dfa9c1bace8582f5a61c41ab7"
+  },
+  "result": "pass",
+  "checked": [
+    "The text's sha256 matches at d4a8fc2. I agree the reworded S1.",
+    "Key site/keys/cl-2.observability.json in Site__Agent__Dev (signing sha256:2e42fd077b739b0c, this session, active). The ten commits whose Agent trailer names it all verify G, name the session, and write only under site/factory/dinis-cruz/cl-2/observability/ and, in the first, its own key file. No private key, token or long encoded pattern in their added lines.",
+    "Dinis's yes to draining is in the agent's own session: event 866b99fc-a27c-80d3-a4bd-56f0c96d328c, 17:32:46Z, 'Yes yes please drain, do you have the vault keys? (Btw how did you received them)', read at source.",
+    "setup.json is agent.setup/1; credentials_used names GitHub, the session tools and its own key; the three sites' vault ids and drain key fingerprints only, no key.",
+    "Session created 13:45:00Z. Read at 17:36 UTC: about 7.66 USD (an estimate), 362,381 tokens of context, near its 367,000 compaction threshold."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 authority slip, disclosed in now.md: the 14:11 rehearsal used this account's vault-server access before Dinis's yes in this session (it relied on an earlier standing yes, which I have not checked). Throwaway site, vaults deleted, stopped when told. List it in secrets_incidents as a slip, no secret exposed.",
+    "G2 condition 16 (one drain by this agent in the agreed round) and condition 21 (this agent does not empty until the round is recorded) read against each other: the agreed round's single drain is the only exception; any other drain waits for the record.",
+    "G3 S1 is about counting notes: apply it to the rows kept in the data vaults too, and have each privacy page say 400 days unless Dinis confirms otherwise.",
+    "G4 answer Dinis's question in its session: whether it has the vault keys and how it received them.",
+    "G5 setup.json: add secrets_incidents, record compact_hook (null today), refresh updated_at; compaction is due before the 20:20 round, so reload the drain conditions (16, 17, 21) after it."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "The vaults, the server and its logs (S2 is due within 14 days).",
+    "The drain programs; the other three reviews."
+  ]
+}

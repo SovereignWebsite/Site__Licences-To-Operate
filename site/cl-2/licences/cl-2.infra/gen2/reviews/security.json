@@ -1,0 +1,35 @@
+{
+  "agent": "cl-2.infra@dinis",
+  "generation": 2,
+  "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T17:43Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec (hold lifted: event 057cbe42)",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "6c9057f",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen1/licence.draft.json",
+    "sha256": "0d6485c09b4d1eeb10952b3a326b5394c2a2fab60764b766cf5b6ec1f0116fc5"
+  },
+  "result": "pass",
+  "checked": [
+    "The text's sha256 matches at 6c9057f. It carries C1 and C2 word for word. 'Condition 19' in C1 means the .github/, build/ and policy/ hold, counting the conditions from 0 (the 20th counting from 1); C1 applies where the two differ.",
+    "Dinis's yes to the five powers: event 84973477-3d5b-8a7c-86e1-c945744235d2, 17:39:52Z, read at source; the page he named listed the same five powers when he answered (7b6bc716; b445816 only marks it answered).",
+    "Key: the cl-2.infra@dinis entry in SovereignWebsite__IaC team/keys.json is active, signing sha256:a519076ced252b5e, this session. Its five latest commits there with this session's trailer that I looked at verify G against that key.",
+    "A security point held by b.maestro was sent to me by message and is weighed in C1 and C2. Nothing of it is in this file.",
+    "Session created 2026-12-09T15:59:57Z; read at 17:42 UTC: about 231 USD (an estimate), 417,106 tokens of context, 15 repositories attached."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 the session has many repositories attached beyond the two this licence lets it push to; push only those two, and ask b.maestro whether a new session with fewer is better before the first use of A1 to A6.",
+    "G2 before this licence it changed paths this text holds (21 Dec, on Dinis's words, recorded as owner overrides); under this licence each such path is named and read as in C1.",
+    "G3 'as A1 says' applies to A2's delivery repositories too: policy/abp.json and org-apply.yml are read by me at the exact commit."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "GitHub environment and branch settings (nobody of ours can read them).",
+    "The agent's area, not yet published; the other three reviews."
+  ]
+}

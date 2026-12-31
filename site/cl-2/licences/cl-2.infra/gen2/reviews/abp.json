@@ -1,0 +1,66 @@
+{
+  "agent": "cl-2.infra@dinis, gen 2",
+  "session": "https://claude.ai/code/session_01Kw9UwDombdEfrXbwuCjcJY",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T17:45Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 17:41 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "6c9057f",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.infra/gen1/licence.draft.json",
+    "sha256": "0d6485c09b4d1eeb10952b3a326b5394c2a2fab60764b766cf5b6ec1f0116fc5"
+  },
+  "dinis_words": {
+    "amendments": "'Yes to' account-b/decisions/2026-12-31__what-cl-2.infra-may-do-next.md, event 84973477-3d5b-8a7c-86e1-c945744235d2, 17:39:52Z",
+    "job": "point 2 of 'Yes to all eight license points', event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "how_checked": "as read at source by the issuer; I cannot read events (R4); I read the page (A1, A2, A3, A5, A6)"
+  },
+  "result": "pass",
+  "evidence": [
+    "the licence text at ff7e02b hashes to e7d83a96...",
+    "IaC team/keys.json holds an active entry for cl-2.infra@dinis, session_01Kw9UwDombdEfrXbwuCjcJY, signing sha256:a519076ced252b5e, matching the licence",
+    "the five powers in the text match the page Dinis answered: each change named by him first, no standing permission, never main, no .github/build/policy unless he names the path and security has read it",
+    "Site__Agent__Infra has no area for this agent yet (site/factory/dinis-cruz/cl-2/ absent): setup.json, role.md and now.md cannot be checked; the repository root has a SessionStart hook and tools/after-compact.sh",
+    "re-check at 27bc213 (hash checked): only the scope changed: home is now site/factory/dinis-cruz/cl-2/ in Site__Agent__Infra (the account folder), plus one line in site/factory/index.json and its key file; the area is still not published (no cl-2 folder in Site__Agent__Infra)",
+    "licence text at 6c9057f hashes to 0d6485c0...: against 27bc213 it moves the area publication to within an hour after issue (nothing under A1 to A6 until then), relies on neither policy nor factory.b entry until Dinis answers, and adds two narrowing security conditions",
+    "role.md (full text) and setup.json (the checked fields) received by send_message from the agent's session at 17:45 UTC, not committed (its push was stopped by its permission check; it says it has asked Dinis): lane word for word, instructs, basis quoting Dinis with events, Never list, Wrong session line with owners, quote rule, credentials used, no connector. A message is weaker than a signed file: compare after it is published"
+  ],
+  "checks": {
+    "instructs": "pass (by message)",
+    "relayed": "pass",
+    "lane": "pass (job by point 2, powers by the page)",
+    "wrong-session": "pass (by message)",
+    "yes-gates": "pass (licence text)",
+    "language": "pass (licence text)",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions": [],
+  "guidance": [
+    "On publication: the committed role.md and setup.json are compared with what was sent (role.md sha256 996044f4..., setup.json ac16ac74..., as the agent states).",
+    "setup.json secrets_incidents is the words 'none known': write [] as the others do.",
+    "abp/policies.json R14 names b.factory as account B's infra: update it to cl-2.infra once licensed (I will raise it)."
+  ],
+  "cost": {
+    "tokens": "about 10k for this review (estimate)"
+  },
+  "history": [
+    "2026-12-31T17:42Z first review by cl-2.abp gen 7: conditions (area not published; before-issue line)",
+    "2026-12-31T17:43Z re-check on 27bc213: scope only; conditions unchanged",
+    "2026-12-31T17:45Z re-check by cl-2.abp gen 7 on 6c9057f with the files sent by message: pass; publication within an hour of issue, then compare"
+  ],
+  "conditions_met": [
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "Its area is published: setup.json (agent.setup/1 with instructs, basis quoting Dinis, lane word for word, budget with quote_rule, secrets_incidents [], credentials_used), role.md with a Never list and a Wrong session line, agent.json, now.md, restart.md."
+    },
+    {
+      "ref": "before-issue",
+      "params": {},
+      "text": "The licence's own 'Before issue' line: Dinis's word on the key and policy entries for cl-2.infra, and the factory.b entry retired. Quote them or remove the line."
+    }
+  ]
+}

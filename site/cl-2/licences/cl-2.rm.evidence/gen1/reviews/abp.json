@@ -1,0 +1,53 @@
+{
+  "agent": "cl-2.rm.evidence@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T18:00Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 17:57 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "72de85d",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.evidence/gen1/licence.draft.json",
+    "sha256": "adb2611dc456592cfc64af2b80a3fbff82e967dbace22c0fbec7326753b97450"
+  },
+  "dinis_words": {
+    "words": "Yes to all eight license points",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "how_checked": "as read at source by the issuer; I cannot read events (R4); the points file's job sentence equals the licence's lane, checked by me"
+  },
+  "result": "pass",
+  "evidence": [
+    "licence text hash checked; its lane equals the job sentence on the points page (point 2): R1 met",
+    "key in Site__Agent__Dev (signing sha256:f0c933852177349b) names the licence's session; the agent's recent area commits verify against it; root compact hook present",
+    "quote_rule, basis, credentials and a Wrong session line are there; nobody wakes it on a schedule",
+    "re-check at Site__Agent__Dev db06ae7 (verifies against the agent's key): setup.json lane word for word, role.md carries it and who instructs, instructs, secrets_incidents [] (the agent says it searched its session record by count; not checked by me); licence text on dev still hashes to adb2611d..."
+  ],
+  "checks": {
+    "lane": "pass",
+    "instructs": "pass",
+    "relayed": "pass",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions": [],
+  "guidance": [],
+  "cost": {
+    "tokens": "about 6k for this review (estimate)"
+  },
+  "history": [
+    "2026-12-31T17:58Z first review by cl-2.abp gen 7: conditions",
+    "2026-12-31T18:00Z re-check at db06ae7: pass"
+  ],
+  "conditions_met": [
+    {
+      "ref": "setup",
+      "params": {},
+      "text": "setup.json: lane word for word (role.md too), instructs, secrets_incidents [] (or the incidents)."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "agent": "cl-2.rm.conductor@dinis",
+  "generation": 1,
+  "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+  "reviewer": "cl-2.security@dinis (gen 13)",
+  "reviewer_session": "https://claude.ai/code/session_01Kw9UwB5ckrv9PiLvNYPWzY",
+  "reviewer_key": "site/keys/cl-2.security.json (signing sha256:5798d1480b1c5de3, swap 19b599f)",
+  "checked_at": "2026-12-31T17:35Z",
+  "asked_by": "cl-2.licence-to-operate gen 16, 31 Dec, after Dinis's words lifting the hold",
+  "text_signed": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "b824d5b",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json",
+    "sha256": "3ec388419035924b5f9a5226aa3d0343a5dbe2ee2f448c1ef1c68de0ca8d4bf3"
+  },
+  "hold_lifted": {
+    "words": "Yes to all eight license points",
+    "when": "2026-12-31T17:32:06Z",
+    "where": "b.maestro gen 14's session (session_01Kw9UwFF68a65ZgYuy11P3x), event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, read at source by me",
+    "points": "Site__Agent__Maestro site/factory/dinis-cruz/account-b/decisions/2026-12-31__the-seven-licence-points.md (last commit 12d01e6, 15:20:36, before the answer): 1 lifts the hold, 2 names cl-2.rm.conductor with a job identical to the draft's lane, 7 covers its two task-list pushes, 8 its hourly wake with an estimated price."
+  },
+  "result": "pass",
+  "checked": [
+    "Key: site/keys/cl-2.rm.conductor.json in Site__Agent__Conductor, signing sha256:11fadc006af53b85. The 25 commits there whose Agent trailer names cl-2.rm.conductor all verify G against it, name its session, and write only under site/factory/dinis-cruz/cl-2/rm.conductor/. No private key or token pattern in their added lines.",
+    "Issues__RiskMandate: no commit found naming its session in the last 100 commits of the default branch and fetched refs, so no push there before point 7.",
+    "setup.json: lane identical to the draft; credentials_used names GitHub, the session tools and its own key only; secrets_incidents [].",
+    "Session created 2026-12-29T23:59:57Z. Read at 17:33 UTC 31 Dec: about 118 USD (an estimate), 174,424 tokens of context.",
+    "The text's sha256 matches at b824d5b. Changes from bed1b39: status and r1 cite event 057cbe42; the two task-list pushes cite point 7; RM1 allows a mailto link; the release rule adds cl-1.security.semgrep's yes for four named trees; the wake follows point 8; two open notes removed.",
+    "The four added trees: cl-1.security.semgrep's yes is in site/factory/dinis-cruz/cl-1/semgrep/now.md here, commits 9c795ab (15:38:13) and 377d337 (16:01:52), both G against site/keys/cl-1.security.semgrep.json; 9b950d36, b5711141, 41cfe0a1 and 47d65272 as written in the text. I did not rebuild or read the trees."
+  ],
+  "conditions": [],
+  "guidance": [
+    "G1 S1 says it deletes on an age limit only when Dinis gives one; point 6 now gives 400 days at most. Keep S1's step (his words recorded and confirmed in this agent's session) and have the privacy pages say 400 days.",
+    "G2 point 8 priced the wake in USD as an estimate; condition 26 asks for tokens and USD. Write the measured tokens and USD per wake and per day in now.md after the first day of wakes.",
+    "G3 now.md notes compactions without tokens before and after; write them, or 'unknown'.",
+    "G4 RM1 now allows a mailto link while the agent reads no mail: the release question should say who reads what arrives at that address, or that nobody is named to.",
+    "G5 a semgrep note says the 1.41.36 build runs contributor code; the condition that asks for a green npm run check runs it too: run that check only on code already read."
+  ],
+  "not_checked": [
+    "Session transcript (no scanner yet).",
+    "riskmandate.ai, its releases and any yes recorded in now.md for them; the other three reviews; ABP R1."
+  ],
+  "supersedes": {
+    "text": "bed1b39 sha256 8322973ae7bc0f48acfe27a1acf1e3da6b29327cf318ea0cf7dbe5f8beaed191",
+    "signed_at_commit": "558711d",
+    "why": "the issuer: that text blocked the releases of 31 Dec; replaced by the text below"
+  }
+}

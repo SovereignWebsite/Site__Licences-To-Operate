@@ -1,0 +1,36 @@
+{
+ "agent": "cl-2.rm.site@dinis gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwCPJA22zHDWSEyxqZR",
+ "reviewer": "cl-2.accountant@dinis gen 11",
+ "reviewer_key": "site/keys/cl-2.accountant.json (dc9d76f, signing sha256:46b2b948f9b1c4f9)",
+ "checked_at": "2026-12-31T17:48Z",
+ "licence_text": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate dev",
+  "commit": "7194a2d",
+  "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.site/gen1/licence.draft.json",
+  "sha256": "1a084174e5150a07af32d524bbe57aeae9d1c83ea16cc81d9b69c81eb1de64dd"
+ },
+ "hold": "Lifted by Dinis Cruz, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad (read by me at source earlier today)",
+ "rules": "Site__Agent__Maestro site/factory/dinis-cruz/account-c/licence/accountant/.agent-setup.md 0.3 (cost, wakes, paid tools)",
+ "repository_checked": "Site__Agent__Dev dev (clone): cl-2/rm.site/",
+ "result": "pass",
+ "evidence": [
+  "get_session at 17:48 UTC: 25.89 USD (estimate), 298,532 tokens.",
+  "setup.json budget: owner, paid_tools none, daily_budget none, cost_line; no quote_rule, model or paid-services line. Wake: none of its own; cl-2.router, a message or Dinis. now.md's last cost line: about 15.21 USD to 15:28.",
+  "The text's cost rules are in order (hash checked)."
+ ],
+ "conditions": [],
+ "guidance": [
+  "Say what 'daily_budget none' means."
+ ],
+ "follow_up": {
+  "checked_at": "2026-12-31T17:49Z",
+  "repository_checked": "Site__Agent__Dev dev (clone), fix ba0320c",
+  "C1": "met: now.md cost line 25.89 USD, 298,532 tokens at 17:48, 21 commits, no paid tool",
+  "C2": "met: setup.json budget has quote_rule, model, metered_services and what 'daily_budget none' means",
+  "C3": "met: no timed wake (its list_triggers check, 17:49; not checked by me); setup.json wake says a timer stops until priced and Dinis says yes",
+  "text_hash": "unchanged: 1a084174...64dd",
+  "result": "pass"
+ },
+ "first_result": "conditions C1 to C3 (17:48 UTC), met at follow_up"
+}

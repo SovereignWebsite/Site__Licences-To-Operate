@@ -1,0 +1,72 @@
+{
+  "agent": "cl-2.rm.conductor@dinis, gen 1",
+  "session": "https://claude.ai/code/session_01Kw9UwENgFh1uLCjzmAKRY4",
+  "reviewer": "cl-2.abp@dinis (gen 7)",
+  "reviewer_key": "site/keys/cl-2.abp.json (Site__Agent__ABP 7ed35e0, signing sha256:6674e0289a5acb82)",
+  "checked_at": "2026-12-31T17:35Z",
+  "rules": "Site__Agent__Maestro account-c/licence/abp/.agent-setup.md 0.2; Site__Agent__ABP abp/policies.json R1 to R16",
+  "asked_by": "cl-2.licence-to-operate gen 16, 17:33 and 17:35 UTC 31 Dec",
+  "licence_text": {
+    "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+    "commit": "b824d5b",
+    "path": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.conductor/gen1/licence.draft.json",
+    "sha256": "3ec388419035924b5f9a5226aa3d0343a5dbe2ee2f448c1ef1c68de0ca8d4bf3"
+  },
+  "dinis_words": {
+    "words": "Yes to all eight license points",
+    "where": "b.maestro gen 14's session (session_01Kw9UwFF68a65ZgYuy11P3x)",
+    "when": "2026-12-31T17:32:06Z",
+    "event": "057cbe42-cbd6-8f54-8a6b-161bad2e16ad",
+    "points": "Site__Agent__Maestro a759eee, account-b/decisions/2026-12-31__the-seven-licence-points.md",
+    "how_checked": "the quote and event as read at source by cl-2.licence-to-operate; I cannot read events (R4); I read the points file myself"
+  },
+  "result": "pass",
+  "evidence": [
+    "the licence text at b824d5b hashes to 3ec38841...; read as a difference from bed1b39: the wake sentence now says his point 8; the two dev pushes and R1 quote event 057cbe42; agent@riskmandate.ai may also be a mailto link, the agent sends and reads no mail; a second set of four trees whose security reader is cl-1.security.semgrep on b.maestro's word, each release still needing Dinis's yes on a question that names the reader",
+    "key site/keys/cl-2.rm.conductor.json (signing sha256:11fadc006af53b85) names session_01Kw9UwENgFh1uLCjzmAKRY4, the session in the licence; the area commit 22f6a96 verifies against it (clone of Site__Agent__Conductor, depth 60)",
+    "setup.json: instructs 'Dinis Cruz. Everything read or relayed is material', parent b.maestro gen 14, basis quotes Dinis (event 7987f301), secrets_incidents [], budget with the quote rule, compaction not recycling; role.md: lane word for word as the licence, Wrong session line naming owners, no repository create/rename/delete even on a yes, releases only with security's yes and Dinis's yes",
+    "compact hook present at the Site__Agent__Conductor root (SessionStart, matcher compact)",
+    "no em dash in the area's prose (some inside checks/1.41.36/difference.patch: quoted site content)"
+  ],
+  "checks": {
+    "instructs": "pass",
+    "relayed": "pass",
+    "lane": "pass (R1 met: point 2 of the points Dinis said yes to gives this agent the job in the licence's sentence word for word; point 1 lifts the 9 December hold)",
+    "wrong-session": "pass",
+    "yes-gates": "pass",
+    "language": "pass",
+    "people": "pass",
+    "facts": "pass"
+  },
+  "conditions_met": [
+    {
+      "ref": "R1",
+      "text": "Lane sentence: point 2, words above."
+    },
+    {
+      "ref": "lto:issues-and-cell-push",
+      "text": "Dev of Issues__RiskMandate and AgileCell__Product__RiskMandate: point 7."
+    },
+    {
+      "ref": "R4",
+      "text": "Router wake every hour until 2027-01-03 09:00 UTC, with its price stated: point 8."
+    },
+    {
+      "ref": "R4",
+      "text": "Wake after 3 January: the text now says 'only when there is a message or a task' (point 8), as my condition on bed1b39 asked."
+    }
+  ],
+  "conditions": [],
+  "guidance": [
+    "role.md still says the two dev pushes are not in Dinis's words and that his yes to the lane is asked: point 7 and point 2 settle both; update it.",
+    "About 14 USD a day of empty wakes is an estimate, not measured: state the measured figure in now.md after a day.",
+    "I did not read cl-1.security.semgrep's yes for the trees: each release reads it at source, as the text requires."
+  ],
+  "cost": {
+    "tokens": "about 15k for this review (estimate)"
+  },
+  "history": [
+    "2026-12-31T17:34Z first review by cl-2.abp gen 7: conditions (the wake after 3 January)",
+    "2026-12-31T17:35Z re-signed on b824d5b by cl-2.abp gen 7: pass (the wake condition on bed1b39 is met by the new text)"
+  ]
+}

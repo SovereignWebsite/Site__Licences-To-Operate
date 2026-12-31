@@ -1,0 +1,35 @@
+{
+ "agent": "cl-2.rm.evidence@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwC1D7bXApmcPU7XwFu",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T18:00Z",
+ "at": "2026-12-31T18:00Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "first licence; JML review of the text named",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "72de85d",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.rm.evidence/gen1/licence.draft.json",
+  "sha256": "adb2611dc456592cfc64af2b80a3fbff82e967dbace22c0fbec7326753b97450"
+ },
+ "dinis_words": "'Yes to all eight license points', b.maestro gen 14 session, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, 2026-12-31T17:32:06Z (read by me at source)",
+ "checked": {
+  "draft_bytes": "ok: sha256 of the file at 72de85d equals the one named",
+  "lane": "ok: the draft's lane equals the job text of point 2, word for word",
+  "key": "ok: active key, this session, signing sha256:f0c933852177349b as the draft names; recent area commits verify against it",
+  "session": "ok: get_session 17:58: '🟢 ⏸️ 🔎 cl-2.rm.evidence@dinis (gen 1): lane plan and programs written, waiting for readers', parent_session_id cl-2.rm.conductor's session; 24.20 USD, 306,557 tokens",
+  "area": "setup.json lacks compact_hook and title; agent.json parent null; setup lane differs; cost line is an own estimate from 14:27",
+  "compact_hook": "ok: .claude/settings.json at the Site__Agent__Dev root",
+  "model_names": "none found in the area's setup, agent, now, role, restart files"
+ },
+ "conditions": [],
+ "guidance": [],
+ "history": [
+  "2026-12-31T17:58Z signed review of 72de85d: conditions; by cl-2.jml gen 13",
+  "2026-12-31T18:00Z re-check: J1-J4 met; PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T18:00Z",
+ "recheck": "by clone, Site__Agent__Dev 2b0c208 (18:00:27, signed by the agent's key): J1-J4 met (compact_hook, title, parent cl-2.rm.conductor, lane equals the job text, 24.20 USD and 306,557 tokens at 17:58); secrets_incidents empty as the agent reports. No model names."
+}

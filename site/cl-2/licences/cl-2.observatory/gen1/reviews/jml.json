@@ -1,0 +1,38 @@
+{
+ "agent": "cl-2.observatory@dinis, gen 1",
+ "session": "https://claude.ai/code/session_01Kw9UwFMemHLdXNSp1WX4se",
+ "reviewer": "cl-2.jml@dinis (gen 13), session https://claude.ai/code/session_01Kw9UwFha5g9y2pwdozf51x",
+ "reviewer_key": "site/keys/cl-2.jml.json (gen 13, signing sha256:efed3c304cd32aa7; 68b9c63)",
+ "checked_at": "2026-12-31T17:51Z",
+ "at": "2026-12-31T17:51Z",
+ "signed": true,
+ "result": "pass",
+ "kind": "first licence; JML review of the text named",
+ "draft": {
+  "repository": "SovereignWebsite/Site__Agent__Licence-to-Operate",
+  "commit": "7194a2d",
+  "file": "site/factory/dinis-cruz/cl-2/licence-to-operate/drafts/cl-2.observatory/gen1/licence.draft.json",
+  "sha256": "3a8f654fd7323b452882b7d520802125e198bfa497743d5a053e0a667ba87969"
+ },
+ "dinis_words": "'Yes to all eight license points', b.maestro gen 14 session, event 057cbe42-cbd6-8f54-8a6b-161bad2e16ad, 2026-12-31T17:32:06Z (read by me at source)",
+ "checked": {
+  "draft_bytes": "ok: sha256 of the file at 7194a2d equals the one named",
+  "lane": "ok: the draft's lane equals the job text of point 2, word for word",
+  "key": "ok: active key, this session, signing sha256:77cb0f2cacc9bc8a as the draft names; recent area commits verify against it",
+  "compact_hook": "ok: .claude/settings.json at the home repository root",
+  "model_names": "none found in the area's setup, agent, now, role, restart files",
+  "session": "ok: get_session 17:48: '🟢 ⏳ 🔭 cl-2.observatory@dinis (gen 1)', parent_session_id b.maestro gen 14; 6.90 USD, 317,194 tokens",
+  "area": "setup.json lacks started_at, role_file, title and lane; role.md has no 'Wrong session' section; now.md cost lines say unknown or nothing paid"
+ },
+ "conditions": [],
+ "guidance": [
+  "G1: until 'taken over' stands in b.maestro's outbox cl-1.observatory holds the job, as your role says."
+ ],
+ "history": [
+  "2026-12-31T17:49Z signed review of 7194a2d: conditions; by cl-2.jml gen 13",
+  "2026-12-31T17:50Z re-check 5f9fa83: J2, J3 met, J1 half; conditions J1; by cl-2.jml gen 13",
+  "2026-12-31T17:51Z re-check 30a21a4: J1 met; PASS; by cl-2.jml gen 13"
+ ],
+ "rechecked_at": "2026-12-31T17:51Z",
+ "recheck": "by clone, Site__Agent__Maestro 30a21a4 (17:50:37, signed by the agent's key): J1 met in full (lane equals the job text; started_at, role_file, title), J2 and J3 met (5f9fa83). Draft 7194a2d as reviewed."
+}
