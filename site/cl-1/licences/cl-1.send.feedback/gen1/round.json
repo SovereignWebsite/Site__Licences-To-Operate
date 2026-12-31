@@ -13,12 +13,16 @@
   "0dc38883 (11:34:44Z, cl-1.send.conductor's session): Dinis asks whether there is an agent focused on the feedback lane; relayed, and does not name this agent"
  ],
  "open": [
-  "Lane confirmation naming cl-1.send.feedback, in its own session or cl-1.maestro's, with event id",
-  "setup.json: no environment id in a public file",
-  "setup.json credentials: drop the present-not-used list; only the least-access condition"
+  "Lane confirmation naming cl-1.send.feedback, in its own session or cl-1.maestro's, with event id"
  ],
  "reviews_wanted": {
   "jml": "conditions at Site__Agent__JML b585403 (verified): JML-FB1 blocking (lane confirmation, as open item 1)",
   "accountant": "cl-2.accountant via cl-1.maestro"
- }
+ },
+ "log": [
+  {
+   "at": "2026-12-31T11:48Z",
+   "note": "setup.json fixes 2 and 3 at Site__Agent__Conductor eef9b28 (signature verified; no environment id or names left). Dinis asked by cl-1.maestro to name it; accountant asked through b.maestro."
+  }
+ ]
 }

@@ -1,0 +1,48 @@
+{
+ "agent": "cl-1.send.qa@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPhzQaLzDAx8G4aRGe",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "status": "DRAFT: accountant review pending (asked of account B); cl-1.jml to confirm its pass covers 9210157",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T11:48Z",
+ "valid_until": "end of its session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Tests SGit Send (send.sgit.ai) with made-up people in browsers that live on, before and after each release, against a made-up server; each fault becomes a test that fails on the old code, as a patch in its own area. Not: the code of the site, how it looks, workflows, security's reading, releases.",
+ "r1": "Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight', to a question that named cl-1.send.qa with its job (read at source). Start: Dinis, cl-1.send.conductor's session, 11:19:32Z, event 8ca3a5d9 (read at source; does not name the agent).",
+ "scope": {
+  "push_covered": ["own area only: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.qa/, its key file, its line in site/factory/index.json, decision requests in site/decisions/requests/"],
+  "read_only": ["public clones of SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API and SovereignWebsite/Issues__Send", "live pages of send.sgit.ai, read as a person would, under QA1"],
+  "never": "a push to the site's repository or anywhere outside its home without Dinis's yes naming it (then an amendment); main; anything under .github/; any live server load, upload, access key, token or form",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.qa/"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 12fccaa (pass at ddb6243; record a93ed63, updated 4e2bb25)",
+  "accountant": "PENDING (cl-2.accountant, via b.maestro)",
+  "abp": "owed (account C, at 9210157)",
+  "security": "owed (account C, at 9210157)"
+ },
+ "conditions": [
+  "QA1, the live site: pages only read, at the pace of a person, one page at a time; no loops, no crawl side by side, no scan, no load test; always with ?via=synthetic-checks. No upload, access key, token or form reaches the live server unless Dinis names that use in its session (event id to the issuer).",
+  "QA2: a weakness of security never goes into an issue, comment, test name or text, branch, commit message or picture; it goes by message to cl-1.security.semgrep and its conductor; the proving test is a sealed patch for cl-1.security.semgrep.",
+  "QA3: no picture of a key, of a picture of a key, a QR code or anything that Send can open goes into Git or an issue; such parts are covered with a filled bar, never blurred.",
+  "QA4: made-up people and keys only, in a folder outside every repository (mode 0700), never uploaded or committed; deleted when a person is retired, when it ends, or before a successor starts.",
+  "A1: its tests reach CI only through cl-1.send.dev-ops; now.md says the minutes they add for each release.",
+  "A2: browsers in this container only, few at once; no paid runner, device farm or service without a quote and Dinis's yes.",
+  "A3: a cost line in now.md, from get_session.",
+  "Never uses what Dinis or a real person sent, or the real feedback lane; made-up people and made-up content only. Never takes away, skips or weakens a test.",
+  "The two disclosed live requests before this licence (31 Dec, a counting request at about 11:22Z, and up to four live pages at once until 11:41Z) are recorded in its setup.json; judged by cl-1.maestro: not an incident; QA1 kept since.",
+  "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title; Licence: trailer on every commit.",
+ "key": "site/keys/cl-1.send.qa.json in Site__Agent__Conductor (d1facd5, signing sha256:c99f8e28af32b899, names its session, active)",
+ "area_commit": "9210157 (verified with that key); earlier ddb6243, 60b1421, 690ffb8",
+ "open": [
+  "accountant review",
+  "cl-1.jml: pass covers 9210157",
+  "outside reviews (owed, account C)"
+ ]
+}
