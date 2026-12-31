@@ -1,0 +1,22 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.send.persona",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtLbV9auNHccD4LaPfT",
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "opened_at": "2026-12-31T13:00Z",
+ "route": "non-live (push to its own area; read the Send site, its API and Issues__Send; patches from its area; pull requests on Issues__Send adding files only under issues/send-<n>/work/cl-1.send.persona/): JML plus the accountant, then signed; outside reviews follow by amendment.",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.persona/ (d90ef74)",
+ "key": "site/keys/cl-1.send.persona.json in Site__Agent__Conductor (7041eb2, signing sha256:c874cb554444c072, names its session, active)",
+ "verified": "7041eb2 and d90ef74 signed by cl-1.send.persona@dinis, both trailers; no environment or task ids; credentials in one general sentence",
+ "basis_read_at_source": [
+  "c464880b (12:48:52Z, cl-1.send.design's session, as the agent quotes it): 'in fact can you ask the conductor to create a 'persona' agent here ...' (relayed: said in another agent's session)"
+ ],
+ "open": [
+  "Lane confirmation naming cl-1.send.persona, in its own session or cl-1.maestro's, with event id"
+ ],
+ "reviews_wanted": {
+  "jml": "cl-1.jml (asked by the agent)",
+  "accountant": "cl-2.accountant via cl-1.maestro"
+ }
+}

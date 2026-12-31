@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPtQTni7qd4M8ztbCY",
  "generation": 1,
  "parent": "cl-1.rm.conductor@dinis",
- "status": "DRAFT: before signing: cl-1.security.semgrep's reading of the plan (e3c1fe8) and the first README; account B accountant; account C behaviour policy and security; the one-vault-one-writer point with cl-1.rm.conductor's licence",
+ "status": "DRAFT: before signing: account B accountant; account C ABP and security; Dinis's answer to the agent's question (access use, per-run yes); signed together with cl-1.rm.conductor's vault-ends amendment",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:54Z",
  "asked_by": "cl-1.maestro, 31 Dec 12:53:23Z",
@@ -23,7 +23,7 @@
  },
  "reviews": {
   "jml": "Site__Agent__JML c4bbcd8 (pass at 13035fd, plan v3)",
-  "semgrep": "plan v5 (7c34c597): yes by message at 12:56:53Z (per the agent; semgrep to log it); README 83abc930…: open",
+  "semgrep": "yes to the plan v5 (Site__Agent__Dev 7c34c597) and to the first README (79677b35, 83abc930…), logged in Site__Agent__Security 067dac8 (signature verified); plan on dev now v7 (only run states and the top line changed, per the agent)",
   "accountant": "PENDING (account B)",
   "abp": "PENDING (account C)",
   "security": "PENDING (account C)"
@@ -43,7 +43,6 @@
  "key": "site/keys/cl-1.rm.vault.json in Site__Agent__Dev (17f339e, signing sha256:141d733b12376e14)",
  "area_commit": "13035fd (plan v3; verified); earlier e3c1fe8, 414f69d",
  "open": [
-  "semgrep: plan and README",
   "account B accountant",
   "account C ABP and security",
   "Dinis's answer to the agent's one question (access use and per-run yes)"
