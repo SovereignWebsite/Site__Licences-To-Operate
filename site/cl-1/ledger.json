@@ -614,7 +614,8 @@
       "notes": [
         "changed from draft: Push to dev, after Dinis's words of 28 Dec 14:38:58Z, event b3102796: 'yes let that designer (and the agents here) push to dev'.",
         "Answers to account C at 9bca648 and 52d10a9 (DS2 to DS6, G1 to G6, A1, A2 per the agent; model by role kept out of pushed files by its instructions). DS1 open: asked of Dinis in its session about 15:07Z.",
-        "31 Dec 2026: when cl-1.send.feedback begins to drain the feedback lane, this agent stops, deletes its copy of the lane's reading key (recorded by both), and its licence loses the lane by amendment (cl-1.maestro, 11:53Z)."
+        "31 Dec 2026: when cl-1.send.feedback begins to drain the feedback lane, this agent stops, deletes its copy of the lane's reading key (recorded by both), and its licence loses the lane by amendment (cl-1.maestro, 11:53Z).",
+        "Feedback lane key hand-over: Dinis, cl-1.send.design's session, 2026-12-31T12:44:06Z, event 73f9a626-5122-47e6-92ba-3c71a87cec1a (read at source): 'yes please seal that key and give it to that agent (note that the maestro should also have a copy)'. Sealed files at Site__Agent__Conductor f871940 (12:45:09Z). Holders: cl-1.send.design, cl-1.send.feedback (48 hours together, until 2027-01-02T12:45Z), cl-1.maestro (sealed spare, never used without Dinis's yes). Open: when cl-1.send.feedback opened its copy; cl-1.security.semgrep's yes to the plan, which the feedback licence puts before the hand-over (asked)."
       ],
       "amendments": [
         {
@@ -1666,7 +1667,8 @@
       "notes": [
         "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent.",
         "C2 repaired at dca8362b; C3 open: no regular look or scheduled task yet (figures from the first real look, after the key hand-over).",
-        "Lane key holders (cl-1.maestro 12:45Z): cl-1.send.design and cl-1.send.feedback together for at most 48 hours from the hand-over; cl-1.maestro a sealed spare, never opened or used without Dinis's yes (Site__Agent__Conductor f871940). Dinis's yes in cl-1.send.design's session shortly before 12:45Z: event id to come."
+        "Lane key holders (cl-1.maestro 12:45Z): cl-1.send.design and cl-1.send.feedback together for at most 48 hours from the hand-over; cl-1.maestro a sealed spare, never opened or used without Dinis's yes (Site__Agent__Conductor f871940). Dinis's yes in cl-1.send.design's session shortly before 12:45Z: event id to come.",
+        "Feedback lane key hand-over: Dinis, cl-1.send.design's session, 2026-12-31T12:44:06Z, event 73f9a626-5122-47e6-92ba-3c71a87cec1a (read at source): 'yes please seal that key and give it to that agent (note that the maestro should also have a copy)'. Sealed files at Site__Agent__Conductor f871940 (12:45:09Z). Holders: cl-1.send.design, cl-1.send.feedback (48 hours together, until 2027-01-02T12:45Z), cl-1.maestro (sealed spare, never used without Dinis's yes). Open: when cl-1.send.feedback opened its copy; cl-1.security.semgrep's yes to the plan, which the feedback licence puts before the hand-over (asked)."
       ],
       "amendments": [],
       "shown": "Site__Agent__Conductor dev dca8362, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
@@ -1804,7 +1806,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "aa4ac53",
+    "commit": "f1823c2",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
