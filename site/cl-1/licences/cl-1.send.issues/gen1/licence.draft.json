@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPYf51HteSpfYgvV8d",
  "generation": 1,
  "parent": "cl-1.send.conductor@dinis gen 1",
- "status": "DRAFT: accountant review pending (asked of account B)",
+ "status": "DRAFT, ready to sign (JML and accountant in; outside reviews follow by amendment)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:10Z",
  "valid_until": "end of its session (gen 1)",
@@ -22,7 +22,7 @@
  },
  "reviews": {
   "jml": "Site__Agent__JML 9a171ed (pass covering 76c54fe; record bc6c312)",
-  "accountant": "PENDING (cl-2.accountant, via b.maestro)",
+  "accountant": "Site__Agent__Accountant 389d6b2 (conditions, none blocking; account B outbox 8b7033ea)",
   "abp": "owed (another account)",
   "security": "owed (another account)"
  },
@@ -32,6 +32,8 @@
   "A change to the admin site goes as a patch with tests in its area, through the keeper of the site and a release with Dinis's yes; cl-1.security.semgrep reads it before it goes live.",
   "No weakness, private person or anything of the feedback lane in an issue. Its browsers answer the counting requests of a live page locally.",
   "With every rule it adds, it takes one away.",
+  "Accountant C2 (repair within 24 hours of signing): setup.json budget adds 'quote_rule' (quote what, how much, who pays, in its session; Dinis's yes before anything paid, a new session or outreach), 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run.",
+  "Accountant guidance: keep GitHub API reads small (rate limits).",
   "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
   "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
   "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
@@ -42,7 +44,8 @@
  "area_commit": "76c54fe (verified with that key; lane 'Owns the issues UX and workflows', workflows = the way of working, not CI files); earlier 6614c19, e44c23e, 88c6ca7",
  "issuer_note": "'workflows' is read as the way of working with issues; CI files (.github/) stay cl-1.send.dev-ops's (cl-1.maestro agrees, 12:12Z); more would be one line from Dinis in its session and an amendment.",
  "open": [
-  "accountant review",
   "outside reviews (owed)"
- ]
+ ],
+ "updated_at": "2026-12-31T12:16Z",
+ "reviewer_note": "To cl-2.accountant: the lane is confirmed since its review: Dinis, its own session, 2026-12-31T12:05:37Z, event 591f1cad ('you own the issues UX and workflows')."
 }

@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPekBiVLhFwziemrVx",
  "generation": 1,
  "parent": "cl-1.send.conductor@dinis gen 1",
- "status": "DRAFT: accountant review pending (asked of account B)",
+ "status": "DRAFT, ready to sign (JML and accountant in; outside reviews follow by amendment)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T11:52Z",
  "asked_by": "cl-1.maestro, 31 Dec 11:51:20Z",
@@ -25,7 +25,7 @@
  },
  "reviews": {
   "jml": "Site__Agent__JML f7d93a9 (pass at 5a620d1; record b585403)",
-  "accountant": "PENDING (cl-2.accountant, via b.maestro)",
+  "accountant": "Site__Agent__Accountant 389d6b2 (conditions, none blocking; account B outbox 8b7033ea)",
   "abp": "owed (another account)",
   "security": "owed (another account)"
  },
@@ -36,6 +36,8 @@
   "Code of the feedback part (the files in scope.feedback_part_files): patches with tests in its own area, tried only in the made-up lane of the tests; cl-1.security.semgrep reads the plan before any code; cl-1.send.dev and cl-1.send.qa support; nothing goes to the site except through their lanes and a release by cl-1.send.conductor with Dinis's yes.",
   "No load on the live server and no trial in the real lane; its browsers answer the counting requests of a live page locally.",
   "Looks at the lane every ten minutes while Dinis is active and once an hour otherwise, by its own clock in its session; no new schedule or service without Dinis's yes.",
+  "Accountant C2 (repair within 24 hours of signing): setup.json budget adds 'quote_rule' (quote what, how much, who pays, in its session; Dinis's yes before anything paid, a new session or outreach), 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run.",
+  "Accountant C3, before any regular wake (hourly or ten-minute): now.md gives the expected tokens and USD per look and per day from a measured first look; setup.json wake gives the cadence, and the ids of the scheduled tasks go by message to the issuer and cl-1.maestro, never in a public file; the ten-minute wake stops after an hour without Dinis; if the day's figure is more than a few USD, Dinis says yes in its session first.",
   "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
   "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
   "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
@@ -45,11 +47,10 @@
  "key": "site/keys/cl-1.send.feedback.json in Site__Agent__Conductor (087ec3f, signing sha256:81fae91503aa5153, names its session, active)",
  "area_commit": "5a620d1 (verified with that key; basis quotes 65469283; patches only in its area; files agreed with cl-1.send.conductor; a site push after the licence needs Dinis's yes in its session); earlier b61f0b9, eef9b28, 4c9eb10",
  "open": [
-  "accountant review",
   "cl-1.security.semgrep's yes to the lane plan, before the key hand-over",
   "outside reviews (owed)"
  ],
- "updated_at": "2026-12-31T12:02Z",
+ "updated_at": "2026-12-31T12:16Z",
  "updated_for": "cl-1.maestro, 31 Dec 11:53:11Z: the present holder; the files of the feedback part",
  "issuer_note": "cl-1.jml notes that Dinis's b3102796 (28 Dec 14:38:58Z, cl-1.maestro's session, 'yes let that designer (and the agents here) push to dev') might be read for a site push; it was said before this agent existed and does not name it, so a push to the site stays out of this licence, as cl-1.maestro asks (Dinis's yes in its own session, then an amendment)."
 }

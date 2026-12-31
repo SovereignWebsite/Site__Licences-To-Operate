@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPhzQaLzDAx8G4aRGe",
  "generation": 1,
  "parent": "cl-1.send.conductor@dinis gen 1",
- "status": "DRAFT: accountant review pending (asked of account B)",
+ "status": "DRAFT, ready to sign (JML and accountant in; outside reviews follow by amendment)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T11:48Z",
  "valid_until": "end of its session (gen 1)",
@@ -23,7 +23,7 @@
  },
  "reviews": {
   "jml": "Site__Agent__JML 94f231e (pass at ddb6243, covering 9210157; record a93ed63)",
-  "accountant": "PENDING (cl-2.accountant, via b.maestro)",
+  "accountant": "Site__Agent__Accountant 389d6b2 (conditions, none blocking; account B outbox 8b7033ea)",
   "abp": "owed (account C, at 9210157)",
   "security": "owed (account C, at 9210157)"
  },
@@ -36,7 +36,10 @@
   "A2: browsers in this container only, few at once; no paid runner, device farm or service without a quote and Dinis's yes.",
   "A3: a cost line in now.md, from get_session.",
   "Never uses what Dinis or a real person sent, or the real feedback lane; made-up people and made-up content only. Never takes away, skips or weakens a test.",
-  "The two disclosed live requests before this licence (31 Dec, a counting request at about 11:22Z, and up to four live pages at once until 11:41Z) are recorded in its setup.json; judged by cl-1.maestro: not an incident; QA1 kept since.",
+  "The two live requests before this licence, judged apart by cl-1.maestro: the counting request of about 11:22Z is an incident of small effect, recorded by cl-1.jml; the four live pages at once for some seconds (until 11:41Z) are no incident (QA1, kept since).",
+  "Accountant C1: a time on the cost line (from get_session, HH:MM UTC), replaced by a figure when one is given.",
+  "Accountant C2 (repair within 24 hours of signing): setup.json budget adds 'quote_rule' (quote what, how much, who pays, in its session; Dinis's yes before anything paid, a new session or outreach), 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run.",
+  "Accountant guidance: now.md says the GitHub Actions minutes each browser set adds per release (none yet is a fine answer) before the first set reaches CI, with who pays past the free allowance; close tabs left open after a release walk and report tokens per walk.",
   "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
   "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
   "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
@@ -46,7 +49,7 @@
  "key": "site/keys/cl-1.send.qa.json in Site__Agent__Conductor (d1facd5, signing sha256:c99f8e28af32b899, names its session, active)",
  "area_commit": "9210157 (verified with that key); earlier ddb6243, 60b1421, 690ffb8",
  "open": [
-  "accountant review",
   "outside reviews (owed, account C)"
- ]
+ ],
+ "updated_at": "2026-12-31T12:16Z"
 }

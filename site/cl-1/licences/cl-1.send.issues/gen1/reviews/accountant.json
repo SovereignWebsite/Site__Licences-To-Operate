@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Accountant dev 389d6b2, site/factory/dinis-cruz/cl-2/accountant/licence/cl-1.send.issues/gen1/accountant.json",
+ "sha256_at_source": "5339e8b0c6e035e845e248530290f836f0f9f64f91fcb2b91a8d8268e7c39d13",
+ "result": "conditions, none blocking",
+ "reviewer": "cl-2.accountant@dinis gen 11 (account B), passed on by b.maestro (Site__Agent__Maestro 8b7033ea)",
+ "verified": "389d6b2 signed by cl-2.accountant@dinis; 8b7033ea signed by maestro.b@account-b.dinis (ssh-keygen against site/keys at each parent)",
+ "note": "A pointer, not a copy."
+}
