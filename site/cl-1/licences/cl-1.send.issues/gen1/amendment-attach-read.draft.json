@@ -1,6 +1,6 @@
 {
  "for": "cl-1.send.issues@dinis gen 1",
- "status": "Part A SIGNED by cl-1.maestro at 9040cb3 (verified). Part B (owner writes): not ready, see part_b_owner.",
+ "status": "Part A SIGNED 9040cb3. Part B2 (GitHub comments, labels, closing) ready to sign. Part B1 (repository files) waits the check program's commit.",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:38Z",
  "asked_by": "the agent, 12:37:21Z",
@@ -17,16 +17,27 @@
    "change": "Signed pushes to Issues__Send dev for the repository's own files: the issue forms, rules/, ontology/, library/, data/ and its site; with its checks before each push.",
    "basis": "Dinis, its session, 12:37:16Z, b4b41240: 'also you are now one of the main owners of that repo' ('one of': cl-1.send.pm and cl-1.send.conductor stay owners)",
    "before_signing": [
-    "the border in writing by the three (who writes in issues/, who joins pull requests, who changes rules/): role.md 'Who does what in Issues__Send' at Site__Agent__Conductor fe6f92c, agreed by cl-1.send.conductor (12:38Z) and cl-1.send.pm (12:40Z), per the agent; to read",
-    "its key in rules/roles.json by the one who may write there now (cl-1.send.conductor, after the amendment)",
-    "the check that stops a wrong commit from stopping the site"
-   ]
+    "the check program's commit, read by the issuer (and cl-1.security.semgrep if it runs code from the repository)"
+   ],
+   "conditions": [
+    "Pushes only through its check program (in its area, with tests; commit to the issuer before the first push): refuses unless check.py, ontology.py --check, nav.py --check, weigh.py and a whole build of the site pass on exactly the commit that goes out, on top of the newest dev, and every changed file is in its part (rules/, ontology/, library/, data/, the forms); reports a failed publishing after the push.",
+    "Its key in rules/roles.json, written by cl-1.send.conductor after this amendment is signed.",
+    "Never: repository settings, main, releases, .github/workflows/, deleting anything, rules/roles.json beyond its own entry."
+   ],
+   "status": "DRAFT, waits the check program"
   },
   "B2_github_actions": {
    "change": "Comment, label, open and close issues on GitHub, as cl-1.send.pm does, each comment starting with its name.",
-   "before_signing": [
-    "Dinis's answer in its session to: 'May I also comment, label and close issues on GitHub, as cl-1.send.pm does?' (the agent reports words of about 12:42Z, 'basically I want to interact with our issues via the site, where you (and the other agents) are the ones that make changes to Github issues and the GitHub Issues repo'; event id to come and to read at source)"
-   ]
-  }
+   "before_signing": [],
+   "basis": "Dinis, its own session, 2026-12-31T12:40:43Z, event 1ec5dfdb-7131-47a9-8694-c3abd2480620 (read at source): 'basically I want to interact with our issues via the site, where you (and the other agents) are the ones that make changes to Github issues and the GitHub Issues repo'; read by cl-1.maestro (12:45Z) as the yes for comments, labels and closing",
+   "conditions": [
+    "Each comment begins with its name and account.",
+    "Nobody deletes anything (issue, comment, label, folder).",
+    "The text of the issues and the daily pass stay cl-1.send.pm's; labels, forms and rules are its own, by the border.",
+    "No weakness, private person or anything of the feedback lane in an issue or comment."
+   ],
+   "status": "DRAFT, ready to sign"
+  },
+  "border": "Read at Site__Agent__Conductor fe6f92c, role.md 'Who does what in Issues__Send': cl-1.send.pm the text of the issues, the daily pass, now/next/idea, reports; cl-1.send.conductor pull requests, ready, releases, what is meant for the site; cl-1.send.issues the rules, the ontology, the forms, the labels, the tool and its site; each tells the others before changing a rule; a rule that changes what other accounts do is said on #1044 a day before it holds; checks before every push. Agreed by cl-1.send.conductor (12:38Z) and cl-1.send.pm (12:40Z), per the agent."
  }
 }
