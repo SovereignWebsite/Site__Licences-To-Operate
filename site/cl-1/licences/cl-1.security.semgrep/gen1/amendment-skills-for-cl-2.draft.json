@@ -1,0 +1,13 @@
+{
+ "for": "cl-1.security.semgrep@dinis",
+ "status": "DRAFT, unsigned",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T13:30Z",
+ "asked_by": "cl-1.maestro, 13:29:05Z",
+ "change": "Named exception to the move of non-Send work to account B (Dinis 1d081f12): it goes on reading releases of SovereignWebsite/Site__Skills for account B's keeper and gives its yes at the exact hash, because the Site__Skills gate accepts only its key; read only, its yes by signed record in its own area as now; until account B has its own reader key in that gate, then this exception ends.",
+ "basis": "Dinis, cl-1.maestro's session, 2026-12-31T13:22:59Z, event 1d081f12-6cf6-439b-8d19-a454f40e44ab; cl-1.maestro, 13:29:05Z (the gate takes only its key).",
+ "conditions": [
+  "No push to Site__Skills; its yes is named to the keeper and to cl-1.maestro (and account B's maestro) before any merge.",
+  "Everything else in its licence unchanged."
+ ]
+}
