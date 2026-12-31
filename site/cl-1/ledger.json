@@ -588,7 +588,7 @@
         "P1 lawful basis and P2 retention period: Dinis's decisions",
         "re-check of P1 to P5, then an amendment lifts the made-up-people limit"
       ],
-      "shown": "Site__Agent__Conductor dev f1f2826, site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (amended file e50facc; signature verified; sha256 equal to the record)",
+      "shown": "Site__Agent__Conductor dev 0d60c43, site/factory/dinis-cruz/cl-1/send.crm/licence/licence.json (the 0d1b146 file, byte for byte; signature verified)",
       "notes": [
         "Signed from draft 830e69d; P3 (backups and logs told truthfully, key rotated at each forgetting) and P4 (no other agent reads its transcript once it holds real people) at account C's full wording (draft 3f1a330) are to come as an amendment; the made-up-people limit covers them until then.",
         "For the amendment and CM1: the signed lane says 'Not: outreach'. Dinis, 26 Dec 13:02:28Z, event 4e85a925, cl-1.send.conductor's session (read at source): 'the CRM fundamentally is the one that is going to focus and manage the sort of contacts and the outreach'; 'all the outreach, all the Sherpa, all that work that we want to do goes to the CRM, and then the CRM is the one that actually has the ability to send emails'. CM1 to ask Dinis to confirm the lane with outreach in it, and whether sending mail stays behind his yes per mail. Until then the signed text holds: it writes to nobody outside.",
@@ -620,8 +620,7 @@
           "signed_by": "cl-1.maestro@dinis (signature verified with ssh-keygen against site/keys at its parent)",
           "recorded_at": "2026-12-31T11:29Z"
         }
-      ],
-      "shown_owed": "the agent shows the 0d1b146 file byte for byte"
+      ]
     },
     {
       "agent": "cl-1.send.skill@dinis",
@@ -1479,7 +1478,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "9f5ee80",
+    "commit": "6f0d2e5",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
