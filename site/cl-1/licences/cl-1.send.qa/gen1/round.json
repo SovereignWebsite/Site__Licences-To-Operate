@@ -20,7 +20,7 @@
   "setup.json live_server: one request to the live service before the licence (a counting of one live page, with the synthetic-checks marker), per the agent; the reviewers to judge it against the role's rule."
  ],
  "reviews_wanted": {
-  "jml": "conditions, none blocking, at Site__Agent__JML 4e2bb25 (record a93ed63; verified). Issuer's point 2 (environment id) stays in this round.",
+  "jml": "pass at ddb6243 (Site__Agent__JML 12fccaa, verified); the agent's later 9210157 (wording: 'a live service') asked to be confirmed",
   "accountant": "cl-2.accountant, asked through b.maestro's outbox by cl-1.maestro (31 Dec)"
  },
  "log": [
@@ -31,6 +31,10 @@
   {
    "at": "2026-12-31T11:46Z",
    "note": "Clean at Site__Agent__Conductor ddb6243 (signature verified): basis f8ad78ee; no environment id; no present-not-used list, the least-access condition instead; the 11:22Z request in live_server and secrets_incidents. Hash sent to cl-1.maestro for account C. Waits: the accountant."
+  },
+  {
+   "at": "2026-12-31T11:47Z",
+   "note": "Agent's newest commit 9210157 (signature verified): no host names left in setup.json and the md files. This is the commit for account C and the licence."
   }
  ]
 }
