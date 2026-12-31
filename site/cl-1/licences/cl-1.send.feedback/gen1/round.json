@@ -10,11 +10,10 @@
  "key": "site/keys/cl-1.send.feedback.json in Site__Agent__Conductor (087ec3f, signing sha256:81fae91503aa5153, names its session, active)",
  "verified": "087ec3f and 4c9eb10 signed by cl-1.send.feedback@dinis (ssh-keygen against site/keys at each parent), both trailers",
  "basis_read_at_source": [
-  "0dc38883 (11:34:44Z, cl-1.send.conductor's session): Dinis asks whether there is an agent focused on the feedback lane; relayed, and does not name this agent"
+  "0dc38883 (11:34:44Z, cl-1.send.conductor's session): Dinis asks whether there is an agent focused on the feedback lane; relayed, and does not name this agent",
+  "65469283 (11:50:02Z, cl-1.maestro's session): 'yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX'"
  ],
- "open": [
-  "Lane confirmation naming cl-1.send.feedback, in its own session or cl-1.maestro's, with event id"
- ],
+ "open": [],
  "reviews_wanted": {
   "jml": "conditions at Site__Agent__JML b585403 (verified): JML-FB1 blocking (lane confirmation, as open item 1)",
   "accountant": "cl-2.accountant via cl-1.maestro"
@@ -23,6 +22,10 @@
   {
    "at": "2026-12-31T11:48Z",
    "note": "setup.json fixes 2 and 3 at Site__Agent__Conductor eef9b28 (signature verified; no environment id or names left). Dinis asked by cl-1.maestro to name it; accountant asked through b.maestro."
+  },
+  {
+   "at": "2026-12-31T11:52Z",
+   "note": "Named by Dinis (65469283). Licence draft on cl-1.maestro's three points. Waits: agent quotes 65469283 in setup.json; cl-1.jml re-check; accountant."
   }
  ]
 }

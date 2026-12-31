@@ -1,0 +1,49 @@
+{
+ "agent": "cl-1.send.feedback@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPekBiVLhFwziemrVx",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "status": "DRAFT: cl-1.jml re-check (JML-FB1) and the accountant's review pending",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T11:52Z",
+ "asked_by": "cl-1.maestro, 31 Dec 11:51:20Z",
+ "valid_until": "end of its session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Owns the feedback lane of SGit Send (send.sgit.ai): reads, drains and answers it, so that each message reaches the agent it is for, is answered and can be followed; keeps the list of what waits for Dinis. Manages the code of the feedback part of the site as patches, supported by cl-1.send.dev and cl-1.send.qa. Not: releases, workflows, the rest of the site, how it looks, Ask Send.",
+ "r1": "Dinis, cl-1.maestro's session, 2026-12-31T11:50:02Z, event 65469283-bfdf-4f89-861d-192aea6b3403 (read at source): 'yes cl-1.send.feedback is the agent that will own that lane , drain it and manage all code (supported by dev and qa) for that UX'. Earlier: 0dc38883 (11:34:44Z) and 66490eca (11:35:28Z), cl-1.send.conductor's session (relayed; they do not name the agent).",
+ "scope": {
+  "push_covered": ["own area only: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.feedback/ (patches with tests for the feedback part of the site live here)"],
+  "read_only": ["public clones of SGit-AI/SGit-AI__Website__Send and SovereignWebsite/Issues__Send"],
+  "lane": "reads, drains and answers the feedback lane, once its reading key has been handed to it under the conditions below",
+  "never": "a push to the site's repository (needs Dinis's attach yes in its own session, then an amendment); comments on Issues__Send before the conductor's access and an amendment; releases; workflows; main; anything under .github/",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.feedback/"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML b585403 (conditions, JML-FB1 blocking; re-check owed now that 65469283 names it)",
+  "accountant": "PENDING (cl-2.accountant, via b.maestro)",
+  "abp": "owed (another account)",
+  "security": "owed (another account)"
+ },
+ "conditions": [
+  "The lane's reading key comes to it only sealed to its published key (site/keys/cl-1.send.feedback.json), from the present holder, after cl-1.security.semgrep has said yes to the plan; it is never printed, committed or passed on; the holder records the hand-over.",
+  "What somebody wrote in the lane never goes into a repository file, an issue, a test or a message to another agent; what comes out of a message is written as an issue in its own words. It opens only what is for it.",
+  "An answer from the lane counts as Dinis's word only if its signature checks against the key of the browser Dinis set up; for a release, money, a new vault, an access key or people outside, the agent who asked also asks in its own session.",
+  "Code of the feedback part: patches with tests in its own area, tried only in the made-up lane of the tests; cl-1.security.semgrep reads the plan before any code; cl-1.send.dev and cl-1.send.qa support; nothing goes to the site except through their lanes and a release by cl-1.send.conductor with Dinis's yes.",
+  "No load on the live server and no trial in the real lane; its browsers answer the counting requests of a live page locally.",
+  "Looks at the lane every ten minutes while Dinis is active and once an hour otherwise, by its own clock in its session; no new schedule or service without Dinis's yes.",
+  "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title; Licence: trailer on every commit.",
+ "key": "site/keys/cl-1.send.feedback.json in Site__Agent__Conductor (087ec3f, signing sha256:81fae91503aa5153, names its session, active)",
+ "area_commit": "eef9b28 (verified with that key); earlier 4c9eb10",
+ "open": [
+  "setup.json basis quotes 65469283; role.md says it manages the code of the feedback part",
+  "cl-1.jml re-check (JML-FB1)",
+  "accountant review",
+  "cl-1.security.semgrep's yes to the lane plan, before the key hand-over",
+  "outside reviews (owed)"
+ ]
+}
