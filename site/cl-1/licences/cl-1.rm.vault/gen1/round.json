@@ -29,5 +29,11 @@
   "accountant": "via cl-1.maestro to account B",
   "abp": "via cl-1.maestro to account C",
   "security": "via cl-1.maestro to account C"
- }
+ },
+ "log": [
+  {
+   "at": "2026-12-31T13:27Z",
+   "note": "Round closed without a licence: the agent asks not to sign; Dinis moves all work apart from send.* to account B (1d081f12, read at source). No vault made."
+  }
+ ]
 }

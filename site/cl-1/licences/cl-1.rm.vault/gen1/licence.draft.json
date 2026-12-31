@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPtQTni7qd4M8ztbCY",
  "generation": 1,
  "parent": "cl-1.rm.conductor@dinis",
- "status": "DRAFT: before signing: Dinis's answer to the agent's question (access use; the first two groups of runs to Dinis, per cl-1.maestro); account C's look at the repairs advisable; signed with cl-1.rm.conductor's vault-ends",
+ "status": "WITHDRAWN, not signed: the work moves to account B (Dinis, cl-1.maestro's session, 2026-12-31T13:22:59Z, event 1d081f12-6cf6-439b-8d19-a454f40e44ab, read at source: 'ok, now can we move all work apart from send.* into the cl-2 account?'); hand-over to cl-2.rm.vault at Site__Agent__Dev 0c8ff01c; no vault made",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:54Z",
  "asked_by": "cl-1.maestro, 31 Dec 12:53:23Z",
