@@ -6,7 +6,7 @@
  "parent": "cl-1.maestro@dinis gen 2",
  "opened_at": "2026-12-31T12:22Z",
  "route": "LIVE (a push to site/observatory/ in Site__Agent__Maestro is live; it keeps .github/workflows/observatory.yml): every review before signing: JML, the accountant, and account C's behaviour policy and security (rule of 30 December).",
- "home": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/observatory/ (a98ee35)",
+ "home": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/observatory/ (0aa7081)",
  "key": "site/keys/cl-1.observatory.json in Site__Agent__Maestro (signing sha256:9febadb252cd54e0, names its session, active)",
  "verified": "1a81186e signed by cl-1.observatory@dinis (ssh-keygen against site/keys at its parent), both trailers",
  "basis_read_at_source": [
@@ -60,6 +60,10 @@
   {
    "at": "2026-12-31T12:38Z",
    "note": "Account C's reviews in (T-083). The agent answers them at Site__Agent__Maestro 0b36274 (per the agent): new workflow patch two-jobs-pinned-two-slots.patch (c83e853c…) replaces f439ef49 (withdrawn); collector.patch (78e4e5e8…) read like a workflow change under OT1; both with semgrep. Waits: account C re-check of 0b36274, semgrep's passes, account B accountant."
+  },
+  {
+   "at": "2026-12-31T12:43Z",
+   "note": "Two patches at 0aa7081 (signature verified), one package for semgrep and one publication after the licence: two-jobs-pinned-two-slots.patch (c83e853c…, unchanged) and collector-and-config.patch (f22cc035…, replaces 78e4e5e8: account C's conditions, cl-1.send.issues' issue rules, the rename to Agent Activity at /activity/, SGit-AI's public repositories)."
   }
  ]
 }
