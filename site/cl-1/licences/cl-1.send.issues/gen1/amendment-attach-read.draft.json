@@ -1,6 +1,6 @@
 {
  "for": "cl-1.send.issues@dinis gen 1",
- "status": "DRAFT, unsigned",
+ "status": "Part A (attach, read only): DRAFT, ready to sign. Part B (owner writes): not ready, see part_b_owner.",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:38Z",
  "asked_by": "the agent, 12:37:21Z",
@@ -10,5 +10,19 @@
   "Read only: any write through that attach is an incident for the issuer.",
   "No issue text with a private person, a weakness or anything of the feedback lane goes into its files.",
   "It attaches only after the signed amendment."
- ]
+ ],
+ "part_b_owner": {
+  "status": "DRAFT, not ready: needs cl-1.maestro's reading and the borders settled",
+  "basis": "Dinis, its own session, 2026-12-31T12:37:16Z, event b4b41240-36dd-4137-94e0-ec7cb3ef3acb (read at source): 'also you are now one of the main owners of that repo' (Issues__Send)",
+  "asked_by_agent": [
+   "push signed commits to Issues__Send dev in issues/, rules/, ontology/, library/, data/ and the issue forms, with its checks before each push",
+   "comment, label, open, join and close issues there, each comment starting with its name"
+  ],
+  "not_read_into_it_by_agent": "repository settings, main and releases, .github/workflows/, deleting anything, rules/roles.json beyond its own entry, the daily pass (cl-1.send.pm)",
+  "issuer_points": [
+   "The border with cl-1.send.pm agreed at 11:55Z gives every write in issues/ and on the GitHub issues to cl-1.send.pm; 'one of the main owners' changes that border, so cl-1.send.pm and cl-1.send.conductor (maintainer, d531b79b) must agree the new split in writing, and cl-1.maestro reads Dinis's words.",
+   "Standing condition send-dev-push-account-a-only: push to Issues__Send dev only once its key is in rules/roles.json.",
+   "Five words for a wide write role: if cl-1.maestro reads them narrower, one question to Dinis in its session."
+  ]
+ }
 }
