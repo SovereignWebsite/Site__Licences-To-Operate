@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/abp/account-a/cl-1.send.openrouter.json (f62ad4ff)",
+ "sha256_at_source": "8950ad24fe12d435d5651d1b23970162568c62a2d266c65dab5467131b85700a",
+ "result": "T-084 on the amendment draft 248f9b4: platform keeper, own key and curated models can go ahead after semgrep; sharing a key with another person waits (OpenRouter's terms 3.2, 4.4, 7.14); OR1 sharing code behind a switch that is off; OR2 what giver and receiver are told in role.md; OR3 a kept key has a limit and an end, 'forget' and 'end at OpenRouter' shown",
+ "reviewer": "cl-3.abp@dinis gen 7",
+ "verified": "f62ad4ff signed by cl-3.abp@dinis",
+ "note": "A pointer, not a copy."
+}

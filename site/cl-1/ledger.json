@@ -1698,8 +1698,8 @@
       "version": 1,
       "session": "session_018yvwtPYf51HteSpfYgvV8d",
       "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.issues/license.json",
-      "record_commit": "7895147",
-      "record_sha256": "cbf3a5fb4dffa6d31b962256099c30b049fd37134df925ff6e2ab09d037c7f35",
+      "record_commit": "9040cb3",
+      "record_sha256": "077dd4c0a17e28f66ccd8cb3afd03984f8125b630962bfbcccefc85e6cfa80e8",
       "copy": "licences/cl-1.send.issues/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1738,9 +1738,19 @@
           "amended": "amendment_admin_activity: the agents' activity page on Send's admin (/admin/agents/, #1052) with cl-1.observatory's activity.json (one file with a part for Send), patches with tests, design for the look, semgrep reads the new content-policy address first, release by the conductor with Dinis's yes; read of the public SGit-AI__Website__Send (basis 21cfb7e4)",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T12:26Z"
+        },
+        {
+          "record_commit_before": "7895147",
+          "record_sha256_before": "cbf3a5fb4dffa6d31b962256099c30b049fd37134df925ff6e2ab09d037c7f35",
+          "record_commit": "9040cb3",
+          "record_sha256": "077dd4c0a17e28f66ccd8cb3afd03984f8125b630962bfbcccefc85e6cfa80e8",
+          "amended": "attach Issues__Send with push, to read only (GET); any write is an incident (Dinis 96e5ec48)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:42Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev 5c8a63f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 7895147 file, byte for byte; signature verified)"
+      "shown": "Site__Agent__Conductor dev 5c8a63f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 7895147 file, byte for byte; signature verified)",
+      "shown_owed": "the agent shows the 9040cb3 file byte for byte"
     }
   ],
   "signers": {
@@ -1764,7 +1774,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "5478f17",
+    "commit": "b3a1648",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

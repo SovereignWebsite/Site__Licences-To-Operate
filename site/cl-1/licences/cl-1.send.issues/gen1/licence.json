@@ -63,5 +63,19 @@
   "basis": "Dinis, cl-1.maestro's session, 2026-12-31T12:17:42Z, event 21cfb7e4-ee4f-4223-9623-9443bbd0809c (read at source): 'we also need to make sure that the info collected (a couple times a day) is available on the sgit admin pages'; and its lane (591f1cad, 'you own the issues UX and workflows').",
   "signed_at": "2026-12-31T12:24Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "amendment_attach_read": {
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-31T12:38Z",
+  "asked_by": "the agent, 12:37:21Z",
+  "change": "SovereignWebsite/Issues__Send attached with push, used for GET requests only (issues, comments, pull requests, their state), because GitHub's API is served no other way here; 100 to a page, with 'since' after the first reading. No push, comment, label, close or pull request there (another yes and another amendment).",
+  "basis": "Dinis, its own session, 2026-12-31T12:37:05Z, event 96e5ec48-86b9-4d33-98ac-0dba07f684f6 (read at source): 'Yes, attach to read', to 'May I attach Issues__Send with push, first only to read issues and comments?' (the question as the agent quotes it).",
+  "conditions": [
+   "Read only: any write through that attach is an incident for the issuer.",
+   "No issue text with a private person, a weakness or anything of the feedback lane goes into its files.",
+   "It attaches only after the signed amendment."
+  ],
+  "signed_at": "2026-12-31T12:39Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }

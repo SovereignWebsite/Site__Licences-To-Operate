@@ -1,6 +1,6 @@
 {
  "for": "cl-1.send.openrouter@dinis gen 1",
- "status": "DRAFT, unsigned, in three parts (a, b, c); see parts.*.before_signing",
+ "status": "DRAFT, unsigned, in three parts; account C has read it (T-084); a waits semgrep's plan reading; b waits semgrep's keys-design reading; c waits the terms decision for anything live",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:33Z",
  "asked_by": "the agent, 12:32:41Z",
@@ -19,26 +19,39 @@
   "a_platform": {
    "change": "Keeper of SovereignWebsite/Site__Platform__Openrouter dev (openrouter.platform.sovereignweb.site), with the chat page; the person's key only in that page's memory, sent only to OpenRouter, gone with Disconnect or on closing. A push to dev is a release: cl-1.security.semgrep's reading of the exact hash, named to cl-1.maestro before the push, and Dinis's yes in its session; published versions never edited; key pages pinned and hash-checked; strict content policy, own scripts, CI enforces it. Never main; nothing under .github/ without an exact patch semgrep has read and Dinis's words for it. The curated model list (default Sonnet).",
    "before_signing": [
-    "account C's look at this live scope (asked by cl-1.maestro)"
+    "cl-1.security.semgrep's reading of the platform plan (work/studio/README.md) at its hash"
+   ],
+   "conditions": [
+    "Security OR7: a push to dev of the platform site is live: each release through cl-1.security.semgrep at the hash (named to cl-1.maestro) and Dinis's yes; actions pinned by commit; the repository settings check applies.",
+    "Security OR1: the origin serves only reviewed pages under a strict policy: no inline or outside script, Trusted Types on, connections to OpenRouter and itself only."
    ]
   },
   "b_own_key": {
    "change": "Keeping one's own key in the browser and in one's own Google AppData.",
    "before_signing": [
-    "cl-1.security.semgrep's reading of work/keys/README.md",
-    "account C's security reading",
-    "then this part"
+    "cl-1.security.semgrep's reading of work/keys/README.md"
+   ],
+   "conditions": [
+    "Security OR1 as above: a key is kept only on that origin.",
+    "Security OR2: a kept key's limit is read from OpenRouter, at most $5 and 30 days; a key with no limit, no end or 'never' is not kept; checked before each use.",
+    "Security OR3: AppData holds only a sealed copy; the right is asked only when the person chooses; 'forget it everywhere' removes both copies.",
+    "ABP OR3: 'forget' and 'end at OpenRouter' always shown."
    ]
   },
   "c_hand_on": {
-   "change": "Handing a key on to another person, and the admin section through OpenRouter's management API (which makes and ends keys; 2fc46c9c), under role.md 'Keys of people'; any management key is the person's own, in their browser, never held by the agent.",
+   "change": "Handing a key on to another person, sealed for the receiver.",
    "conditions": [
-    "Not live for people outside until Dinis has decided on OpenRouter's terms, which the design quotes (sections 4.4 and 7); building and trying with made-up answers may go on."
+    "ABP OR1: not live for people outside until OpenRouter answers or Dinis decides on its terms (3.2, 4.4, 7.14); the sharing code stays behind a switch that is off; building and trying with made-up answers may go on.",
+    "Security OR5: a handed-on key defaults to at most $5 and 7 days, sealed for the receiver's key, kept in the receiver's tab only; the giver is told the risk and gets the link to end it; sharing outside one's own team waits for the terms answer.",
+    "ABP OR2: what giver and receiver are told is written as rules in role.md, including that the owner answers for all use and that sharing may not be allowed."
    ],
    "before_signing": [
     "both security readings as for b"
    ]
   }
  },
- "jml": "Site__Agent__JML dbecc45: pass at 3ce1dcf, all conditions met (OR6: 2fc46c9c and 0ff6eadd read at source); the management API belongs in part c"
+ "jml": "Site__Agent__JML dbecc45: pass at 3ce1dcf, all conditions met (OR6: 2fc46c9c and 0ff6eadd read at source); the management API belongs in part c",
+ "never": "Security OR4: no management key in any page, browser, AppData, vault or agent environment; keys are made through the sign-in only; a pasted management key is refused. OpenRouter's management API is therefore out of this amendment.",
+ "also": "Security OR6: the key-in-the-tab rule of Ask Send (cl-1.send.llm) changes only under OR1 and OR2; its other conditions stay.",
+ "reviews_account_c": "T-084: ABP f62ad4ff, security ad7c38f5 (both verified); cost side: account B"
 }

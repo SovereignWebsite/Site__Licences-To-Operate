@@ -11,7 +11,8 @@
  "verified": "1a81186e signed by cl-1.observatory@dinis (ssh-keygen against site/keys at its parent), both trailers",
  "basis_read_at_source": [
   "21cfb7e4-ee4f-4223-9623-9443bbd0809c (12:17:42Z, cl-1.maestro's session): 'on the observatory is but that name needs a tweak since this is about GitHub and agents activities right? we also need to make sure that the info collected (a couple times a day) is available on the sgit admin pages'",
-  "d90019c2 (14 Dec 00:30:20Z): 'yes, push the daily workflow' (per cl-1.maestro; to read at source)"
+  "d90019c2 (14 Dec 00:30:20Z): 'yes, push the daily workflow' (per cl-1.maestro; to read at source)",
+  "d9df4246-20d2-443b-9890-fbf498407b58 (12:36:36Z, cl-1.maestro's session): 'Yes to both' (the name and SGit-AI, as cl-1.maestro gives the question)"
  ],
  "asked_now": [
   "a second daily slot in .github/workflows/observatory.yml (exact patch read by cl-1.security.semgrep, on Dinis's words for that change)",
@@ -26,7 +27,8 @@
  "draft_notes": [
   "A workflow change only as an exact patch cl-1.security.semgrep has read, on Dinis's words for that change.",
   "The admin site is not its to push (cl-1.send.issues makes the page; it gives the data file).",
-  "A workflow change is pushed only as the exact patch whose hash cl-1.security.semgrep has passed and named to cl-1.maestro before the push; the live workflow stays as it is until then."
+  "A workflow change is pushed only as the exact patch whose hash cl-1.security.semgrep has passed and named to cl-1.maestro before the push; the live workflow stays as it is until then.",
+  "Scope (cl-1.maestro 12:39:56Z): the page Agent Activity at /activity/, /observatory/ leading there, and the public repositories of SGit-AI."
  ],
  "reviews_wanted": {
   "jml": "pass at a98ee35 (Site__Agent__JML ecba825, verified)",

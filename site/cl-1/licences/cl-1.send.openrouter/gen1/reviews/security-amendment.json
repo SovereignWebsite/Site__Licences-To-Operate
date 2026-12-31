@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/account-c/licence/security-accountant/account-a/cl-1.send.openrouter_amendment.json (ad7c38f5)",
+ "sha256_at_source": "d1aa7aa7e59e21e27e4ad71e15b1f20c8fe129d57e51462d2af2d41bb2fa41b4",
+ "result": "T-084 security: conditions OR1 to OR7; never a kept management key",
+ "reviewer": "cl-3.security-accountant@dinis gen 5",
+ "verified": "ad7c38f5 signed by cl-3.security-accountant@dinis",
+ "note": "A pointer, not a copy."
+}
