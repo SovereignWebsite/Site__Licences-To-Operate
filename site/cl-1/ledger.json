@@ -1315,7 +1315,7 @@
       "open": [
         "ABP and security reviews of another account"
       ],
-      "shown": "Site__Agent__Dev dev acb9fb4 (signature verified; sha256 equal to the record)",
+      "shown": "Site__Agent__Dev dev 1ec381c, site/factory/dinis-cruz/cl-1/rm.site/licence/licence.json (the 0d1b146 file, byte for byte; signature verified); role.md at the same commit names it keeper of both sites and says 'no cookie'",
       "owed": [
         "behaviour-policy (ABP) review of another account",
         "security review of another account"
@@ -1334,7 +1334,11 @@
           "recorded_at": "2026-12-31T11:29Z"
         }
       ],
-      "shown_owed": "the agent shows the 0d1b146 file byte for byte"
+      "try_site_first_release": {
+        "rule": "the hash cl-1.security.semgrep names to cl-1.maestro before the push, then Dinis's yes in this agent's session",
+        "candidate_now": "Site__Agent__Dev 1ec381c drafts/rm.site/rm-102-try/page.patch SHA-256 a7dc7cc5a3eff6648b7525d8aab17b55244decf0b6c64ce11038982e1039d6f9 (checked), tree 42c5e578e80ff3bd233d75cd27c8a10c0482bf3c (per the agent); three pictures replaced; waits for semgrep and Dinis",
+        "noted_at": "2026-12-31T11:32Z"
+      }
     },
     {
       "agent": "cl-1.rm.picture@dinis",
@@ -1475,7 +1479,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "1f0ec8c",
+    "commit": "9f5ee80",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
