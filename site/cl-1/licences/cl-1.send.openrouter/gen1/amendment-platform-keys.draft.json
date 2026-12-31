@@ -1,0 +1,21 @@
+{
+ "for": "cl-1.send.openrouter@dinis gen 1",
+ "status": "DRAFT, unsigned; before signing: cl-1.security.semgrep's reading of work/keys/README.md; account C's look at the live scope (rule of 30 Dec: an agent that can put something live gets the outside reviews first, for that scope); cl-1.jml's word on the role.md that says it",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T12:33Z",
+ "asked_by": "the agent, 12:32:41Z",
+ "change": [
+  "Keeper of SovereignWebsite/Site__Platform__Openrouter dev (openrouter.platform.sovereignweb.site, an API site): a push to dev is a release; each release has cl-1.security.semgrep's reading of the exact hash, named to cl-1.maestro before the push, and Dinis's yes in its session, event id to the issuer. Never main; nothing under .github/ without an exact patch semgrep has read and Dinis's words for it.",
+  "Code that keeps, makes and shares OpenRouter keys in the browser and in the person's Google AppData, once cl-1.security.semgrep has read the design (work/keys/README.md) and with the Never lines of role.md 'Keys of people'.",
+  "A short list of models that we choose (default Sonnet), shown to the person."
+ ],
+ "not": "any real key held or used by the agent; money; OpenRouter's management API (each needs Dinis's yes in its session, then an amendment)",
+ "basis": [
+  "Dinis, its session, 2026-12-31T12:30:02Z, event 2fc46c9c-1fd6-4ab5-8761-320598030d8b (read at source): 'openrouter.platform.sovereignweb.site (which btw is an api site / repo that you should also manage here ...'",
+  "12:24:56Z, event e0a67458-b744-455e-a2a1-d4feac59b8a8: 'do the browser and Google AppData together'",
+  "12:25:29Z, event e26a52a9-3a6a-45a1-823f-1ff3adba21e1: 'on the models focus on the ones that we want to use (i.e. we will do the curation for the user)'",
+  "12:30:36Z, event 0ff6eadd-d11c-426e-9d5e-2b43ecda0067: 'can you default to sonnet'",
+  "earlier: 9466aecf (11:58:58Z)"
+ ],
+ "plan": "Site__Agent__Conductor 87b2132, site/factory/dinis-cruz/cl-1/send.openrouter/work/studio/README.md (per the agent)"
+}
