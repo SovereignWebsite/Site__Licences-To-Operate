@@ -1967,7 +1967,8 @@
         "Lane key holders (cl-1.maestro 12:45Z): cl-1.send.design and cl-1.send.feedback together for at most 48 hours from the hand-over; cl-1.maestro a sealed spare, never opened or used without Dinis's yes (Site__Agent__Conductor f871940). Dinis's yes in cl-1.send.design's session shortly before 12:45Z: event id to come.",
         "Feedback lane key hand-over: Dinis, cl-1.send.design's session, 2026-12-31T12:44:06Z, event 73f9a626-5122-47e6-92ba-3c71a87cec1a (read at source): 'yes please seal that key and give it to that agent (note that the maestro should also have a copy)'. Sealed files at Site__Agent__Conductor f871940 (12:45:09Z). Holders: cl-1.send.design, cl-1.send.feedback (48 hours together, until 2027-01-02T12:45Z), cl-1.maestro (sealed spare, never used without Dinis's yes). Open: when cl-1.send.feedback opened its copy; cl-1.security.semgrep's yes to the plan, which the feedback licence puts before the hand-over (asked).",
         "Order kept: cl-1.security.semgrep confirms (to the issuer, 12:51Z) its yes before the hand-over: ~11:46Z plan v2 (Site__Agent__Conductor a9161d5), ~11:47Z plan v3 (eef9b28, 'no reading key before Dinis's yes names you'; Dinis named it at 65469283 and 73f9a626), ~11:59Z e430cf44 and lane-v3 patch 8a942276 as a direction. The final lane code and the program that looks for new messages come to semgrep before they are joined or run.",
-        "Overlap of the lane key extended on cl-1.maestro's word (12:54:58Z), pending signature: until v0.2.75 is live and the lane switched to cl-1.send.feedback's key, at the latest 2027-01-03T18:00Z (draft amendment-overlap-end)."
+        "Overlap of the lane key extended on cl-1.maestro's word (12:54:58Z), pending signature: until v0.2.75 is live and the lane switched to cl-1.send.feedback's key, at the latest 2027-01-03T18:00Z (draft amendment-overlap-end).",
+        "31 Dec 16:12:51Z and 16:13:16Z: the two vaults made under amendment_two_vaults (per the agent; names by message only); TV5 spares sealed to cl-1.maestro and the answers' reading key sealed to cl-1.send.conductor and cl-1.send.issues, in the same commit 266f11f8 (sealed files only)."
       ],
       "amendments": [
         {
@@ -1998,8 +1999,7 @@
           "recorded_at": "2026-12-31T16:07Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev 1cd326f3, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the cc30af6 file, byte for byte; signature verified)",
-      "shown_owed": "the agent shows the bde948b file byte for byte"
+      "shown": "Site__Agent__Conductor dev 266f11f8, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the bde948b file, byte for byte; signature verified)"
     },
     {
       "agent": "cl-1.send.openrouter@dinis",
@@ -2007,8 +2007,8 @@
       "version": 1,
       "session": "session_018yvwtNoPKLpc4qMu8Vcooo",
       "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.openrouter/license.json",
-      "record_commit": "935cae6",
-      "record_sha256": "d4e1bbb0fe323db13c5f5ffeba46173067bec63a3dd6befc4f9a6a82ee5167f7",
+      "record_commit": "09b4091",
+      "record_sha256": "5524019c381266f40432c0e0e8d5ad9e27289412b26284ab63f5bddb185af0ff",
       "copy": "licences/cl-1.send.openrouter/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -2059,9 +2059,19 @@
           "amended": "amendment_platform, part (a) only: keeper of Site__Platform__Openrouter dev with chat and picture pages; push_covered and never updated; parts b and c unsigned",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T14:00Z"
+        },
+        {
+          "record_commit_before": "935cae6",
+          "record_sha256_before": "d4e1bbb0fe323db13c5f5ffeba46173067bec63a3dd6befc4f9a6a82ee5167f7",
+          "record_commit": "09b4091",
+          "record_sha256": "5524019c381266f40432c0e0e8d5ad9e27289412b26284ab63f5bddb185af0ff",
+          "amended": "amendment_give_a_key: part (c), first step only (HK1 to HK9 from draft c6823a0); part (b) not signed",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T16:21Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev 536dcfa3, site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json (the 935cae6 file, byte for byte; signature verified)"
+      "shown": "Site__Agent__Conductor dev 536dcfa3, site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json (the 935cae6 file, byte for byte; signature verified)",
+      "shown_owed": "the agent shows the 09b4091 file byte for byte"
     },
     {
       "agent": "cl-1.send.issues@dinis",
@@ -2342,7 +2352,7 @@
   "scope_note": "From 2026-12-31T13:29Z this issuer's lane is the send.* agents of account A with cl-1.maestro, cl-1.jml, cl-1.decisions, cl-1.security.semgrep and itself; the rest move to account B (Dinis 1d081f12; cl-1.maestro 13:29:05Z).",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "a33f468",
+    "commit": "705d831",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

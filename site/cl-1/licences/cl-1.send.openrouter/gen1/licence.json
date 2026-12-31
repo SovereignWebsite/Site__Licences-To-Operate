@@ -62,7 +62,7 @@
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  },
  "amendment_platform": {
-  "part": "a only: platform keeper, chat and picture pages; parts b (own key) and c (handing keys on) stay unsigned drafts",
+  "part": "a: platform keeper, chat and picture pages. Part c, its first step only, is signed separately in amendment_give_a_key; part b (keeping one's own key) stays an unsigned draft",
   "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
   "drafted_at": "2026-12-31T12:33Z",
   "basis": [
@@ -96,5 +96,36 @@
   "signed_at": "2026-12-31T14:00Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
   "releases": "The release that each push to that dev makes is covered as above; anything else under 'releases' in scope.never stays forbidden."
+ },
+ "amendment_give_a_key": {
+  "part": "c, first step only",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "redrafted_at": "2026-12-31T16:09Z",
+  "asked_by": "cl-1.send.openrouter, 16:08:52Z: part (c) for the first step alone; no part (b), nothing is kept",
+  "change": "The first step of handing a key on: one Labs page on openrouter.platform.sovereignweb.site, 'Give somebody a key': the giver signs in at OpenRouter, a key is made there with a limit and an end, sealed in the page by Send's own sealing code for the receiver's public key (or in two pictures), and forgotten; the receiver opens it at Send as any sealed secret. The chat and picture pages get a field 'I was given a key' that asks OpenRouter for its limit and end and takes no key without both. For testing only, never for sale.",
+  "design": "Site__Agent__Conductor a4b15b6f (signature verified), site/factory/dinis-cruz/cl-1/send.openrouter/work/keys/hand-on.md, section 'The first step', sha256 3b5dc64a...",
+  "basis": [
+   "Dinis, the agent's session, 2026-12-31T15:39:00Z, event 05a97a8d (read at source): 'to be able to give somebody an image that contains an open key, or do the workflow where the person gives me their public key and I send them an open key ...'",
+   "Dinis, same session, 2026-12-31T16:06:00Z, event 4932cda2 (read at source), on OpenRouter's terms: 'So this is okay because this is mainly using for testing. We're not selling those. ... So yeah, let's go live with that. Fundamentally, that's just an ability that I have to easily share a key with somebody. ... I just want to make it more smooth and easy to do.' This is Dinis's decision that account C's ABP OR1 waited for."
+  ],
+  "conditions": [
+   "HK1: For testing only, never sold; the page says so, and says that the giver answers for all use of the key and that OpenRouter's terms may not allow every sharing (ABP OR2, also as rules in role.md).",
+   "HK2 (security OR5): a handed-on key defaults to at most $5 and 7 days (the design fills in $2 and 7 days); a key without a limit and an end is refused by the receiving field; the giver is told the risk and gets the link to end it at OpenRouter.",
+   "HK3: The key is made through the sign-in only, sealed in the page by Send's existing sealing code, and forgotten: nothing kept in storage, in AppData, in a vault, on our side or in any agent's environment; no new way of sealing; no change to Send.",
+   "HK4 (security OR4 stands): no management key anywhere; the management API is out.",
+   "HK5: Each push of these pages is a release under amendment_platform (semgrep at the exact hash, named to cl-1.maestro, Dinis's yes in the agent's session).",
+   "HK6: The second step (a key asked for without a persona, no copying) is not covered.",
+   "HK7 (cl-1.security.semgrep, design yes ~16:18Z, Site__Agent__Security 57b12da): Send's sealing for a person and its pair (makePair) are copied from Send's live release (/r/<id>/assets/), each file with its SHA-256, with a test that compares them with the live bytes; if a copy would need a change, it is not a copy: cl-1.send.dev is asked for an export.",
+   "HK8 (semgrep): the pasted-key field holds the key in memory only, never in storage, as input type=password with autocomplete off; before first use it checks GET /api/v1/key and refuses a key with no limit, no expires_at, or either beyond our maximum; the key is gone when the page closes.",
+   "HK9 (semgrep): semgrep reads the patch at its hash before it goes live."
+  ],
+  "before_signing": [
+   "cl-1.security.semgrep's reading of the design at a4b15b6f (sha256 3b5dc64a...)"
+  ],
+  "semgrep_design_reading": "yes to 'The first step' of a4b15b6f (sha256 3b5dc64a...), about 16:18Z, logged Site__Agent__Security 57b12da, confirmed to the issuer at source 16:20:33Z; fine at the present address because nothing is stored.",
+  "before_signing_met": true,
+  "draft": "Site__Agent__Licence-to-Operate c6823a0, licences/cl-1.send.openrouter/gen1/amendment-platform-keys.draft.json, parts.c_hand_on",
+  "signed_at": "2026-12-31T16:21Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }

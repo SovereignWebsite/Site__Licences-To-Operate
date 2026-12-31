@@ -1,6 +1,6 @@
 {
  "for": "cl-1.send.openrouter@dinis gen 1",
- "status": "Part (a) SIGNED (935cae6); part (c) redrafted for the first step alone, waits semgrep's reading of a4b15b6f; part (b) not needed now (nothing kept); key management page out (OR4)",
+ "status": "Part (a) SIGNED (935cae6); part (c) first step SIGNED (09b4091, amendment_give_a_key); part (b) not signed; key management page out (OR4)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:33Z",
  "asked_by": "the agent, 12:32:41Z",
@@ -59,11 +59,16 @@
     "HK3: The key is made through the sign-in only, sealed in the page by Send's existing sealing code, and forgotten: nothing kept in storage, in AppData, in a vault, on our side or in any agent's environment; no new way of sealing; no change to Send.",
     "HK4 (security OR4 stands): no management key anywhere; the management API is out.",
     "HK5: Each push of these pages is a release under amendment_platform (semgrep at the exact hash, named to cl-1.maestro, Dinis's yes in the agent's session).",
-    "HK6: The second step (a key asked for without a persona, no copying) is not covered."
+    "HK6: The second step (a key asked for without a persona, no copying) is not covered.",
+    "HK7 (cl-1.security.semgrep, design yes ~16:18Z, Site__Agent__Security 57b12da): Send's sealing for a person and its pair (makePair) are copied from Send's live release (/r/<id>/assets/), each file with its SHA-256, with a test that compares them with the live bytes; if a copy would need a change, it is not a copy: cl-1.send.dev is asked for an export.",
+    "HK8 (semgrep): the pasted-key field holds the key in memory only, never in storage, as input type=password with autocomplete off; before first use it checks GET /api/v1/key and refuses a key with no limit, no expires_at, or either beyond our maximum; the key is gone when the page closes.",
+    "HK9 (semgrep): semgrep reads the patch at its hash before it goes live."
    ],
    "before_signing": [
     "cl-1.security.semgrep's reading of the design at a4b15b6f (sha256 3b5dc64a...)"
-   ]
+   ],
+   "semgrep_design_reading": "yes to 'The first step' of a4b15b6f (sha256 3b5dc64a...), about 16:18Z, logged Site__Agent__Security 57b12da, confirmed to the issuer at source 16:20:33Z; fine at the present address because nothing is stored.",
+   "before_signing_met": true
   }
  },
  "jml": "Site__Agent__JML dbecc45: pass at 3ce1dcf, all conditions met (OR6: 2fc46c9c and 0ff6eadd read at source); the management API belongs in part c",
