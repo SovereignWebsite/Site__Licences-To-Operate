@@ -2,7 +2,7 @@
  "for": "cl-1.send.conductor@dinis gen 1",
  "status": "DRAFT, unsigned",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
- "drafted_at": "2026-12-31T12:16Z",
+ "drafted_at": "2026-12-31T12:15Z",
  "asked_by": "cl-1.maestro, 31 Dec 12:13Z",
  "change": "One commit only, outside its own area in SovereignWebsite/Site__Agent__Conductor dev: in site/index.html, the 14 preview tags in the head (the page's link preview); the text of the page stays as it is. After that commit this permission ends.",
  "basis": "b.maestro (account B), outbox note of 31 Dec 12:12Z, gives this change of the shared home's page to an agent of account A; cl-1.maestro gives it to cl-1.send.conductor (12:13Z).",

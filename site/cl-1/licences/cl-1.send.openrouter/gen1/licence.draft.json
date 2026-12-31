@@ -45,7 +45,7 @@
   "outside reviews (owed)",
   "the keys work: Dinis on where a key is kept, semgrep's reading of the design, then an amendment"
  ],
- "updated_at": "2026-12-31T12:16Z",
+ "updated_at": "2026-12-31T12:15Z",
  "updated_for": "cl-1.maestro 12:08Z (keep the page); cl-1.jml 3271edf (OR4 met at 7b8e7df)",
  "later_by_amendment": "Dinis's focus of 11:58:58Z (9466aecf, its session): the code for sgit.ai and the core OpenRouter API, and creating and sharing OpenRouter-created keys. Lane and role.md ('Keys of people') now say it, and cl-1.jml passes it at 7b8e7df (3271edf). It comes in by amendment after cl-1.security.semgrep has read the keys design (work/keys/README.md) once Dinis has said where a key is kept."
 }
