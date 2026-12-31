@@ -1,0 +1,26 @@
+{
+ "schema": "licence.round/0.1",
+ "agent": "cl-1.send.openrouter",
+ "generation": 1,
+ "session": "https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo",
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "opened_at": "2026-12-31T11:58Z",
+ "route": "non-live (the OpenRouter page as a patch in its own area; push to its own area only; read public repositories): JML plus the accountant, then signed; outside reviews follow by amendment. Push elsewhere, release and use of any key only on Dinis's yes in its session, then an amendment.",
+ "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.openrouter/ (d41bbfa)",
+ "key": "site/keys/cl-1.send.openrouter.json in Site__Agent__Conductor (41776ba, signing sha256:95dcc9d8f002226a, names its session, active)",
+ "verified": "41776ba and d41bbfa signed by cl-1.send.openrouter@dinis (ssh-keygen against site/keys at each parent), both trailers",
+ "basis_read_at_source": [
+  "d441a12b (11:52:38Z, cl-1.send.conductor's session): 'can you also create one agent for Open Router?' (relayed)",
+  "7edcc9c0 (11:55:24Z, cl-1.maestro's session): 'Build OpenRouter page'",
+  "ef072106-cd2d-413c-bb13-8be8828d3ef2 (11:55:47Z, cl-1.maestro's session): 'yes use that agent' (names the agent by context, in cl-1.maestro's session)"
+ ],
+ "open": [
+  "setup.json basis: add 7edcc9c0 and ef072106",
+  "setup.json: no environment id in a public file",
+  "setup.json credentials: drop the present-not-used list; only the least-access condition"
+ ],
+ "reviews_wanted": {
+  "jml": "cl-1.jml (asked by the agent)",
+  "accountant": "cl-2.accountant via cl-1.maestro (once the area is clean)"
+ }
+}

@@ -24,7 +24,7 @@
   "feedback_part_files": "website/assets/feedback/, app/to-messages.js, the answers to decisions in app/admin.js, pages/feedback/, /admin/review/, tools/feedback.mjs and their tests, from the end of v0.2.74 on (as cl-1.send.conductor lists them, 31 Dec)"
  },
  "reviews": {
-  "jml": "Site__Agent__JML e80c71e (pass at b61f0b9; record b585403)",
+  "jml": "Site__Agent__JML f7d93a9 (pass at 5a620d1; record b585403)",
   "accountant": "PENDING (cl-2.accountant, via b.maestro)",
   "abp": "owed (another account)",
   "security": "owed (another account)"
@@ -43,12 +43,11 @@
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title; Licence: trailer on every commit.",
  "key": "site/keys/cl-1.send.feedback.json in Site__Agent__Conductor (087ec3f, signing sha256:81fae91503aa5153, names its session, active)",
- "area_commit": "b61f0b9 (verified with that key; basis quotes 65469283; role.md lists the files as a proposal with cl-1.send.conductor); earlier eef9b28, 4c9eb10",
+ "area_commit": "5a620d1 (verified with that key; basis quotes 65469283; patches only in its area; files agreed with cl-1.send.conductor; a site push after the licence needs Dinis's yes in its session); earlier b61f0b9, eef9b28, 4c9eb10",
  "open": [
   "accountant review",
   "cl-1.security.semgrep's yes to the lane plan, before the key hand-over",
-  "outside reviews (owed)",
-  "asked by the agent, not in this licence: push of feedback-only branches to SGit-AI/SGit-AI__Website__Send (Dinis's yes in its own session, then an amendment)"
+  "outside reviews (owed)"
  ],
  "updated_at": "2026-12-31T11:53Z",
  "updated_for": "cl-1.maestro, 31 Dec 11:53:11Z: the present holder; the files of the feedback part",
