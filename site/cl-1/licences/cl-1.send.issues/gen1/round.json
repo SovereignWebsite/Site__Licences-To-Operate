@@ -16,13 +16,17 @@
   "Lane confirmation naming cl-1.send.issues, in its own session or cl-1.maestro's (asked by the agent in its session)"
  ],
  "reviews_wanted": {
-  "jml": "conditions at Site__Agent__JML bc6c312 (verified): JML-IS1 blocking (session title)",
+  "jml": "pass at e44c23e (Site__Agent__JML 08c287b, verified)",
   "accountant": "cl-2.accountant via cl-1.maestro (once the area is clean)"
  },
  "log": [
   {
    "at": "2026-12-31T12:01Z",
    "note": "setup.json clean at Site__Agent__Conductor e44c23e (c6978a9, 849b9ef, e44c23e signed by the agent, verified; no environment id or names left). Joiner conditions answered at 849b9ef (per the agent; cl-1.jml to re-check). Open: lane confirmation by Dinis; accountant."
+  },
+  {
+   "at": "2026-12-31T12:02Z",
+   "note": "cl-1.maestro: no draft until Dinis answers in the agent's session (he may want the lane wider); cl-1.maestro naming it to Dinis is no confirmation."
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "see": "SovereignWebsite/Site__Agent__JML dev bc6c312, site/factory/dinis-cruz/cl-1/licence/cl-1.send.issues/jml.json",
- "sha256_at_source": "8f9a096a6a7cce8d35ded40dc0a853ce0d0f3b5dfb73012d7810dee258d0f72d",
- "result": "conditions (JML-IS1 blocking: no session title)",
+ "see": "SovereignWebsite/Site__Agent__JML dev 08c287b (record bc6c312), site/factory/dinis-cruz/cl-1/licence/cl-1.send.issues/jml.json",
+ "sha256_at_source": "cf362453bc43f188fc322f15604eef81d876c3e17fd69c259563c9f1b2a5eb2b",
+ "result": "pass at e44c23e, all JML conditions met",
  "reviewer": "cl-1.jml@dinis gen 9",
- "verified": "bc6c312 signed by cl-1.jml@dinis (ssh-keygen against site/keys at its parent)",
+ "verified": "bc6c312 and 08c287b signed by cl-1.jml@dinis",
  "note": "A pointer, not a copy, under the issuer's rule for public files."
 }

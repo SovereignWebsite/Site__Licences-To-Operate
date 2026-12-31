@@ -30,7 +30,7 @@
   "security": "owed (another account)"
  },
  "conditions": [
-  "The lane's reading key comes to it only sealed to its published key (site/keys/cl-1.send.feedback.json), from the present holder, cl-1.send.design (as cl-1.send.conductor reports), after cl-1.security.semgrep has said yes to the plan; it is never printed, committed or passed on. When cl-1.send.feedback begins to drain, cl-1.send.design stops and deletes its copy, recorded by both; cl-1.send.design's licence then loses the lane by amendment.",
+  "The lane's reading key comes to it only sealed to its published key (site/keys/cl-1.send.feedback.json), from the present holder, cl-1.send.design (as cl-1.send.conductor reports), after cl-1.security.semgrep has said yes to the plan; it is never printed, committed or passed on. Overlap (cl-1.maestro, 31 Dec 12:01Z): for at most 48 hours from the hand-over both hold the key and may read, both named in the ledger; only one deletes from the lane: cl-1.send.design, until cl-1.send.feedback has shown that it sees the same messages; then cl-1.send.feedback, and cl-1.send.design deletes its copy of the key at once. Both record the times. After 48 hours without that proof the key goes back to one holder, cl-1.send.design, and the issuer tells cl-1.maestro. cl-1.send.design's licence then loses the lane by amendment.",
   "What somebody wrote in the lane never goes into a repository file, an issue, a test or a message to another agent; what comes out of a message is written as an issue in its own words. It opens only what is for it.",
   "An answer from the lane counts as Dinis's word only if its signature checks against the key of the browser Dinis set up; for a release, money, a new vault, an access key or people outside, the agent who asked also asks in its own session.",
   "Code of the feedback part (the files in scope.feedback_part_files): patches with tests in its own area, tried only in the made-up lane of the tests; cl-1.security.semgrep reads the plan before any code; cl-1.send.dev and cl-1.send.qa support; nothing goes to the site except through their lanes and a release by cl-1.send.conductor with Dinis's yes.",
@@ -49,7 +49,7 @@
   "cl-1.security.semgrep's yes to the lane plan, before the key hand-over",
   "outside reviews (owed)"
  ],
- "updated_at": "2026-12-31T11:53Z",
+ "updated_at": "2026-12-31T12:02Z",
  "updated_for": "cl-1.maestro, 31 Dec 11:53:11Z: the present holder; the files of the feedback part",
  "issuer_note": "cl-1.jml notes that Dinis's b3102796 (28 Dec 14:38:58Z, cl-1.maestro's session, 'yes let that designer (and the agents here) push to dev') might be read for a site push; it was said before this agent existed and does not name it, so a push to the site stays out of this licence, as cl-1.maestro asks (Dinis's yes in its own session, then an amendment)."
 }
