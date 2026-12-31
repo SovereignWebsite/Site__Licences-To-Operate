@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__JML dev b585403, site/factory/dinis-cruz/cl-1/licence/cl-1.send.feedback/jml.json",
+ "sha256_at_source": "f0c750697970507ea738aa1e34e4564040b9441059c8df5218177184bd2fd475",
+ "result": "conditions (JML-FB1 blocking: no words of Dinis name a new agent; its conductor is asking him)",
+ "reviewer": "cl-1.jml@dinis gen 9",
+ "verified": "b585403 signed by cl-1.jml@dinis (ssh-keygen against site/keys at its parent)",
+ "note": "A pointer, not a copy, under the issuer's rule for public files."
+}

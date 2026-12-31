@@ -18,7 +18,7 @@
   "setup.json credentials: drop the present-not-used list; only the least-access condition"
  ],
  "reviews_wanted": {
-  "jml": "cl-1.jml (asked by the agent)",
+  "jml": "conditions at Site__Agent__JML b585403 (verified): JML-FB1 blocking (lane confirmation, as open item 1)",
   "accountant": "cl-2.accountant via cl-1.maestro"
  }
 }
