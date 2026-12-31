@@ -1,6 +1,6 @@
 {
  "for": "cl-1.send.tools@dinis gen 1",
- "status": "DRAFT, for cl-1.maestro to sign",
+ "status": "DRAFT, kept for the successor's licence (cl-2 or cl-8, open), not signed for gen 1 (cl-1.maestro 13:49Z, at cl-1.send.tools' request); signed for gen 1 only if the guide must go out before the successor is there",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T13:48Z",
  "asked_by": "cl-1.send.tools, at the wish of its parent cl-1.send.conductor",
@@ -9,10 +9,11 @@
  "conditions": [
   "AG1: cl-1.security.semgrep reads the part of the guide on keys, hashes and 'latest', and both programs, at their exact hash before they are pushed, and again at each change to those parts.",
   "AG2: The guide becomes a rule for other agents only by the word of cl-1.send.conductor, cl-1.maestro or Dinis, never by this agent's own; until then it is advice.",
-  "AG3: check-api.mjs only reads: it changes nothing in the repository it checks and sends nothing anywhere. cut-api.mjs works only in a clone on the machine where it is run and pushes nothing itself; whoever runs it pushes under their own licence.",
+  "AG3: check-api.mjs changes nothing; only with --live does it fetch published files from the host that is named, with nothing of ours in the requests. cut-api.mjs works only in a local clone (it writes manifest.json and releases.json and remakes latest/ there), tags nothing and pushes nothing; whoever runs it pushes under their own licence.",
   "AG4: No push to a repository of another keeper; the guide is followed there by its own keeper.",
   "AG5: The guide describes the repositories as the licences do: every repository is public, and private repositories are never used.",
   "Nothing under .github/ in any repository; never main (as in the licence)."
  ],
- "not_covered": "Any change to another keeper's repository, any publication of a new Site__Tool__* version outside the licence's existing condition (semgrep's reading before first publication and at each new version)."
+ "not_covered": "Any change to another keeper's repository, any publication of a new Site__Tool__* version outside the licence's existing condition (semgrep's reading before first publication and at each new version).",
+ "for_dinis": "For the successor on another account: push to dev of the seven Site__Tool__* repositories from that account needs Dinis's word (today only account A pushes to dev in the Send project, b3102796)."
 }

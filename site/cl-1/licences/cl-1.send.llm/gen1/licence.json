@@ -14,7 +14,8 @@
   "push_covered": [
    "own area",
    "SovereignWebsite/Issues__Send: comments, and pull requests that only add files to issues/send-<n>/work/cl-1.send.llm/",
-   "SGit-AI/SGit-AI__Website__Send__Ask dev, as keeper of ask.send.sgit.ai, each push with Dinis's yes, under amendment_ask_site"
+   "SGit-AI/SGit-AI__Website__Send__Ask dev, as keeper of ask.send.sgit.ai, each push with Dinis's yes, under amendment_ask_site",
+   "SGit-AI/SGit-AI__Website__Send__Ask__Try dev, as keeper of try.ask.send.sgit.ai, under amendment_try_site"
   ],
   "read_only": [
    "SGit-AI/SGit-AI__Website__Send (branches send-llm-<topic> only after Dinis names that push; then an amendment)",
@@ -92,6 +93,34 @@
   "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
   "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
   "signed_at": "2026-12-31T13:36Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "amendment_try_site": {
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-31T13:45Z",
+  "asked_by": "cl-1.maestro, 31 Dec 13:39:54Z",
+  "change": "Adds a push to SGit-AI/SGit-AI__Website__Send__Ask__Try, dev only, as keeper of the try site: the place where new versions, ideas and experiments for Ask Send are tried before they go to ask.send.sgit.ai.",
+  "basis": [
+   "Dinis, in this agent's session (session_018yvwtMNKAFwQxrFmWM2d6g), 2026-12-31T13:21:21Z, event 883012db (read at source): 'Can you also make that website, Ask.Sender.ai, to be a self-contained website? So you should be able to test it all from there. And in fact, that's where you can even start to push new versions and new ideas and new experiments. And then once they are okay, we bring it to the main one.' (Ask.Sender.ai is a transcription of ask.send.sgit.ai.)",
+   "Dinis, same session, 2026-12-31T13:27:12Z, event 72df234c (read at source): 'Yes, set up the try site'.",
+   "Dinis, same session, 2026-12-31T13:38:03Z, event 16a833d8 (read at source): '... setup to deploy from GH commits , can you merge the PR to dev' and 'I'm wiring in the domain try.ask.send.sgit.ai'."
+  ],
+  "conditions": [
+   "TS1: Push to SGit-AI/SGit-AI__Website__Send__Ask__Try dev only; never main. A push to dev deploys the try site, so it is a release there.",
+   "TS2: Every change to a page that sends anything to a model gets cl-1.security.semgrep's reading of the exact hash before it is pushed. The first version is the one semgrep read and passed (dfcbd96, tree a3c888cb).",
+   "TS3: Semgrep reads the try site's content policy, and any change to it, before it is pushed; no Send content policy names the try site's address.",
+   "TS4: Each page of the try site says plainly that it is a trial.",
+   "TS5: Everything in LL2 to LL7 and in the licence's own conditions holds on the try site as on ask.send.sgit.ai: no key of ours in a page; what is sent to a model is said before it is sent; nothing paid on our account.",
+   "TS6: What moves from the try site to ask.send.sgit.ai goes as a release there, under the ask-site amendment (semgrep's reading and Dinis's yes in this agent's session).",
+   "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev."
+  ],
+  "not_covered": [
+   "The repository's settings, visibility and name, and the domain: these are Dinis's, and the infrastructure agent's on Dinis's word.",
+   "Nothing changes for ask.send.sgit.ai or for SGit-AI/SGit-AI__Website__Send."
+  ],
+  "reviews": "cl-1.security.semgrep yes on dfcbd96 (tree a3c888cb), as reported to cl-1.licence-to-operate; account C's behaviour-policy and security reviews of this agent are still to follow, as for the ask-site amendment.",
+  "draft": "Site__Agent__Licence-to-Operate 07fc6ac, licences/cl-1.send.llm/gen1/amendment-try-site.draft.json",
+  "signed_at": "2026-12-31T13:47Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }

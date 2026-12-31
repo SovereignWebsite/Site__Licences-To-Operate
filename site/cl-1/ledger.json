@@ -638,7 +638,7 @@
       "open": [
         "DR2 to DR5 and V6 file fixes in its area (lane_not, role.md lines, secrets_incidents and key_exposures)"
       ],
-      "shown": "Site__Agent__Conductor dev 9867cfb, site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json (the 0d1b146 file, byte for byte; signature verified)",
+      "shown": "Site__Agent__Conductor dev e0b89505, site/factory/dinis-cruz/cl-1/send.drive/licence/licence.json (the cc30af6 file, byte for byte; signature verified)",
       "notes": [
         "changed from draft: The sign-out condition (V2): what happens at Google is left to cl-1.security.semgrep.",
         "cl-1.jml mover pass 0b5b80f..c2450fd at Site__Agent__JML 5350c24 (verified). DR1 kept open: Dinis a600d352 (11:51:10Z, send.conductor's session, read at source) asks for an agent focused on Google Drive actions and states the sign-in need; it does not name cl-1.send.drive's lane, so the named confirmation stays with cl-1.maestro's single question to Dinis."
@@ -662,8 +662,7 @@
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T13:38Z"
         }
-      ],
-      "shown_owed": "the agent shows the cc30af6 file byte for byte"
+      ]
     },
     {
       "agent": "cl-1.send.design@dinis",
@@ -703,7 +702,7 @@
       "open": [
         "DS2 to DS6 and G6 file fixes in its area (role.md lines, setup.json wording, secrets_incidents and key_exposures)"
       ],
-      "shown": "Site__Agent__Conductor dev a4a33df, site/factory/dinis-cruz/cl-1/send.design/licence/licence.json (the 0d1b146 file, byte for byte; signature verified)",
+      "shown": "Site__Agent__Conductor dev ee466e70, site/factory/dinis-cruz/cl-1/send.design/licence/licence.json (the cc30af6 file, byte for byte; signature verified)",
       "notes": [
         "changed from draft: Push to dev, after Dinis's words of 28 Dec 14:38:58Z, event b3102796: 'yes let that designer (and the agents here) push to dev'.",
         "Answers to account C at 9bca648 and 52d10a9 (DS2 to DS6, G1 to G6, A1, A2 per the agent; model by role kept out of pushed files by its instructions). DS1 open: asked of Dinis in its session about 15:07Z.",
@@ -730,8 +729,7 @@
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T13:38Z"
         }
-      ],
-      "shown_owed": "the agent shows the cc30af6 file byte for byte"
+      ]
     },
     {
       "agent": "cl-1.send.crm@dinis",
@@ -1526,8 +1524,8 @@
       "issued_at": "2026-12-30T12:14Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.llm/license.json",
-      "record_commit": "cc30af6",
-      "record_sha256": "05548685a4e10b439f1fbf6fda9b0ce9994cb28b69a43fc56487577043afce47",
+      "record_commit": "580376b",
+      "record_sha256": "17912565fca53c06897643850ddd128d2e49456f6e629f870210712e2a0c182d",
       "copy": "licences/cl-1.send.llm/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1555,7 +1553,7 @@
         "the accountant's second look at 9e19b32",
         "a branch on the Send site: Dinis's word, then an amendment"
       ],
-      "shown": "Site__Agent__Conductor dev a9d0549b, site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json (the fe18c23 file, byte for byte; signature verified); 4e20685 file shown earlier at 4d346e8b",
+      "shown": "Site__Agent__Conductor dev 686af67, site/factory/dinis-cruz/cl-1/send.llm/licence/licence.json (the cc30af6 file, byte for byte; signature verified)",
       "owed": [
         "behaviour-policy (ABP) review of another account",
         "security review of another account"
@@ -1592,9 +1590,18 @@
           "amended": "Repositories condition (same words in 26 licences): never creates, deletes, renames or changes the visibility of a repository by any route; a yes of Dinis is a request passed to infra; every repository public (8.1); yes-gates no longer name repositories",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T13:38Z"
+        },
+        {
+          "record_commit_before": "cc30af6",
+          "record_sha256_before": "05548685a4e10b439f1fbf6fda9b0ce9994cb28b69a43fc56487577043afce47",
+          "record_commit": "580376b",
+          "record_sha256": "17912565fca53c06897643850ddd128d2e49456f6e629f870210712e2a0c182d",
+          "amended": "amendment_try_site: push to SGit-AI/SGit-AI__Website__Send__Ask__Try dev only (TS1 to TS6), from draft 07fc6ac",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T13:50Z"
         }
       ],
-      "shown_owed": "the agent shows the cc30af6 file byte for byte"
+      "shown_owed": "the agent shows the 580376b file byte for byte"
     },
     {
       "agent": "cl-1.rm.site@dinis",
@@ -1881,8 +1888,7 @@
           "recorded_at": "2026-12-31T13:38Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev 46f1db6, site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json (the 3898b41 file, byte for byte; signature verified)",
-      "shown_owed": "the agent shows the cc30af6 file byte for byte"
+      "shown": "Site__Agent__Conductor dev cd3ab96c, site/factory/dinis-cruz/cl-1/send.qa/licence/licence.json (the cc30af6 file, byte for byte; signature verified)"
     },
     {
       "agent": "cl-1.send.feedback@dinis",
@@ -1948,8 +1954,7 @@
           "recorded_at": "2026-12-31T13:38Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev ff6cb9b, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the 5c24bac file, byte for byte; signature verified)",
-      "shown_owed": "the agent shows the cc30af6 file byte for byte"
+      "shown": "Site__Agent__Conductor dev 1cd326f3, site/factory/dinis-cruz/cl-1/send.feedback/licence/licence.json (the cc30af6 file, byte for byte; signature verified)"
     },
     {
       "agent": "cl-1.send.openrouter@dinis",
@@ -2283,7 +2288,7 @@
   "scope_note": "From 2026-12-31T13:29Z this issuer's lane is the send.* agents of account A with cl-1.maestro, cl-1.jml, cl-1.decisions, cl-1.security.semgrep and itself; the rest move to account B (Dinis 1d081f12; cl-1.maestro 13:29:05Z).",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "966c4ce",
+    "commit": "1121390",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
