@@ -6,7 +6,7 @@
  "parent": "cl-1.maestro@dinis gen 2",
  "opened_at": "2026-12-31T12:22Z",
  "route": "LIVE (a push to site/observatory/ in Site__Agent__Maestro is live; it keeps .github/workflows/observatory.yml): every review before signing: JML, the accountant, and account C's behaviour policy and security (rule of 30 December).",
- "home": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/observatory/ (1a81186e)",
+ "home": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/observatory/ (c1ee9ab)",
  "key": "site/keys/cl-1.observatory.json in Site__Agent__Maestro (signing sha256:9febadb252cd54e0, names its session, active)",
  "verified": "1a81186e signed by cl-1.observatory@dinis (ssh-keygen against site/keys at its parent), both trailers",
  "basis_read_at_source": [
@@ -19,7 +19,6 @@
   "a possible rename of the page"
  ],
  "open": [
-  "setup.json and role.md in the new form (lane, basis with event ids, repositories, credentials as one least-access sentence, no environment or task ids, budget with quote_rule and model)",
   "cl-1.jml joiner review",
   "accountant review (account B)",
   "account C behaviour policy and security reviews"
@@ -33,5 +32,11 @@
   "accountant": "via cl-1.maestro to account B",
   "abp": "via cl-1.maestro to account C",
   "security": "via cl-1.maestro to account C"
- }
+ },
+ "log": [
+  {
+   "at": "2026-12-31T12:26Z",
+   "note": "setup.json and role.md in the new form at Site__Agent__Maestro c1ee9ab (signature verified; no environment or task ids; one credentials sentence): basis d90019c2 and 21cfb7e4; cl-1.jml asked by the agent; cl-1.security.semgrep passed the two-slot workflow patch at 12:20Z (per the agent). Accounts B and C asked by cl-1.maestro."
+  }
+ ]
 }

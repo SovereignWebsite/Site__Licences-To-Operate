@@ -716,8 +716,8 @@
       "issued_at": "2026-12-28T15:11Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.skill/license.json",
-      "record_commit": "0cad6a0",
-      "record_sha256": "a82d8fcee088dcbe10e1cc3ed0390e8d395e81e94309fa8806d1b85c019c4cb4",
+      "record_commit": "7895147",
+      "record_sha256": "1d6581f4fca127caed89486846cc5dbb12af70fc3c4bd2b433cc35477bafffe1",
       "copy": "licences/cl-1.send.skill/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -752,7 +752,19 @@
         "changed from draft: One condition added: where Dinis may give his yes to the first push.",
         "cl-1.jml mover pass ba87209..018cd9a at Site__Agent__JML fe75d37 (verified).",
         "Condition 2's github-pages environment setting (dev only) is read as due before the first push, since a push publishes; it is Dinis's to set and goes with the first-push question via cl-1.maestro."
-      ]
+      ],
+      "amendments": [
+        {
+          "record_commit_before": "0cad6a0",
+          "record_sha256_before": "a82d8fcee088dcbe10e1cc3ed0390e8d395e81e94309fa8806d1b85c019c4cb4",
+          "record_commit": "7895147",
+          "record_sha256": "1d6581f4fca127caed89486846cc5dbb12af70fc3c4bd2b433cc35477bafffe1",
+          "amended": "amendment_agent_pages: patches in its own area for the pages agents read (/agents/, /skills/, /use/agents/, /use/rest-api/) and tests, at cl-1.send.conductor's ask, handed in never pushed, each read by semgrep; not the access card, other pages, keys or the format. Recorded: two patches of 31 Dec beyond its licence, self-disclosed, pushed by nobody: a deviation, no consequence",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:26Z"
+        }
+      ],
+      "shown_owed": "the agent shows the 7895147 file byte for byte"
     },
     {
       "agent": "cl-1.infra@dinis",
@@ -1679,7 +1691,8 @@
       "notes": [
         "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent.",
         "cl-1.maestro changed the draft's key condition when signing: the page's own sign-in may hold the person's key in that page's memory only, sent only to OpenRouter, gone with Disconnect or on closing; keeping, making and sharing keys stay for the amendment.",
-        "Accountant C2 repaired: 9ccadca (per cl-1.send.conductor); for cl-2.accountant's second look."
+        "Accountant C2 repaired: 9ccadca (per cl-1.send.conductor); for cl-2.accountant's second look.",
+        "role.md 'Keys of people' matches the signed key condition at a078187; cl-1.jml JML-OR5 met (Site__Agent__JML 04963fa, verified)."
       ],
       "amendments": [],
       "shown": "Site__Agent__Conductor dev a983846, site/factory/dinis-cruz/cl-1/send.openrouter/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
@@ -1690,8 +1703,8 @@
       "version": 1,
       "session": "session_018yvwtPYf51HteSpfYgvV8d",
       "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.send.issues/license.json",
-      "record_commit": "3898b41",
-      "record_sha256": "a7409cb6119dc57f9cb029b231c5f82e15470ee24962474464a8f107e79b87b2",
+      "record_commit": "7895147",
+      "record_sha256": "cbf3a5fb4dffa6d31b962256099c30b049fd37134df925ff6e2ab09d037c7f35",
       "copy": "licences/cl-1.send.issues/gen1/licence.json",
       "result": "licensed with conditions",
       "reviews": {
@@ -1721,8 +1734,19 @@
         "Signed 2026-12-31 under non-live-agents-sign-before-outside-reviews; signature verified with ssh-keygen against site/keys at its parent.",
         "Accountant C2 repaired: 4e119ba (per the agent); for cl-2.accountant's second look."
       ],
-      "amendments": [],
-      "shown": "Site__Agent__Conductor dev 6c7512f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 3898b41 file, byte for byte; signature verified)"
+      "amendments": [
+        {
+          "record_commit_before": "3898b41",
+          "record_sha256_before": "a7409cb6119dc57f9cb029b231c5f82e15470ee24962474464a8f107e79b87b2",
+          "record_commit": "7895147",
+          "record_sha256": "cbf3a5fb4dffa6d31b962256099c30b049fd37134df925ff6e2ab09d037c7f35",
+          "amended": "amendment_admin_activity: the agents' activity page on Send's admin (/admin/agents/, #1052) with cl-1.observatory's activity.json (one file with a part for Send), patches with tests, design for the look, semgrep reads the new content-policy address first, release by the conductor with Dinis's yes; read of the public SGit-AI__Website__Send (basis 21cfb7e4)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T12:26Z"
+        }
+      ],
+      "shown": "Site__Agent__Conductor dev 6c7512f, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 3898b41 file, byte for byte; signature verified)",
+      "shown_owed": "the agent shows the 7895147 file byte for byte"
     }
   ],
   "signers": {
@@ -1746,7 +1770,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "f585315",
+    "commit": "c9fdfb8",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

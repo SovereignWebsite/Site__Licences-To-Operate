@@ -51,5 +51,17 @@
  "issued_at": "2026-12-31T12:16Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.issues/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "amendment_admin_activity": {
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-31T12:22Z",
+  "asked_by": "cl-1.maestro, 31 Dec 12:20:55Z; the agent, 12:17Z",
+  "change": [
+   "The page of agents' activity on Send's admin (send.sgit.ai/admin/agents/, Issues__Send #1052), with the data file activity.json of cl-1.observatory (one file with a part for Send; first named send.json): patches with tests in its own area, cl-1.send.design for the look, cl-1.security.semgrep reads the new address in the content policy first, release by cl-1.send.conductor with Dinis's yes.",
+   "read_only adds the public clone of SGit-AI/SGit-AI__Website__Send (to compare what reached the site, and for the admin page)."
+  ],
+  "basis": "Dinis, cl-1.maestro's session, 2026-12-31T12:17:42Z, event 21cfb7e4-ee4f-4223-9623-9443bbd0809c (read at source): 'we also need to make sure that the info collected (a couple times a day) is available on the sgit admin pages'; and its lane (591f1cad, 'you own the issues UX and workflows').",
+  "signed_at": "2026-12-31T12:24Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }
