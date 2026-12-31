@@ -14,10 +14,10 @@
  "part_b_owner": {
   "status": "split by cl-1.maestro, 12:43:27Z",
   "B1_repository_files": {
-   "change": "Signed pushes to Issues__Send dev, only through tools/push_issues.py, for what border.md gives it: the issue forms and the list of labels, the tool and the pages that show the issues; rules/ and ontology/ only as a proposal the other two have read (with the #1044 day's notice where other accounts are touched); library/ and data/ only what the tool itself writes there, never by hand (cl-1.maestro 13:00:34Z). push_issues.py allows ontology/ no more freely than rules/.",
+   "change": "Signed pushes to Issues__Send dev, only through that program: the issue forms and the list of labels, the tool and the pages that show the issues; rules/ and ontology/ only with Read-by lines from cl-1.send.pm and cl-1.send.conductor; data/github-issues.json only as the tool writes it; nothing in library/.",
    "basis": "Dinis, its session, 12:37:16Z, b4b41240: 'also you are now one of the main owners of that repo' ('one of': cl-1.send.pm and cl-1.send.conductor stay owners)",
    "before_signing": [
-    "cl-1.security.semgrep's reading of push_issues.py at its final commit (after the ontology/ change)"
+    "cl-1.security.semgrep's reading of push_issues.py at 3c3cc16"
    ],
    "conditions": [
     "Pushes only through its check program (in its area, with tests; commit to the issuer before the first push): refuses unless check.py, ontology.py --check, nav.py --check, weigh.py and a whole build of the site pass on exactly the commit that goes out, on top of the newest dev, and every changed file is in its part (rules/, ontology/, library/, data/, the forms); reports a failed publishing after the push.",
@@ -25,7 +25,7 @@
     "Never: repository settings, main, releases, .github/workflows/, deleting anything, rules/roles.json beyond its own entry."
    ],
    "status": "DRAFT, waits the check program",
-   "check_program": "Site__Agent__Conductor 9f07262 (signature verified), site/factory/dinis-cruz/cl-1/send.issues/tools/push_issues.py, SHA-256 550420e67eeeb5ba5d6f0bcec6a7585cc7a283dabfa32e548011484d65a2ee38, with test_push_issues.py (13 tests, per the agent). Pushes one commit only on --push; refuses unless on the newest dev, every file in its part, nothing deleted, Agent and Account lines, check.py, ontology.py, nav.py, weigh.py and the whole build pass on a clean copy, and dev did not move; then waits for the deploy. Runs the tools of GitHub-Issues-FS at the commit that Issues__Send's deploy names.",
+   "check_program": "Site__Agent__Conductor 3c3cc16 (signature verified), tools/push_issues.py, SHA-256 aa0fecab7b6d82ea27b8cd53614b43bd8ea508a27901ac70a97cc975df3dd1f6: rules/ (not roles.json, exceptions.json) and ontology/ only with 'Read-by:' lines naming when cl-1.send.pm and cl-1.send.conductor read the change; data/ only data/github-issues.json (written by the tool's snapshot.py); library/ not at all; the issue forms; skills/ out; 15 tests (per the agent). Limit, said by the agent: the program checks the lines are there, not that the reading happened; that is on the agent.",
    "not_now": "skills/: border.md lists 'the skill' among what it owns, but Dinis's words on a skill were a question (48505b2b); it comes when he says yes. rules/roles.json changes only on a word of Dinis naming the agent.",
    "later_step": "Taking in pull requests that only add files under issues/send-<n>/work/ (read, check, a commit naming the maker, answer, close): later, once the program lets in only new files under work/ of the pull request's own number, after one day beside cl-1.send.conductor; then this licence is amended again (border.md, 'When it begins' 2)."
   },

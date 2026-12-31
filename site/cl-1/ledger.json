@@ -1803,8 +1803,7 @@
           "recorded_at": "2026-12-31T13:02Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev 69f6a8a, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the abbd0ee file, byte for byte; signature verified)",
-      "shown_owed": "the agent shows the 5c24bac file byte for byte"
+      "shown": "Site__Agent__Conductor dev 3c3cc16, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the 5c24bac file, byte for byte; signature verified)"
     }
   ],
   "signers": {
@@ -1837,7 +1836,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "44322f8",
+    "commit": "a141d41",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
