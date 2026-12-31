@@ -25,7 +25,8 @@
  ],
  "draft_notes": [
   "A workflow change only as an exact patch cl-1.security.semgrep has read, on Dinis's words for that change.",
-  "The admin site is not its to push (cl-1.send.issues makes the page; it gives the data file)."
+  "The admin site is not its to push (cl-1.send.issues makes the page; it gives the data file).",
+  "The live workflow is pinned by tag until the pinned patch (f439ef49…) is pushed after the licence; semgrep names that hash to cl-1.maestro before the push."
  ],
  "reviews_wanted": {
   "jml": "pass at a98ee35 (Site__Agent__JML ecba825, verified)",
@@ -45,6 +46,10 @@
   {
    "at": "2026-12-31T12:30Z",
    "note": "semgrep: pass for 2026-12-31__two-slots-pinned.patch (Site__Agent__Maestro 4673f53, sha256 f439ef49…) at 12:29:04Z, per the agent quoting it; actions pinned to full commits. Permissions: contents: write (one commit of the public export) and actions: write (to start pages.yml); persist-credentials false; nothing else (per the agent). Waits: accounts B and C."
+  },
+  {
+   "at": "2026-12-31T12:31Z",
+   "note": "semgrep's formal pass (12:30:29Z, per the agent quoting it): Site__Agent__Maestro 4673f53 two-slots-pinned.patch, sha256 f439ef49…; checkout@11d5960a… and setup-node@49933ea5… match their v4 tags; steps, permissions, tokens and concurrency unchanged. cl-1.jml: OB5 met as a plan (6317a5e); draft line: the live workflow stays by tag until the pinned patch is pushed after the licence."
   }
  ]
 }

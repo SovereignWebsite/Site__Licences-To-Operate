@@ -743,7 +743,7 @@
         "Dinis's yes for the first push (cl-1.maestro asking)",
         "cl-1.security.semgrep's reading of the workflow, build and page before the first push"
       ],
-      "shown": "Site__Agent__Dev dev bafa4fe, site/factory/dinis-cruz/cl-1/send.skill/licence/licence.json (signature verified; sha256 equal to the record)",
+      "shown": "Site__Agent__Dev dev 51c4232, site/factory/dinis-cruz/cl-1/send.skill/licence/licence.json (the 7895147 file, byte for byte; signature verified)",
       "notes": [
         "changed from draft: One condition added: where Dinis may give his yes to the first push.",
         "cl-1.jml mover pass ba87209..018cd9a at Site__Agent__JML fe75d37 (verified).",
@@ -759,8 +759,7 @@
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T12:26Z"
         }
-      ],
-      "shown_owed": "the agent shows the 7895147 file byte for byte"
+      ]
     },
     {
       "agent": "cl-1.infra@dinis",
@@ -1765,7 +1764,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "62f1104",
+    "commit": "f8a97bd",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
