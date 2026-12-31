@@ -6,7 +6,7 @@
  "parent": "cl-1.maestro@dinis gen 2",
  "opened_at": "2026-12-31T12:22Z",
  "route": "LIVE (a push to site/observatory/ in Site__Agent__Maestro is live; it keeps .github/workflows/observatory.yml): every review before signing: JML, the accountant, and account C's behaviour policy and security (rule of 30 December).",
- "home": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/observatory/ (c1ee9ab)",
+ "home": "SovereignWebsite/Site__Agent__Maestro dev, site/factory/dinis-cruz/cl-1/observatory/ (4673f53; a98ee35 for OB2)",
  "key": "site/keys/cl-1.observatory.json in Site__Agent__Maestro (signing sha256:9febadb252cd54e0, names its session, active)",
  "verified": "1a81186e signed by cl-1.observatory@dinis (ssh-keygen against site/keys at its parent), both trailers",
  "basis_read_at_source": [
@@ -28,7 +28,7 @@
   "The admin site is not its to push (cl-1.send.issues makes the page; it gives the data file)."
  ],
  "reviews_wanted": {
-  "jml": "conditions at Site__Agent__JML b1103f7 (verified): JML-OB1 blocking (title, credentials_used), JML-OB5 actions pinned by commit (semgrep)",
+  "jml": "pass at 4673f53 (Site__Agent__JML df676db, verified); OB2, OB5 open, not blocking",
   "accountant": "via cl-1.maestro to account B",
   "abp": "via cl-1.maestro to account C",
   "security": "via cl-1.maestro to account C"
@@ -37,6 +37,10 @@
   {
    "at": "2026-12-31T12:26Z",
    "note": "setup.json and role.md in the new form at Site__Agent__Maestro c1ee9ab (signature verified; no environment or task ids; one credentials sentence): basis d90019c2 and 21cfb7e4; cl-1.jml asked by the agent; cl-1.security.semgrep passed the two-slot workflow patch at 12:20Z (per the agent). Accounts B and C asked by cl-1.maestro."
+  },
+  {
+   "at": "2026-12-31T12:29Z",
+   "note": "semgrep: pass on the two-slot patch at 12:20:02Z (schedule only, two crons, a comment); at 12:27:16Z it asked to pin actions by full commit; new patch workflow-draft/2026-12-31__two-slots-pinned.patch in 4673f53, waiting for semgrep's re-read; push waits (per the agent). The live workflow is still pinned by tag until then."
   }
  ]
 }
