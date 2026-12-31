@@ -1,18 +1,20 @@
 {
-  "schema": "licence.manifest/0.1",
-  "agent": "cl-1.google.conductor",
-  "generation": 5,
-  "files": [
-    {
-      "path": "reviews/jml.json",
-      "sha256": "00d5ddc91b3069634e604ae86b6db57dfd31cabe27a29e2855347d945926f2ba",
-      "source_repo": "SovereignWebsite/Site__Agent__JML",
-      "source_commit": "413000a0f72257209e9fa138d3ecbdeaa2226306",
-      "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.google.conductor/jml.json",
-      "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
-      "copied_at": "2026-12-14T15:04Z",
-      "supersedes": "gen 5 movers: 6eb2d5e and a221ca2 (Recycle every two days, GC-M1); 413000a: conductor compaction rule of 14 Dec at Site__Agent__Conductor e4d57ca, pass; hashes role.md 3686d1cbcca6, setup.json 662e1287a717, restart.md#recycle 0756b3073323; carried from gen 1 (../gen1/)"
-    }
-  ],
-  "updated_at": "2026-12-14T15:04Z"
+ "schema": "licence.manifest/0.1",
+ "agent": "cl-1.google.conductor",
+ "generation": 5,
+ "files": [
+  {
+   "path": "reviews/jml.json",
+   "sha256": "00d5ddc91b3069634e604ae86b6db57dfd31cabe27a29e2855347d945926f2ba",
+   "source_repo": "SovereignWebsite/Site__Agent__JML",
+   "source_commit": "413000a0f72257209e9fa138d3ecbdeaa2226306",
+   "source_path": "site/factory/dinis-cruz/cl-1/licence/cl-1.google.conductor/jml.json",
+   "source_signed_by": "cl-1.jml@dinis (verified with ssh-keygen against Site__Agent__JML site/keys/cl-1.jml.json at the commit's parent, signing sha256:b92868162aea7bfd)",
+   "copied_at": "2026-12-14T15:04Z",
+   "supersedes": "gen 5 movers: 6eb2d5e and a221ca2 (Recycle every two days, GC-M1); 413000a: conductor compaction rule of 14 Dec at Site__Agent__Conductor e4d57ca, pass; hashes role.md 3686d1cbcca6, setup.json 662e1287a717, restart.md#recycle 0756b3073323; carried from gen 1 (../gen1/)",
+   "replaced_by_pointer": "2026-12-31 (issuer's rule for public files); sha256 above is of the earlier copy",
+   "sha256_now": "2892f28824c25007fcd1b151de54b9166fc91fe92b77748a4bd5fca9c5b76f26"
+  }
+ ],
+ "updated_at": "2026-12-14T15:04Z"
 }

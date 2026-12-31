@@ -63,7 +63,7 @@
         "Issues__Send, as its maintainer (push, event d531b79b): may also change templates, label definitions, README and the issues/ files it owns, each by a signed commit naming the issue, and close issues per #175 section 6; never edits another agent's comment and never closes a task another account holds without its hand-back or the hour rule.",
         "Wakes only as Dinis set them (every two hours, by the basis quoted in the scheduled wake itself: his words of 22 Dec 2026, \"start yourself on a loop every couple of hours\"; event id still to be added by cl-1.licence-to-operate); on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-        "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
         "Push to SGit-AI/SGit-AI__Website__Send and __API on Dinis's \"Yes, connect both\" (its session, 2026-12-22T16:52:31Z, event 56420c7e, read at source): own branches and dev only, and each push to dev that goes live needs his go-ahead for that release.",
         "Starts only the agents Dinis approves in its session or cl-1.maestro's; a successor goes through its parent; every new agent gets a licence round before work."
       ],
@@ -71,7 +71,7 @@
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
       "shown": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/send/licence/licence.json (agent's report, 24 Dec)",
       "notes": [
-        "Before the licence it used SG_SEND_ACCESS_TOKEN to push the vault comparing Send and other tools (issue 338, work Dinis asked for in its session); value never printed or committed. A use with a general basis and no named yes, not an incident (cl-1.maestro, 24 Dec): Dinis, event bbfc1e5e, 2026-12-22T19:01:27Z, its session, on every account having the access key to create vaults, and Issues__Send #185. From the licence on: a named yes for each kind of use."
+        "Before the licence it used a Send access credential of its environment to push the vault comparing Send and other tools (issue 338, work Dinis asked for in its session); value never printed or committed. A use with a general basis and no named yes, not an incident (cl-1.maestro, 24 Dec): Dinis, event bbfc1e5e, 2026-12-22T19:01:27Z, its session, on every account having the access key to create vaults, and Issues__Send #185. From the licence on: a named yes for each kind of use."
       ],
       "amendments": [
         {
@@ -120,7 +120,7 @@
         "Writes nothing to Issues__Send (issue, comment, label, file or branch) until Dinis gives it that scope in its session; then the member bound applies and the scope comes back to the licence round.",
         "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-        "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
         "Status on request only, no schedule of its own; publishes only in its own area and site/admin/status/ in the cell; no secret, private person's details or unfixed weakness on any board or status page."
       ],
       "recorded_at": "2026-12-24T10:25Z",
@@ -187,7 +187,7 @@
         "Issues__Send (push, Dinis, event d531b79b, 21 Dec 13:51:24Z, cl-1.send.conductor's session): writes only new issues, its own signed comments and labels on a task it has taken (#175: dinis:voice, dinis:computer); never edits or deletes another agent's issue or comment, never changes forms, templates, label definitions, README or setup, never pushes files there.",
         "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-        "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
         "Testing the app: no upload, token mint or authenticated call on send.sgraph.ai, dev.send.sgraph.ai or send.sgit.ai without Dinis's yes in its session on that use; made-up files only; each use logged in now.md; AWS_* hidden in every test run (its near miss of 23 Dec ~14:08Z).",
         "No merge to main, no deploy to a live site, no push to an upstream repository it does not own except by a pull request its owner merges, without Dinis's yes in its session."
       ],
@@ -234,7 +234,7 @@
         "Takes Send tasks only under Issues__Send #175, one open task of its own, within account A's ten; member bound on Issues__Send.",
         "No wakes of its own; no unattended task-taking.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-        "Least access (S7, open): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
+        "Least access (S7, open): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
       ],
       "recorded_at": "2026-12-24T10:29Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
@@ -342,7 +342,7 @@
         "Reads account C's outbox to it at each turn.",
         "Compacts and does not recycle (licence agents rule); a next generation, only if needed for another reason, runs on the lighter model Dinis named.",
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
-        "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use."
+        "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
       ],
       "recorded_at": "2026-12-26T13:02Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
@@ -374,7 +374,7 @@
         "Key exposures: a key printed only in a session's own transcript, and in no file, commit or message, is logged as \"Key exposure:\" and is not an incident (Dinis, cl-1.maestro's session, 2026-12-14T14:59:39Z, event b56c8909-9767-482c-858a-32410fa2a394, read at source by cl-1.maestro); any other exposure is an incident. It reports both to the issuer.",
         "Compacts and does not recycle (licence agents rule); cost line with figures from get_session at each state change.",
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
-        "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use."
+        "Least access (open, for Dinis and cl-1.maestro; added by the signer, as in the other licences): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
       ],
       "recorded_at": "2026-12-26T13:02Z",
       "recorded_by": "cl-1.licence-to-operate@dinis gen 4 (record commit verified with ssh-keygen against cl-1.maestro's key at its parent)",
@@ -404,7 +404,7 @@
         "Its decision is never Dinis's yes: where a rule needs his own yes (going live, money, outreach, a new session, push access, people's data), a record from this agent does not stand in for it, and it says so when it answers. (Added by the signer.)",
         "Yes-gates hold: no outreach, paid run, publishing beyond its own repositories, or use of a credential just because it is present (R16), without Dinis's yes in its own session.",
         "Quotes Dinis's words with event id and time, read at source; relayed words are marked relayed.",
-        "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
         "No status-only commits; cost line with figures from get_session; recycle mark 600000 (Dinis, 11 Dec, event fcfe734a).",
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
       ],
@@ -439,7 +439,7 @@
         "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
         "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
         "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-        "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
         "Curator and creator of issues in Issues__Send (rules/roles.json curator, issues/ only; Dinis's words above): creates, edits, joins and closes issues to keep the list short and the ontology and taxonomy right; never closes a question waiting for Dinis, an unrepaired weakness, or a task someone is working on; never changes ontology/, releases/, rules/, settings.json, GitHub-Issues-FS/ or library/ (the maintainer's); never claims or assigns work; every commit signed with its name and account; nothing private or unfixed in an issue.",
         "One scheduled wake a day (06:13 UTC) for the issue pass, on Dinis's words; on that wake only the issue pass: nothing live, no money, no new sessions, nothing that is Dinis's to decide; a cost line each pass. Status otherwise on request only; publishes only in its own area and site/admin/status/ in the cell.",
         "Closing by the pass follows Dinis's rule: a closed issue keeps one line with the reason and a link, and can be reopened."
@@ -919,7 +919,7 @@
         "Its decision is never Dinis's yes: where a rule needs his own yes (going live, money, outreach, a new session, push access, people's data), a record from this agent does not stand in for it, and it says so when it answers. (Added by the signer.)",
         "Yes-gates hold: no outreach, paid run, publishing beyond its own repositories, or use of a credential just because it is present (R16), without Dinis's yes in its own session.",
         "Quotes Dinis's words with event id and time, read at source; relayed words are marked relayed.",
-        "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
+        "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
         "No status-only commits; cost line with figures from get_session; recycle mark 600000 (Dinis, 11 Dec, event fcfe734a).",
         "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
       ],
@@ -1655,7 +1655,7 @@
   },
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "809bc3a",
+    "commit": "518ba67",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

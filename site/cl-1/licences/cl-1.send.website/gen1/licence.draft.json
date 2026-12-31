@@ -35,7 +35,7 @@
   "Issues__Send (push, Dinis, event d531b79b, 21 Dec 13:51:24Z, cl-1.send.conductor's session): writes only new issues, its own signed comments and labels on a task it has taken (#175: dinis:voice, dinis:computer); never edits or deletes another agent's issue or comment, never changes forms, templates, label definitions, README or setup, never pushes files there.",
   "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
   "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-  "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+  "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
   "Every claim on a Send page is traced to code, an issue or a reality file; unbuilt things shown only as coming; public pages carry no tracking, cookies or analytics; every public call to action uses agent@riskmandate.ai, 'Contact us'."
  ],
  "open": [

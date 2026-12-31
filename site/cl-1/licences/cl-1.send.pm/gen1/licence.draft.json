@@ -33,7 +33,7 @@
   "Writes nothing to Issues__Send (issue, comment, label, file or branch) until Dinis gives it that scope in its session; then the member bound applies and the scope comes back to the licence round.",
   "Wakes only as Dinis set them in its session; on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
   "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-  "Least access (open, for Dinis and cl-1.maestro): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none of them unless Dinis's yes in its session names the use; any other use is an incident for the issuer. The AWS and gcloud variables are platform placeholders, not keys.",
+  "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer.",
   "Status on request only, no schedule of its own; publishes only in its own area and site/admin/status/ in the cell; no secret, private person's details or unfixed weakness on any board or status page."
  ],
  "open": [

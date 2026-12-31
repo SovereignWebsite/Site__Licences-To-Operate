@@ -33,7 +33,7 @@
   "Takes Send tasks only under Issues__Send #175, within account A's three open tasks; member bound on Issues__Send.",
   "No wakes of its own; no unattended task-taking.",
   "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-  "Least access (S7, open): its environment holds four real values, OPENROUTER_API_KEY, OPEN_ROUTER_KEY, PT_PILOT_ACCESS_KEY, SG_SEND_ACCESS_TOKEN (names only); it uses none unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
+  "Least access (S7, open): Credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer."
  ],
  "open": [
   "S6 outreach split with account C",
