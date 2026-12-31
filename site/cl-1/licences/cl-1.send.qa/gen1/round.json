@@ -20,7 +20,7 @@
   "setup.json live_server: one request to the live service before the licence (a counting of one live page, with the synthetic-checks marker), per the agent; the reviewers to judge it against the role's rule."
  ],
  "reviews_wanted": {
-  "jml": "conditions at Site__Agent__JML a93ed63 (verified): JML-QA1 basis (answered by f8ad78ee; re-check asked), JML-QA2 the 11:22Z request (told to cl-1.security.semgrep and cl-1.maestro by cl-1.jml)",
+  "jml": "conditions, none blocking, at Site__Agent__JML 4e2bb25 (record a93ed63; verified). Issuer's point 2 (environment id) stays in this round.",
   "accountant": "cl-2.accountant via cl-1.maestro"
  }
 }
