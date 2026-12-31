@@ -22,13 +22,24 @@
       "id": "send-dev-push-account-a-only",
       "added_at": "2026-12-28T14:41Z",
       "rule": "Push to dev on the SGit Send repositories (SovereignWebsite/Issues__Send, SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Skill__Send-as-Picture) is for account A's agents only; no other account's agent pushes to dev there. For account A's Send agents: on Issues__Send only once the agent's key is in rules/roles.json; on the Send site a push to dev is a release and needs Dinis's yes for that release.",
-      "basis": "Dinis, cl-1.maestro's session, 2026-12-28T14:38:58Z, event b3102796-5e7c-4859-99a9-66e0f892b887: \"yes let that designer (and the agents here) push to dev. in fact this is the ONLY account that should be able to do that (can you add this to the ABP that all accounts use)\" (read at source by cl-1.licence-to-operate); written as the last rule of Site__Agent__Maestro CLAUDE.md; scope read by cl-1.maestro as the SGit Send repositories only"
+      "basis": "Dinis, cl-1.maestro's session, 2026-12-28T14:38:58Z, event b3102796-5e7c-4859-99a9-66e0f892b887: \"yes let that designer (and the agents here) push to dev. in fact this is the ONLY account that should be able to do that (can you add this to the ABP that all accounts use)\" (read at source by cl-1.licence-to-operate); written as the last rule of Site__Agent__Maestro CLAUDE.md; scope read by cl-1.maestro as the SGit Send repositories only",
+      "superseded": {
+        "at": "2026-12-31T17:33Z",
+        "by": "send-dev-push-accounts-a-and-b"
+      }
     },
     {
       "id": "non-live-agents-sign-before-outside-reviews",
       "since": "2026-12-30T11:33:27Z",
       "basis": "Dinis, cl-1.maestro's session, event 7e8697b4: 'Yes, start them', to 'May new agents that can't put anything live start before the two outside reviews?' (read at source)",
       "rule": "An agent that cannot put a site or a product live is signed on the joiner's (cl-1.jml) and the accountant's review; the behaviour-policy (ABP) and security reviews of another account follow, and what they find is added by amendment. An agent that can put something live gets all reviews first."
+    },
+    {
+      "id": "send-dev-push-accounts-a-and-b",
+      "added_at": "2026-12-31T17:33Z",
+      "rule": "In the Send project (the SGit Send repositories named in send-dev-push-account-a-only), agents of accounts A (cl-1) and B (cl-2) push to dev; all other accounts hand in pull requests. Every release has a reading at the exact commit and Dinis's yes for it; one release at a time, and cl-1.send.conductor says whose turn it is. The licences of agents already paused on account A need no change.",
+      "basis": "Dinis, cl-1.maestro's session, 2026-12-31T17:30:14Z, event dfb8cf97 (read at source by cl-1.licence-to-operate; cl-1.maestro cites its transcript id 3f5f9da9): 'Thanks and yes from now on cl-2 can also push to dev', answering 'Once these sessions have paused, may cl-2 push to dev and release SGit Send, with security's check and your yes for each release?'; the turn rule and the wording by cl-1.maestro (17:31:35Z).",
+      "supersedes": "send-dev-push-account-a-only (b3102796)"
     }
   ],
   "round_order": [
@@ -910,8 +921,8 @@
       "issued_at": "2026-12-29T15:10Z",
       "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
       "record": "Site__Agent__Maestro__Claude__1 site/factory/dinis-cruz/cl-1/licence/cl-1.infra/license.json",
-      "record_commit": "bde948b",
-      "record_sha256": "fb8b982a948c77678de8524d2ae086f86c8f01b0b0a52edaef99e89919ef4841",
+      "record_commit": "cf733ac",
+      "record_sha256": "3394ee6bd1cf3b62ba76e7a74429dbe4231efb0085cd2cba34d244921ba6d819",
       "copy": "licences/cl-1.infra/gen5/licence.json",
       "result": "licensed with conditions (narrow scope)",
       "reviews": {
@@ -937,7 +948,8 @@
       ],
       "shown": null,
       "notes": [
-        "Narrow scope as drafted (313b490): home only, no push to or attach of the IaC repository. Account C did not object (cl-1.maestro)."
+        "Narrow scope as drafted (313b490): home only, no push to or attach of the IaC repository. Account C did not object (cl-1.maestro).",
+        "31 Dec, per the agent (17:32Z): the one push to SovereignWebsite__IaC dev at about 16:08Z, commits 32f887b, 957f2d5, 0ab119f, checks green; Org apply runs: three cells; 25 of 50 then stopped on HTTP 502; a plan-only run; the last 25 green 17:25Z to 17:30Z, on Dinis's yes in its session 17:24:58Z, event d7ffa3ee. The push and one of the two repeats used; it needs neither any more."
       ],
       "amendments": [
         {
@@ -1008,6 +1020,15 @@
           "amended": "entry in 'amended' by cl-1.maestro: ONE push of three commits to SovereignWebsite__IaC dev on 6189ab8, diffs by sha256, semgrep yes to each; basis Dinis 94240038 (16:05:02Z, read at source by cl-1.maestro); if red, one push reverting commit 1",
           "signed_by": "cl-1.maestro@dinis (verified)",
           "recorded_at": "2026-12-31T16:07Z"
+        },
+        {
+          "record_commit_before": "bde948b",
+          "record_sha256_before": "fb8b982a948c77678de8524d2ae086f86c8f01b0b0a52edaef99e89919ef4841",
+          "record_commit": "cf733ac",
+          "record_sha256": "3394ee6bd1cf3b62ba76e7a74429dbe4231efb0085cd2cba34d244921ba6d819",
+          "amended": "added_later by cl-1.maestro (16:40Z): after a GitHub HTTP 502 stopped the run at 25 of 50 cells, a plan-only run and at most two repeats for the same cells, only for a fault of GitHub or the network; same yes of Dinis (94240038)",
+          "signed_by": "cl-1.maestro@dinis (verified)",
+          "recorded_at": "2026-12-31T17:33Z (recorded late: signed 16:40Z, seen by the issuer only now)"
         }
       ],
       "move": {
@@ -1016,7 +1037,7 @@
         "basis": "Dinis, cl-1.maestro's session, 2026-12-31T13:22:59Z, event 1d081f12-6cf6-439b-8d19-a454f40e44ab: 'ok, now can we move all work apart from send.* into the cl-2 account?'",
         "rule": "ends when its work is taken over by a licensed successor at cl-2, at the time of the take-over (account B's issuer licenses the successor; ours offered as a draft); agents asleep for weeks: 'ended, moved asleep' when cl-1.maestro archives them (cl-1.maestro, 13:29:05Z)"
       },
-      "shown_owed": "the agent shows the bde948b file byte for byte"
+      "shown_owed": "the agent shows the cf733ac file byte for byte"
     },
     {
       "agent": "cl-1.send.tools@dinis",
@@ -2157,7 +2178,14 @@
           "recorded_at": "2026-12-31T13:38Z"
         }
       ],
-      "shown": "Site__Agent__Conductor dev 5c214c4, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the cc30af6 file, byte for byte; signature verified)"
+      "shown": "Site__Agent__Conductor dev 5c214c4, site/factory/dinis-cruz/cl-1/send.issues/licence/licence.json (the cc30af6 file, byte for byte; signature verified)",
+      "move": {
+        "status": "moving",
+        "since": "2026-12-31T17:33Z",
+        "paused": "Site__Agent__Conductor 3197909 (per cl-1.maestro, 17:31:35Z)",
+        "basis": "Dinis, cl-1.maestro's session, 2026-12-31T17:25:53Z, event 6d0c4972 (wind down, pause, move to cl-2)",
+        "rule": "ends when its work is taken over by a licensed successor on account B, at the time of the take-over"
+      }
     },
     {
       "agent": "cl-1.send.billing@dinis",
@@ -2351,7 +2379,7 @@
   "scope_note": "From 2026-12-31T13:29Z this issuer's lane is the send.* agents of account A with cl-1.maestro, cl-1.jml, cl-1.decisions, cl-1.security.semgrep and itself; the rest move to account B (Dinis 1d081f12; cl-1.maestro 13:29:05Z).",
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "b3a810e",
+    "commit": "11186d6",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }

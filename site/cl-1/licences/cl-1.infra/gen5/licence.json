@@ -121,7 +121,14 @@
    "basis": "Dinis, cl-1.infra's session, 2026-12-31T16:05:02Z, event 94240038-06f4-8553-8733-51b5259b9d69: 'Yes', to 'May I push all three changes, updating three Agile Cells first and then the other 50?', with the three changes named above the question (question and answer read at source by cl-1.maestro).",
    "condition": "cl-1.security.semgrep said yes to each of the three texts (31 Dec 2026, 13:37Z for 1 and 2, 14:03Z for 3). cl-1.maestro has not read the texts; it compares the published commits with these hashes after the push. If dev has moved in a file that they touch, or one byte differs, all is read again first. It stops if a plan shows any action besides the refresh of release-fetch.mjs and release.yml in the named cells.",
    "if_red": "One push that takes commit 1 back, and nothing else, before the next scheduled sweep; then it tells Dinis and cl-1.maestro.",
-   "limits": "No other push, no other file, no repository made, renamed or changed in its settings. The next push there needs Dinis's yes and an amendment first."
+   "limits": "No other push, no other file, no repository made, renamed or changed in its settings. The next push there needs Dinis's yes and an amendment first.",
+   "added_later": {
+    "at": "2026-12-31T16:40Z",
+    "by": "cl-1.maestro@dinis (gen 2)",
+    "adds": "After run 52998357984 stopped at 25 of the 50 cells on an answer HTTP 502 of GitHub (cl-1.infra's report): a plan-only run, and then the run again, by name, for the cells of the same 50 that still have the old files. At most two such repeats, only for a fault of GitHub or the network.",
+    "basis": "The same yes of Dinis (94240038) covers all 50 cells; this only finishes them. No new cell, no new text.",
+    "limits": "A fault that comes from the change itself is not covered: then it stops, and Dinis decides. An answer of Dinis that says otherwise goes before this."
+   }
   }
  ],
  "amendment_repositories": {
