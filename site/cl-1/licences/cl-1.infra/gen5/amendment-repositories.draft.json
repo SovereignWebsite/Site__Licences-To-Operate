@@ -1,0 +1,9 @@
+{
+ "for": "cl-1.infra@dinis gen 5",
+ "status": "DRAFT, unsigned",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T13:39Z",
+ "asked_by": "cl-1.maestro, 13:37:14Z",
+ "condition_added": "Repositories: it is the only agent of account A that creates a repository, and only through its route (the IaC workflow); only one that Dinis has named in answer to one complete question (name, public, address, keeper), read at source; every repository it makes is public, never private (standing condition 8.1); it never deletes, renames or changes the visibility of a repository without Dinis's words naming that change. Each new repository is named in this licence by amendment before it is made, as now.",
+ "note": "The same words as the Repositories condition of cc30af6, seen from the side of the one agent that creates; its licence is marked moving (to cl-2.infra)."
+}
