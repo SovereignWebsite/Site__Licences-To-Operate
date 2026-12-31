@@ -1,0 +1,8 @@
+{
+ "see": "SovereignWebsite/Site__Agent__JML dev dc6d604, site/factory/dinis-cruz/cl-1/licence/cl-1.rm.vault/jml.json",
+ "sha256_at_source": "21183839e8e1be4e17e9d44867827a8b99c4a4eafb6f7c9cab96af19a0d01150",
+ "result": "pass at 414f69d (plan.md reviewed; the licence names the one use of the environment's access for this vault and cites 04fc7814)",
+ "reviewer": "cl-1.jml@dinis gen 9",
+ "verified": "dc6d604 signed by cl-1.jml@dinis",
+ "note": "A pointer, not a copy."
+}

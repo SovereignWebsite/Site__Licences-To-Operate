@@ -6,7 +6,7 @@
  "parent": "cl-1.rm.conductor@dinis (amendment_starts_members, 8f1b598)",
  "opened_at": "2026-12-31T12:52Z",
  "route": "LIVE (sole writer of a public vault): every review before signing: JML, the accountant (account B), account C's behaviour policy and security, and cl-1.security.semgrep's reading of the plan.",
- "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.vault/ (414f69d)",
+ "home": "SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.vault/ (414f69d; plan v2 e3c1fe8)",
  "key": "site/keys/cl-1.rm.vault.json in Site__Agent__Dev (17f339e, signing sha256:141d733b12376e14, names its session, active)",
  "verified": "17f339e and 414f69d signed by cl-1.rm.vault@dinis, both trailers; no environment or task ids; credentials in one general sentence",
  "basis_read_at_source": [
@@ -24,7 +24,7 @@
   "Dinis's words name the agent; the vault's lane (what goes in, who reads) is as cl-1.maestro and cl-1.rm.conductor give it."
  ],
  "reviews_wanted": {
-  "jml": "cl-1.jml (asked by the agent)",
+  "jml": "pass at 414f69d (Site__Agent__JML dc6d604, verified)",
   "semgrep": "plan (asked by the agent)",
   "accountant": "via cl-1.maestro to account B",
   "abp": "via cl-1.maestro to account C",

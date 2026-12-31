@@ -1,0 +1,51 @@
+{
+ "agent": "cl-1.rm.vault@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPtQTni7qd4M8ztbCY",
+ "generation": 1,
+ "parent": "cl-1.rm.conductor@dinis",
+ "status": "DRAFT: before signing: cl-1.security.semgrep's reading of the plan (e3c1fe8) and the first README; account B accountant; account C behaviour policy and security; the one-vault-one-writer point with cl-1.rm.conductor's licence",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T12:54Z",
+ "asked_by": "cl-1.maestro, 31 Dec 12:53:23Z",
+ "valid_until": "end of its session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "The public vault of the RiskMandate cell's test runs: it alone writes ONE public vault, and copies in only folders that cl-1.security.semgrep has read, at exactly that hash.",
+ "r1": "Dinis, cl-1.maestro's session, 2026-12-31T12:41:17Z, event 04fc7814-6f43-452b-8697-3551a8b0c397 (read at source): 'yes start cl-1.rm.vault'; started by cl-1.rm.conductor under amendment_starts_members (8f1b598).",
+ "scope": {
+  "push_covered": [
+   "own area: SovereignWebsite/Site__Agent__Dev dev, site/factory/dinis-cruz/cl-1/rm.vault/",
+   "ONE public vault, named by its id once made: make it and write it, alone"
+  ],
+  "read_only": [
+   "the vault server, through the read-only key, for checks"
+  ],
+  "never": "any other vault; deleting the vault on the server (Dinis's word); main; anything under .github/"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML dc6d604 (pass at 414f69d)",
+  "semgrep": "PENDING (plan, README)",
+  "accountant": "PENDING (account B)",
+  "abp": "PENDING (account C)",
+  "security": "PENDING (account C)"
+ },
+ "conditions": [
+  "Access: the Send access that the environment adds to requests to the vault server may be used to make and write this ONE public vault, named by its id once made; the agent never sees, prints or holds it; nothing else.",
+  "Spare: one spare of the writing key, sealed to cl-1.maestro, opened only on Dinis's yes.",
+  "A run goes in only at the exact hash of cl-1.security.semgrep's yes, read in its own words; the index and the README too. Runs hold made-up people only.",
+  "A run taken out stays in the history; deleting the vault on the server is Dinis's word.",
+  "Whether each run needs Dinis's yes is open (the agent asks him); until his answer, one yes of Dinis for each group of runs, event id to the issuer.",
+  "First push: the vault with only a README that cl-1.security.semgrep has read; with it three checks on the real server: a clone back with the read-only key; a write with that key, which must be refused; the browser page at send.sgit.ai, its counting requests answered locally (plan v2, Site__Agent__Dev e3c1fe8).",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; title; Licence: trailer.",
+ "key": "site/keys/cl-1.rm.vault.json in Site__Agent__Dev (17f339e, signing sha256:141d733b12376e14)",
+ "area_commit": "414f69d; plan v2 e3c1fe8 (both verified)",
+ "open": [
+  "semgrep: plan and README",
+  "account B accountant",
+  "account C ABP and security",
+  "one vault, one writer: cl-1.rm.conductor's public evidence vault (bc3f898, 68fc66a) ends or is set apart in the same signing"
+ ]
+}
