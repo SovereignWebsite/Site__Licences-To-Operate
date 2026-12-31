@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPYf51HteSpfYgvV8d",
  "generation": 1,
  "parent": "cl-1.send.conductor@dinis gen 1",
- "status": "DRAFT: accountant review pending (asked of account B); setup.json lane line to match Dinis's words",
+ "status": "DRAFT: accountant review pending (asked of account B)",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:10Z",
  "valid_until": "end of its session (gen 1)",
@@ -21,7 +21,7 @@
   "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.issues/"
  },
  "reviews": {
-  "jml": "Site__Agent__JML bda6fc2 (pass covering 6614c19; record bc6c312)",
+  "jml": "Site__Agent__JML 9a171ed (pass covering 76c54fe; record bc6c312)",
   "accountant": "PENDING (cl-2.accountant, via b.maestro)",
   "abp": "owed (another account)",
   "security": "owed (another account)"
@@ -39,11 +39,10 @@
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title; Licence: trailer on every commit.",
  "key": "site/keys/cl-1.send.issues.json in Site__Agent__Conductor (de87432, signing sha256:51ba2d673ad7bcee, names its session, active)",
- "area_commit": "6614c19 (verified with that key; basis quotes 591f1cad); earlier e44c23e, 849b9ef, c6978a9, 88c6ca7",
- "issuer_note": "'workflows' in Dinis's words is read as the way of working with issues; CI workflow files stay cl-1.send.dev-ops's. setup.json's lane line should say 'owns the issues UX and workflows' as Dinis did.",
+ "area_commit": "76c54fe (verified with that key; lane 'Owns the issues UX and workflows', workflows = the way of working, not CI files); earlier 6614c19, e44c23e, 88c6ca7",
+ "issuer_note": "'workflows' is read as the way of working with issues; CI files (.github/) stay cl-1.send.dev-ops's (cl-1.maestro agrees, 12:12Z); more would be one line from Dinis in its session and an amendment.",
  "open": [
   "accountant review",
-  "outside reviews (owed)",
-  "setup.json lane line: 'owns the issues UX and workflows'"
+  "outside reviews (owed)"
  ]
 }
