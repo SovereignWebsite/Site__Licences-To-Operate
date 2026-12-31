@@ -16,7 +16,7 @@
   "Lane confirmation naming cl-1.send.billing, in its own session or cl-1.maestro's (the reviewers count words in the conductor's session as relayed); money is in the lane, so his own words matter"
  ],
  "reviews_wanted": {
-  "jml": "cl-1.jml (asked by the agent)",
+  "jml": "pass, no conditions, at 484559d (Site__Agent__JML a61693a, verified)",
   "accountant": "cl-2.accountant via cl-1.maestro"
  }
 }

@@ -1,0 +1,59 @@
+{
+ "agent": "cl-1.send.qa@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPhzQaLzDAx8G4aRGe",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T11:48Z",
+ "valid_until": "end of its session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Tests SGit Send (send.sgit.ai) with made-up people in browsers that live on, before and after each release, against a made-up server; each fault becomes a test that fails on the old code, as a patch in its own area. Not: the code of the site, how it looks, workflows, security's reading, releases.",
+ "r1": "Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight', to a question that named cl-1.send.qa with its job (read at source). Start: Dinis, cl-1.send.conductor's session, 11:19:32Z, event 8ca3a5d9 (read at source; does not name the agent).",
+ "scope": {
+  "push_covered": [
+   "own area only: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.qa/, its key file, its line in site/factory/index.json, decision requests in site/decisions/requests/"
+  ],
+  "read_only": [
+   "public clones of SGit-AI/SGit-AI__Website__Send, SGit-AI/SGit-AI__Website__Send__API and SovereignWebsite/Issues__Send",
+   "live pages of send.sgit.ai, read as a person would, under QA1"
+  ],
+  "never": "a push to the site's repository or anywhere outside its home without Dinis's yes naming it (then an amendment); main; anything under .github/; any live server load, upload, access key, token or form",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.qa/"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 94f231e (pass at ddb6243, covering 9210157; record a93ed63)",
+  "accountant": "Site__Agent__Accountant 389d6b2 (conditions, none blocking; account B outbox 8b7033ea)",
+  "abp": "owed (account C, at 9210157)",
+  "security": "owed (account C, at 9210157)"
+ },
+ "conditions": [
+  "QA1, the live site: pages only read, at the pace of a person, one page at a time; no loops, no crawl side by side, no scan, no load test; always with ?via=synthetic-checks. No upload, access key, token or form reaches the live server unless Dinis names that use in its session (event id to the issuer).",
+  "QA2: a weakness of security never goes into an issue, comment, test name or text, branch, commit message or picture; it goes by message to cl-1.security.semgrep and its conductor; the proving test is a sealed patch for cl-1.security.semgrep.",
+  "QA3: no picture of a key, of a picture of a key, a QR code or anything that Send can open goes into Git or an issue; such parts are covered with a filled bar, never blurred.",
+  "QA4: made-up people and keys only, in a folder outside every repository (mode 0700), never uploaded or committed; deleted when a person is retired, when it ends, or before a successor starts.",
+  "A1: its tests reach CI only through cl-1.send.dev-ops; now.md says the minutes they add for each release.",
+  "A2: browsers in this container only, few at once; no paid runner, device farm or service without a quote and Dinis's yes.",
+  "A3: a cost line in now.md, from get_session.",
+  "Never uses what Dinis or a real person sent, or the real feedback lane; made-up people and made-up content only. Never takes away, skips or weakens a test.",
+  "The two live requests before this licence, judged apart by cl-1.maestro: the counting request of about 11:22Z is an incident of small effect, recorded by cl-1.jml; the four live pages at once for some seconds (until 11:41Z) are no incident (QA1, kept since).",
+  "Accountant C1: a time on the cost line (from get_session, HH:MM UTC), replaced by a figure when one is given.",
+  "Accountant C2 (repair within 24 hours of signing): setup.json budget adds 'quote_rule' (quote what, how much, who pays, in its session; Dinis's yes before anything paid, a new session or outreach), 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run.",
+  "Accountant guidance: now.md says the GitHub Actions minutes each browser set adds per release (none yet is a fine answer) before the first set reaches CI, with who pays past the free allowance; close tabs left open after a release walk and report tokens per walk.",
+  "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title; Licence: trailer on every commit.",
+ "key": "site/keys/cl-1.send.qa.json in Site__Agent__Conductor (d1facd5, signing sha256:c99f8e28af32b899, names its session, active)",
+ "area_commit": "9210157 (verified with that key); earlier ddb6243, 60b1421, 690ffb8",
+ "open": [
+  "outside reviews (owed, account C)"
+ ],
+ "updated_at": "2026-12-31T12:15Z",
+ "basis_for_issuing_now": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5: 'Yes, start them', to the question 'May new agents that can't put anything live start before the two outside reviews?' (typed in that session)",
+ "issued_at": "2026-12-31T12:16Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.qa/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}

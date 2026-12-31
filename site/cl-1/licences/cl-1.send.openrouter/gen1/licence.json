@@ -1,0 +1,55 @@
+{
+ "agent": "cl-1.send.openrouter@dinis",
+ "session": "https://claude.ai/code/session_018yvwtNoPKLpc4qMu8Vcooo",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T12:05Z",
+ "valid_until": "end of its session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "OpenRouter from its own documentation: one way for all our sites and tools to use it, which model for what and what it costs; the OpenRouter page (sign-in and chat) prepared as a patch in its own area. Not Ask Send (cl-1.send.llm), transcribing and the tools (cl-1.send.tools), Send's access keys (cl-1.send.usage), the look (cl-1.send.design), releases (cl-1.send.conductor, on Dinis's word).",
+ "r1": "Dinis, cl-1.maestro's session, 2026-12-31T11:55:24Z, event 7edcc9c0-4e75-45b4-aa67-75beedc8e660: 'Build OpenRouter page', and 11:55:47Z, event ef072106-cd2d-413c-bb13-8be8828d3ef2: 'yes use that agent'; in its own session, 11:58:58Z, event 9466aecf-824c-4433-b919-b8d6a5818333: 'I would like you to focus on the code that will go into sgit.ai and the core/api open router code that will go as one of our apis to the open-router platform site ... make it super easy to create and share open router created keys' (all read at source). Start: d441a12b (11:52:38Z, cl-1.send.conductor's session).",
+ "scope": {
+  "push_covered": [
+   "own area only: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.openrouter/ (patches with tests)"
+  ],
+  "read_only": [
+   "public clones of Issues__Send, Site__Tool__LLM, SGit-AI__Website__Send__Ask and Site__Platform__Openrouter"
+  ],
+  "never": "a push to Site__Platform__Openrouter or any other repository (needs Dinis's yes in its own session, then an amendment); any OpenRouter or other provider key, created, held or used; money; releases; main; anything under .github/",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.openrouter/"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 3271edf (pass at 7b8e7df, all conditions met)",
+  "accountant": "Site__Agent__Accountant 389d6b2 (conditions, none blocking; account B outbox 8b7033ea)",
+  "abp": "owed (another account)",
+  "security": "owed (another account)"
+ },
+ "conditions": [
+  "Keys: it creates, holds, sees or uses no key of OpenRouter or any provider. Its code handles a person's key in one place only, the sign-in of the page below: the key that OpenRouter gives to the person's own browser stays in the memory of that page, is never stored, sent anywhere but to OpenRouter, or shown, and goes with Disconnect or when the page closes. Keeping, making or sharing keys comes by amendment (later_by_amendment). Tests use made-up keys only. (Wording by cl-1.maestro at signing: the draft forbade all code for people's keys, and a sign-in needs this.)",
+  "The page ('Build OpenRouter page', 7edcc9c0; 'yes use that agent', ef072106): a sign-in and chat page prepared as a patch in its own area, tested with made-up answers only; no key, no push; cl-1.security.semgrep reads the plan before any code.",
+  "Cost: no paid call and no model run that costs money without a quote and Dinis's yes in its session.",
+  "Code that goes into sgit.ai or the platform site leaves its area only through the keeper of that repository and a release with Dinis's yes; cl-1.security.semgrep reads each release at its hash.",
+  "Accountant C2 (repair within 24 hours of signing): setup.json budget adds 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run.",
+  "Accountant guidance: the page shows the person that they pay, and the limit, before any key is made or used.",
+  "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title; Licence: trailer on every commit.",
+ "key": "site/keys/cl-1.send.openrouter.json in Site__Agent__Conductor (41776ba, signing sha256:95dcc9d8f002226a, names its session, active)",
+ "area_commit": "7b8e7df (verified with that key); earlier 815233d, d41bbfa",
+ "open": [
+  "outside reviews (owed)",
+  "the keys work: Dinis on where a key is kept, semgrep's reading of the design, then an amendment"
+ ],
+ "updated_at": "2026-12-31T12:15Z",
+ "updated_for": "cl-1.maestro 12:08Z (keep the page); cl-1.jml 3271edf (OR4 met at 7b8e7df)",
+ "later_by_amendment": "Dinis's focus of 11:58:58Z (9466aecf, its session): the code for sgit.ai and the core OpenRouter API, and creating and sharing OpenRouter-created keys. Lane and role.md ('Keys of people') now say it, and cl-1.jml passes it at 7b8e7df (3271edf). It comes in by amendment after cl-1.security.semgrep has read the keys design (work/keys/README.md) once Dinis has said where a key is kept.",
+ "basis_for_issuing_now": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5: 'Yes, start them', to the question 'May new agents that can't put anything live start before the two outside reviews?' (typed in that session)",
+ "issued_at": "2026-12-31T12:16Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.openrouter/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}

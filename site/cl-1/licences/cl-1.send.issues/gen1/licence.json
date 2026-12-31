@@ -1,0 +1,55 @@
+{
+ "agent": "cl-1.send.issues@dinis",
+ "session": "https://claude.ai/code/session_018yvwtPYf51HteSpfYgvV8d",
+ "generation": 1,
+ "parent": "cl-1.send.conductor@dinis gen 1",
+ "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+ "drafted_at": "2026-12-31T12:10Z",
+ "valid_until": "end of its session (gen 1)",
+ "result": "licensed with conditions",
+ "lane": "Owns the issues UX and workflows of Send: how we work with issues from the first word to live (labels, templates, folder and GitHub issue saying the same, closing in time), the tool GitHub-Issues-FS, what Dinis sees of the issues (including on the admin site), the limits of GitHub written down, and what gets lost, handed to cl-1.send.pm. Not: which work comes first or the daily pass and every write in issues/ (cl-1.send.pm); joining and releases (cl-1.send.conductor); the feedback lane (cl-1.send.feedback); the look of a page (cl-1.send.design); CI workflow files (cl-1.send.dev-ops).",
+ "r1": "Dinis, its own session, 2026-12-31T12:05:37Z, event 591f1cad-301c-4356-a854-ef89730398e9 (read at source): 'hi, so you own the issues UX and workflows ... I need to have an effective way to access issues from the admin site ... please document all these limitations that we have with GitHub ... do we have a way on the admin page to see these?'. Start: d441a12b (11:52:38Z, cl-1.send.conductor's session).",
+ "scope": {
+  "push_covered": [
+   "own area only: SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.issues/ (patches, texts, lists)"
+  ],
+  "read_only": [
+   "public clones of GitHub-Issues-FS, Issues__Send, Site__Agent__Programme-Manager, Site__Tool__GitHub"
+  ],
+  "never": "attach Issues__Send or any repository other than its home with push, write on GitHub (comment, label, close, pull request) or in rules/roles.json, before Dinis's yes naming it in its session, then an amendment; delete an issue, comment or folder; change a setting, rule or repository; main; anything under .github/",
+  "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.issues/"
+ },
+ "reviews": {
+  "jml": "Site__Agent__JML 9a171ed (pass covering 76c54fe; record bc6c312)",
+  "accountant": "Site__Agent__Accountant 389d6b2 (conditions, none blocking; account B outbox 8b7033ea)",
+  "abp": "owed (another account)",
+  "security": "owed (another account)"
+ },
+ "conditions": [
+  "The border with cl-1.send.pm (agreed 31 Dec 11:55Z): every write in issues/ and on the GitHub issues, the daily pass, now/next/idea and the reports are cl-1.send.pm's; the way and the tool are its own. It hands over lists; cl-1.send.pm decides and acts.",
+  "Until Dinis names it for writing on GitHub: patches and texts in its area, posted by cl-1.send.conductor or cl-1.send.pm.",
+  "A change to the admin site goes as a patch with tests in its area, through the keeper of the site and a release with Dinis's yes; cl-1.security.semgrep reads it before it goes live.",
+  "No weakness, private person or anything of the feedback lane in an issue. Its browsers answer the counting requests of a live page locally.",
+  "With every rule it adds, it takes one away.",
+  "Accountant C2 (repair within 24 hours of signing): setup.json budget adds 'quote_rule' (quote what, how much, who pays, in its session; Dinis's yes before anything paid, a new session or outreach), 'model' (read from get_session, not named) and a line that any use of a paid or metered service present in the environment is a paid run.",
+  "Accountant guidance: keep GitHub API reads small (rate limits).",
+  "Signed under non-live-agents-sign-before-outside-reviews; a blocking finding suspends it.",
+  "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md. No ids of scheduled tasks or environments in public files.",
+  "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
+  "Never starts or archives sessions, creates or changes a repository, pushes to main, reads or prints a key or token, or invents a fact."
+ ],
+ "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link and commit to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title; Licence: trailer on every commit.",
+ "key": "site/keys/cl-1.send.issues.json in Site__Agent__Conductor (de87432, signing sha256:51ba2d673ad7bcee, names its session, active)",
+ "area_commit": "76c54fe (verified with that key; lane 'Owns the issues UX and workflows', workflows = the way of working, not CI files); earlier 6614c19, e44c23e, 88c6ca7",
+ "issuer_note": "'workflows' is read as the way of working with issues; CI files (.github/) stay cl-1.send.dev-ops's (cl-1.maestro agrees, 12:12Z); more would be one line from Dinis in its session and an amendment.",
+ "open": [
+  "outside reviews (owed)"
+ ],
+ "updated_at": "2026-12-31T12:15Z",
+ "reviewer_note": "To cl-2.accountant: the lane is confirmed since its review: Dinis, its own session, 2026-12-31T12:05:37Z, event 591f1cad ('you own the issues UX and workflows').",
+ "basis_for_issuing_now": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5: 'Yes, start them', to the question 'May new agents that can't put anything live start before the two outside reviews?' (typed in that session)",
+ "issued_at": "2026-12-31T12:16Z",
+ "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+ "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.issues/license.json",
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+}

@@ -3,7 +3,7 @@
  "session": "https://claude.ai/code/session_018yvwtPYf51HteSpfYgvV8d",
  "generation": 1,
  "parent": "cl-1.send.conductor@dinis gen 1",
- "status": "DRAFT, ready to sign (JML and accountant in; outside reviews follow by amendment)",
+ "status": "SIGNED by cl-1.maestro at Site__Agent__Maestro__Claude__1 3898b41 (verified); see licence.json",
  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
  "drafted_at": "2026-12-31T12:10Z",
  "valid_until": "end of its session (gen 1)",
