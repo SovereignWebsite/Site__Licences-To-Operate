@@ -22,5 +22,11 @@
  "reviews_wanted": {
   "jml": "conditions, none blocking, at Site__Agent__JML 4e2bb25 (record a93ed63; verified). Issuer's point 2 (environment id) stays in this round.",
   "accountant": "cl-2.accountant, asked through b.maestro's outbox by cl-1.maestro (31 Dec)"
- }
+ },
+ "log": [
+  {
+   "at": "2026-12-31T11:43Z",
+   "note": "cl-1.maestro: four live pages at once for some seconds is not an incident (account C's QA1, one page at a time, now kept; one line in the agent's now.md). No signature before the environment id and the present-not-used list are out of setup.json; the clean commit's hash goes to cl-1.maestro for account C to read once."
+  }
+ ]
 }
