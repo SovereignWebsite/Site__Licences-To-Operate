@@ -27,6 +27,10 @@
   {
    "at": "2026-12-31T11:43Z",
    "note": "cl-1.maestro: four live pages at once for some seconds is not an incident (account C's QA1, one page at a time, now kept; one line in the agent's now.md). No signature before the environment id and the present-not-used list are out of setup.json; the clean commit's hash goes to cl-1.maestro for account C to read once."
+  },
+  {
+   "at": "2026-12-31T11:46Z",
+   "note": "Clean at Site__Agent__Conductor ddb6243 (signature verified): basis f8ad78ee; no environment id; no present-not-used list, the least-access condition instead; the 11:22Z request in live_server and secrets_incidents. Hash sent to cl-1.maestro for account C. Waits: the accountant."
   }
  ]
 }
