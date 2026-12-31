@@ -637,6 +637,7 @@
       "folder": "/cl-1/licences/cl-1.send.conductor/gen1/",
       "files": [
         "amendment-preview-tags.draft.json",
+        "amendment-release-keeper.draft.json",
         "licence.draft.json",
         "licence.json",
         "manifest.json",
@@ -1021,7 +1022,7 @@
   ],
   "mirrored_from": {
     "repo": "SovereignWebsite/Site__Agent__Licence-to-Operate",
-    "commit": "705d831",
+    "commit": "b3a810e",
     "path": "site/factory/dinis-cruz/cl-1/licence-to-operate/ledger.json"
   }
 }
