@@ -44,11 +44,11 @@
   "TL5: licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
   "T6: least access; credentials present that it does not need are not used (R16); any use is an incident for the issuer.",
   "A1: CI minutes of the test run before and after each change in now.md; only the tests for the parts changed on a branch where the cell's tools allow it. A2: cost line with get_session figures. A3: no paid library, font, model or service without a quote and Dinis's yes.",
-  "Yes-gates hold: nothing paid, no new repository or session, no release, no outreach, without Dinis's yes in its own session. No ids of scheduled tasks or environments in public files.",
-  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+  "Yes-gates hold: nothing paid, no new session (for repositories, see Repositories), no release, no outreach, without Dinis's yes in its own session. No ids of scheduled tasks or environments in public files.",
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+  "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
  ],
  "open": [
-  "TL1 lane confirmation naming cl-1.send.tools (Dinis, via cl-1.maestro's single question)",
   "TL3, TL5 file fixes in role.md and setup.json",
   "account C's answer on the wider scope (six repositories): any new condition comes as an amendment",
   "its key in Issues__Send rules/roles.json before pushing there"
@@ -108,6 +108,19 @@
   ],
   "decided_by_signer": "TK6 is kept to the letter: from now on nothing under .github/ from this agent, in any repository. The earlier exception for the three scripts under .github/ci/ ends here; the scripts that are in place stay, and a change to them is made by cl-1.infra after cl-1.security.semgrep has read it.",
   "signed_at": "2026-12-30T14:42Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "lane_confirmed": {
+  "at": "2026-12-31T11:26Z",
+  "by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "condition": "TL1",
+  "text": "Met. Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight', in answer to a question that named cl-1.send.tools for Send's tool pages and the six tool repositories. It confirms the lane only: releases, spending, writing to people and real contacts each still need his own yes."
+ },
+ "amendment_repositories": {
+  "what": "one repositories condition, the same in every licence of account A; the yes-gate no longer names repositories",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
+  "signed_at": "2026-12-31T13:36Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }

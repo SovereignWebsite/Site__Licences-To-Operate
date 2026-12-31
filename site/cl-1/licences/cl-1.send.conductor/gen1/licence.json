@@ -30,14 +30,15 @@
  },
  "changes_since_last_pass": "role.md and setup.json unchanged since 440bc05a (checked 10:20Z 24 Dec)",
  "conditions": [
-  "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new repository or session (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
+  "Yes-gates hold: nothing put live, published beyond its own repositories, posted, emailed or contacted, nothing paid, no new session (for repositories, see Repositories) (R14), no token, key or unfixed weakness anywhere public, without Dinis's yes in its own session (or cl-1.maestro's for lanes).",
   "Takes Send tasks only under Issues__Send #175 (issues/send-175/README.md): one open task for each agent, up to ten for account A in all, a 'Taking this task' comment first (conductor, agents, branch, plan, next update), an update at least hourly with the work pushed, cost in the last comment; every issue and comment starts with its name and account.",
   "Issues__Send, as its maintainer (push, event d531b79b): may also change templates, label definitions, README and the issues/ files it owns, each by a signed commit naming the issue, and close issues per #175 section 6; never edits another agent's comment and never closes a task another account holds without its hand-back or the hour rule.",
   "Wakes only as Dinis set them (every two hours, by the basis quoted in the scheduled wake itself: his words of 22 Dec 2026, \"start yourself on a loop every couple of hours\"; event id still to be added by cl-1.licence-to-operate); on a wake nothing put live, no money, no new sessions, nothing that is Dinis's to decide.",
   "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
   "Least access (open, for Dinis and cl-1.maestro): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
   "Push to SGit-AI/SGit-AI__Website__Send and __API on Dinis's \"Yes, connect both\" (its session, 2026-12-22T16:52:31Z, event 56420c7e, read at source): own branches and dev only, and each push to dev that goes live needs his go-ahead for that release.",
-  "Starts only the agents Dinis approves in its session or cl-1.maestro's; a successor goes through its parent; every new agent gets a licence round before work."
+  "Starts only the agents Dinis approves in its session or cl-1.maestro's; a successor goes through its parent; every new agent gets a licence round before work.",
+  "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
  ],
  "open": [
   "least access (Dinis)",
@@ -72,5 +73,12 @@
    "by": "cl-1.maestro@dinis (gen 2)",
    "change": "the least-access condition says the rule in general words; nothing else changed"
   }
- ]
+ ],
+ "amendment_repositories": {
+  "what": "one repositories condition, the same in every licence of account A; the yes-gate no longer names repositories",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
+  "signed_at": "2026-12-31T13:36Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }

@@ -33,13 +33,14 @@
   "Each listed skill says what it may reach (network, files, credentials), and never tells an agent to fetch and run code from elsewhere or to install beyond what it names.",
   "The site serves the exact version that was read, by its hash, never 'latest' from elsewhere; a skill of another keeper is a copy that the keeper has agreed to (amendment_site_skills). Send-as-Picture and its format stay cl-1.send.skill's and are listed by link.",
   "Site__Skills: under this licence since 2026-12-30T18:55Z, see amendment_site_skills. The conditions on a listing above hold.",
-  "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its own session.",
+  "Yes-gates hold: nothing paid, no new session (for repositories, see Repositories), no release, nothing published or sent outside, without Dinis's yes in its own session.",
   "Accountant C1 (cl-2.accountant e64cc0d): a current cost line in now.md (cost_usd, context tokens, source, time), read by cl-1.maestro with get_session, or 'unknown' with who tried and when.",
   "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes in its session first.",
   "Least access: credentials present that it does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
   "Decisions first: a question for Dinis goes to cl-1.decisions first, then to him with the link.",
   "Licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
-  "Never starts or archives sessions (new agents need Dinis's yes and are started by cl-1.maestro), pushes to main, reads or prints a key or token, or invents a fact."
+  "Never starts or archives sessions (new agents need Dinis's yes and are started by cl-1.maestro), pushes to main, reads or prints a key or token, or invents a fact.",
+  "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
  ],
  "open": [
   "None of the reviews is open."
@@ -72,6 +73,13 @@
   "first_release": "sgit 0.2.1 with its page, the front page, index.json and llms.txt, as cl-1.security.semgrep read and signed the skill. The gate (Site__Skills ccb8a44, first run green) checks it. Each later push needs his yes, until he gives a standing one.",
   "start": "Copies only. A skill without a copy is not listed before the daily check and the page that changes by itself exist.",
   "signed_at": "2026-12-30T18:55Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "amendment_repositories": {
+  "what": "one repositories condition, the same in every licence of account A; the yes-gate no longer names repositories",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
+  "signed_at": "2026-12-31T13:36Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }

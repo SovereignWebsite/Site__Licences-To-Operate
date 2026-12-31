@@ -32,10 +32,11 @@
   "Cannot put anything live: no push to riskmandate.ai, no release; its work reaches the site only through cl-1.rm.conductor.",
   "Issues__RiskMandate: branches cl-1/rm-<number>, files only in issues/rm-<number>/work/, comments and pull requests; never main; nothing under .github/.",
   "Any visitor counting it builds follows the step 2 condition of cl-1.rm.conductor's licence (as on Send: sg-obs random number up to 30 days, said on the page, off by the visitor and by DNT or GPC, no cookie, no third party, no name, account, mail or IP address kept, totals only, read by cl-1.security.semgrep first).",
-  "Yes-gates hold: nothing paid, no new repository or session, nothing published or sent outside, without Dinis's yes in its session. Any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes first.",
+  "Yes-gates hold: nothing paid, no new session (for repositories, see Repositories), nothing published or sent outside, without Dinis's yes in its session. Any use of a paid or metered service present in the environment is a paid run: a quote and Dinis's yes first.",
   "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md with get_session figures, or 'unknown' with who tried and when. No ids of scheduled tasks or environments in public files.",
   "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
-  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+  "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
  ],
  "open": [
   "ABP and security reviews of another account"
@@ -44,5 +45,12 @@
  "issued_at": "2026-12-30T12:14Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.rm.picture/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "amendment_repositories": {
+  "what": "one repositories condition, the same in every licence of account A; the yes-gate no longer names repositories",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
+  "signed_at": "2026-12-31T13:36Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }

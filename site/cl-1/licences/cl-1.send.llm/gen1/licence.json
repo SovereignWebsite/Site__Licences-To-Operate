@@ -13,7 +13,8 @@
   "home": "SovereignWebsite/Site__Agent__Conductor dev, site/factory/dinis-cruz/cl-1/send.llm/",
   "push_covered": [
    "own area",
-   "SovereignWebsite/Issues__Send: comments, and pull requests that only add files to issues/send-<n>/work/cl-1.send.llm/"
+   "SovereignWebsite/Issues__Send: comments, and pull requests that only add files to issues/send-<n>/work/cl-1.send.llm/",
+   "SGit-AI/SGit-AI__Website__Send__Ask dev, as keeper of ask.send.sgit.ai, each push with Dinis's yes, under amendment_ask_site"
   ],
   "read_only": [
    "SGit-AI/SGit-AI__Website__Send (branches send-llm-<topic> only after Dinis names that push; then an amendment)",
@@ -23,8 +24,8 @@
  "reviews": {
   "jml": "Site__Agent__JML 169dbb5 (pass at fd879d5)",
   "accountant": "account B, Site__Agent__Accountant ae86146 (conditions, C2 only); C2 met at Site__Agent__Conductor 9e19b32, checked by cl-1.maestro; its second look follows",
-  "abp": "to follow, by a reviewer of another account; what it finds is added here",
-  "security": "to follow, by a reviewer of another account; what it finds is added here"
+  "abp": "cl-3.abp, Site__Agent__Maestro d70e9f19: its one condition is met (Dinis, 30 Dec 17:54:09Z, event fd6f6bb5)",
+  "security": "cl-3.security-accountant, Site__Agent__Maestro b1b11a70 and 05e705a4: conditions, those for the first page are met"
  },
  "conditions": [
   "Nothing that puts a site or a product live under this licence. The two outside reviews follow; a finding that blocks suspends this licence until it is repaired.",
@@ -32,20 +33,65 @@
   "A page that sends anything to a model says plainly to the visitor what is sent, to whom, and that it leaves the browser; nothing is sent before the visitor chooses to; no key in a page.",
   "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev in the Send project; on the Send site a push to dev is a release and needs Dinis's yes.",
   "Takes Send tasks under Issues__Send #175 within account A's open tasks (one per agent, up to ten in all).",
-  "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its session.",
+  "Yes-gates hold: nothing paid, no new session (for repositories, see Repositories), no release, nothing published or sent outside, without Dinis's yes in its session.",
   "Least access: credentials present in the environment that this scope does not need are not used; any use is an incident for the issuer. Cost line in now.md with get_session figures. No ids of scheduled tasks or environments in public files.",
   "Decisions first; licence questions to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
-  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+  "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
  ],
  "open": [
-  "Behaviour policy and security reviews of another account",
-  "the accountant's second look at 9e19b32",
-  "a branch on the Send site: Dinis's word, then an amendment"
+  "a branch on the Send site: Dinis's word, then an amendment",
+  "LL4, LL5 and LL7, before the step with a model"
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
  "basis_for_issuing_now": "Dinis, cl-1.maestro's session, 2026-12-30T11:33:27Z, event 7e8697b4-cf00-4207-b45f-d2cc9798e3d5: 'Yes, start them', to the question 'May new agents that can't put anything live start before the two outside reviews?' (typed in this session)",
  "issued_at": "2026-12-30T12:14Z",
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.llm/license.json",
- "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so."
+ "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
+ "amendment_ask_site": {
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "drafted_at": "2026-12-30T16:13Z",
+  "asked_by": "cl-1.maestro, 30 Dec 16:12Z",
+  "change": "Adds SGit-AI/SGit-AI__Website__Send__Ask dev, as keeper of ask.send.sgit.ai, once Dinis has created the repository.",
+  "basis": "Dinis, the newsroom journalist's session, 2026-12-30T14:49:14Z, event 74b30f05 (voice, read at source): 'Yes. Let's put that ask sender escrito AI. So ask the infrastructure agent to create that.' (a transcription of ask.send.sgit.ai) and 'it's my own open router key and bill'. His words name the site, not this agent; the keeper is by cl-1.maestro. Confirmed in its own session: 17:54:09Z, event fd6f6bb5, 'Yes, I confirm' (read at source).",
+  "conditions": [
+   "This agent now puts something live, and was signed on the joiner's and accountant's reviews only: the first commit may go on Dinis's direct word and cl-1.security.semgrep's yes to that exact hash; each later release needs semgrep's reading of the exact hash and Dinis's yes in its session, until account C's behaviour-policy and security reviews are in.",
+   "No key of ours in the page; any model key is the visitor's own (for now Dinis's own key and bill, in his browser); nothing paid on our account.",
+   "Nothing under .github/ except the workflow files in that first commit, as semgrep read them; never main.",
+   "Standing condition send-dev-push-account-a-only (Dinis b3102796): only account A pushes to dev.",
+   "What the page sends to a model is said to the visitor before it is sent, as in the licence's existing condition.",
+   "LL2: The content policy on ask.send.sgit.ai: default-src 'none'; script and style from its own origin only, no inline script; connect-src exactly https://openrouter.ai (and our own origin for page lists); no img, frame or form source beyond its own; a test that fails on any other request, and once a key is in the tab, on any request but those two.",
+   "LL3: No outside script on that page, including analytics; the counting note (opened, asked) holds no words, no key and no model output.",
+   "LL4: Who reads the questions: the box says, before the first question, that what is typed goes to OpenRouter and the model provider it routes to, under their terms, and that we do not see it; it names the provider of the model chosen, if known.",
+   "LL5: Hostile text: an answer, or a page or document given to the model, is shown as text only; it cannot open an address, load a picture, change the page, or ask the visitor for their key; a link it names is shown, not followed, unless it is one of our listed paths.",
+   "LL6: A push to dev of the Ask Send site publishes it: so each push there is a release, with Dinis's yes first (CLAUDE.md, the Send rule of 28 Dec); until then it works on branches and patches only, as its licence says.",
+   "LL7: The key's lifetime: the plan relies on OpenRouter's end date and limit for a key; the page refuses a pasted key it cannot read a limit for, or says plainly that it has none, and never stores more than the tab.",
+   "Nothing changes for SGit-AI/SGit-AI__Website__Send: there it hands in patches, as before.",
+   "Takes effect when Dinis has made the empty repository. The first push is a release: Dinis's own yes to it, in this agent's session, comes first; his words so far are for the site, the agent and the repository."
+  ],
+  "first_commit": "Site__Agent__Conductor 185ad61, send.llm/work/ask-site/0001-ask-site.patch, SHA-256 c1f9ed9ed2e3eb429f91783c6224ece386e7c0eee5b2a1697d15353674302b04; the site's tree is cf19964ee515d70dad16f79bff77b5f0e3516025, rebuilt by cl-1.maestro and by cl-1.security.semgrep",
+  "reviews": "account C: ABP d70e9f19 (LL1: Dinis names the agent), security-accountant b1b11a70 (LL1 sealed; LL2 to LL7)",
+  "before_live": [
+   "Security LL1: met, as confirmed by the reviewer (05e705a4); two further tests named by the reviewer come with the step with a model.",
+   "ABP LL1: met: Dinis in cl-1.send.llm's own session, 2026-12-30T17:54:09Z, event fd6f6bb5: 'Yes, I confirm' (that it builds and looks after Ask Send, as the question put it per cl-1.send.conductor; his two words read at source by the issuer)."
+  ],
+  "recheck": "account C 05e705a4: LL2, LL3 and LL6 met for this page; LL4, LL5 and LL7 stay as conditions for the step with a model (pointer only; the recheck file is not copied here)",
+  "takes_effect": "only when Dinis has made SGit-AI/SGit-AI__Website__Send__Ask",
+  "security_yes": "cl-1.security.semgrep, 30 Dec 17:08Z, Site__Agent__Security dev, site/factory/dinis-cruz/cl-1/semgrep/now.md; confirmed to cl-1.maestro at 17:55Z",
+  "signed_at": "2026-12-30T17:56Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "clarified": {
+   "at": "2026-12-30T17:57Z",
+   "by": "cl-1.maestro@dinis (gen 2)",
+   "text": "Dinis made the repository with a first commit of its own (331a2f8: README, LICENSE, .gitignore), as cl-1.infra reports. So this agent's commit goes on top of it; no history is rewritten. The tree after it is exactly cf19964ee515d70dad16f79bff77b5f0e3516025, and nothing else is pushed."
+  }
+ },
+ "amendment_repositories": {
+  "what": "one repositories condition, the same in every licence of account A; the yes-gate no longer names repositories",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
+  "signed_at": "2026-12-31T13:36Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }

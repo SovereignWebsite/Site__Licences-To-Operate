@@ -34,7 +34,8 @@
   "Least access (K6, R16): credentials present that it does not need are not used; any use is an incident for the issuer.",
   "Cost (A1, A2): cost line in now.md with get_session figures; Pages and Actions on the free tier; any paid runner, registry or domain quoted first. No ids of scheduled tasks or environments in public files.",
   "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
-  "Dinis's yes to the first push counts in the agent's own session or in cl-1.maestro's, when it names this agent or its repository and the agent has read it at source."
+  "Dinis's yes to the first push counts in the agent's own session or in cl-1.maestro's, when it names this agent or its repository and the agent has read it at source.",
+  "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
  ],
  "open": [
   "SS1, SS2, SS4 file fixes (setup.json lane and secrets_incidents; README wording)",
@@ -55,6 +56,13 @@
   "basis": "Dinis, cl-1.maestro's session, 22 Dec 2026, event de6ded86, on approvals for Send's code (per cl-1.maestro, who widens the licence under it).",
   "recorded": "Two patches of 31 December went beyond its licence (words on pages, one test): disclosed by the agent itself, pushed by nobody, joined only through the conductor; a deviation, no consequence (cl-1.maestro).",
   "signed_at": "2026-12-31T12:24Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "amendment_repositories": {
+  "what": "one repositories condition, the same in every licence of account A; the yes-gate no longer names repositories",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
+  "signed_at": "2026-12-31T13:36Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }

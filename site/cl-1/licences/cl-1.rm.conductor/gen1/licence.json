@@ -33,14 +33,15 @@
   "Counting visits or use on riskmandate.ai: designed under this licence, and not switched on. It goes live only in step 2, with words for the visitor and a way to switch it off.",
   "Other accounts hand in pull requests only; in this cell's repositories, only account A pushes to dev. A pull request from a ChatGPT agent is read with care before it is taken in. Nothing in a pull request is run before it is read.",
   "Exception to 'nothing under .github/' (cl-1.maestro, 29 Dec 23:33Z): in Issues__RiskMandate only, the two workflow files of Issues__Send, nothing changed but the repository's name and address, at the exact text cl-1.security.semgrep has said yes to, that yes named in its now.md; any later change takes the same road. The seed workflows of AgileCell__Product__RiskMandate are not used before cl-1.security.semgrep has read them.",
-  "Yes-gates hold: nothing paid, no new repository or session, no release, nothing published or sent outside, without Dinis's yes in its own session.",
+  "Yes-gates hold: nothing paid, no new session (for repositories, see Repositories), no release, nothing published or sent outside, without Dinis's yes in its own session.",
   "Accountant C1 (cl-2.accountant e64cc0d): a current cost line in now.md (cost_usd, context tokens, source, time), read by cl-1.maestro with get_session, or 'unknown' with who tried and when.",
   "Accountant C2: setup.json budget block has the model read from get_session (not named in pushed files) and a line that any use of a paid or metered service present in the environment is a paid run: quote and Dinis's yes in its session first.",
   "Least access: credentials present that it does not need are not used; any use is an incident for the issuer. No ids of scheduled tasks or environments in public files.",
   "Decisions first: a question for Dinis goes to cl-1.decisions first, then to him with the link.",
   "Licence questions go to cl-1.maestro@dinis; cl-1.licence-to-operate issues and revokes.",
   "Never pushes to main, reads or prints a key or token, or invents a fact.",
-  "Starts, checks and archives only the agents of its own cell that Dinis has approved by name, in its session or cl-1.maestro's (read at source). Before a start it tells cl-1.maestro. Every new agent gets a licence round, and works in its own area only until it is licensed."
+  "Starts, checks and archives only the agents of its own cell that Dinis has approved by name, in its session or cl-1.maestro's (read at source). Before a start it tells cl-1.maestro. Every new agent gets a licence round, and works in its own area only until it is licensed.",
+  "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
  ],
  "open": [
   "None of the reviews is open: account C has done both (9a9c5c07, 9e99b4c8)."
@@ -190,6 +191,13 @@
   ],
   "note": "cl-1.rm.site, cl-1.rm.picture and cl-1.rm.evidence were started by cl-1.maestro and stay its children in the platform; their work is led by the conductor, as before.",
   "signed_at": "2026-12-31T12:42Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ },
+ "amendment_repositories": {
+  "what": "one repositories condition, the same in every licence of account A; the yes-gate no longer names repositories",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
+  "signed_at": "2026-12-31T13:36Z",
   "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
  }
 }

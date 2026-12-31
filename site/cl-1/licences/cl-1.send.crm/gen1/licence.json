@@ -32,14 +32,14 @@
   "P5: the vault is opened by this session and Dinis only; a successor receives the key sealed to its published key; the holder list in forgetting.md is kept current, by agent or person, never with a name from the vault; no connector to the vault without Dinis's yes.",
   "P6: public files (letters, cards, drafts, people-to-reach, issues) carry kinds and placeholders only, re-checked at each push; a slip is removed, the history noted, and Dinis told.",
   "P7: a person may ask what is held; it exports that one record for Dinis to send, within a month.",
-  "Yes-gates hold: no mail, message or post to anyone outside; no publishing beyond its own area (public vaults, files on a Send server, posts, comments); nothing paid; no new repository or session, without Dinis's yes in its own session.",
+  "Yes-gates hold: no mail, message or post to anyone outside; no publishing beyond its own area (public vaults, files on a Send server, posts, comments); nothing paid; no new session (for repositories, see Repositories), without Dinis's yes in its own session.",
   "Test files on the Send dev server carry an expiry; none left without one.",
   "Least access: credentials present in its environment that it does not need are not used; any use is an incident for the issuer.",
   "Cost line with figures from get_session; model by role; no ids of scheduled tasks or environments in public files.",
-  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+  "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
  ],
  "open": [
-  "CM1 lane confirmation naming cl-1.send.crm (Dinis)",
   "CM2, CM3 file fixes (lane_not, what it makes, Never lines)",
   "P1 lawful basis and P2 retention period: Dinis's decisions",
   "re-check of P1 to P5, then an amendment lifts the made-up-people limit"
@@ -56,5 +56,18 @@
    "change": "PD5: the existing cards stay, unused; no new ones",
    "basis": "Dinis, cl-1.send.crm's session, 2026-12-29T16:00:08Z, event 4b071f95-ab4d-4db9-8fcf-5c0e7059750b: \"Don't worry about those cards.\" (read at source by cl-1.licence-to-operate)"
   }
- ]
+ ],
+ "lane_confirmed": {
+  "at": "2026-12-31T11:26Z",
+  "by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "condition": "CM1",
+  "text": "Met. Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight', in answer to a question that named cl-1.send.crm for Send's contacts in one private vault, a daily list for him, and drafts that only he sends. It confirms the lane only: releases, spending, writing to people and real contacts each still need his own yes."
+ },
+ "amendment_repositories": {
+  "what": "one repositories condition, the same in every licence of account A; the yes-gate no longer names repositories",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
+  "signed_at": "2026-12-31T13:36Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }

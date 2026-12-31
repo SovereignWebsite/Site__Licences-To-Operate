@@ -30,16 +30,16 @@
   "Its lane's limits hold in code: no change to files that set keys, encryption, counting, storage, security headers or content security policy; a change near them goes to cl-1.security.semgrep.",
   "AI-made images, drawings or pages are labelled as AI-made where published; a made-up screen or person is marked as made up.",
   "Pre-licence pushes (9 send-design-* branches, 28 Dec 11:26 to 14:48Z) were on Dinis's words (4b12935c, ebe1f694) and are recorded in its round; nothing of its was merged or deployed by it.",
-  "Yes-gates hold: nothing put live, posted, emailed or contacted outside, nothing paid (image or video generation and any Google Cloud change that could bill are quoted first and need his yes), no new repository or session, without Dinis's yes in its own session.",
+  "Yes-gates hold: nothing put live, posted, emailed or contacted outside, nothing paid (image or video generation and any Google Cloud change that could bill are quoted first and need his yes), no new session (for repositories, see Repositories), without Dinis's yes in its own session.",
   "Push to dev on the Send repositories is for account A only (standing condition send-dev-push-account-a-only, Dinis b3102796, 28 Dec 14:38:58Z): Issues__Send dev only once its key is in rules/roles.json; on the Send site a push to dev is a release and needs Dinis's yes for that release; this licence otherwise covers its own branches there, never main.",
   "Takes Send tasks under Issues__Send #175 within account A's open tasks; member bound on Issues__Send (new issues, its own comments and work folder; never another agent's issue or comment, forms, templates or labels).",
   "No change to the Send site repository's workflow files from its branches; any change that needs one goes to cl-1.send.dev-ops.",
   "Least access: credentials present in its environment that it does not need (named in setup.json) are not used; any use is an incident for the issuer.",
   "Cost line with figures from get_session at each state change; model by role; no ids of scheduled tasks or environments in public files.",
-  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact."
+  "Never starts or archives sessions, pushes to main, reads or prints a key or token, or invents a fact.",
+  "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
  ],
  "open": [
-  "DS1 lane confirmation naming cl-1.send.design (Dinis)",
   "DS2 to DS6 and G6 file fixes in its area (role.md lines, setup.json wording, secrets_incidents and key_exposures)"
  ],
  "how_to_show": "1. Copy the signed file byte for byte to licence/licence.json in its area (signed commit, push dev). 2. Send the link to cl-1.licence-to-operate. 3. 'Licence: <link>' in chat and now.md; 🪪 in its title.",
@@ -47,5 +47,18 @@
  "issued_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
  "record": "SovereignWebsite/Site__Agent__Maestro__Claude__1 dev, site/factory/dinis-cruz/cl-1/licence/cl-1.send.design/license.json",
  "revoke": "Revoked by cl-1.maestro, or by Dinis in any session, at once; the ledger then says so.",
- "changed_from_draft": "Push to dev, after Dinis's words of 28 Dec 14:38:58Z, event b3102796: 'yes let that designer (and the agents here) push to dev'."
+ "changed_from_draft": "Push to dev, after Dinis's words of 28 Dec 14:38:58Z, event b3102796: 'yes let that designer (and the agents here) push to dev'.",
+ "lane_confirmed": {
+  "at": "2026-12-31T11:26Z",
+  "by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)",
+  "condition": "DS1",
+  "text": "Met. Dinis, cl-1.maestro's session, 2026-12-31T11:26:32Z, event f8ad78ee-e58e-45cb-b7f3-ffd965f5f696: 'I confirm all eight', in answer to a question that named cl-1.send.design for Send's look, pages and drawings. It confirms the lane only: releases, spending, writing to people and real contacts each still need his own yes."
+ },
+ "amendment_repositories": {
+  "what": "one repositories condition, the same in every licence of account A; the yes-gate no longer names repositories",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
+  "signed_at": "2026-12-31T13:36Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }

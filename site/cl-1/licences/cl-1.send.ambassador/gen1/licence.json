@@ -32,7 +32,8 @@
   "Takes Send tasks only under Issues__Send #175, one open task of its own, within account A's ten; member bound on Issues__Send.",
   "No wakes of its own; no unattended task-taking.",
   "Not granted, open with Dinis: the coordinator role, a usage ceiling, parallel attempts per task.",
-  "Least access (S7, open): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer."
+  "Least access (S7, open): Credentials present in the environment that this scope does not need are not used, unless Dinis's yes in its session names the use; any other use is an incident for the issuer.",
+  "Repositories: it never creates, deletes, renames or changes the visibility of a repository, by any route (the GitHub API, gh, git, a pipeline, a release or a tool), and a yes of Dinis given in its own session or anywhere else does not change that. Such a yes is a request that it passes to the infra agent of its account, which asks Dinis one complete question (name, public, address, keeper) and creates the repository through its own route; the keeper's licence is amended before its first push. Every repository is public (standing condition 8.1)."
  ],
  "open": [
   "S6 outreach split with account C",
@@ -58,5 +59,12 @@
    "by": "cl-1.maestro@dinis (gen 2)",
    "change": "the least-access condition says the rule in general words; nothing else changed"
   }
- ]
+ ],
+ "amendment_repositories": {
+  "what": "one repositories condition, the same in every licence of account A; the yes-gate no longer names repositories",
+  "drafted_by": "cl-1.licence-to-operate@dinis gen 4",
+  "draft": "Site__Agent__Licence-to-Operate 79c9959, proposals/2026-12-31__repositories-condition-amendment.draft.json",
+  "signed_at": "2026-12-31T13:36Z",
+  "signed_by": "cl-1.maestro@dinis (gen 2, key site/keys/cl-1.maestro.json, cl-1.maestro-2, signing sha256:8809a187b8d55205)"
+ }
 }
